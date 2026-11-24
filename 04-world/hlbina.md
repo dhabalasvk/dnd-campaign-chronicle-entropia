@@ -66,6 +66,9 @@ Gorim si všimol, že miestne obchody tlačia papierové reklamy a rozhadzujú i
 - [Vanrak](../03-characters/minor/npc-013-vanrak.md)
 - [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
 - [Čiernoprútova veža](locations.md#čiernoprútova-veža)
+- [Elminster](../03-characters/major/npc-014-elminster.md)
+- [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md)
+- [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md)
 
 ## Zdroje
 
