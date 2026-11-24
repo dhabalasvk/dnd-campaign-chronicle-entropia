@@ -54,7 +54,7 @@
 
 - **Udalosť:** Na prvom poschodí družina našla učňa Dela v bezvedomí a bez viditeľných zranení. Kalten ho prebral liečivým dotykom. Del po prebudení trpel stratou pamäti. Uriam a Beatry pri ňom zostali.
 - **Stav:** Potvrdená udalosť.
-- **Zúčastnené postavy:** Gorim, Kalten, Uriam, Beatry, Del.
+- **Zúčastnené postavy:** Gorim, Kalten, Tristan, Uriam, Beatry, Del.
 - **Miesto:** Čiernoprútova veža.
 - **Zdroj:** [20210109-003-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
 
