@@ -4,7 +4,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
 ## Dátum neznámy – Halagar a neúspešná teleportácia
 
-- Ešte pred udalosťami zaznamenanými v prvom zápise družina v Halagare porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Táto informácia bola potvrdená používateľom pri spracovaní sedenia 004; presný dátum a okolnosti boja v dostupných zápisoch nie sú rozpísané.
+- V neznámom čase v Halagare družina porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Túto udalosť a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004; presný dátum a okolnosti boja nie sú v dostupných zápisoch rozpísané. [Spomenutie Uriasa v sedení 004](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - V Halagare sa družina rozlúčila s **Vranom**. Ten sa vydal po svojich do Jantárového chrámu, aby sledoval entitu, o ktorej podľa svojich slov a videnia tvrdil, že sa oslobodila.
 - **Gorim, Kalten a Tristan** sa spolu s **Bronwyn, Uriamom a Beatry** rozhodli teleportovať k Bráne dvoch bratov. Odtiaľ plánovali pokračovať do tábora hlbinskej výpravy, informovať ju o udalostiach v Halagare a následne sa dostať do Hlbiny.
 - Teleportácia neprebehla podľa plánu. Postavy sa na chvíľu ocitli v temnom medzipriestore bez vzduchu a napokon sa objavili na neznámom mieste.
