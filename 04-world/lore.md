@@ -58,3 +58,32 @@
 - **Popis:** Gorim z jej zásahu vyvodzoval možnú špecializáciu na evokáciu alebo vrodenú schopnosť čarovať. Uvažoval aj o tom, či nie je čarodejkou namiesto kúzelníčky. Ide výhradne o Gorimove dohady.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
 - **Zdroje:** [20210109-003-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+
+
+## Nebezpečenstvo teleportačných kúziel
+
+- **Stav:** Tvrdenie pripísané Vajre Safahr
+- **Popis:** Vajra družine oznámila, že tvory prázdnoty sa podľa jej poznatkov vrhajú na každého, kto použije teleportačné kúzlo. Gorim na základe rozhovoru usúdil, že jeho pôvodná teória o cielenej prenasledovateľskej činnosti voči družine zrejme nebola správna. Nie je známe, či sa rovnaké nebezpečenstvo týka aj kúziel ako Mlžný krok alebo Dimenzionálna brána.
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
+- **Zdroje:** [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+
+## Pravidlá používania mágie v Hlbine
+
+- **Stav:** Informácia zaznamenaná Gorimom
+- **Popis:** Podľa Gorimovho zápisu je mágia v Hlbine zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Presné znenie pravidiel ani názov cechu nie sú uvedené.
+- **Súvisiace záznamy:** [Hlbina](locations.md#hlbina)
+- **Zdroje:** [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+
+## Ochrana a obrana Hlbiny
+
+- **Stav:** Tvrdenia a pozorovania zaznamenané Gorimom
+- **Popis:** Gorim pozoroval, že obyvatelia mesta bežne nenosia zbrane a bezpečnosť zabezpečuje slabo ozbrojená hliadka. V meste sa nachádza sedem vysokých sôch sahuagínov. Podľa informácií, ktoré Gorim zaznamenal, sa môžu v prípade ohrozenia mesta ožiť a chrániť ho; údajne ich vytvoril Khelben Arunsun. V meste pôsobia aj jazdci na grifoch, ktorých Gorim videl strážiť mesto.
+- **Súvisiace záznamy:** [Hlbina](locations.md#hlbina)
+- **Zdroje:** [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+
+## Spoločná identita obyvateľov Hlbiny
+
+- **Stav:** Gorimovo pozorovanie
+- **Popis:** Gorim si všimol, že obyvatelia rôznych rás sa spoločne považujú za Hlbiňanov, nie primárne za príslušníkov jednotlivých rás.
+- **Súvisiace záznamy:** [Hlbina](locations.md#hlbina)
+- **Zdroje:** [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
