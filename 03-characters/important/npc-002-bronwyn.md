@@ -26,4 +26,4 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 
 ## Zdroje
 
-- [20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)

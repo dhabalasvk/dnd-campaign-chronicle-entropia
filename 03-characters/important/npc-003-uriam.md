@@ -28,10 +28,10 @@ Dostupné zápisy neposkytujú fyzický opis.
 
 ## Časová os
 
-- **Dátum neznámy:** Cestoval s družinou z Halagaru pri neúspešnej teleportácii. [Sedenie 001](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
-- **Eleint 18th, 1499 DR:** Počas noci v Myth Eithné rozprával Gorimovi o zmenách vo svete počas jeho uväznenia. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
-- **Eleint 19th, 1499 DR:** Pomáhal pri obrane Čiernoprútovej veže. Po nájdení Dela zostal pri ňom spolu s Beatry. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
-- **Eleint 19th, 1499 DR:** Po rozhovore družiny s Vajrou jej prostredníctvom odovzdal správu o tom, že niečo preniklo cez múr veže do mesta. Následne ponúkol družine pomoc s ubytovaním, priniesol mapu Hlbiny a zaviedol ju do hostinca. [Sedenie 004](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Dátum neznámy:** Cestoval s družinou z Halagaru pri neúspešnej teleportácii. [Sedenie 001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- **Eleint 18th, 1499 DR:** Počas noci v Myth Eithné rozprával Gorimovi o zmenách vo svete počas jeho uväznenia. [Sedenie 002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Eleint 19th, 1499 DR:** Pomáhal pri obrane Čiernoprútovej veže. Po nájdení Dela zostal pri ňom spolu s Beatry. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Eleint 19th, 1499 DR:** Po rozhovore družiny s Vajrou jej prostredníctvom odovzdal správu o tom, že niečo preniklo cez múr veže do mesta. Následne ponúkol družine pomoc s ubytovaním, priniesol mapu Hlbiny a zaviedol ju do hostinca. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Otvorené otázky
 
@@ -40,8 +40,8 @@ Dostupné zápisy neposkytujú fyzický opis.
 
 ## Zdroje
 
-- [20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [20210103-002-Myth_Eithne.md](../../01-source-sessions/20210103-002-Myth_Eithne.md)
-- [20210109-003-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
-- [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - Používateľovo upresnenie z 24. 11. 2026 (Uriamov vzťah k Uriasovi).

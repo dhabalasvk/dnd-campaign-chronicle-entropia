@@ -24,7 +24,7 @@ Najprv družinu vypočúval a preveroval jej úmysly. Po tom, čo družina poraz
 
 ## Časová os
 
-- **Eleint 18th, 1499 DR:** Stretol sa s družinou pri bráne Myth Eithné, predstavil jej mesto a požiadal ju o pomoc s Kraganom. Po tom, čo Kragan prešiel cez bránu, poskytol družine nocľah v opustenom dome. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- **Eleint 18th, 1499 DR:** Stretol sa s družinou pri bráne Myth Eithné, predstavil jej mesto a požiadal ju o pomoc s Kraganom. Po tom, čo Kragan prešiel cez bránu, poskytol družine nocľah v opustenom dome. [Sedenie 002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Otvorené otázky
 
@@ -33,4 +33,4 @@ Najprv družinu vypočúval a preveroval jej úmysly. Po tom, čo družina poraz
 
 ## Zdroje
 
-- [20210103-002-Myth_Eithne.md](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)

@@ -29,9 +29,9 @@ The chronicle is narrated from the perspective of **Gorim**, the player's charac
 - Use Markdown (`.md`) for project documents.
 - Use UTF-8 encoding.
 - Use LF line endings where possible.
-- Use descriptive filenames and keep existing source filenames unchanged.
+- Use descriptive filenames. Session files use `NNN-DD.MM.YYYY-title.md`, for example `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`.
 - Use lowercase folder names and hyphens for newly created technical identifiers and filenames, unless an established naming convention already exists.
-- Do not rename existing source-session files.
+- Do not change the contents of existing source-session files. Filename normalization may be performed when explicitly approved by the user; update all cross-references at the same time.
 - Keep one main subject per structured record where practical.
 
 ### Main folders
@@ -47,9 +47,9 @@ The chronicle is narrated from the perspective of **Gorim**, the player's charac
 
 ## 3. Session files
 
-- The files in `01-source-sessions/` are the primary evidence and must remain unchanged.
+- The contents of files in `01-source-sessions/` are the primary evidence and must remain unchanged. Their filenames may be normalized only with explicit user approval.
 - Put corrected copies in `02-corrected-sessions/`.
-- Keep the original filename for the corrected copy to make the relationship obvious.
+- Use the same standardized filename for the corrected copy to make the relationship obvious.
 - A corrected file contains the complete corrected session, not a summary or excerpt.
 - Do not add unsupported headings, dates, scene descriptions, or context.
 - If the source contains an unclear passage, preserve it as faithfully as possible and note the issue separately.
@@ -60,7 +60,7 @@ Use the original session filename as the source reference in structured records.
 
 Recommended format:
 
-`Zdroj: [20211012-031-Konecne_v_taverne.md](../01-source-sessions/20211012-031-Konecne_v_taverne.md)`
+`Zdroj: [031-12.10.2021-Konecne_v_taverne.md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne.md)`
 
 Adapt the relative path to the location of the file containing the reference.
 
@@ -137,7 +137,8 @@ Omit empty sections when they add no value. Do not fill them with guesses.
 
 Keep the following files as focused registers:
 
-- `04-world/locations.md` – settlements, buildings, regions, dungeons, and other places.
+- `04-world/locations.md` – register of locations.
+- `04-world/hlbina.md` – dedicated record for Hlbina, the campaign's central city.
 - `04-world/factions.md` – organizations, groups, orders, and factions.
 - `04-world/items.md` – significant objects, artifacts, equipment, and other notable items.
 - `04-world/lore.md` – history, customs, beliefs, world rules, and other setting information explicitly present in the notes.
@@ -188,7 +189,7 @@ Do not add generic D&D setting information unless it is explicitly present in th
 
 ## 11. Change management
 
-- Never modify files in `01-source-sessions/`.
+- Never modify the contents of files in `01-source-sessions/`. User-approved filename normalization is allowed only if original blob contents are preserved and all cross-references are updated.
 - Make the smallest reasonable set of changes for each session.
 - Do not rewrite unrelated records or reformat the entire repository without a reason.
 - Keep the character register and individual character files synchronized.

@@ -21,7 +21,7 @@
 
 ## Časová os
 
-- **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. [Sedenie 004](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Otvorené otázky
 
@@ -31,4 +31,4 @@
 
 ## Zdroje
 
-- [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)

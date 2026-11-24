@@ -25,7 +25,7 @@ Vyprevadil družinu z mesta, požehnal ju a zabezpečil jej presun do Hlbiny. Ke
 
 ## Časová os
 
-- **Eleint 19th, 1499 DR:** Vyprevadil družinu z Myth Eithné, udelil jej požehnanie a pomocou jednorožca ju preniesol do Hlbiny. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- **Eleint 19th, 1499 DR:** Vyprevadil družinu z Myth Eithné, udelil jej požehnanie a pomocou jednorožca ju preniesol do Hlbiny. [Sedenie 002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Otvorené otázky
 
@@ -35,4 +35,4 @@ Vyprevadil družinu z mesta, požehnal ju a zabezpečil jej presun do Hlbiny. Ke
 
 ## Zdroje
 
-- [20210103-002-Myth_Eithne.md](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)

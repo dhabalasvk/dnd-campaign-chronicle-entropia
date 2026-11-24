@@ -4,13 +4,13 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
 ## Dátum neznámy – Halagar a neúspešná teleportácia
 
-- V neznámom čase v Halagare družina porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Túto udalosť a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004; presný dátum a okolnosti boja nie sú v dostupných zápisoch rozpísané. [Spomenutie Uriasa v sedení 004](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- V neznámom čase v Halagare družina porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Túto udalosť a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004; presný dátum a okolnosti boja nie sú v dostupných zápisoch rozpísané. [Spomenutie Uriasa v sedení 004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - V Halagare sa družina rozlúčila s **Vranom**. Ten sa vydal po svojich do Jantárového chrámu, aby sledoval entitu, o ktorej podľa svojich slov a videnia tvrdil, že sa oslobodila.
 - **Gorim, Kalten a Tristan** sa spolu s **Bronwyn, Uriamom a Beatry** rozhodli teleportovať k Bráne dvoch bratov. Odtiaľ plánovali pokračovať do tábora hlbinskej výpravy, informovať ju o udalostiach v Halagare a následne sa dostať do Hlbiny.
 - Teleportácia neprebehla podľa plánu. Postavy sa na chvíľu ocitli v temnom medzipriestore bez vzduchu a napokon sa objavili na neznámom mieste.
 - Na neznámom mieste ich napadli nepriateľsky naladené tvory hovoriace neznámym jazykom. Po krátkom, urputnom boji zostali nažive iba hrdinovia. Kde sa nachádzajú a kto ich napadol, zatiaľ nevedeli.
 
-  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)</sub>
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)</sub>
 
 ## Eleint 18th, 1499 DR (18. 9. 1499) – Myth Eithné
 
@@ -22,7 +22,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Korith nebol celkom spokojný s tým, že družina Kragana oklamala, no keďže nepoužila nátlak, dovolil jej prenocovať v opustenom dome.
 - Počas noci sa **Gorim** rozprával s **Uriamom**, ktorý mu priblížil, ako sa svet zmenil počas Gorimovho uväznenia. Podrobnosti rozhovoru v zápise nie sú zaznamenané.
 
-  <sub>Zdroj: [Sedenie 002 – Myth Eithne](../01-source-sessions/20210103-002-Myth_Eithne.md)</sub>
+  <sub>Zdroj: [Sedenie 002 – Myth Eithne](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)</sub>
 
 ## Eleint 19th, 1499 DR (19. 9. 1499) – odchod z Myth Eithné a Čiernoprútova veža
 
@@ -34,7 +34,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Na druhom poschodí družina bojovala s ďalšími služobníkmi prázdnoty a dvoma démonickými psami. Psy ovplyvnili myseľ **Gorima a Tristana**. Zasiahla **Vajra Safahr**, majsterka veže, a spektrálnou spŕškou zničila Gorimovho mozgového parazita a ťažko zranila protivníkov.
 - Po boji **Gorim** čakal v laboratóriu na rozhovor s Vajrou. Zápis sa končí pred týmto rozhovorom.
 
-  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom](../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)</sub>
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 
 - Vajra družine vysvetlila, že tvory prázdnoty podľa jej poznatkov útočia na každého, kto použije teleportačné kúzlo. Gorim preto prehodnotil svoju pôvodnú teóriu, že nepriatelia cielene sledujú práve ich družinu.
 - Vajra nechala útočníkov drancovať vežu, aby svojich žiakov ochránila silovou klietkou. Následne znefunkčnila teleportačný kruh a požiadala družinu, aby skontrolovala podzemie.
@@ -45,4 +45,4 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Družina videla sto stôp vysokú sochu sahuagína, ktorá sa podľa miestnych informácií môže v prípade ohrozenia mesta ožiť. Gorim uvádza, že podobných sôch je v meste ešte šesť a údajne ich vytvoril Khelben Arunsun. Družina tiež zazrela jazdcov na grifoch, veľkú arénu, v ktorej sa stovka bojovníkov pripravovala na slávnosť nasledujúceho dňa, chrámy ľudských bohov a rušné široké bulváre.
 - Na jednom z bulvárov družina našla dav s pochodňami zhromaždený pred vilou **Alathene Mesačného svitu**. Dav ju obviňoval z paktovania sa so zlom, no Gorim neuvádza žiadne konkrétne dôkazy. Keď sa mestská stráž ukázala ako neúčinná, Kalten sa pokúsil dav rozohnať. Približne polovicu ľudí presvedčil alebo zastrašil, zvyšok, povzbudzovaný niekoľkými štváčmi, sa vrhol na vilu. Gorim sa rozhodol zasiahnuť kúzlom; zápis sa končí v okamihu, keď sa chystá kúzlo zoslať.
 
-  <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
+  <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>

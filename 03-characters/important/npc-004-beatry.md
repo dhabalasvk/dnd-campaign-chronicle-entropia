@@ -21,8 +21,8 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 ## Časová os
 
-- **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. [Sedenie 001](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
-- **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. [Sedenie 001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Otvorené otázky
 
@@ -31,5 +31,5 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 ## Zdroje
 
-- [20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [20210109-003-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)

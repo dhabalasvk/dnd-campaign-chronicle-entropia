@@ -23,7 +23,7 @@ Družina sa ho pokúsila presvedčiť, aby opustil Myth Eithné. Keď odmietol, 
 
 ## Časová os
 
-- **Eleint 18th, 1499 DR:** Družina ho našla v taverne v Myth Eithné. Po tom, čo ho opila a ilúziou zamaskovala bránu, cez ňu napokon prešiel. Jeho ďalší osud nie je známy. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- **Eleint 18th, 1499 DR:** Družina ho našla v taverne v Myth Eithné. Po tom, čo ho opila a ilúziou zamaskovala bránu, cez ňu napokon prešiel. Jeho ďalší osud nie je známy. [Sedenie 002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Otvorené otázky
 
@@ -32,4 +32,4 @@ Družina sa ho pokúsila presvedčiť, aby opustil Myth Eithné. Keď odmietol, 
 
 ## Zdroje
 
-- [20210103-002-Myth_Eithne.md](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)

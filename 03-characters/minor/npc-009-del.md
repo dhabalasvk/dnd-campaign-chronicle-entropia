@@ -22,7 +22,7 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 
 ## Časová os
 
-- **Eleint 19th, 1499 DR:** Družina ho našla v bezvedomí na prvom poschodí Čiernoprútovej veže. Kalten ho prebral liečivým dotykom; po prebudení si Del nepamätal nič zo svojho života ani vlastné meno. Uriam a Beatry pri ňom zostali. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- **Eleint 19th, 1499 DR:** Družina ho našla v bezvedomí na prvom poschodí Čiernoprútovej veže. Kalten ho prebral liečivým dotykom; po prebudení si Del nepamätal nič zo svojho života ani vlastné meno. Uriam a Beatry pri ňom zostali. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Otvorené otázky
 
@@ -32,4 +32,4 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 
 ## Zdroje
 
-- [20210109-003-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)

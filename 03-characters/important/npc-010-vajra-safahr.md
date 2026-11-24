@@ -25,8 +25,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Časová os
 
-- **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
-- **Eleint 19th, 1499 DR:** Požiadala družinu, aby skontrolovala podzemie veže, a následne jej poďakovala za pomoc. Oznámila, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s družinou stretnutie na nasledujúce ráno. [Sedenie 004](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Eleint 19th, 1499 DR:** Požiadala družinu, aby skontrolovala podzemie veže, a následne jej poďakovala za pomoc. Oznámila, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s družinou stretnutie na nasledujúce ráno. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Otvorené otázky
 
@@ -36,5 +36,5 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Zdroje
 
-- [20210109-003-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
-- [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)

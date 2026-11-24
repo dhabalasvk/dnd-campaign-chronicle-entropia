@@ -36,9 +36,10 @@ The repository documents the campaign from the perspective of a **player charact
 
 ## 3. Source files are immutable
 
-- Files in `01-source-sessions/` are original source material. **Never edit, rename, move, delete, or overwrite them.**
+- Files in `01-source-sessions/` are original source material. **Never change their contents, delete them, or replace them with corrected text.** Their paths may be renamed only to apply or maintain the agreed filename convention; preserve the original Git blob/content.
 - Corrected versions belong in `02-corrected-sessions/`.
-- Use the original filename for the corresponding corrected session unless there is a clear repository convention requiring otherwise.
+- Use the same standardized filename for the corresponding corrected session as for its source session.
+- Session filenames use `NNN-DD.MM.YYYY-title.md`, for example `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`. `NNN` is the three-digit session number, followed by the real-world session date and the existing descriptive title. Preserve the title; do not infer or change dates.
 - Do not silently replace source material with a corrected version.
 - If a source file is empty, unreadable, incomplete, or appears to be duplicated, report the issue instead of reconstructing its contents.
 
@@ -97,7 +98,8 @@ Follow the existing repository structure:
 - `01-source-sessions/` – immutable original session notes.
 - `02-corrected-sessions/` – language-corrected copies of source sessions.
 - `03-characters/` – NPC and character records, grouped by importance.
-- `04-world/locations.md` – locations explicitly mentioned in the notes.
+- `04-world/locations.md` – location register.
+- `04-world/hlbina.md` – dedicated record for the city of Hlbina.
 - `04-world/factions.md` – organizations, groups, and factions explicitly mentioned.
 - `04-world/items.md` – significant objects, equipment, artifacts, and other items explicitly mentioned.
 - `04-world/lore.md` – world information, history, customs, and other lore explicitly stated in the notes.
@@ -165,6 +167,6 @@ If a category has no supported changes, explicitly state that there are none. Do
 
 - Process sessions in small, reviewable batches.
 - Start with a pilot batch and wait for the user's approval of the correction style and extraction approach before applying them broadly.
-- Do not assume that approval of one session authorizes changing original source files; those remain immutable in all cases.
+- Do not assume that approval of one session authorizes changing original source-file contents; those remain immutable. User-approved filename normalization is allowed, but must preserve the original file contents and update all cross-references.
 - After each batch, check cross-session consistency and report unresolved conflicts.
 - Never claim that a file or repository change was made unless the write operation succeeded and the result was verified.

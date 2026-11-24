@@ -23,7 +23,7 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 ## Časová os
 
 - **Dátum neznámy:** Družina ho porazila v Halagare, no unikol. Udalosť a jeho vzťah k Uriamovi potvrdil používateľ; dostupné zápisy neuvádzajú presný dátum ani podrobnosti.
-- **Eleint 19th, 1499 DR:** Gorim sa zmienil, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. [Sedenie 004](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Eleint 19th, 1499 DR:** Gorim sa zmienil, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Otvorené otázky
 
@@ -33,5 +33,5 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 
 ## Zdroje
 
-- [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - Používateľovo upresnenie z 24. 11. 2026 (identita Uriasa, jeho vzťah k Uriamovi a výsledok stretnutia v Halagare).
