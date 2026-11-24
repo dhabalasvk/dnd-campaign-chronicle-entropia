@@ -1,0 +1,21 @@
+Eleint 25th, 1499 DR (25.9.1499)
+
+Ako sme tak sedeli na chodbe a dumali nad ďalšími krokmi po tom čo sme pustili Aštarot nech si ide kade ľahšie, zrazu Tristan započul od schodov nejaké zvuky krokov. Zjavne sa opatrne blížila veľká skupina príchodzích. Vyšťavení bojom sme nad priamou konfrontáciou neuvažovali a rozhodli sme sa ukryť v jednej z bočných miestností a odtiaľ pozrieť, kto to ide a s akým úmyslom.
+
+Ukázalo sa, že Aštarot je zradná sviňa a priviedla si na nás posily. Démonov bola celá noša, tak sme sa rýchlo rozhodli, že zdúchneme - na boj sme už nemali síl. Plán bol prebehnúť k schodisku vedúcemu na vrchol veže a pomocou kúzla Stocove krídla uletieť do bezpečia. Síce sme tu nezískali čo sme chceli, ale život nám bol prednejší. Realizácia tohto plánu ale neprebehla podľa očakávania.
+
+Ja som využil moment prekvapenia a podarilo sa mi prebehnúť ako prvému a za mnou pribehol aj Kalten, no Aštarot Tristanovi stihla odrezať cestu a takmer ho rozsekala svojimi mečmi. Zúfalý Tristan aby unikol vypil lektvar mlžnej podoby a v takto sa okolo nej prešuchol aspoň von z miestnosti. Tashino Simulacrum ale spozorovalo, že sa niečo deje a prišlo sa pozrieť, čo je vo veci. Medzičasom pribiehali ďalší démoni a ja, nevidiac iné východisko, som načaroval silovú stenu okolo nás s Tristanom a dverami, aby sme mohli utiecť. To už falošná Tasha dala jasný pokyn démonom, aby nás nechali na pokoji a pratali sa preč. Tí sklopili uši a zdekovali sa ako zbití psi.
+
+Potom sa obrátila na nás, aby sa s nami zvítala. Klon bol zjavne v dobrom mentálnom zdravý a očividne šťastný, že má návštevu, ktorá mu môže byť k prospechu. Vskutku choval sa tak príčetne, že som dospel k podozreniu, že sa nám cez neho skrz ten pylón prihovára samotná Tasha, ale žiadny dôkaz k tomu som nenašiel.
+
+Po vzájomných zoznamovačkách nám sľúbila pomoc s hľadaním Uriasa (ktoré vôbec nepozná) výmenou za službu. Tu v Háde sa máme stretnúť v zájazdnom hostinci u Chechtajúceho démona s vyslancami dákeho kultu, ktorý s ňou chcú vymeniť Pazúr Revenancera za kópiu Demonomiconu. Máme tento obchod realizovať s tou drobnosťou, že im žiadnu knihu na výmenu neprinesieme a teda tento artefakt schopný na požiadanie vyrábať Revenantov poslušných svojmu pánovi budeme musieť vyrvať z ich chladnúcich rúk. Ona nám potom vytvorí revenanta, ktorého dá do našich služieb a keď mu povieme, aby išiel po Uriasovi, tak ho nájde nech by bol ukrytý kdekoľvek v prírodnej sfére. Plán je to krehký a trochu zvrátený (nemusím hovoriť, že Kalten z neho nadšený nie je), no lepšie ako nič.
+
+Tristan si na odchode vypýtal povolenie na to, aby si zobral knihu posilovania (ktoré dostal) a potom nás už len pani veže vyviedla von a povedala nám, že máme dva dni na to, aby sme sa snehom a horami dostali do tej knajpy. Na cestu nám dala k dispozícii Sorikina (ktorý bol blahom bez seba keď sa s ňou stretol a ona ho nakopla) aby nám pomohol zorientovať sa.
+
+Akonáhle sme sa ocitli vonku z veže doľahol na nás chlad (na Kaltena pochopiteľne nie) a čierne myšlienky - ja som uvažoval o svojom mŕtvom klane a na tvárach druhov som videl, že aj ich trápia chmáry. Na čom sme sa rýchlo zhodli bolo to, že v súčasnom stave sa nikam terigať nemienime a tak hoci tu bolo ešte svetlo sme si našli miestečnom mimo hlavnej cesty kde som vyčaroval Leomundovu chatku v ktorej bolo príjemne a sucho. Tu sme v bezpečí strávili noc a odpočinuli si. Len počas noci Kaltena prerušil telepatický odkaz od Tashy, ktorá prízvukovala aby sme sa neflákali a nezmeškali stretnutie.
+
+Eleint 26th, 1499 DR (26.9.1499)
+
+Po zobudení a plný síl sme sa vybrali na pochod. Kalten svojou božskou mocou privolal statného pegasa, ktorý nás mal bezpečne a rýchlo prepraviť cez ťažký terén, no úbohé zviera sa nedokázalo udržať na krídlach v riedkom vzduchu. Neostalo nám nič iné, len zísť z hory po svojich kým sa nedostaneme na nižšiu nadmorskú výšku. Toto trvalo skoro šesť hodín a na konci sme už ja s Kaltenom začali pociťovať únavu. Našťastie nás počas putovania nestretlo nič iné okrem snehu a mrazu a Tristan nás viedol celkom spoľahlivými cestami (i keď nie vždy).
+
+Teraz už pegas vyzerá že by nás po jednom uniesol prenášať, tak ho zapriahneme do roboty a my si trochu oddýchneme, no ešte nás aj ak čaká dlhá cesta na ktorej konci nebude nič príjemné...
