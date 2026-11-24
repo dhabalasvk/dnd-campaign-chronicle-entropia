@@ -1,0 +1,31 @@
+# Kragan
+
+- **ID:** npc-006
+- **Kategória:** minor
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 002
+- **Posledný stav:** Po tom, čo vstúpil cez bránu Myth Eithné, jeho ďalší osud nie je uvedený.
+
+## Opis
+
+Človek, ktorého družina našla v taverne v Myth Eithné. Bol značne pod vplyvom alkoholu.
+
+## Čo o postave vieme
+
+- Podľa Koritha ho pred niekoľkými desiatkami rokov omylom priviedli do Myth Eithné spolu s elfskými bojovníkmi.
+- Odmietal mesto opustiť.
+- Bál sa božieho súdu a nechcel opustiť istotu pohárika.
+- Podľa jeho vlastných slov sa duša nedá opiť do nemoty.
+
+## Interakcie s družinou
+
+Družina sa ho pokúsila presvedčiť, aby opustil Myth Eithné. Keď odmietol, opila ho a pomocou ilúzie zamaskovala bránu za elfský dom. Kragan napokon cez bránu prešiel.
+
+## Otvorené otázky
+
+- Čo sa s Kraganom stalo po prechode cez bránu?
+- Ako sa skončilo jeho zúčtovanie s ľudskými bohmi?
+
+## Zdroje
+
+- [20210103-002-Myth_Eithne.md](../../01-source-sessions/20210103-002-Myth_Eithne.md)
