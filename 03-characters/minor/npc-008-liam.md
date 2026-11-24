@@ -19,6 +19,10 @@ Učeň Čiernoprútovej veže.
 
 Jeho telo družina našla po príchode do Čiernoprútovej veže. V zápise nie je uvedená žiadna priama interakcia.
 
+## Časová os
+
+- **Eleint 19th, 1499 DR:** Jeho telo našla družina medzi štyrmi mŕtvymi mágmi na nádvorí Čiernoprútovej veže. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+
 ## Otvorené otázky
 
 - Ako Liam zomrel?
