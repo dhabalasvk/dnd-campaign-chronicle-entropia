@@ -73,3 +73,16 @@ Gorim si všimol, že miestne obchody tlačia papierové reklamy a rozhadzujú i
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+
+
+## Ďalšie miesta a inštitúcie
+
+- **Hlbinský palác:** Centrum miestnej byrokracie a miesto, kde sa 20. septembra 1499 DR konala audiencia družiny u Laeral Striebrorukej. Pred vstupom družinu dôkladne prehľadali a odobrali jej magické predmety.
+- **Zdroj znalostí:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom 20. septembra 1499 DR, aby pátrali po informáciách o nepriateľovi.
+- **Bedlivý rád strážcov a magikov:** Inštitúcia, v ktorej Gorim žiadal o povolenie na čarovanie. Jej šéfkou je podľa Bronwyn Ulkoria Kameňodreň. Gorim sa domnieval, že predchádzajúce odmietnutie jeho žiadosti bolo v súlade s Vajrinými nariadeniami.
+- **Cech prekladateľov:** Elminster odporučil Gorimovi obrátiť sa na tento cech s prepisom neznámeho jazyka, ktorým hovorila veliteľka prepadovej jednotky. Družina ho zatiaľ nenavštívila.
+- **Nová Olamova akadémia hudby a iných umení:** Inštitúcia, ktorej absolventom sa podľa vlastných slov predstavil bard, ktorého Gorim počul v hostinci 19. septembra 1499 DR.
+
+## Udalosti 20. septembra 1499 DR
+
+Družina ráno navštívila Vajru Safahr v Čiernoprútovej veži a stretla tam Elminstera, ktorý podľa Gorimovho zápisu zastáva úlohu Ochrancu Hlbiny. Po rozhovore sa Gorim s Elminsterom vybral do Zdroja znalostí, zatiaľ čo Kalten a Tristan navštívili Bronwyn. Neskôr družina absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej v Hlbinskom paláci. Pri návrate k veži sa pokúsila zadržať neznámeho špeha, no ten zahynul po tom, čo ho portál odsekol od nôh. Podrobnosti sú zaznamenané v sedení 006.
