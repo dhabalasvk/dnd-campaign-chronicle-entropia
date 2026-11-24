@@ -233,7 +233,7 @@ Do not add generic D&D setting information unless it is explicitly present in th
 - Never modify the contents of files in `01-source-sessions/`. User-approved filename normalization is allowed only if original blob contents are preserved and all cross-references are updated.
 - Before any repository write for a session, show the complete proposed corrected text and correction log to the user and wait for explicit approval.
 - Make the smallest reasonable set of changes for each session.
-- Commit the corrected session and all related structured updates for that session together in one Git commit.
+- Keep the corrected session and all related structured updates for that session in the same working branch and pull request; follow section 15 for the branch and merge workflow.
 - Do not rewrite unrelated records or reformat the entire repository without a reason.
 - Keep the character register and individual character files synchronized.
 - Summarize created and modified files after each batch.
@@ -265,3 +265,35 @@ Do not add generic D&D setting information unless it is explicitly present in th
 - `factions.md` is for organizations and groups. Do not assign an individual NPC to a faction without evidence, and do not merge similarly named groups without confirmation.
 - `items.md` is for significant objects, not every mundane item carried by a character. Record the last known holder or location, status, known properties, origin/history, related records, and sources where available.
 - Use `03-characters/TEMPLATE.md` consistently for NPC profiles, including `Vzťahy a väzby` and `Časová os`. Omit sections that have no supported information.
+
+
+## 15. Branching and pull-request strategy
+
+### Branch roles
+
+- `main` is the stable, approved chronicle. Do not commit or push directly to it.
+- Create every working branch from the latest `main` head.
+- Use one branch and one pull request per newly processed session: `session/NNN-short-title` (for example, `session/012-navrat-do-hlbiny`).
+- Keep the corrected session copy and all structured updates caused by that session together in the same branch and pull request. This includes affected NPC records and register, world records, timeline, and active campaign threads. Do not split one session's changes across document-specific branches or multiple pull requests.
+- Use `fix/session-NNN-short-description` for fixes to existing session-related records, `docs/short-description` for project documentation/conventions, and `chore/short-description` for technical or repository maintenance.
+
+### Pull-request review
+
+- Open a pull request from the working branch to `main` for every change set.
+- The pull request description should summarize the session or task and include a review checklist covering:
+  - [ ] Approved corrected session copy is included, when applicable.
+  - [ ] All related character and world records, timeline entries, and campaign-thread updates are included.
+  - [ ] Every new or changed structured fact has a source-session reference.
+  - [ ] Relative links and cross-references have been checked.
+  - [ ] Original source-session files in `01-source-sessions/` remain unchanged.
+  - [ ] Corrected-session files contain only the permitted language corrections and retain their original structure and content.
+  - [ ] No unrelated files or records were changed.
+- The user explicitly approves the merge. Do not merge a pull request on the user's behalf without that approval.
+- Prefer GitHub's **Create a merge commit** merge method when retaining the branch's commit sequence and topology matters. Avoid **Squash and merge** and **Rebase and merge** for session branches when the goal is to preserve a distinct merge checkpoint per session.
+- Each merge commit on `main` is a historical checkpoint. It records the approved repository state after that session or maintenance task. The branch can be deleted after merge without losing the merged history.
+- If `main` advances before merge, bring the working branch up to date and repeat applicable checks before merging.
+
+### Repository protection
+
+- Configure GitHub branch protection or a ruleset for `main` to disallow direct pushes and require pull requests where supported.
+- These protections are repository settings, not merely documentation. Report them as enabled only after checking the actual GitHub configuration.
