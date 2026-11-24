@@ -72,3 +72,21 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Cestou späť k Čiernoprútovej veži Tristan spozoroval, že ich sleduje ten istý špeh ako predtým, ktorého Gorim prirovnal k potkanovi. Tristan sa oddelil od družiny, splynul s davom a špeha objal ako starého známeho, čím ho odviedol do bočnej uličky. Keď sa družina pokúsila zistiť, pre koho pracuje, otvoril sa pri ňom portál a tieňové ruky ho začali vťahovať dovnútra. Družina sa mu pokúsila pomôcť, no portál sa náhle zavrel a odsekol mu nohy. Špeh na následky zranenia o niekoľko okamihov zomrel. Družina si všimla iba podivné tetovanie; udalosť pritiahla pozornosť okolia a musela odísť.
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)</sub>
+
+
+- Po stretnutí s Laeral sa družina vrátila k miestu, kde zomrel neznámy špeh. Kalten a Tristan sa rozhodli počkať na stráže. Pri prehliadke tela našli v rukávoch podivné reťazovité zbrane. Stráže uverili Tristanovmu vysvetleniu, vypýtali si mená družiny a prezradili, že tetovanie na mužovi je symbolom Shar. Družinu prepustili bez ďalších problémov.
+- Družina pokračovala do Čiernoprútovej veže na stretnutie s Vajrou. Tá sa pýtala na audienciu u Laeral; družina jej nepovedala, že dostala pokyn sledovať jej podozrivú aktivitu. Vajra vysvetlila, že napätie medzi ňou a Laeral súvisí s okolnosťami, za ktorých získala svoje postavenie, a s jej relatívnou neskúsenosťou. Podľa Vajrinho rozprávania bola kedysi učeníčkou a milenkou predchádzajúceho Čierneho prúta, Samarka. Počas povstania vedeného rebelantským mágom Samark zahynul a Vajra padla do zajatia. Po vyslobodení sa pomstila a pomocou kúzla „spektrálni vlci čierneho lovu“ zabila vodcu povstania. Ide o Vajrino podanie udalostí; Gorim kúzlo nepoznal.
+- Vajra družine zverila diskrétne pátranie po príčine postupného slabnutia Čierneho prúta, magickej palice a symbolu jej úradu. Podľa jej slov sa ním ovládajú pohyblivé sochy, ktoré tvoria hlavný obranný mechanizmus Hlbiny. Elminster jej s problémom nevedel poradiť. Družina mala zistiť príčinu a možnosti nápravy.
+- Kalten navrhol vyhľadať obchod Tajuplné tajomstvá, ktorý sa podľa známych informácií magicky presúva po meste a je skrytý pred bežnými zrakmi. Obchod má údajne rozsiahlu zbierku artefaktov a dokáže opravovať magické predmety. Vajra družinu nasmerovala do Zívajúceho portálu, kde mala získať ďalšie informácie.
+- V Zívajúcom portáli sa družina rozprávala so Stefenom. Ten tvrdil, že poznal mága a zlodeja, ktorí obchod vypátrali sledovaním magických vĺn sprevádzajúcich jeho presuny a očarovaných ľudí v jeho blízkosti. Družina však nezískala žiadnu čerstvú stopu.
+
+  <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
+
+## Eleint 21st, 1499 DR (21. 9. 1499) – Deň blyštivých mečov
+
+- Družina sa ubytovala v hostinci U červenookej sovy. Ráno sa začala mestská slávnosť Dňa blyštivých mečov, počas ktorej boli naplánované ukážky bojových umení, simulovaný boj proti nepriateľskej armáde pred mestskými bránami a lodné manévre v prístave.
+- Cestou do prístavu Kalten pristihol zlodejíčka, ktorý sa mu pokúsil ukradnúť mešec. Gorimov mešec už bol stratený. Zlodejíček sa pokúsil družinu odškodniť tým, že ju zaviedol na Hlbinskú horu, odkiaľ mala dobrý výhľad na slávnostné atrakcie. Kalten mu dal zlaťák.
+- Poobede družina zamierila na Kolbište triumfu, kde sa mala konať ukážka boja grifej gardy a príhovor Laeral Striebrorukej. Hoci bola aréna zaplnená, Laeral si družinu všimla a pozvala ju do lóže medzi významných predstaviteľov mesta. Prítomný bol aj Elminster, Vajra chýbala.
+- Laeral predniesla motivačný príhovor a predstavila svojho synovca **Methrammara Aerasumea**, ktorého označila za jedného z najlepších bojovníkov Faerûnu. Následne vyzvala družinu, aby si s ním zmerala sily v priateľskom súboji. Družina výzvu prijala; použitie mágie malo byť v súboji výrazne obmedzené. Zápis sa končí pred začiatkom súboja.
+
+  <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>

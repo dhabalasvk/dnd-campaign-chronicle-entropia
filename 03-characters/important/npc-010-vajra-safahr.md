@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Po boji v podzemí Čiernoprútovej veže sa mala nasledujúce ráno stretnúť s družinou. Predtým sa mala spojiť s mágmi v meste a varovať ich pred teleportáciou.
+- **Posledný stav:** 20. septembra 1499 DR zverila družine diskrétne pátranie po príčine slabnutia Čierneho prúta. Ďalší stav nie je v dostupných zápisoch uvedený.
 
 ## Opis
 
@@ -20,6 +20,9 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Gorim špekuloval, že sa špecializuje na evokáciu alebo že má vrodené schopnosti čarovať. Sám pripustil aj možnosť, že vôbec nie je kúzelníčka, ale čarodejka. Ide o jeho dohady, nie potvrdené informácie.
 
 - Družina si všimla familiárny vzťah medzi Vajrou a Elminsterom; Gorim iba špekuloval, či ide o priateľstvo alebo milostný vzťah.
+- Vajra družine povedala, že pred rokmi bola učeníčkou a milenkou vtedajšieho Čierneho prúta, Samarka. Počas pokusu o prevrat vedeného rebelantským mágom Samark zahynul a Vajra padla do zajatia. Po vyslobodení sa pomstila tým, že pomocou kúzla „spektrálni vlci čierneho lovu“ zabila vodcu povstania. Ide o jej vlastné podanie udalostí.
+- Podľa Vajry Čierny prút v posledných rokoch postupne stráca svoju moc. Palica je zároveň odznakom jej postavenia a slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
+- Vajra požiadala družinu, aby diskrétne zistila príčinu slabnutia Čierneho prúta a možnosti nápravy. Elminster jej s tým nevedel poradiť.
 
 ## Interakcie s družinou
 
@@ -32,14 +35,18 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Eleint 20th, 1499 DR:** Prijala družinu spolu s Elminsterom. Kalten jej odovzdal kubickú bránu ako kráľovský dar. Oznámila družine audienciu u Laeral Striebrorukej a požiadala ju o neskoršiu návštevu kvôli bližšie neurčenej službe. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
+- **Eleint 20th, 1499 DR:** Družine vysvetlila okolnosti svojho nástupu do úradu a zverila jej pátranie po príčine slabnutia Čierneho prúta. Nasmerovala ju do Zívajúceho portálu, aby tam získala informácie o obchode Tajuplné tajomstvá. [Sedenie 007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
 ## Otvorené otázky
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
 - Aké schopnosti a magickú špecializáciu Vajra skutočne má?
-- Čo družine povedala pri následnom rozhovore?
+- Čo spôsobuje slabnutie Čierneho prúta a ako ho možno napraviť?
+- Aké sú presné okolnosti povstania, smrti Samarka a Vajrinho zajatia?
 
 ## Zdroje
 
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [007-18.02.2021-Den_blystivych_mecov.md](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)

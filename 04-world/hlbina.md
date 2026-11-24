@@ -90,3 +90,12 @@ Gorim si všimol, že miestne obchody tlačia papierové reklamy a rozhadzujú i
 ## Udalosti 20. septembra 1499 DR
 
 Družina ráno navštívila Vajru Safahr v Čiernoprútovej veži a stretla tam Elminstera, ktorý podľa Gorimovho zápisu zastáva úlohu Ochrancu Hlbiny. Po rozhovore sa Gorim s Elminsterom vybral do Zdroja znalostí, zatiaľ čo Kalten a Tristan navštívili Bronwyn. Neskôr družina absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej v Hlbinskom paláci. Pri návrate k veži sa pokúsila zadržať neznámeho špeha, no ten zahynul po tom, čo ho portál odsekol od nôh. Podrobnosti sú zaznamenané v sedení 006.
+
+
+## Deň blyštivých mečov
+
+Dňa 21. septembra 1499 DR sa v Hlbine konala slávnosť nazvaná Deň blyštivých mečov. Program zahŕňal ukážky bojových umení, simulovaný boj proti nepriateľskej armáde pred mestskými bránami a manévre lodí v prístave. Hlavná udalosť sa konala na Kolbišti triumfu, kde Laeral Striebroruká predniesla príhovor a predstavila svojho synovca Methrammara Aerasumea. [Sedenie 007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+## Zívajúci portál a Tajuplné tajomstvá
+
+Zívajúci portál je známa krčma, v ktorej sa schádza množstvo dobrodruhov. V jej strede je otvor vedúci do Podhoria. Podľa Gorimovho zápisu ju už dvesto rokov prevádzkuje dobrodruh Durnan, ktorý sa z Podhoria vrátil s veľkým majetkom. Vajra poslala družinu do tejto krčmy, aby získala informácie o obchode Tajuplné tajomstvá. Ten sa má magicky presúvať po meste, skrývať pred bežnými zrakmi a údajne dokáže opravovať magické predmety. Informácie o obchode zatiaľ pochádzajú z rozprávania postáv a Stefenovho sprostredkovaného tvrdenia. [Sedenie 007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)

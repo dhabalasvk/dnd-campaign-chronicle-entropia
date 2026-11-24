@@ -49,3 +49,11 @@
 - **Popis:** Magický predmet umožňujúci cestovanie do iných rovín existencie. Kalten ho 20. septembra 1499 DR odovzdal Vajre ako kráľovský dar. Zápis neuvádza jeho ďalšie vlastnosti ani pôvod.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+
+## Čierny prút
+
+- **Stav:** Existencia a slabnutie potvrdené Vajriným tvrdením
+- **Popis:** Magická palica a odznak úradu Čierneho prúta, ktorú v súčasnosti nosí Vajra Safahr. Podľa jej slov v posledných rokoch postupne stráca svoju moc. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)

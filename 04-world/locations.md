@@ -106,3 +106,30 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 - **Popis:** Chrám Oghmy, boha vedomostí, ktorý navštívil Gorim s Elminsterom pri pátraní po informáciách o nepriateľovi.
 - **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+
+## Zívajúci portál
+
+- **Stav:** Potvrdené
+- **Popis:** Známa krčma v Hlbine, v ktorej sa schádza veľké množstvo dobrodruhov. V strede lokálu sa nachádza otvor, cez ktorý sa dá vstúpiť do Podhoria. Jej majiteľom je Durnan, slávny dobrodruh, ktorý sa podľa Gorimovho zápisu z Podhoria vrátil s veľkým majetkom a podnik prevádzkuje už dvesto rokov.
+- **Súvisiace záznamy:** [Durnan](../important/npc-018-durnan.md)
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+## U červenookej sovy
+
+- **Stav:** Potvrdené
+- **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala v noci z 20. na 21. septembra 1499 DR.
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+## Hlbinská hora
+
+- **Stav:** Potvrdené
+- **Popis:** Vyvýšené miesto v Hlbine, na ktoré zlodejíček zaviedol družinu počas Dňa blyštivých mečov. Odtiaľ mala dobrý výhľad na slávnostné atrakcie.
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+## Kolbište triumfu
+
+- **Stav:** Potvrdené
+- **Popis:** Aréna v Hlbine, kde sa počas Dňa blyštivých mečov konala hlavná slávnosť. Laeral Striebroruká tu predniesla príhovor a predstavila Methrammara Aerasumea. Družinu pozvala do lóže medzi významných predstaviteľov mesta.
+- **Súvisiace záznamy:** [Laeral Striebroruká](../major/npc-015-laeral-striebroruka.md); [Methrammar Aerasumeus](../major/npc-020-methrammar-aerasumeus.md)
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)

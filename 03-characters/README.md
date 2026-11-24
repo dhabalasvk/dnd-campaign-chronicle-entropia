@@ -32,6 +32,10 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-014 | Elminster | major | Sedenie 006 | [Profil](./major/npc-014-elminster.md) |
 | npc-015 | Laeral Striebroruká | major | Sedenie 006 | [Profil](./major/npc-015-laeral-striebroruka.md) |
 | npc-016 | Ulkoria Kameňodreň | important | Sedenie 006 (spomenutá) | [Profil](./important/npc-016-ulkoria-kamenodren.md) |
+| npc-017 | Samark | important | Sedenie 007 (spomenutý) | [Profil](./important/npc-017-samark.md) |
+| npc-018 | Durnan | important | Sedenie 007 (spomenutý) | [Profil](./important/npc-018-durnan.md) |
+| npc-019 | Stefen | minor | Sedenie 007 | [Profil](./minor/npc-019-stefen.md) |
+| npc-020 | Methrammar Aerasumeus | major | Sedenie 007 | [Profil](./major/npc-020-methrammar-aerasumeus.md) |
 
 ## Pravidlá
 

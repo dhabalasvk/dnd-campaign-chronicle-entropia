@@ -100,3 +100,18 @@
 - **Popis:** Gorim si všimol, že obyvatelia rôznych rás sa spoločne považujú za Hlbiňanov, nie primárne za príslušníkov jednotlivých rás.
 - **Súvisiace záznamy:** [Hlbina](locations.md#hlbina)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+
+
+## Povstanie proti vládcom Hlbiny
+
+- **Stav:** Historické udalosti podľa rozprávania Vajry Safahr
+- **Popis:** Podľa Vajry sa v čase, keď bol Samark Čiernym prútom, pokúsil rebelantský mág zvrhnúť vládu lordov a odovzdať moc mágom. Samark počas konfliktu zahynul a Vajra padla do zajatia. Po vyslobodení sa Vajra pomstila vodcovi povstania pomocou kúzla „spektrálni vlci čierneho lovu“, ktoré ho zabilo a ukončilo rebéliu. Tieto podrobnosti pochádzajú z Vajrinho rozprávania a nie sú zatiaľ nezávisle overené.
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Samark](../03-characters/important/npc-017-samark.md)
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+## Slabnutie Čierneho prúta
+
+- **Stav:** Tvrdenie Vajry Safahr; príčina neznáma
+- **Popis:** Vajra oznámila družine, že Čierny prút v posledných rokoch postupne stráca svoju moc. Keďže sa ním ovládajú pohyblivé sochy, ktoré tvoria hlavný obranný mechanizmus Hlbiny, považuje to za vážny problém. Družinu požiadala o diskrétne zistenie príčiny a možností nápravy.
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Čierny prút](items.md#čierny-prút)
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
