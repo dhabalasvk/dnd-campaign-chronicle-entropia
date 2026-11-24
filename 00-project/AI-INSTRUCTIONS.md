@@ -160,7 +160,7 @@ For each session:
 13. Check that every new or changed structured fact cites its source session.
 14. Verify that the original source file remains untouched.
 
-Update only files affected by the current session. Do not regenerate or rewrite the entire knowledge base for every session. Commit all repository changes for one processed session (the approved corrected copy and its related structured updates) together in a single Git commit. Verify the commit and the unchanged source file before reporting completion.
+Update only files affected by the current session. Do not regenerate or rewrite the entire knowledge base for every session. Keep the approved corrected copy and all related structured updates for one session in the same feature branch and the same pull request. Follow the branching and pull-request workflow in section 13 below. Verify the proposed changes, the pull request, and the unchanged original source file before reporting completion.
 
 ## 11. Expected output for each processed session
 
@@ -182,3 +182,20 @@ If a category has no supported changes, explicitly state that there are none. Do
 - Do not assume that approval of one session authorizes changing original source-file contents; those remain immutable. User-approved filename normalization is allowed, but must preserve the original file contents and update all cross-references.
 - After each batch, check cross-session consistency and report unresolved conflicts.
 - Never claim that a file or repository change was made unless the write operation succeeded and the result was verified.
+
+
+## 13. Branching and pull-request workflow
+
+- Treat `main` as the stable, approved version of the chronicle. Never commit directly to `main` and never push session work directly to it.
+- Before starting work, fetch the latest `main` and create a new working branch from that exact current head. Do not base a new session branch on an older session branch.
+- For each new session, use one branch named `session/NNN-short-title`, for example `session/012-navrat-do-hlbiny`. Use the three-digit session number and a short, lowercase, hyphen-separated slug.
+- Keep the complete scope of one processed session together in that branch: its approved corrected copy in `02-corrected-sessions/` and every related update to character profiles/registers, locations, factions, items, lore, timeline, active threads, and other affected structured records. Do not create separate branches for individual documents belonging to the same session.
+- Use `fix/session-NNN-short-description` for corrections to existing session-related records that do not introduce a new session; use `docs/short-description` for project documentation or convention changes; use `chore/short-description` for technical or repository maintenance.
+- Make reviewable commits on the working branch. A session's corrected copy and its related structured updates must be part of the same pull request; do not merge a partial session and follow it with a second pull request for omitted related updates.
+- Before opening a pull request, verify that all changes are within scope, every new or changed structured fact has a source, links resolve, the original files in `01-source-sessions/` are unchanged, and corrected-session files contain only the permitted language corrections. Include a concise summary and checklist in the pull-request description.
+- Open a pull request from the working branch to `main`. The pull request is the review and approval boundary. Do not merge it until the user explicitly approves the merge.
+- When preserving the full branch commit history is desired, merge using GitHub's **Create a merge commit** option. Do not use **Squash and merge** or **Rebase and merge** for session pull requests, because those options do not preserve the original branch topology and commit sequence in the same way.
+- Treat the merge commit as the approved historical checkpoint for that session. The merged `main` history should make it possible to inspect the repository state after each session by checking out the corresponding merge commit.
+- After a successful merge, the working branch may be deleted; deleting the branch does not delete the commits reachable from the merge commit. Keep `main` and the merge history as the durable record.
+- If `main` changes while a branch is under review, update the branch from the latest `main` and re-run the relevant checks before merge. Do not overwrite or force-push shared history without an explicit reason and approval.
+- Branch protection or repository rulesets should be configured on GitHub to prevent direct pushes to `main` and, where practical, require pull requests. Do not claim these settings are enabled unless their actual repository configuration has been checked.
