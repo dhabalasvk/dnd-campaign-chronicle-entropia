@@ -97,16 +97,17 @@ Follow the existing repository structure:
 
 - `01-source-sessions/` – immutable original session notes.
 - `02-corrected-sessions/` – language-corrected copies of source sessions.
-- `03-characters/` – NPC and character records, grouped by importance.
+- `03-characters/` – NPC records grouped by importance, plus `party.md` for the player characters.
 - `04-world/locations.md` – location register.
 - `04-world/hlbina.md` – dedicated record for the city of Hlbina.
 - `04-world/factions.md` – organizations, groups, and factions explicitly mentioned.
 - `04-world/items.md` – significant objects, equipment, artifacts, and other items explicitly mentioned.
 - `04-world/lore.md` – world information, history, customs, and other lore explicitly stated in the notes.
 - `05-timeline/timeline.md` – chronological record of events in the campaign world, organized by in-world days.
+- `06-campaign/active-threads.md` – current campaign state, active and unresolved story threads, leads, and open questions.
 - `00-project/` – project instructions and conventions.
 
-Do not create duplicate records. Search existing project files before adding a new character, place, faction, item, or lore entry.
+Do not create duplicate records. Search existing project files before adding a new character, place, faction, item, or lore entry. Keep player characters in `03-characters/party.md`, never in the NPC register. Keep current objectives and unresolved story threads in `06-campaign/active-threads.md`; do not duplicate full narrative summaries already recorded in the timeline or session notes.
 
 ## 8. Timeline and dates
 
@@ -145,11 +146,13 @@ For each session:
 5. Extract only information supported by that session.
 6. Create or update relevant character records and the character register.
 7. Update relevant world files: locations, factions, items, and lore.
-8. Add supported events to the in-world day-based timeline.
-9. Update personal timelines of NPCs affected by the session.
-10. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.
-11. Check that every new or changed structured fact cites its source session.
-12. Verify that the original source file remains untouched.
+8. Update `03-characters/party.md` only when the session establishes new information about a player character.
+9. Update `06-campaign/active-threads.md` when a session changes the status of an existing thread, introduces a significant lead, or resolves an open question.
+10. Add supported events to the in-world day-based timeline.
+11. Update personal timelines of NPCs affected by the session.
+12. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.
+13. Check that every new or changed structured fact cites its source session.
+14. Verify that the original source file remains untouched.
 
 Update only files affected by the current session. Do not regenerate or rewrite the entire knowledge base for every session. Commit all repository changes for one processed session (the approved corrected copy and its related structured updates) together in a single Git commit. Verify the commit and the unchanged source file before reporting completion.
 
