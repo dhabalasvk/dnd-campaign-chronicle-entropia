@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Po zásahu v boji sa mala rozprávať s družinou; Gorim na rozhovor čakal na konci zápisu.
+- **Posledný stav:** Po boji v podzemí Čiernoprútovej veže sa mala nasledujúce ráno stretnúť s družinou. Predtým sa mala spojiť s mágmi v meste a varovať ich pred teleportáciou.
 
 ## Opis
 
@@ -15,15 +15,18 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Zasiahla do boja na druhom poschodí Čiernoprútovej veže.
 - Spektrálnou spŕškou zničila Gorimovho mozgového parazita a ťažko zranila zostávajúcich protivníkov.
 - Podľa Gorimovho pozorovania dokázala zoslať kúzlo bez vyslovenia magickej formuly a nasmerovať ho tak, aby nezasiahlo družinu.
+- Nechala útočníkov drancovať vežu, aby svojich žiakov ochránila silovou klietkou.
+- Podľa informácií, ktoré družine poskytla, tvory prázdnoty útočia na každého, kto použije teleportačné kúzlo; rozhodla sa preto varovať ostatných mágov v meste.
 - Gorim špekuloval, že sa špecializuje na evokáciu alebo že má vrodené schopnosti čarovať. Sám pripustil aj možnosť, že vôbec nie je kúzelníčka, ale čarodejka. Ide o jeho dohady, nie potvrdené informácie.
 
 ## Interakcie s družinou
 
-Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Po boji sa mal uskutočniť rozhovor s družinou.
+Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Následne požiadala družinu, aby skontrolovala podzemie veže. Po jej vyčistení sa rozhodla varovať mágov v meste pred teleportáciou a dohodla si s družinou stretnutie na nasledujúce ráno.
 
 ## Časová os
 
-- **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. Po boji mal nasledovať rozhovor s Gorimom a ostatnými; jeho priebeh nie je v dostupnom zápise zachytený. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- **Eleint 19th, 1499 DR:** Požiadala družinu, aby skontrolovala podzemie veže, a následne jej poďakovala za pomoc. Oznámila, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s družinou stretnutie na nasledujúce ráno. [Sedenie 004](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Otvorené otázky
 
@@ -34,3 +37,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 ## Zdroje
 
 - [20210109-003-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
