@@ -9,7 +9,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - V Halagare sa družina rozlúčila s **Vranom**. Ten sa vydal po svojich do Jantárového chrámu, aby sledoval entitu, o ktorej podľa svojich slov a videnia tvrdil, že sa oslobodila.
 - **Gorim, Kalten a Tristan** sa spolu s **Bronwyn, Uriamom a Beatry** rozhodli teleportovať k Bráne dvoch bratov. Odtiaľ plánovali pokračovať do tábora hlbinskej výpravy, informovať ju o udalostiach v Halagare a následne sa dostať do Hlbiny.
 - Teleportácia neprebehla podľa plánu. Postavy sa na chvíľu ocitli v temnom medzipriestore bez vzduchu a napokon sa objavili na neznámom mieste.
-- Na neznámom mieste ich napadli nepriateľsky naladené tvory hovoriace neznámym jazykom. Po krátkom, urputnom boji zostali nažive iba hrdinovia. Kde sa nachádzajú a kto ich napadol, zatiaľ nevedeli.
+- Na neznámom mieste ich napadli nepriateľsky naladené tvory hovoriace neznámym jazykom. Po stretnutí zostali nažive iba hrdinovia. Kde sa nachádzajú a kto ich napadol, zatiaľ nevedeli.
 
   <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); doplňujúce údaje o Gorimovom väznení poskytol používateľ 24. 11. 2026.</sub>
 
@@ -30,16 +30,16 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Ráno družinu z Myth Eithné vyprevadil honosne odetý elf, ktorého meno nepoznala. Podľa **Kaltenovho** vnímania božstva išlo o božskú bytosť. Elf družine poďakoval, poprial jej veľa šťastia, udelil požehnanie označené ako „blessing of wound closure“ a pomocou jednorožca ju preniesol do Hlbiny.
 - Pred odchodom si **Gorim** odtrhol niekoľko kvetov z údolia na pamiatku a ako potenciálny kotevný predmet pre teleportáciu. Elf ho upozornil, že cestu späť už nenájde.
 - Jednorožec dopravil družinu do magického kruhu na nádvorí **Čiernoprútovej veže**. Aj tento prenos bol sprevádzaný krátkym uviaznutím v ničote.
-- Na nádvorí družina našla služobníkov prázdnoty a bojovala s nimi, vrátane tvora s podobou diabla a piatich elementálov prázdnoty. Po boji našla telá štyroch mŕtvych mágov; jedným z nich bol učeň **Liam**. **Tristan** si všimol poškodenie hradby, ktorá sa pred očami družiny sama opravovala. Gorim vyslovil domnienku, že diabol nemusel byť skutočným diablom, ale iba niečím, čo prijalo jeho podobu.
+- Družina porazila služobníkov prázdnoty na nádvorí Čiernoprútovej veže. Po boji našla telá štyroch mŕtvych mágov; jedným z nich bol učeň **Liam**. **Tristan** si všimol poškodenie hradby, ktorá sa pred očami družiny sama opravovala. Gorim vyslovil domnienku, že diabol nemusel byť skutočným diablom, ale iba niečím, čo prijalo jeho podobu.
 - Na prvom poschodí družina našla učňa **Dela** v bezvedomí, bez viditeľných zranení. **Kalten** ho prebral liečivým dotykom. Del si po prebudení nepamätal nič zo svojho života ani vlastné meno. **Uriam a Beatry** pri ňom zostali, zatiaľ čo ostatní pokračovali vyššie.
-- Na druhom poschodí družina bojovala s ďalšími služobníkmi prázdnoty a dvoma démonickými psami. Psy ovplyvnili myseľ **Gorima a Tristana**. Zasiahla **Vajra Safahr**, majsterka veže, a spektrálnou spŕškou zničila Gorimovho mozgového parazita a ťažko zranila protivníkov.
+- Družina porazila ďalších služobníkov prázdnoty a dvoch démonických psov. Psy ovplyvnili myseľ **Gorima a Tristana**. Zasiahla **Vajra Safahr**, majsterka veže, a spektrálnou spŕškou zničila Gorimovho mozgového parazita.
 - Po boji **Gorim** čakal v laboratóriu na rozhovor s Vajrou. Zápis sa končí pred týmto rozhovorom.
 
   <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 
 - Vajra družine vysvetlila, že tvory prázdnoty podľa jej poznatkov útočia na každého, kto použije teleportačné kúzlo. Gorim preto prehodnotil svoju pôvodnú teóriu, že nepriatelia cielene sledujú práve ich družinu.
 - Vajra nechala útočníkov drancovať vežu, aby svojich žiakov ochránila silovou klietkou. Následne znefunkčnila teleportačný kruh a požiadala družinu, aby skontrolovala podzemie.
-- V podzemí družina bojovala s tieňovými elementálmi prázdnoty a jednookým tvorom podobným beholderovi, ktorý útočil lúčmi a odrážal kúzla späť na zosielateľa. Kalten bol paralyzovaný, Gorim utrpel vážne zranenia a Tristan bol vystrašený. Tristan pomocou svojej prilby zoslal stenu ohňa, ktorá poranila protivníka; Kalten napokon prelomil paralýzu a boj ukončil.
+- V podzemí družina porazila tieňových elementálov prázdnoty a jednookého tvora podobného beholderovi. Kalten bol počas stretnutia paralyzovaný, Gorim utrpel vážne zranenia a Tristan bol vystrašený; Kalten napokon prelomil paralýzu.
 - Vajra následne pomocou zvitku zoslala na pozostatky jedného z tieňov kúzlo *Zlomenie kliatby*, aby sa protivník po niekoľkých hodinách neobnovil. Oznámila družine, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s ňou stretnutie na nasledujúce ráno. Správu o tom, že niečo preniklo cez múr veže do mesta, jej družina odovzdala prostredníctvom Uriama.
 - Uriam ponúkol družine pomoc s ubytovaním, priniesol mapu mesta a zaviedol ju do hostinca. Vajra jej poskytla aj sprievodcu mestom.
 - Pri prehliadke Hlbiny Gorim zaznamenal, že obyvatelia rôznych rás sa považujú predovšetkým za Hlbiňanov. Podľa jeho pozorovania sa v meste bežne nenosia zbrane a bezpečnosť zabezpečuje slabo ozbrojená hliadka. Mágia je podľa jeho zápisu zakázaná s výnimkou sebaobrany, pokiaľ sa jej používateľ nezaregistruje v cechu.
@@ -48,7 +48,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
   <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
 
-- **Obrana vily Alathene:** Gorim vytvoril silovú stenu pozdĺž priečelia domu. Keď sa dav presunul k zadnej strane, družina sa dostala cez dom na zadný dvor a bránila ho pred útočiacimi mešťanmi. Snažila sa nikoho vážne nezraniť; podľa Gorimovej poznámky sa takto nesprávali dvaja strážcovia domu. Po boji Kalten ošetril zranených, hoci jednému už nebolo pomoci. Štváči, ktorí dav podnecovali, sa boja nezúčastnili a zmizli. Privolaná mestská stráž družine nerobila problémy, ale nevedela vysvetliť, kto by mohol chcieť Alathene ublížiť.
+- **Obrana vily Alathene:** Družina ubránila zadný dvor vily pred útočiacimi mešťanmi. Snažila sa nikoho vážne nezraniť; podľa Gorimovej poznámky sa takto nesprávali dvaja strážcovia domu. Po boji Kalten ošetril zranených, hoci jednému už nebolo pomoci. Štváči, ktorí dav podnecovali, sa boja nezúčastnili a zmizli. Privolaná mestská stráž družine nerobila problémy, ale nevedela vysvetliť, kto by mohol chcieť Alathene ublížiť.
 - **Stretnutie s Alathene:** Tristanova sovička pri prieskume zazrela na streche levitujúceho mága, ktorý pomocou vodného elementála hasil požiare. Po boji Alathene prijala družinu, poďakovala sa jej a darovala jej dva zvitky kúziel: **Vyčerpanie** a **Abi-dalzimovo strašlivé sucho**. Počas stretnutia zostala za závesom a neposkytla informácie o útočníkoch ani ich motíve.
 - **Vanrakova história:** Cestou do hostinca Zlomený drevec Uriam porozprával družine o Vanrakovi, predkovi Alathene, ktorý podľa jeho slov pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Po ústupe do Podhoria a neskorších útokoch Vanrak zmizol a jeho osud zostal neznámy. Uriam spomenul aj rodinnú tradíciu posielať výpravy do Podhoria a zvláštnosť dedenia majetku mimo mesta. Ide o Uriamovo podanie, ktoré zatiaľ nie je nezávisle overené.
 - **Rozdelenie družiny:** Po ubytovaní v Zlomenom drevci sa členovia družiny rozišli. Kalten navštívil Sieň spravodlivosti, chrám Tyra, kde hľadal rozhrešenie a preveroval Thalazarovu povahu. Gorim sa pokúsil získať povolenie na čarovanie, no úrad žiadosti pre aktuálnu magickú krízu súvisiacu s teleportáciou nevybavoval. Neskôr nakúpil chýbajúce vybavenie, magické suroviny a miestne špeciality. Tristan zostal v hostinci.
@@ -90,3 +90,13 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Laeral predniesla motivačný príhovor a predstavila svojho synovca **Methrammara Aerasumea**, ktorého označila za jedného z najlepších bojovníkov Faerûnu. Následne vyzvala družinu, aby si s ním zmerala sily v priateľskom súboji. Družina výzvu prijala; použitie mágie malo byť v súboji výrazne obmedzené. Zápis sa končí pred začiatkom súboja.
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
+
+
+## Eleint 22nd, 1499 DR (22. 9. 1499) – stretnutie s Ulkoriou
+
+- Družina navštívila Bronwyn, ktorá Gorimovi napísala odporúčací list pre Ulkoriu Kameňodreň, šéfku Bedlivého rádu strážcov a magikov. Vďaka listu sa dostali do Ulkoriiných osobných komnát.
+- V Ulkoriinej pracovni našli Ulkoriu chránenú Otilukovou nepoddajnou guľou a útočiaci sliz. Ukázalo sa, že išlo o jej experiment; Ulkoria požiadala družinu, aby jej pomohla sliz zničiť. Družina sliz porazila.
+- V rozhovore po boji vyšlo najavo, že Ulkoria je Gorimovou vzdialenou príbuznou. Podľa Gorimovho zápisu siahajú jej predkovia až do Halagaru.
+- Gorim získal povolenie na používanie mágie v Hlbine. Podľa zápisu bolo jeho vybavenie formalitou výmenou za niekoľko vlasov.
+
+  <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)</sub>

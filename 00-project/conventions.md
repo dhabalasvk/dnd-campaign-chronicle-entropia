@@ -124,7 +124,9 @@ Unresolved identity, contradictory descriptions, or other uncertainty.
 
 Omit empty sections when they add no value. Do not fill them with guesses.
 
-### NPC personal timelines
+### Combat records
+
+- In character profiles and the campaign timeline, do not describe detailed combat sequences, tactics, or individual attacks. Record only the outcome of a fight and any consequential information. This rule applies retroactively to all sessions already processed and to all future sessions. Corrected session narratives remain complete and are not shortened by this rule.
 
 - Add a concise `Časová os` section when an NPC appears in multiple sessions or has a meaningful sequence of events worth tracking.
 - List only events directly involving that NPC or materially changing their known status.

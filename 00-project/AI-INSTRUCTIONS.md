@@ -124,6 +124,8 @@ Do not create duplicate records. Search existing project files before adding a n
 
 ## 9. NPC personal timelines
 
+- In character profiles and the campaign timeline, do not record detailed combat sequences, tactics, or individual attacks. Record only the outcome of a fight and any consequential information. This rule applies retroactively to all sessions already processed and to all future sessions. The corrected source-session narratives remain complete and are not shortened by this rule.
+
 - When an NPC appears in more than one session, maintain a concise **Časová os** section in that NPC's profile.
 - Record the NPC's significant appearances, actions, changes of status, and interactions in chronological order by in-world date.
 - Each entry should be a short bullet with the date (or “Dátum neznámy”), a concise description, and a link to the source session.

@@ -133,3 +133,11 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 - **Popis:** Aréna v Hlbine, kde sa počas Dňa blyštivých mečov konala hlavná slávnosť. Laeral Striebroruká tu predniesla príhovor a predstavila Methrammara Aerasumea. Družinu pozvala do lóže medzi významných predstaviteľov mesta.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../major/npc-015-laeral-striebroruka.md); [Methrammar Aerasumeus](../major/npc-020-methrammar-aerasumeus.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+
+## Gunárova taverna
+
+- **Stav:** Potvrdené
+- **Popis:** Taverna v Hlbine, neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Družina sa tu ubytovala v noci z 21. na 22. septembra 1499 DR.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md); [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Zdroje:** [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)

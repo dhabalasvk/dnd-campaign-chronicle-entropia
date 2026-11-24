@@ -32,9 +32,9 @@
 ## Bedlivý rád strážcov a magikov
 
 - **Stav:** Potvrdená existencia; ďalšie podrobnosti obmedzené
-- **Popis:** Inštitúcia v Hlbine, v ktorej Gorim žiadal o povolenie na čarovanie. Jej šéfkou je podľa Bronwyn Ulkoria Kameňodreň. Gorim uviedol, že pri jeho predchádzajúcej návšteve konali podľa Vajriných nariadení.
+- **Popis:** Inštitúcia v Hlbine, v ktorej Gorim žiadal o povolenie na čarovanie. Jej šéfkou je podľa Bronwyn Ulkoria Kameňodreň. Gorim uviedol, že pri jeho predchádzajúcej návšteve konali podľa Vajriných nariadení. Dňa 22. septembra 1499 DR družina navštívila Ulkoriu v jej osobných komnatách; po tomto stretnutí bolo získanie Gorimovho povolenia formalitou.
 - **Súvisiace záznamy:** [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
-- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 
 ## Cech prekladateľov
 

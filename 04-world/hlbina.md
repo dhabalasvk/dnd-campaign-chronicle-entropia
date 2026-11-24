@@ -99,3 +99,23 @@ Dňa 21. septembra 1499 DR sa v Hlbine konala slávnosť nazvaná Deň blyštiv�
 ## Zívajúci portál a Tajuplné tajomstvá
 
 Zívajúci portál je známa krčma, v ktorej sa schádza množstvo dobrodruhov. V jej strede je otvor vedúci do Podhoria. Podľa Gorimovho zápisu ju už dvesto rokov prevádzkuje dobrodruh Durnan, ktorý sa z Podhoria vrátil s veľkým majetkom. Vajra poslala družinu do tejto krčmy, aby získala informácie o obchode Tajuplné tajomstvá. Ten sa má magicky presúvať po meste, skrývať pred bežnými zrakmi a údajne dokáže opravovať magické predmety. Informácie o obchode zatiaľ pochádzajú z rozprávania postáv a Stefenovho sprostredkovaného tvrdenia. [Sedenie 007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+
+## Ubytovanie v Gunárovej taverne
+
+Po slávnosti Dňa blyštivých mečov sa družina ubytovala v Gunárovej taverne neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Noc prebehla pokojne.
+
+## Povolenie na používanie mágie
+
+Dňa 22. septembra 1499 DR družina navštívila Bronwyn, ktorá Gorimovi napísala odporúčací list pre Ulkoriu Kameňodreň, šéfku Bedlivého rádu strážcov a magikov. Vďaka listu sa dostali až do Ulkoriiných osobných komnát. Po stretnutí s Ulkoriou bolo získanie Gorimovho povolenia na používanie mágie v meste formalitou; výmenou zaň poskytol niekoľko vlasov. Zápis neuvádza presný administratívny postup ani podmienky povolenia.
+
+## Súvisiace záznamy
+
+- [Gunárova taverna](locations.md#gunárova-taverna)
+- [Bedlivý rád strážcov a magikov](locations.md#bedlivý-rád-strážcov-a-magikov)
+- [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md)
+- [Bronwyn](../03-characters/important/npc-002-bronwyn.md)
+
+## Zdroje
+
+- [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
