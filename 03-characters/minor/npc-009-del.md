@@ -15,6 +15,7 @@ Učeň Čiernoprútovej veže. Družina ho našla na prvom poschodí v bezvedom�
 - Uriam ho identifikoval ako Dela.
 - Po Kaltenovom liečivom dotyku sa prebral.
 - Po prebudení si nespomínal na nič zo svojho života ani na svoje meno.
+- Keď ho družina 20. septembra 1499 DR opäť stretla pri vstupe do Čiernoprútovej veže, ukázalo sa, že jeho predchádzajúce bezvedomie spôsobila iba reakcia na šok a strach; podľa Gorimovho zápisu mu nikto v skutočnosti neublížil.
 
 ## Interakcie s družinou
 
@@ -23,6 +24,8 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 ## Časová os
 
 - **Eleint 19th, 1499 DR:** Družina ho našla v bezvedomí na prvom poschodí Čiernoprútovej veže. Kalten ho prebral liečivým dotykom; po prebudení si Del nepamätal nič zo svojho života ani vlastné meno. Uriam a Beatry pri ňom zostali. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+
+- **Eleint 20th, 1499 DR:** Pri vstupe do Čiernoprútovej veže družinu uviedol k Vajre. Gorim zaznamenal, že Delovo predchádzajúce bezvedomie bolo dôsledkom šoku a strachu, nie fyzického ublíženia. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Otvorené otázky
 
@@ -33,3 +36,4 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 ## Zdroje
 
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
