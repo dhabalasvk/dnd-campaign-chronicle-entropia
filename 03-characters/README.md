@@ -1,8 +1,8 @@
 # Register postáv – Entropia
 
-Tento súbor slúži ako centrálny register NPC a ďalších významných postáv, ktoré sa objavili v našich zápisoch z kampane.
+Tento súbor je centrálnym registrom NPC. Hráčske postavy Gorim, Kalten a Tristan majú samostatný záznam v [prehľade družiny](party.md) a nie sú súčasťou registra NPC.
 
-Informácie sa zaznamenávajú výhradne na základe dostupných zápisov. Neznáme informácie sa nedopĺňajú odhadom. Gorim, Kalten a Tristan sú hráčske postavy, preto nie sú súčasťou tohto registra.
+Informácie sa zaznamenávajú výhradne na základe dostupných zápisov. Neznáme informácie sa nedopĺňajú odhadom.
 
 ## Kategórie
 
@@ -42,13 +42,11 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-024 | Astris Všetečná | minor | Sedenie 011 | [Profil](./minor/npc-024-astris-vsetecna.md) |
 | npc-025 | Natasha aka Tasha aka Iggwylv | important | Sedenie 011 (spomenutá) | [Profil](./important/npc-025-tasha-iggwylv.md) |
 
-## Pravidlá
+## Pravidlá registra
 
-- Každá postava má vlastný Markdown súbor.
-- Každá postava má jedinečné a stabilné ID vo formáte `npc-001`.
+- Každá NPC má vlastný Markdown súbor a jedinečné, stabilné ID vo formáte `npc-001`.
 - ID sa nikdy neprideľuje druhej postave ani nemení.
-- Súbor sa nachádza v priečinku podľa aktuálnej kategórie.
-- Pri zmene kategórie sa zachová ID.
+- Súbor sa nachádza v priečinku podľa aktuálnej kategórie; pri zmene kategórie sa zachová ID.
 - Každá informácia v profile musí mať zdrojové sedenie.
-- Podobnosť mien nie je dôkazom, že ide o tú istú postavu.
-- Ak si nie sme istí identitou postavy, ponecháme záznamy oddelené a neistotu označíme.
+- Podobnosť mien nie je dôkazom totožnosti. Pri neistote ponecháme záznamy oddelené.
+- Významné väzby medzi NPC sa zaznamenávajú v sekcii **Vzťahy a väzby** ich profilov.
