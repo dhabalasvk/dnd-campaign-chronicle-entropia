@@ -31,9 +31,10 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 ## Hlbina
 
 - **Stav:** Potvrdené
-- **Popis:** Miesto, kam sa družina chcela dostať teleportáciou a kam ju neskôr preniesol jednorožec z Myth Eithné. V Hlbine sa nachádza Čiernoprútova veža.
-- **Súvisiace záznamy:** [Čiernoprútova veža](#čiernoprútova-veža)
-- **Zdroje:** [20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md); [20210103-002-Myth_Eithne.md](../01-source-sessions/20210103-002-Myth_Eithne.md); [20210109-003-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+- **Popis:** Mesto, do ktorého družinu preniesol jednorožec z Myth Eithné. Nachádza sa v ňom Čiernoprútova veža. Gorim opisuje obyvateľov rôznych rás, ktorí sa spoločne považujú za Hlbiňanov, široké bulváre, chrámy ľudských bohov, veľkú arénu a jazdcov na grifoch. Podľa jeho pozorovania obyvatelia bežne nenosia zbrane a bezpečnosť zabezpečuje slabo ozbrojená hliadka. Mágia je podľa jeho zápisu zakázaná s výnimkou sebaobrany, pokiaľ sa jej používateľ nezaregistruje v cechu.
+- **Pozoruhodné prvky:** V meste sa nachádza sedem vysokých sôch sahuagínov. Jedna z nich je vysoká sto stôp a podľa informácií zaznamenaných Gorimom sa môže v prípade ohrozenia mesta ožiť a chrániť ho. Podľa týchto informácií ich vytvoril Khelben Arunsun.
+- **Súvisiace záznamy:** [Čiernoprútova veža](#čiernoprútova-veža); [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Zdroje:** [20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md); [20210103-002-Myth_Eithne.md](../01-source-sessions/20210103-002-Myth_Eithne.md); [20210109-003-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md); [20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Myth Eithné
 
