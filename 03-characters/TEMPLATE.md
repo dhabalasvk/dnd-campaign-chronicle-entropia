@@ -17,14 +17,14 @@ Informácie dostupné hráčom alebo postavám. Tvrdenia NPC musia byť pripísa
 ## Interakcie s družinou
 
 Dôležité stretnutia, rozhovory, konflikty a spolupráca.
+## Vzťahy a väzby
+
+Len vzťahy a prepojenia výslovne uvedené v zápisoch. Pri neistých väzbách uveď, kto ich predpokladá alebo tvrdí.
+
 
 ## Postoj k družine
 
 Zaznamenaj aktuálny, zo zápisov doložený postoj NPC voči družine. Použi škálu: Spojenecký / Naklonený / Neutrálny / Nedôverčivý / Nepriateľský / Neznámy. Stručne uveď dôvod a zdroj; ak je postoj iba odhadom alebo je nejednoznačný, výslovne to označ. Pri zmene postoja aktualizuj záznam podľa posledného známeho stavu a zachovaj významný predchádzajúci vývoj v časovej osi.
-
-## Vzťahy a väzby
-
-Len vzťahy a prepojenia výslovne uvedené v zápisoch. Pri neistých väzbách uveď, kto ich predpokladá alebo tvrdí.
 
 ## Časová os
 

@@ -6,6 +6,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ## 1. Urias, Balorova lebka a možné oslabenie obrany Hlbiny
 
+- **Stav:** Otvorená
+
 - **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Eleint 23rd, 1499 DR ju družina odniesla do Čiernoprútovej veže, kde ju preskúmala Vajra.
 - **Potvrdené udalosti a poznatky:**
   - Družina podľa používateľovho upresnenia porazila Uriasa v Halagare, ale unikol.
@@ -48,6 +50,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ## 3. Teleportačná kríza a čierna sféra pri Jantárovom chráme
 
+- **Stav:** Otvorená
+
 - **Posledný známy stav:** Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantárového chrámu sa podľa neho nachádza veľká čierna sféra.
 - **Potvrdené udalosti a poznatky:** Družina počas viacerých prenosov uviazla v neznámom medzipriestore alebo ničote. Teleportačný kruh v Čiernoprútovej veži bol po útoku znefunkčnený. Elminster sa nedokázal spojiť s Mordenkainenom.
 - **Tvrdenia a domnienky:** Vajra družine povedala, že tvory prázdnoty podľa jej poznatkov útočia na každého, kto použije teleportačné kúzlo. Elminsterova informácia o čiernej sfére je jeho sprostredkované pozorovanie alebo poznatok; jej pôvod a význam nepoznáme.
@@ -61,6 +65,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 - **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## 4. Prepadnutie Tajuplných tajomstiev a osud Kasvina
+
+- **Stav:** Otvorená
 
 - **Posledný známy stav:** Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je známe, kto obchod prepadol ani čo sa stalo s jeho ďalšími predmetmi.
 - **Potvrdené udalosti a poznatky:**
@@ -81,6 +87,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ## 5. Neznámy muž, Uriasov odkaz a jeho spomienky
 
+- **Stav:** Aktívna
+
 - **Posledný známy stav:** Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že ho po práci niekto oslovil na ulici. Družina sa rozhodla odprevadiť ho domov, preskúmať miesto oslovenia a na ďalší deň mu prehľadať spomienky.
 - **Potvrdené udalosti a poznatky:** Muž oslovil družinu, vyčítal jej zmarenie pokusu o získanie Balorovej lebky a dal jej dva dni na rozmyslenie. Po tom, čo prišiel k sebe, opísal svoju prácu a obmedzené spomienky.
 - **Tvrdenia a domnienky:**
@@ -100,11 +108,15 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ### Astris Všetečná a zmiznutia v Morskej štvrti
 
+- **Stav:** Otvorená
+
 Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleportačnú krízu a zmiznutia ľudí v Morskej štvrti. Zápis neuvádza dôkazy ani potvrdenie samotných zmiznutí. Nie je známe, či družina plánovala jej tvrdenia preveriť.
 
 Súvisiace záznamy: [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../04-world/locations.md#morská-štvrť). Zdroj: [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ### Preklad neznámeho jazyka
+
+- **Stav:** Otvorená
 
 Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina si ich vyložila ako hrozbu ponížením a zajatím, ale význam posledného slova a zámer odosielateľov zostali nejasné.
 
