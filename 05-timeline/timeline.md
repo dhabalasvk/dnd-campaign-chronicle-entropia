@@ -55,3 +55,22 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - **Večer:** Gorim si vyčaroval familiára v podobe pestrofarebného papagája, ktorého videl na trhu, a študoval Vajrin manuskript o meste. Na nasledujúce ráno bolo naplánované dôležité stretnutie.
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
+
+
+## Eleint 19th, 1499 DR (19. 9. 1499) – večer v hostinci
+
+- Gorim sa pôvodne chcel venovať štúdiu pojednania o Hlbine, no pozornosť mu odviedli hostia v hostinci a napokon aj bard, ktorý sa predstavil ako absolvent „Novej Olamovej akadémie hudby a iných umení“. Gorim si z jeho rozprávania odniesol viac informácií o obyvateľoch Hlbiny a ich povahe než zo samotného manuskriptu.
+
+  <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)</sub>
+
+## Eleint 20th, 1499 DR (20. 9. 1499) – stretnutie s Elminsterom a audiencia u Laeral
+
+- Ráno družina navštívila Čiernoprútovu vežu. Pri vstupe ju cez magický komunikátor ohlásili a uviedol ju Del, učeň, ktorého deň predtým našli v bezvedomí. Podľa nového vysvetlenia išlo o šok; nikto mu v skutočnosti neublížil a od strachu sa zosypal.
+- U Vajry Safahr družina stretla **Elminstera**, ktorý podľa Gorimovho zápisu zastáva úlohu Ochrancu Hlbiny. Kalten a Tristan mu spolu s Vajrou porozprávali o temných entitách väznených v Barovii. Gorim predložil prepis slov veliteľky prepadovej jednotky, ktorá na družinu zaútočila pri pokuse o teleportáciu k Bráne dvoch bratov. Elminster jazyku nerozumel a odporučil Gorimovi obrátiť sa na Cech prekladateľov. Elminsterovi sa nepodarilo spojiť s Mordenkainenom.
+- Kalten odovzdal Vajre kráľovský dar – kubickú bránu umožňujúcu cestovanie do iných rovín existencie – a vyzdvihol Uriamovu statočnosť pri prieskume Halagaru. Gorim sa posťažoval na prijatie v Bedlivom ráde strážcov a magikov. Družina si všimla familiárny vzťah medzi Vajrou a Elminsterom; Gorim iba špekuloval, či sú priatelia alebo milenci. Vajra oznámila, že družinu očakávajú o druhej na audiencii u Laeral Striebrorukej, a požiadala ju, aby sa u nej neskôr zastavila kvôli bližšie neurčenej službe.
+- Po odchode z veže sa družina rozdelila. Gorim išiel s Elminsterom do Zdroja znalostí, chrámu Oghmy, pátrať po informáciách o nepriateľovi. Kalten a Tristan navštívili Bronwyn, prevzali si odmenu za získanie trpasličieho rohu a zisťovali možnosti získania magických predmetov. Kalten hľadal prsteň uchovávania kúziel a Tristan trpasličí opasok. Bronwyn im povedala, že jej dobrou známou je Ulkoria Kameňodreň, šéfka Bedlivého rádu strážcov a magikov.
+- Pred druhou hodinou sa družina stretla pred Hlbinským palácom. Tristan si všimol, že ju niekto sleduje, no keď na pozorovateľa zamával, ten sa vyplašil a zmizol. Pred audienciou Laeral družinu dôkladne prehľadali a odobrali jej všetky magické predmety; požiadavku, aby odovzdala aj zbroje, napokon stiahli.
+- Laeral družinu niekoľko hodín vypočúvala o okolnostiach vypustenia tajomnej entity do sveta, jej osobnej minulosti a postojoch. Chcela sa uistiť, že išlo o nešťastnú zhodu okolností, nie o úmyselný čin. Na konci ju vyzvala, aby pokračovala v pátraní a sledovala Vajru a jej ďalšie kroky. Gorim vnímal medzi Laeral a Vajrou napätie a nedôveru.
+- Cestou späť k Čiernoprútovej veži Tristan spozoroval, že ich sleduje ten istý špeh ako predtým, ktorého Gorim prirovnal k potkanovi. Tristan sa oddelil od družiny, splynul s davom a špeha objal ako starého známeho, čím ho odviedol do bočnej uličky. Keď sa družina pokúsila zistiť, pre koho pracuje, otvoril sa pri ňom portál a tieňové ruky ho začali vťahovať dovnútra. Družina sa mu pokúsila pomôcť, no portál sa náhle zavrel a odsekol mu nohy. Špeh na následky zranenia o niekoľko okamihov zomrel. Družina si všimla iba podivné tetovanie; udalosť pritiahla pozornosť okolia a musela odísť.
+
+  <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)</sub>
