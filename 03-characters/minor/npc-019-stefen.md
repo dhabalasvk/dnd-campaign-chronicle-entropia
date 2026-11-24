@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 007
-- **Posledný stav:** Po rozhovore s družinou v Zívajúcom portáli nie je ďalej spomenutý.
+- **Posledný známy stav:** Po rozhovore s družinou v Zívajúcom portáli nie je ďalej spomenutý.
 
 ## Opis
 
 Muž, s ktorým sa družina rozprávala v Zívajúcom portáli. Ďalšie podrobnosti o jeho vzhľade ani postavení nie sú uvedené.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Tvrdil, že poznal mága a zlodeja, ktorí dokázali vypátrať obchod Tajuplné tajomstvá sledovaním magických vĺn a očarovaných ľudí v jeho blízkosti.
 - Nie je známe, či má vlastnú skúsenosť s týmto obchodom; jeho informácia bola sprostredkovaná.
@@ -18,6 +18,14 @@ Muž, s ktorým sa družina rozprávala v Zívajúcom portáli. Ďalšie podrobn
 ## Interakcie s družinou
 
 Družina sa s ním stretla v Zívajúcom portáli Eleint 20th, 1499 DR.
+
+## Vzťahy a väzby
+
+V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
+
+## Postoj k družine
+
+**Neutrálny** — Poskytol družine informácie; jeho osobný postoj nie je výslovne opísaný.
 
 ## Časová os
 

@@ -129,6 +129,24 @@ Unresolved identity, contradictory descriptions, or other uncertainty.
 
 Omit empty sections when they add no value. Do not fill them with guesses.
 
+### NPC importance and attitude toward the party
+
+- **Major:** NPCs with recurring or sustained importance across the campaign, substantial influence on major events or central storylines, or enduring relationships that materially affect the campaign.
+- **Important:** NPCs with a meaningful role in a significant event, a relevant storyline, or an important relationship, but without the sustained centrality expected of a major NPC.
+- **Minor:** NPCs with a limited, incidental, historical, or currently peripheral role in the processed campaign material.
+- Reassess categories as more sessions are processed. Judge cumulative narrative significance, not power level, title, apparent strength, or a single dramatic scene. A character may move between categories; never change its stable ID.
+
+Every NPC profile should include `## Vzťahy a väzby` and `## Postoj k družine` where applicable. The attitude is the NPC's apparent attitude toward the adventuring party, not the party's view of the NPC and not the NPC's moral alignment. Use this scale:
+
+- **Spojenecký:** actively cooperates with or supports the party toward a shared goal.
+- **Naklonený:** shows goodwill, trust, or willingness to help, without necessarily being a formal ally.
+- **Neutrálny:** no clear positive or negative stance is established, or the interaction is pragmatic and limited.
+- **Nedôverčivý:** shows suspicion, caution, or reservations toward the party.
+- **Nepriateľský:** acts against the party or clearly opposes it.
+- **Neznámy:** the notes do not establish a reliable attitude, including cases where the NPC has not met the party.
+
+State the reason briefly and cite the source session(s). If the assessment is an interpretation rather than an explicit statement or clear action, say so. The attitude represents the last supported state; update it when later events change the relationship, and preserve meaningful changes in the NPC's timeline. Do not infer attitudes from faction membership, reputation, alignment, or hearsay alone.
+
 ### Combat records
 
 - In character profiles and the campaign timeline, do not describe detailed combat sequences, tactics, or individual attacks. Record only the outcome of a fight and any consequential information. This rule applies retroactively to all sessions already processed and to all future sessions. Corrected session narratives remain complete and are not shortened by this rule.
@@ -139,6 +157,19 @@ Omit empty sections when they add no value. Do not fill them with guesses.
 - Do not duplicate the full campaign timeline in every NPC profile.
 - Do not invent activity or whereabouts between appearances.
 - For a one-off NPC, include the section only if it adds useful chronological context; otherwise omit it.
+
+### Záznamy predmetov
+
+Pri významných predmetoch používaj podľa dostupnosti tieto polia:
+
+- **Stav:** posledný známy stav (v držbe družiny, u konkrétnej postavy/NPC, odovzdaný, zničený, stratený alebo neznámy).
+- **Držiteľ / umiestnenie:** posledný známy držiteľ alebo miesto; ak údaj nie je v zdroji, uveď neznáme.
+- **Známe účinky alebo vlastnosti:** iba vlastnosti priamo doložené zápisom alebo výslovne pripísané konkrétnemu zdroju.
+- **Pôvod a história:** známy pôvod, nález, odovzdanie a významné zmeny.
+- **Súvisiace záznamy:** odkazy na súvisiace NPC, miesta, frakcie alebo dejové línie.
+- **Zdroje:** odkazy na pôvodné zdrojové sedenia.
+
+Bežnú osobnú výbavu neeviduj automaticky; register predmetov nie je úplný inventár družiny.
 
 ## 7. World records
 
@@ -221,7 +252,10 @@ Do not add generic D&D setting information unless it is explicitly present in th
 - Maintain `06-campaign/active-threads.md` as a concise snapshot of significant ongoing objectives, investigations, leads, and unresolved questions.
 - For each thread, distinguish confirmed events, NPC claims, party theories, and unknowns.
 - Include the last known state and links to relevant character, location, faction, item, lore, and source-session records.
-- Update or close a thread when later sessions establish a change. Do not assume that an unresolved thread is still actively pursued if the notes do not say so.
+- Review every thread after each processed session, even when no change appears likely. Update its last known state, new evidence, claims, theories, leads, and answers to open questions.
+- Mark a thread as **Aktívna** only when the notes confirm that the party is pursuing it; use **Otvorená** for unresolved matters without confirmed current activity; use **Uzavretá** when later evidence resolves its core question.
+- Move resolved threads to a **Uzavreté línie** section instead of deleting them. Retain a concise resolution and source references.
+- Do not assume that an unresolved thread is still actively pursued if the notes do not say so.
 - Do not duplicate the full timeline or session narrative. The thread document is a navigation and campaign-state aid.
 
 ## 14. World-document boundaries

@@ -17,7 +17,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Vajra Safahr
 - **Známe účinky alebo vlastnosti:** Gorim ju označil ako palicu Khelbena Arunsuna.
 - **Pôvod a história:** Gorim uvádza Khelbena Arunsuna ako zakladateľa Čiernoprútovej veže. Ďalšie okolnosti nie sú známe.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Helm of Brilliance
@@ -35,7 +35,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Neurčený člen družiny
 - **Známe účinky alebo vlastnosti:** Zvitok s kúzlom, ktoré Gorim označil za nekromantické. Názov je v zápise „Vyčerpanie“; presná identifikácia ani ďalšie vlastnosti nie sú rozvedené.
 - **Pôvod a história:** Darovala ho Alathene Mesačný svit po tom, čo družina pomohla ubrániť jej vilu.
-- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Zvitok kúzla Abi-dalzimovo strašlivé sucho
@@ -44,7 +44,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Neurčený člen družiny
 - **Známe účinky alebo vlastnosti:** Zvitok s kúzlom, ktoré Gorim označil za nekromantické.
 - **Pôvod a história:** Darovala ho Alathene Mesačný svit po tom, čo družina pomohla ubrániť jej vilu.
-- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Lebka Balora
@@ -53,7 +53,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Neznáme
 - **Známe účinky alebo vlastnosti:** Gorim poznamenal, že získanie lebky Balora je mimoriadne náročné, pretože Balor po smrti exploduje.
 - **Pôvod a história:** Gorim dodal, že je „od toho Uriasa“. Presný význam tejto poznámky nie je vysvetlený.
-- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
+- **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Kubická brána
@@ -62,7 +62,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Vajra Safahr (posledný známy držiteľ)
 - **Známe účinky alebo vlastnosti:** Magický predmet umožňujúci cestovanie do iných rovín existencie.
 - **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Družina neskôr zvažovala využiť Kubickú bránu z Halagaru na cestu za Tashou; nie je potvrdené, že išlo o ten istý predmet.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Čierny prút
@@ -71,7 +71,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Vajra Safahr
 - **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
 - **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Príčina nie je známa.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Železná Balorova lebka
@@ -80,7 +80,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Naposledy v Čiernoprútovej veži, po preskúmaní Vajrou
 - **Známe účinky alebo vlastnosti:** Podľa Vajrinho preskúmania slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. V lebke sa ampulka nenachádzala.
 - **Pôvod a história:** Družina ju našla v skladisku Tajuplných tajomstiev. Zaryx upozornil, že ju útočníci hľadali. Družina našla dôkazy, že ampulka bola vybratá len nedávno. Gorim spája pôvod lebky s Uriasom, ale presný vzťah nie je potvrdený.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Urias](../03-characters/important/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Urias](../03-characters/major/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Flakónik s esenciou Xanaria
@@ -89,7 +89,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Flakónik zničený; esencia sa presunula do Tristanovej kopije a následne do Kaltenovho obojručného meča.
 - **Známe účinky alebo vlastnosti:** Obsahoval esenciu, ktorá sa predstavila ako Xanarius *volačo-volačo* Veľký.
 - **Pôvod a história:** Nájdený v hromade predmetov v skladisku Tajuplných tajomstiev. Podľa Xanariovho tvrdenia ho Kasvin predtým vyextrahoval z dýky pomocou zariadenia, ktoré vyrobil.
-- **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- **Súvisiace záznamy:** [Xanarius](../03-characters/important/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Stránka z Manuálu golemov
@@ -98,7 +98,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Družina; konkrétny držiteľ neurčený
 - **Známe účinky alebo vlastnosti:** Stránka popísaná záhadným písmom, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*.
 - **Pôvod a história:** Tristan ju našiel pod posteľou v Kasvinovej pracovni a spálni.
-- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Dýka s esenciou Xanaria
@@ -107,7 +107,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Neznáme; družina ju nenašla.
 - **Známe účinky alebo vlastnosti:** Podľa Xanariovho tvrdenia v nej bola usídlená jeho esencia.
 - **Pôvod a história:** Kasvin mal podľa Xanaria pomocou vlastného zariadenia esenciu z dýky vyextrahovať.
-- **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- **Súvisiace záznamy:** [Xanarius](../03-characters/important/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Demonomicon
@@ -116,18 +116,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Držiteľ / umiestnenie:** Naposledy u Elminstera
 - **Známe účinky alebo vlastnosti:** Tristan si všimol, že text v knihe a text na schránke, v ktorej bol predtým väznený démon, písala rovnaká ruka.
 - **Pôvod a história:** Podľa Elminsterových informácií je autorkou knihy Natasha aka Tasha aka Iggwylv, ktorá podľa neho démona aj spútala.
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
-## Odporúčaný záznamový formát
-
-Pri pridávaní ďalších významných predmetov používaj podľa dostupnosti tieto údaje:
-
-- **Stav:** V držbe družiny / u konkrétnej postavy alebo NPC / odovzdaný / zničený / stratený / neznámy.
-- **Držiteľ / umiestnenie:** Posledný známy držiteľ alebo miesto; neznáme, ak zdroj údaj neposkytuje.
-- **Známe účinky alebo vlastnosti:** Len účinky potvrdené zápisom alebo výslovne pripísané ich zdroju.
-- **Pôvod a história:** Známy pôvod, nález, odovzdanie a významné zmeny.
-- **Súvisiace záznamy:** Prepojené postavy, miesta, frakcie alebo dejové línie.
-- **Zdroje:** Odkazy na pôvodné sedenia.
-
-Bežnú osobnú výbavu postáv neeviduj automaticky. Ak bude potrebné sledovať aj inventár družiny, použi samostatný súbor `party-equipment.md` (zatiaľ nezaložený).
+Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/conventions.md#záznamy-predmetov).

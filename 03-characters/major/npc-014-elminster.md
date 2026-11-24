@@ -4,13 +4,13 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný stav:** Eleint 23rd, 1499 DR skúmal pôvod textu na schránke, v ktorej bol predtým uväznený démon, a prisľúbil, že si o veci ešte niečo zistí. Družina sa s ním mala po niekoľkých hodinách opäť stretnúť.
+- **Posledný známy stav:** Eleint 23rd, 1499 DR skúmal pôvod textu na schránke, v ktorej bol predtým uväznený démon, a prisľúbil, že si o veci ešte niečo zistí. Družina sa s ním mala po niekoľkých hodinách opäť stretnúť.
 
 ## Opis
 
 Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. Podľa informácie zaznamenanej Gorimom zastáva úlohu Ochrancu Hlbiny.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Družina ho stretla u Vajry Safahr v Čiernoprútovej veži.
 - Kalten a Tristan mu spolu s Vajrou porozprávali o temných entitách väznených v Barovii.
@@ -25,6 +25,16 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 ## Interakcie s družinou
 
 Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu Oghmy, pátrať po informáciách o nepriateľovi.
+
+## Vzťahy a väzby
+
+- **Vajra Safahr:** Družina si všimla ich familiárny vzťah; jeho povaha nie je potvrdená.
+- **Laeral Striebroruká:** Elminster je v zápisoch označený za Ochrancu Hlbiny; presný rozsah jeho vzťahu s Laeral nie je uvedený.
+- **Tasha/Iggwylv:** Podľa Elminstera autorka *Demonomiconu* a osoba, ktorá spútala démona.
+
+## Postoj k družine
+
+**Naklonený** — Poskytol družine informácie, spolupracoval s Gorimom a podporil jej zámer vyhľadať Tashu.
 
 ## Časová os
 

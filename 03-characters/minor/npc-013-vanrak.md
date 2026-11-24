@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 005 (spomenutý)
-- **Posledný stav:** Jeho osud zostáva neznámy. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
+- **Posledný známy stav:** Jeho osud zostáva neznámy. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
 
 ## Opis
 
 Historická postava a predok Alathene Mesačného svitu. Fyzický opis nie je známy. Podľa Uriamovho rozprávania sa pri jednom z útokov na Hlbinu objavil na tieňovom drakovi.
 
-## Čo o postave vieme
+## Známe informácie
 
 Všetky nasledujúce informácie pochádzajú z Uriamovho rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
 
@@ -26,6 +26,14 @@ Všetky nasledujúce informácie pochádzajú z Uriamovho rozprávania zaznamena
 ## Interakcie s družinou
 
 Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
+
+## Vzťahy a väzby
+
+- **Alathene Mesačný svit:** Podľa Uriamovho rozprávania jej predok.
+
+## Postoj k družine
+
+**Neznámy** — Družina sa s Vanrakom nestretla; pozná ho iba z Uriamovho rozprávania.
 
 ## Časová os
 

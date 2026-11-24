@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 011
-- **Posledný stav:** Po stretnutí s družinou v Hlbine nie je jej ďalší osud v dostupných zápisoch uvedený.
+- **Posledný známy stav:** Po stretnutí s družinou v Hlbine nie je jej ďalší osud v dostupných zápisoch uvedený.
 
 ## Opis
 
 Elfka a novinárka, ktorá chce písať o družine do novín.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Sledovala Gorima a Tristana zo Zdroja znalostí až do hostinca.
 - Po konfrontácii priznala, že sa volá Astris Všetečná a chce o družine písať do novín.
@@ -19,6 +19,14 @@ Elfka a novinárka, ktorá chce písať o družine do novín.
 ## Interakcie s družinou
 
 Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu.
+
+## Vzťahy a väzby
+
+V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družinu vyplýval z novinárskeho zámeru a podozrení.
+
+## Postoj k družine
+
+**Nedôverčivý** — Sledovala družinu a podozrievala ju zo zodpovednosti za krízu a zmiznutia.
 
 ## Časová os
 

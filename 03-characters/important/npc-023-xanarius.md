@@ -1,16 +1,16 @@
 # Xanarius
 
 - **ID:** npc-023
-- **Kategória:** minor
+- **Kategória:** important
 - **Iné mená:** „Xanarius *volačo-volačo* Veľký“ (meno, ktoré si podľa Gorimovho zápisu sám nepamätal)
 - **Prvý známy výskyt:** Sedenie 010
-- **Posledný stav:** Jeho esencia sa usídlila v Kaltenovom obojručnom meči; ďalší stav nie je v zápise uvedený.
+- **Posledný známy stav:** Jeho esencia sa usídlila v Kaltenovom obojručnom meči; ďalší stav nie je v zápise uvedený.
 
 ## Opis
 
 Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke a ktorú Kasvin Čiernoruký vyextrahoval pomocou zariadenia, ktoré vyrobil. Po rozbití flakónika s esenciou sa presunula najprv do Tristanovej kopije a potom do Kaltenovho obojručného meča.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Tvrdil, že Kasvinovo vyextrahovanie bolo iba skúškou pred niečím väčším.
 - Tvrdil, že Urias bol zrejme osobou, ktorá dala jeho esenciu vyextrahovať z dýky.
@@ -20,6 +20,15 @@ Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke 
 ## Interakcie s družinou
 
 Po rozbití flakónika prehovoril k družine. Poskytol informácie o Kasvinovom zariadení a o možnej úlohe Uriasa.
+
+## Vzťahy a väzby
+
+- **Kasvin Čiernoruký:** Podľa Xanariovho tvrdenia vyextrahoval jeho esenciu z dýky.
+- **Urias:** Xanarius tvrdil, že Urias dal extrakciu vykonať; Gorim jeho dôveryhodnosť spochybňoval.
+
+## Postoj k družine
+
+**Neutrálny** — Komunikoval s družinou a poskytol jej informácie; ich pravdivosť Gorim spochybňoval.
 
 ## Otvorené otázky
 

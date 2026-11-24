@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 002
-- **Posledný stav:** Pomocou jednorožca preniesol družinu do Hlbiny; jeho ďalší stav nie je známy.
+- **Posledný známy stav:** Pomocou jednorožca preniesol družinu do Hlbiny; jeho ďalší stav nie je známy.
 
 ## Opis
 
 Honosne odetý elf. Jeho meno družine neoznámil.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Ráno po udalostiach s Kraganom vyprevadil družinu z Myth Eithné.
 - Poďakoval sa družine a poprial jej veľa šťastia v úlohe, ktorá ju čakala.
@@ -22,6 +22,14 @@ Honosne odetý elf. Jeho meno družine neoznámil.
 ## Interakcie s družinou
 
 Vyprevadil družinu z mesta, požehnal ju a zabezpečil jej presun do Hlbiny. Keď si Gorim odtrhol kvety z údolia, upozornil ho, že cestu späť už nenájde.
+
+## Vzťahy a väzby
+
+V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
+
+## Postoj k družine
+
+**Naklonený** — Poďakoval družine, požehnal ju a pomohol jej dostať sa do Hlbiny.
 
 ## Časová os
 

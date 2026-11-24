@@ -1,16 +1,16 @@
 # Alathene Mesačný svit
 
 - **ID:** npc-012
-- **Kategória:** minor
+- **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný stav:** Po útoku davu na jej vilu ju družina osobne stretla. Poďakovala sa jej a darovala jej dva zvitky kúziel. Počas stretnutia zostala za závesom; jej ďalší stav nie je známy.
+- **Posledný známy stav:** Po útoku davu na jej vilu ju družina osobne stretla. Poďakovala sa jej a darovala jej dva zvitky kúziel. Počas stretnutia zostala za závesom; jej ďalší stav nie je známy.
 
 ## Opis
 
 Žije vo vile v Hlbine a pochádza zo starého a významného rodu. Ďalšie informácie o jej vzhľade, postavení alebo rodine nie sú uvedené.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Pred jej vilou sa zhromaždil nespokojný dav s pochodňami.
 - Dav ju obviňoval z paktovania sa so zlom, no Gorim nezaznamenal žiadne konkrétne dôkazy ani podrobnosti obvinenia. Samotné obvinenie preto nie je potvrdením jej konania.
@@ -22,6 +22,15 @@
 - Kalten sa pokúsil rozohnať dav pred jej vilou. Keď sa časť davu, povzbudzovaná niekoľkými štváčmi, vrhla na vilu, Gorim zasiahol silovou stenou. Družina sa presunula na zadný dvor a odrazila útočiacich mešťanov.
 - Po boji družina prijala pozvanie lokaja na stretnutie s Alathene. Poďakovala sa jej za pomoc a darovala jej dva zvitky kúziel: **Vyčerpanie** a **Abi-dalzimovo strašlivé sucho**. Gorim zaznamenal, že obe kúzla patria do nekromancie.
 - Počas stretnutia zostala za závesom a neposkytla družine informácie o tom, kto jej chcel ublížiť ani prečo.
+
+## Vzťahy a väzby
+
+- **Vanrak:** Podľa Uriamovho rozprávania jej predok.
+- **Uriam:** Sprostredkoval družine príbeh o jej rodine.
+
+## Postoj k družine
+
+**Naklonený** — Poďakovala družine za pomoc a darovala jej dva zvitky kúziel.
 
 ## Časová os
 

@@ -4,13 +4,13 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný stav:** Po niekoľkohodinovom výsluchu Eleint 20th, 1499 DR vyzvala družinu, aby pokračovala v pátraní a sledovala Vajru Safahr a jej ďalšie kroky.
+- **Posledný známy stav:** Po niekoľkohodinovom výsluchu Eleint 20th, 1499 DR vyzvala družinu, aby pokračovala v pátraní a sledovala Vajru Safahr a jej ďalšie kroky.
 
 ## Opis
 
 Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Družinu prijala na audiencii v Hlbinskom paláci.
 - Pred stretnutím družinu dôkladne prehľadali a odobrali jej všetky magické predmety. Požiadavku, aby odovzdala aj zbroje, napokon stiahli.
@@ -22,6 +22,15 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 ## Interakcie s družinou
 
 Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokračovať v pátraní a sledovať Vajru.
+
+## Vzťahy a väzby
+
+- **Methrammar Aerasumeus:** Jej synovec.
+- **Vajra Safahr:** Gorim vnímal medzi nimi napätie a nedôveru; príčina nie je známa.
+
+## Postoj k družine
+
+**Neutrálny** — Družinu podrobila výsluchu a následne jej určila ďalšie pátranie; osobný postoj nie je výslovne uvedený.
 
 ## Časová os
 

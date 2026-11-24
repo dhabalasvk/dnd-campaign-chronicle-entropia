@@ -1,16 +1,16 @@
 # Urias
 
 - **ID:** npc-011
-- **Kategória:** important
+- **Kategória:** major
 - **Iné mená:** Neznáme
-- **Prvý známy výskyt v dostupných zápisoch:** Sedenie 004 (spomenutý)
-- **Posledný stav:** Po udalostiach Eleint 23rd, 1499 DR družina usúdila, že Urias ovládal neznámeho muža, ktorý ju oslovil v Hlbine. Uriasov skutočný aktuálny stav a miesto pobytu zostávajú neznáme.
+- **Prvý známy výskyt:** Sedenie 004 (spomenutý)
+- **Posledný známy stav:** Po udalostiach Eleint 23rd, 1499 DR družina usúdila, že Urias ovládal neznámeho muža, ktorý ju oslovil v Hlbine. Uriasov skutočný aktuálny stav a miesto pobytu zostávajú neznáme.
 
 ## Opis
 
 Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Družina ho porazila v Halagare, no podarilo sa mu uniknúť.
 - V sedení 004 Gorim uvádza, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. Presný význam tejto poznámky nie je v zápise vysvetlený.
@@ -23,6 +23,16 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 ## Interakcie s družinou
 
 - Družina s ním bojovala v Halagare a porazila ho, ale Urias unikol. Podrobnosti boja nie sú v dostupných zápisoch zachytené.
+
+## Vzťahy a väzby
+
+- **Uriam:** Jeho syn.
+- **Tasha/Iggwylv:** Podľa Elminstera mali v minulosti kontakty; okolnosti ich rozchodu nie sú známe.
+- **Neznámy muž:** Družina usúdila, že ho Urias priamo ovládal; potvrdenie chýba.
+
+## Postoj k družine
+
+**Nepriateľský** — Družina ho v Halagare porazila; neskôr usúdila, že sa pokúsil nadviazať kontakt prostredníctvom ovládaného muža a získať ju na svoju stranu.
 
 ## Časová os
 

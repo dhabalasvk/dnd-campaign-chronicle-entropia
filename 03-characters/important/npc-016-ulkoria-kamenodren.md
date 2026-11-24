@@ -4,13 +4,13 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006 (spomenutá)
-- **Posledný stav:** Po stretnutí s družinou Eleint 22nd, 1499 DR jej pomohla vybaviť Gorimovo povolenie na používanie mágie v Hlbine.
+- **Posledný známy stav:** Po stretnutí s družinou Eleint 22nd, 1499 DR jej pomohla vybaviť Gorimovo povolenie na používanie mágie v Hlbine.
 
 ## Opis
 
 Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je vzdialenou príbuznou Gorima; podľa Gorimovho zápisu siahajú jej predkovia až do Halagaru.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Je dobrou známou Bronwyn; túto informáciu Bronwyn oznámila Kaltenovi a Tristanovi.
 - V osobných komnatách v sídle Bedlivého rádu pracovala na experimente s nezvyčajným slizom.
@@ -21,6 +21,15 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 ## Interakcie s družinou
 
 - **Eleint 22nd, 1499 DR:** Družina ju navštívila na základe odporúčacieho listu od Bronwyn. Po spoločnom zvládnutí jej experimentu sa s Gorimom rozprávala a zistili, že sú vzdialení príbuzní. Gorim následne získal povolenie na používanie mágie v Hlbine.
+
+## Vzťahy a väzby
+
+- **Bronwyn:** Dobrá známa.
+- **Gorim:** Podľa rozhovoru sú vzdialení príbuzní.
+
+## Postoj k družine
+
+**Naklonený** — Prijala družinu, pomohla jej a vybavila Gorimovi povolenie na používanie mágie.
 
 ## Časová os
 

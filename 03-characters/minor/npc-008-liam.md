@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Mŕtvy; jeho telo našli na nádvorí Čiernoprútovej veže.
+- **Posledný známy stav:** Mŕtvy; jeho telo našli na nádvorí Čiernoprútovej veže.
 
 ## Opis
 
 Učeň Čiernoprútovej veže.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Bol jedným zo štyroch mŕtvych mágov nájdených na nádvorí veže.
 - Uriam ho poznal ako učňa veže.
@@ -18,6 +18,14 @@ Učeň Čiernoprútovej veže.
 ## Interakcie s družinou
 
 Jeho telo družina našla po príchode do Čiernoprútovej veže. V zápise nie je uvedená žiadna priama interakcia.
+
+## Vzťahy a väzby
+
+- **Uriam:** Poznal Liama ako učňa Čiernoprútovej veže.
+
+## Postoj k družine
+
+**Neznámy** — Liam zomrel pred priamym kontaktom s družinou.
 
 ## Časová os
 

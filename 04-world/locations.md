@@ -6,7 +6,7 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 - **Stav:** Potvrdené
 - **Popis:** Miesto, v ktorom sa družina rozlúčila s Vranom pred jeho odchodom do Jantárového chrámu. V Halagare družina predtým porazila Uriasa, ktorý však unikol.
-- **Súvisiace záznamy:** [Vran](../03-characters/important/npc-001-vran.md); [Urias](../03-characters/important/npc-011-urias.md)
+- **Súvisiace záznamy:** [Vran](../03-characters/important/npc-001-vran.md); [Urias](../03-characters/major/npc-011-urias.md)
 - **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); používateľovo upresnenie z 24. 11. 2026
 
 ## Jantárový chrám
@@ -67,7 +67,7 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 - **Stav:** Potvrdené
 - **Popis:** Veža v Hlbine, ktorej majsterkou je Vajra Safahr. Družina sa objavila v magickom kruhu na jej nádvorí. V zápise je opísaná ako stavba s dvoma poschodiami a nádvorím obohnaným hradbou. Na prvom poschodí sa nachádzali cely učeníkov a na druhom laboratórium.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Liam](../03-characters/minor/npc-008-liam.md); [Del](../03-characters/minor/npc-009-del.md)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Liam](../03-characters/minor/npc-008-liam.md); [Del](../03-characters/important/npc-009-del.md)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Hlbinský palác
@@ -88,7 +88,7 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 - **Stav:** Potvrdené
 - **Popis:** Známa krčma v Hlbine, v ktorej sa schádza veľké množstvo dobrodruhov. V strede lokálu sa nachádza otvor, cez ktorý sa dá vstúpiť do Podhoria. Jej majiteľom je Durnan, ktorý podľa Gorimovho zápisu prevádzkuje podnik už dvesto rokov.
-- **Súvisiace záznamy:** [Durnan](../03-characters/important/npc-018-durnan.md)
+- **Súvisiace záznamy:** [Durnan](../03-characters/minor/npc-018-durnan.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## U červenookej sovy
@@ -107,14 +107,14 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 - **Stav:** Potvrdené
 - **Popis:** Aréna v Hlbine, kde sa počas Dňa blyštivých mečov konala hlavná slávnosť. Laeral Striebroruká tu predniesla príhovor a predstavila Methrammara Aerasumea. Družinu pozvala do lóže medzi významných predstaviteľov mesta.
-- **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Methrammar Aerasumeus](../03-characters/major/npc-020-methrammar-aerasumeus.md)
+- **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Methrammar Aerasumeus](../03-characters/important/npc-020-methrammar-aerasumeus.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Gunárova taverna
 
 - **Stav:** Potvrdené
 - **Popis:** Taverna v Hlbine, neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Družina sa tu ubytovala v noci z Eleint 21st na Eleint 22nd, 1499 DR.
-- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 
 ## Seldarinský chrám
@@ -127,7 +127,7 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 - **Stav:** Existencia a miesto nájdenia potvrdené; aktuálny stav a osud majiteľa neznáme
 - **Popis:** Obchod v Hlbine, ktorý sa podľa skorších informácií magicky presúva a je skrytý pred bežnými zrakmi. Družina ho našla Eleint 23rd, 1499 DR podľa magickej stopy. Vnútri boli prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V sklade našla družina stopy po prehľadávaní a telo zavraždeného a predtým mučeného gnóma, ktorého Zaryx označil za Kasvina Čiernorukého, majiteľa obchodu. Družinu následne napadli Neviditeľní stopári a z tela gnóma sa vynoril démon. Zápis neobjasňuje, kto obchod prepadol ani čo sa stalo s jeho majiteľom.
-- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md); [Zaryx](../03-characters/minor/npc-022-zaryx.md)
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md); [Zaryx](../03-characters/minor/npc-022-zaryx.md)
 - **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Veľký opilec

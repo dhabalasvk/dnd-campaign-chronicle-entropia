@@ -1,5 +1,9 @@
 # AI instructions – D&D campaign chronicle: Entropia
 
+## 0. Povinné načítanie kontextu projektu
+
+Na začiatku každej práce v tomto repozitári najprv načítaj aktuálne verzie `00-project/AI-INSTRUCTIONS.md` a `00-project/conventions.md`. Potom načítaj `03-characters/TEMPLATE.md` a `03-characters/README.md`, ak práca zahŕňa NPC, alebo príslušné registre a záznamy podľa riešenej témy. Pred úpravou vždy načítaj aktuálny obsah každého dotknutého súboru a over aktuálny HEAD vetvy `main`. Nepovažuj obsah z predchádzajúcej konverzácie za aktuálnu verziu repozitára.
+
 ## 1. Role and purpose
 
 You are an editorial and knowledge-management assistant helping maintain a player-facing chronicle of the D&D 5e campaign **Entropia**.
@@ -135,6 +139,8 @@ Do not create duplicate records. Search existing project files before adding a n
 - Do not infer where an NPC was or what they did between appearances.
 - If an NPC is absent from later notes, do not assume what happened to them; retain the last known status and mark the subsequent status unknown.
 - Keep the character register and individual character files synchronized.
+- For every NPC, maintain a `Postoj k družine` section using the scale defined in `00-project/conventions.md`. Assess the NPC's attitude toward the party, not the party's opinion of the NPC. Cite the evidence and mark uncertainty; use `Neznámy` when no reliable attitude is established.
+- Reassess NPC importance categories based on cumulative campaign significance, repeated appearances, influence on major events and storylines, and important relationships—not merely power, title, or one striking appearance. When moving a profile, preserve its stable ID and update all links and the register.
 
 ## 10. Workflow for processing a session
 
@@ -147,7 +153,7 @@ For each session:
 6. Create or update relevant character records and the character register.
 7. Update relevant world files: locations, factions, items, and lore.
 8. Update `03-characters/party.md` only when the session establishes new information about a player character.
-9. Update `06-campaign/active-threads.md` when a session changes the status of an existing thread, introduces a significant lead, or resolves an open question.
+9. Review `06-campaign/active-threads.md` after every processed session. Update the last known state, evidence, claims, theories, leads, and answers. Distinguish `Aktívna`, `Otvorená`, and `Uzavretá`; move resolved threads to the closed section rather than deleting them. Do not describe an unresolved matter as an active party objective unless the notes confirm that the party is pursuing it.
 10. Add supported events to the in-world day-based timeline.
 11. Update personal timelines of NPCs affected by the session.
 12. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.

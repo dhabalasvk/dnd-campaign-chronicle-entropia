@@ -4,13 +4,13 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný stav:** Počas udalostí v Hlbine sa po stiahnutí do úzadia opäť pripojil k družine a cestou do hostinca jej vysvetlil rodinnú históriu Alathene Mesačného svitu. Ďalší stav nie je uvedený.
+- **Posledný známy stav:** Počas udalostí v Hlbine sa po stiahnutí do úzadia opäť pripojil k družine a cestou do hostinca jej vysvetlil rodinnú históriu Alathene Mesačného svitu. Ďalší stav nie je uvedený.
 
 ## Opis
 
 Dostupné zápisy neposkytujú fyzický opis.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Bol vyslaný na hlbinskú výpravu organizáciou, ktorej názov nie je uvedený.
 - Traja zo štyroch mágov, ktorí zahynuli na nádvorí Čiernoprútovej veže, boli podľa zápisu Uriamovi neznámi; štvrtého, učňa Liama, poznal.
@@ -27,6 +27,15 @@ Dostupné zápisy neposkytujú fyzický opis.
 - Zostal s Beatry pri Delovi, zatiaľ čo ostatní pokračovali na vyššie poschodie.
 - Po rozhovore s Vajrou ponúkol družine pomoc s ubytovaním, priniesol mapu mesta a zaviedol družinu do hostinca.
 - Počas útoku na vilu Alathene sa stiahol do úzadia. Neskôr sa opäť pripojil k družine a cestou do hostinca Zlomený drevec jej vysvetlil rodinnú históriu Alathene.
+
+## Vzťahy a väzby
+
+- **Urias:** Jeho otec.
+- **Vanrak a Alathene Mesačný svit:** Uriam družine sprostredkoval príbeh o Vanrakovi ako predkovi Alathene; ide o jeho podanie.
+
+## Postoj k družine
+
+**Naklonený** — Cestoval a bojoval po boku družiny, poskytoval jej informácie a pomoc.
 
 ## Časová os
 

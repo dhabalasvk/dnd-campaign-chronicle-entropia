@@ -24,7 +24,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Ako a prečo lebka ovplyvňuje moc Čierneho prúta?
   - Sú útočníci zo Šedej sily, Šedých rúk alebo inej skupiny?
   - Čo Urias skutočne zamýšľa?
-- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
+- **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); používateľovo upresnenie z 24. 11. 2026
 
 ## 2. Tasha/Iggwylv a jej minulé kontakty s Uriasom
@@ -43,7 +43,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Aký bol jej vzťah s Uriasom a prečo sa rozišli?
   - Vie Uriam o ich minulosti niečo konkrétne?
   - Je možné a bezpečné použiť Kubickú bránu na cestu za ňou?
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Urias](../03-characters/important/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## 3. Teleportačná kríza a čierna sféra pri Jantárovom chráme
@@ -76,7 +76,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Kde je dýka, z ktorej bola vyextrahovaná Xanariova esencia?
   - Čo znamená Xanariova zmienka o „niečom väčšom“?
   - Čo sa stalo s ostatnými predmetmi z obchodu?
-- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md); [Zaryx](../03-characters/minor/npc-022-zaryx.md); [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Tajuplné tajomstvá](../04-world/locations.md#tajuplné-tajomstvá); [Register predmetov](../04-world/items.md)
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md); [Zaryx](../03-characters/minor/npc-022-zaryx.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Tajuplné tajomstvá](../04-world/locations.md#tajuplné-tajomstvá); [Register predmetov](../04-world/items.md)
 - **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## 5. Neznámy muž, Uriasov odkaz a jeho spomienky
@@ -93,7 +93,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Kto ho oslovil a ako sa dostal pod kontrolu?
   - Bol skutočne ovládaný Uriasom?
   - Čo sa nachádza v jeho spomienkach a čo Urias očakáva po uplynutí dvoch dní?
-- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Aktívna línia Urias a Balorova lebka](#1-urias-balorova-lebka-a-možné-oslabenie-obrany-hlbiny)
+- **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Aktívna línia Urias a Balorova lebka](#1-urias-balorova-lebka-a-možné-oslabenie-obrany-hlbiny)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## 6. Ďalšie otvorené pozorovania
@@ -109,3 +109,12 @@ Súvisiace záznamy: [Astris Všetečná](../03-characters/minor/npc-024-astris-
 Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina si ich vyložila ako hrozbu ponížením a zajatím, ale význam posledného slova a zámer odosielateľov zostali nejasné.
 
 Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md#cech-prekladateľov-a-tlmočníkov). Zdroje: [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## Pravidlá priebežnej údržby
+
+- Po každom novom spracovanom sedení skontroluj všetky existujúce línie a aktualizuj posledný známy stav, dôkazy, tvrdenia, domnienky, stopy a odpovede na otvorené otázky.
+- Označ líniu ako **Aktívna** iba vtedy, keď zápis potvrdzuje, že sa jej družina venuje; ako **Otvorená**, ak zostáva nevyriešená, ale aktuálne konanie družiny nie je potvrdené; a ako **Uzavretá**, ak neskoršie dôkazy vyriešili jej jadro.
+- Vyriešené línie presuň do sekcie **Uzavreté línie**, nevymazávaj ich. Zachovaj stručný výsledok a zdroje.
+- Pri nových zisteniach zachovaj rozdiel medzi potvrdenou udalosťou, tvrdením NPC a domnienkou družiny. Nevymazávaj skoršie omyly ani rozpory; vysvetli zmenu poznania.
+- Aktualizuj súvisiace profily NPC, predmety, miesta a časovú os. Tento dokument má byť stručný aktuálny prehľad, nie druhá kópia zápisov.
+- Každá zmena musí mať odkaz na pôvodné zdrojové sedenie.

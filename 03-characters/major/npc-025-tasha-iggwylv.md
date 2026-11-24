@@ -1,16 +1,16 @@
 # Natasha aka Tasha aka Iggwylv
 
 - **ID:** npc-025
-- **Kategória:** important
+- **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwylv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný stav:** Podľa informácií sprostredkovaných Elminsterom by sa mala zdržiavať v Háde; jej aktuálny stav nie je nezávisle potvrdený.
+- **Posledný známy stav:** Podľa informácií sprostredkovaných Elminsterom by sa mala zdržiavať v Háde; jej aktuálny stav nie je nezávisle potvrdený.
 
 ## Opis
 
 Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spútala démona, ktorého družina našla v gnómovom tele.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Elminster ju označil za autorku originálneho *Demonomiconu*.
 - Pri porovnaní textu na schránke pútajúcej démona s textom knihy Tristan usúdil, že ich písala rovnaká ruka; Elminster s týmto záverom súhlasil. Elminster následne označil Tashu za osobu, ktorá démona spútala.
@@ -21,6 +21,14 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 ## Interakcie s družinou
 
 Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus o dohodu; družina zvažovala využiť Kubickú bránu z Halagaru.
+
+## Vzťahy a väzby
+
+- **Urias:** Podľa Elminstera mali v minulosti kontakty; podrobnosti nie sú známe.
+
+## Postoj k družine
+
+**Neznámy** — Družina sa s ňou zatiaľ nestretla; pozná ju iba z Elminsterovho rozprávania.
 
 ## Časová os
 

@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 002
-- **Posledný stav:** Po tom, čo vstúpil cez bránu Myth Eithné, jeho ďalší osud nie je uvedený.
+- **Posledný známy stav:** Po tom, čo vstúpil cez bránu Myth Eithné, jeho ďalší osud nie je uvedený.
 
 ## Opis
 
 Človek, ktorého družina našla v taverne v Myth Eithné. Bol značne pod vplyvom alkoholu.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Podľa Koritha ho pred niekoľkými desiatkami rokov omylom priviedli do Myth Eithné spolu s elfskými bojovníkmi.
 - Odmietal mesto opustiť.
@@ -20,6 +20,14 @@
 ## Interakcie s družinou
 
 Družina sa ho pokúsila presvedčiť, aby opustil Myth Eithné. Keď odmietol, opila ho a pomocou ilúzie zamaskovala bránu za elfský dom. Kragan napokon cez bránu prešiel.
+
+## Vzťahy a väzby
+
+- **Korith Isken:** Korith požiadal družinu, aby Kragana dostala z Myth Eithné.
+
+## Postoj k družine
+
+**Neutrálny** — Družina sa ho pokúsila presvedčiť a napokon oklamať, no jeho vlastný postoj nie je výslovne opísaný.
 
 ## Časová os
 

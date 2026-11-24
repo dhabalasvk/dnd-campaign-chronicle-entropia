@@ -4,13 +4,13 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 010
-- **Posledný stav:** Po nájdení družinou v Tajuplných tajomstvách; ďalší osud nie je v zápise uvedený.
+- **Posledný známy stav:** Po nájdení družinou v Tajuplných tajomstvách; ďalší osud nie je v zápise uvedený.
 
 ## Opis
 
 Quasit a jeden z neporiadnych služobníkov Kasvina Čiernorukého v obchode Tajuplné tajomstvá.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Keď do obchodu prišli útočníci, ukryl sa v hromade odpadu.
 - Podľa vlastných slov nič nevidel a takmer nič nepočul. Nevedel uviesť počet útočníkov ani opísať ich oblečenie.
@@ -21,6 +21,14 @@ Quasit a jeden z neporiadnych služobníkov Kasvina Čiernorukého v obchode Taj
 ## Interakcie s družinou
 
 Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informácie o Kasvinovi a útočníkoch a zaviedol ju k Balorovej lebke.
+
+## Vzťahy a väzby
+
+- **Kasvin Čiernoruký:** Jeden z jeho služobníkov v obchode Tajuplné tajomstvá.
+
+## Postoj k družine
+
+**Naklonený** — Po tom, čo ho družina našla, poskytol jej informácie a zaviedol ju k hľadanej lebke.
 
 ## Otvorené otázky
 

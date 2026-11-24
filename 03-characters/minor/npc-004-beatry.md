@@ -1,16 +1,16 @@
 # Beatry
 
 - **ID:** npc-004
-- **Kategória:** important
+- **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný stav:** Po boji na druhom poschodí Čiernoprútovej veže zostala s Uriamom pri Delovi; ďalší stav nie je uvedený.
+- **Posledný známy stav:** Po boji na druhom poschodí Čiernoprútovej veže zostala s Uriamom pri Delovi; ďalší stav nie je uvedený.
 
 ## Opis
 
 V sedení 003 je uvedené, že v boji používala palcát.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Cestovala s družinou pri teleportácii z Halagaru.
 - Pomáhala v boji na nádvorí Čiernoprútovej veže aj na jej druhom poschodí.
@@ -18,6 +18,14 @@ V sedení 003 je uvedené, že v boji používala palcát.
 ## Interakcie s družinou
 
 Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom.
+
+## Vzťahy a väzby
+
+- **Uriam a Del:** Po nájdení Dela zostala Beatry spolu s Uriamom pri ňom.
+
+## Postoj k družine
+
+**Naklonený** — Cestovala a bojovala po boku družiny; ďalšie hodnotenie vzťahu zápisy neuvádzajú.
 
 ## Časová os
 

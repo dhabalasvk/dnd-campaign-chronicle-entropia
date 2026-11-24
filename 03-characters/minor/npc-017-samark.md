@@ -1,20 +1,28 @@
 # Samark
 
 - **ID:** npc-017
-- **Kategória:** important
+- **Kategória:** minor
 - **Iné mená:** Predchádzajúci Čierny prút
 - **Prvý známy výskyt:** Sedenie 007 (spomenutý)
-- **Posledný stav:** Zahynul počas povstania v Hlbine, podľa rozprávania Vajry Safahr.
+- **Posledný známy stav:** Zahynul počas povstania v Hlbine, podľa rozprávania Vajry Safahr.
 
 ## Opis
 
 Podľa Vajry bol Samark predchádzajúcim Čiernym prútom, učeníkom a milencom Vajry Safahr.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Zahynul počas pokusu o prevrat vedeného rebelantským mágom, ktorý chcel odobrať vládu lordom a odovzdať ju mágom.
 - V čase povstania bola Vajra jeho učeníčkou a milenkou.
 - Všetky známe informácie pochádzajú z Vajrinho rozprávania.
+
+## Vzťahy a väzby
+
+- **Vajra Safahr:** Podľa jej rozprávania bol jej učiteľom a milencom.
+
+## Postoj k družine
+
+**Neznámy** — Samark zomrel pred udalosťami zaznamenanými v kronike; družina ho osobne nestretla.
 
 ## Časová os
 

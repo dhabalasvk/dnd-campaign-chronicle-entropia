@@ -1,16 +1,16 @@
 # Kasvin Čiernoruký
 
 - **ID:** npc-021
-- **Kategória:** minor
+- **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 010
-- **Posledný stav:** Mŕtvy; telo našla družina v sklade Tajuplných tajomstiev.
+- **Posledný známy stav:** Mŕtvy; telo našla družina v sklade Tajuplných tajomstiev.
 
 ## Opis
 
 Gnóm a majiteľ obchodu Tajuplné tajomstvá. Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafúknuté; všetky telesné otvory mal zapchaté.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Podľa Zaryxa bol majiteľom obchodu Tajuplné tajomstvá.
 - Podľa Zaryxovho svedectva útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
@@ -20,6 +20,15 @@ Gnóm a majiteľ obchodu Tajuplné tajomstvá. Podľa nálezu družiny bol pred 
 ## Interakcie s družinou
 
 Družina našla jeho telo v sklade obchodu a odniesla ho do Čiernoprútovej veže. S Kasvinom sa osobne nestretla.
+
+## Vzťahy a väzby
+
+- **Zaryx:** Jeden z jeho služobníkov v obchode Tajuplné tajomstvá.
+- **Xanarius:** Podľa Xanariovho tvrdenia Kasvin vyrobil zariadenie, ktorým z neho vyextrahoval esenciu.
+
+## Postoj k družine
+
+**Neznámy** — Kasvin zomrel predtým, ako ho družina spoznala.
 
 ## Otvorené otázky
 

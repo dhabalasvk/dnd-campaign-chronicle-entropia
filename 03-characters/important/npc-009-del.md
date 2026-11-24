@@ -1,16 +1,16 @@
 # Del
 
 - **ID:** npc-009
-- **Kategória:** minor
+- **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okolnosti nie sú známe.
+- **Posledný známy stav:** Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okolnosti nie sú známe.
 
 ## Opis
 
 Učeň Čiernoprútovej veže. Družina ho našla na prvom poschodí v bezvedomí, bez viditeľných zranení.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Uriam ho identifikoval ako Dela.
 - Po Kaltenovom liečivom dotyku sa prebral.
@@ -20,6 +20,15 @@ Učeň Čiernoprútovej veže. Družina ho našla na prvom poschodí v bezvedom�
 ## Interakcie s družinou
 
 Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ostatní pokračovali na vyššie poschodie.
+
+## Vzťahy a väzby
+
+- **Uriam a Beatry:** Zostali pri Delovi, keď ho družina našla v bezvedomí.
+- **Rodičia:** Del pozval družinu na večeru k svojim rodičom.
+
+## Postoj k družine
+
+**Naklonený** — Po stretnutí s družinou ju pozval na večeru k svojim rodičom.
 
 ## Časová os
 

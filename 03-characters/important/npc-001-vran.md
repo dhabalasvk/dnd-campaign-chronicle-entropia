@@ -4,13 +4,13 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný stav:** Odišiel po svojich smerom k Jantárovému chrámu; ďalší stav nie je známy.
+- **Posledný známy stav:** Odišiel po svojich smerom k Jantárovému chrámu; ďalší stav nie je známy.
 
 ## Opis
 
 V dostupných zápisoch nie je uvedený jeho vzhľad ani bližší opis.
 
-## Čo o postave vieme
+## Známe informácie
 
 - V Halagare sa rozlúčil s družinou.
 - Rozhodol sa vydať po svojich do Jantárového chrámu.
@@ -19,6 +19,14 @@ V dostupných zápisoch nie je uvedený jeho vzhľad ani bližší opis.
 ## Interakcie s družinou
 
 Rozlúčil sa s družinou v Halagare.
+
+## Vzťahy a väzby
+
+V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
+
+## Postoj k družine
+
+**Neznámy** — V dostupných zápisoch nie je doložený priamy postoj; Vran sa s družinou rozlúčil.
 
 ## Otvorené otázky
 

@@ -23,7 +23,7 @@ Pri každej položke sa zachováva pôvod informácie: pozorovanie, tvrdenie kon
 
 - **Stav:** Informácia sprostredkovaná Elminsterom
 - **Popis:** Podľa Elminsterových informácií by sa Tasha/Iggwylv mala zdržiavať v Háde, kde sa venuje démonológii. Jej skutočná poloha nie je potvrdená.
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Mágia a magické javy
@@ -87,14 +87,14 @@ Pri každej položke sa zachováva pôvod informácie: pozorovanie, tvrdenie kon
 
 - **Stav:** Domnienka
 - **Popis:** Gorim z jej zásahu vyvodzoval možnú špecializáciu na evokáciu alebo vrodenú schopnosť čarovať. Uvažoval aj o tom, či nie je čarodejkou namiesto kúzelníčky. Ide výhradne o Gorimove dohady.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ### Nebezpečenstvo teleportačných kúziel
 
 - **Stav:** Tvrdenie pripísané Vajre Safahr
 - **Popis:** Vajra družine oznámila, že tvory prázdnoty sa podľa jej poznatkov vrhajú na každého, kto použije teleportačné kúzlo. Gorim na základe rozhovoru usúdil, že jeho pôvodná teória o cielenej prenasledovateľskej činnosti voči družine zrejme nebola správna. Nie je známe, či sa rovnaké nebezpečenstvo týka aj kúziel ako Mlžný krok alebo Dimenzionálna brána.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Tvory prázdnoty](factions.md#tvory-prázdnoty)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tvory prázdnoty](factions.md#tvory-prázdnoty)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ### Pravidlá používania mágie v Hlbine
@@ -111,7 +111,7 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 - **Stav:** Historické udalosti podľa rozprávania Vajry Safahr
 - **Popis:** Podľa Vajry sa v čase, keď bol Samark Čiernym prútom, pokúsil rebelantský mág zvrhnúť vládu lordov a odovzdať moc mágom. Samark počas konfliktu zahynul a Vajra padla do zajatia. Po vyslobodení sa Vajra pomstila vodcovi povstania pomocou kúzla „spektrálni vlci čierneho lovu“, ktoré ho zabilo a ukončilo rebéliu. Tieto podrobnosti pochádzajú z Vajrinho rozprávania a nie sú zatiaľ nezávisle overené.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Samark](../03-characters/important/npc-017-samark.md)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Samark](../03-characters/minor/npc-017-samark.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ### Vanrak a rod Alathene Mesačného svitu
@@ -148,14 +148,14 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 - **Stav:** Informácie sprostredkované Elminsterom; spojenie rukopisov podporené Tristanovým pozorovaním
 - **Popis:** Pri porovnaní textu na schránke, v ktorej bol predtým väznený démon, s originálnym *Demonomiconom* Tristan usúdil, že oba texty písala rovnaká ruka. Elminster s tým súhlasil a podľa svojich informácií označil Natashu aka Tashu aka Iggwylv za autorku knihy a osobu, ktorá démona spútala. Podľa Elminstera Tasha nikdy neprebývala na Faerûne a v súčasnosti by sa mala zdržiavať v Háde, kde sa venuje démonológii. V minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nie sú známe.
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Urias](../03-characters/important/npc-011-urias.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ### Neznámy démon v tele Kasvina
 
 - **Stav:** Stretnutie a porážka potvrdené; pôvod a identita neznáme
 - **Popis:** Počas útoku v Tajuplných tajomstvách sa z tela zavraždeného gnóma vynoril démon, ktorého družina porazila. Predtým bol podľa následného zistenia družiny spútaný v schránke. Jeho meno ani ďalší pôvod nie sú v zápisoch uvedené.
-- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md); [Demonomicon](items.md#demonomicon)
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md); [Demonomicon](items.md#demonomicon)
 - **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Súvisiace záznamy

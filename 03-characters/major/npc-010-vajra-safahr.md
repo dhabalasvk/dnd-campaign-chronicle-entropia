@@ -1,16 +1,16 @@
 # Vajra Safahr
 
 - **ID:** npc-010
-- **Kategória:** important
+- **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku a zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Ďalší stav nie je v dostupných zápisoch uvedený.
+- **Posledný známy stav:** Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku a zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Ďalší stav nie je v dostupných zápisoch uvedený.
 
 ## Opis
 
 Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsuna. Gorim si všimol tmavú farbu jej pokožky. Ďalšie fyzické detaily v zápise nie sú uvedené.
 
-## Čo o postave vieme
+## Známe informácie
 
 - Zasiahla do boja na druhom poschodí Čiernoprútovej veže.
 - Spektrálnou spŕškou zničila Gorimovho mozgového parazita a ťažko zranila zostávajúcich protivníkov.
@@ -28,6 +28,16 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 ## Interakcie s družinou
 
 Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Následne požiadala družinu, aby skontrolovala podzemie veže. Po jej vyčistení sa rozhodla varovať mágov v meste pred teleportáciou a dohodla si s družinou stretnutie na nasledujúce ráno.
+
+## Vzťahy a väzby
+
+- **Elminster:** Družina si všimla ich familiárny vzťah; jeho povaha nie je potvrdená.
+- **Samark:** Podľa Vajry bol jej niekdajším učiteľom a milencom.
+- **Družina:** Požiadala ju o pomoc a neskôr jej zverila pátranie po príčine slabnutia Čierneho prúta.
+
+## Postoj k družine
+
+**Spojenecký** — Zachránila Gorima, spolupracovala s družinou a zverila jej dôležité pátranie.
 
 ## Časová os
 
