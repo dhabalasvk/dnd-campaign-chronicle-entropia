@@ -69,3 +69,18 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 - **Popis:** Veža v Hlbine, ktorej majsterkou je Vajra Safahr. Družina sa objavila v magickom kruhu na jej nádvorí. V zápise je opísaná ako stavba s dvoma poschodiami a nádvorím obohnaným hradbou. Na prvom poschodí sa nachádzali cely učeníkov a na druhom laboratórium.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Liam](../03-characters/minor/npc-008-liam.md); [Del](../03-characters/minor/npc-009-del.md)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+
+
+## Hlbinský palác
+
+- **Stav:** Potvrdené
+- **Popis:** Centrum miestnej byrokracie v Hlbine. Družina tu 20. septembra 1499 DR absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej.
+- **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Hlbina](hlbina.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+## Zdroj znalostí
+
+- **Stav:** Potvrdené
+- **Popis:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom 20. septembra 1499 DR pri pátraní po informáciách o nepriateľovi.
+- **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
