@@ -1,0 +1,111 @@
+# Aktívne a otvorené dejové línie
+
+Tento dokument zachytáva aktuálne známe ciele družiny, rozpracované vyšetrovania a nevyriešené otázky. Nie je náhradou za úplné zápisy sedení ani za tematické záznamy postáv a sveta. Každá línia uvádza, čo je potvrdené, čo bolo iba tvrdené alebo odvodené a aké otázky zostali otvorené.
+
+Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že družina sa naďalej aktívne venuje každej veci. Po ďalších sedeniach sa má aktualizovať.
+
+## 1. Urias, Balorova lebka a možné oslabenie obrany Hlbiny
+
+- **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Eleint 23rd, 1499 DR ju družina odniesla do Čiernoprútovej veže, kde ju preskúmala Vajra.
+- **Potvrdené udalosti a poznatky:**
+  - Družina podľa používateľovho upresnenia porazila Uriasa v Halagare, ale unikol.
+  - V sedení 004 Gorim poznamenal, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“; presný význam poznámky nie je vysvetlený.
+  - Družina našla železnú Balorovu lebku v skladisku Tajuplných tajomstiev. Zaryx uviedol, že ju útočníci hľadali.
+  - Vajra zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. Ampulka v lebke chýbala a dôkazy naznačovali, že bola vybratá len nedávno.
+  - Vajra už skôr požiadala družinu, aby diskrétne zistila príčinu slabnutia Čierneho prúta a možnosti nápravy.
+- **Tvrdenia a domnienky:**
+  - Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; Gorim ho považoval za nedôveryhodný zdroj.
+  - Gorim vyslovil hypotézu, že za udalosťami stojí Urias a že útočníci mohli byť jeho ľuďmi.
+  - Podobnosť sivej látky nájdenej v obchode s látkou na plášťoch Šedej sily je Gorimovo pozorovanie, nie dôkaz príslušnosti útočníkov.
+- **Možné stopy / ďalšie kroky zaznamenané v kronike:** Družina plánovala nastražiť pascu na tých, ktorí sa pokúsia získať lebku. V sedení 011 ju neznámy muž v rozhovore s družinou označil za predmet zmareného pokusu o získanie.
+- **Otvorené otázky:**
+  - Aký je presný vzťah Uriasa k lebke a ampulke?
+  - Kto ampulku vybral a kam ju odniesol?
+  - Ako a prečo lebka ovplyvňuje moc Čierneho prúta?
+  - Sú útočníci zo Šedej sily, Šedých rúk alebo inej skupiny?
+  - Čo Urias skutočne zamýšľa?
+- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md#čierne-prúty)
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); používateľovo upresnenie z 24. 11. 2026
+
+## 2. Tasha/Iggwylv a jej minulé kontakty s Uriasom
+
+- **Posledný známy stav:** Družina sa priklonila k možnosti vyhľadať Tashu a pokúsiť sa s ňou dohodnúť. Zatiaľ sa s ňou nestretla.
+- **Potvrdené udalosti a poznatky:**
+  - Tristan si všimol, že text na schránke, v ktorej bol predtým väznený démon, a text originálneho *Demonomiconu* písala rovnaká ruka. Elminster s tým súhlasil.
+  - Elminster označil Natashu aka Tashu aka Iggwylv za autorku knihy a osobu, ktorá démona spútala.
+  - Podľa Elminstera nikdy neprebývala na Faerûne a mala by sa zdržiavať v Háde, kde sa venuje démonológii.
+  - Elminster uviedol, že v minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nepozná.
+- **Tvrdenia a domnienky:** Elminsterove informácie o jej pobyte a minulosti sú sprostredkované tvrdenia. Družina nadobudla dojem, že Urias je do Tashy zamilovaný; ide o interpretáciu družiny.
+- **Možné stopy / ďalšie kroky:** Elminster podporil jej vyhľadanie. Družina uvažovala o použití Kubickej brány z Halagaru. Gorim navrhol, že Uriam by mohol vedieť niečo o minulých kontaktoch svojho otca s Tashou.
+- **Otvorené otázky:**
+  - Kde sa Tasha v skutočnosti nachádza?
+  - Aké sú jej ciele a za akých podmienok by bola ochotná pomôcť?
+  - Aký bol jej vzťah s Uriasom a prečo sa rozišli?
+  - Vie Uriam o ich minulosti niečo konkrétne?
+  - Je možné a bezpečné použiť Kubickú bránu na cestu za ňou?
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Urias](../03-characters/important/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## 3. Teleportačná kríza a čierna sféra pri Jantárovom chráme
+
+- **Posledný známy stav:** Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantárového chrámu sa podľa neho nachádza veľká čierna sféra.
+- **Potvrdené udalosti a poznatky:** Družina počas viacerých prenosov uviazla v neznámom medzipriestore alebo ničote. Teleportačný kruh v Čiernoprútovej veži bol po útoku znefunkčnený. Elminster sa nedokázal spojiť s Mordenkainenom.
+- **Tvrdenia a domnienky:** Vajra družine povedala, že tvory prázdnoty podľa jej poznatkov útočia na každého, kto použije teleportačné kúzlo. Elminsterova informácia o čiernej sfére je jeho sprostredkované pozorovanie alebo poznatok; jej pôvod a význam nepoznáme.
+- **Možné stopy / ďalšie kroky:** Gorim uvažoval o kontaktovaní Vrana, ktorý sa vybral smerom k Jantárovému chrámu, ale potreboval by si zaobstarať príslušné kúzlo.
+- **Otvorené otázky:**
+  - Čo spôsobuje teleportačnú krízu a či súvisí s tvormi prázdnoty?
+  - Čo je čierna sféra a čo sa stalo s Jantárovým chrámom?
+  - Kde sa nachádza Vran a podarilo sa mu dostať k chrámu?
+  - Prečo sa Elminster nedokáže spojiť s Mordenkainenom?
+- **Súvisiace záznamy:** [Vran](../03-characters/important/npc-001-vran.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Tvory prázdnoty](../04-world/factions.md#tvory-prázdnoty); [Jantárový chrám](../04-world/locations.md#jantárový-chrám)
+- **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## 4. Prepadnutie Tajuplných tajomstiev a osud Kasvina
+
+- **Posledný známy stav:** Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je známe, kto obchod prepadol ani čo sa stalo s jeho ďalšími predmetmi.
+- **Potvrdené udalosti a poznatky:**
+  - Družina našla prázdne vitríny, krv, šípky z pasce, stopy po prehľadávaní a telo zavraždeného a predtým mučeného gnóma.
+  - Zaryx označil gnóma za Kasvina, majiteľa obchodu.
+  - Družina našla železnú Balorovu lebku, flakónik s esenciou Xanaria a stránku z *Manuálu golemov*.
+  - Zaryx uviedol, že útočníci niečo hľadali, ale nevedel opísať ich počet ani vzhľad.
+- **Tvrdenia a domnienky:** Xanarius tvrdil, že Kasvin z neho vyextrahoval esenciu z dýky pomocou vlastného zariadenia. Gorim spochybňoval jeho dôveryhodnosť.
+- **Možné stopy / ďalšie kroky:** Družina plánovala nastražiť pascu na útočníkov, ktorí by sa mohli pokúsiť získať Balorovu lebku.
+- **Otvorené otázky:**
+  - Kto obchod prepadol a čo hľadal?
+  - Kto zabil a mučil Kasvina?
+  - Kde je dýka, z ktorej bola vyextrahovaná Xanariova esencia?
+  - Čo znamená Xanariova zmienka o „niečom väčšom“?
+  - Čo sa stalo s ostatnými predmetmi z obchodu?
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md); [Zaryx](../03-characters/minor/npc-022-zaryx.md); [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Tajuplné tajomstvá](../04-world/locations.md#tajuplné-tajomstvá); [Register predmetov](../04-world/items.md)
+- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+## 5. Neznámy muž, Uriasov odkaz a jeho spomienky
+
+- **Posledný známy stav:** Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že ho po práci niekto oslovil na ulici. Družina sa rozhodla odprevadiť ho domov, preskúmať miesto oslovenia a na ďalší deň mu prehľadať spomienky.
+- **Potvrdené udalosti a poznatky:** Muž oslovil družinu, vyčítal jej zmarenie pokusu o získanie Balorovej lebky a dal jej dva dni na rozmyslenie. Po tom, čo prišiel k sebe, opísal svoju prácu a obmedzené spomienky.
+- **Tvrdenia a domnienky:**
+  - Družina usúdila podľa jeho pohybov a slov, že ho priamo ovláda Urias. Urias sa však osobne neobjavil.
+  - Muž tvrdil, že Urias sa usiluje o záchranu sveta a v Oku videl jeho skazu. Pravdivosť týchto tvrdení nie je potvrdená.
+  - Družina nadobudla dojem, že Urias je zamilovaný do Tashy; ide o interpretáciu družiny.
+- **Možné stopy / ďalšie kroky:** Odprevadiť muža domov, preskúmať miesto, kde ho niekto oslovil, a pokúsiť sa preskúmať jeho spomienky.
+- **Otvorené otázky:**
+  - Kto je muž a kde presne pracuje?
+  - Kto ho oslovil a ako sa dostal pod kontrolu?
+  - Bol skutočne ovládaný Uriasom?
+  - Čo sa nachádza v jeho spomienkach a čo Urias očakáva po uplynutí dvoch dní?
+- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Aktívna línia Urias a Balorova lebka](#1-urias-balorova-lebka-a-možné-oslabenie-obrany-hlbiny)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## 6. Ďalšie otvorené pozorovania
+
+### Astris Všetečná a zmiznutia v Morskej štvrti
+
+Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleportačnú krízu a zmiznutia ľudí v Morskej štvrti. Zápis neuvádza dôkazy ani potvrdenie samotných zmiznutí. Nie je známe, či družina plánovala jej tvrdenia preveriť.
+
+Súvisiace záznamy: [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../04-world/locations.md#morská-štvrť). Zdroj: [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+### Preklad neznámeho jazyka
+
+Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina si ich vyložila ako hrozbu ponížením a zajatím, ale význam posledného slova a zámer odosielateľov zostali nejasné.
+
+Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md#cech-prekladateľov-a-tlmočníkov). Zdroje: [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
