@@ -23,7 +23,7 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 
 Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokračovať v pátraní a sledovať Vajru.
 
-## Udalosti
+## Časová os
 
 - **Eleint 20th, 1499 DR:** Prijala družinu na audiencii v Hlbinskom paláci, vypočúvala ju o vypustení tajomnej entity a jej minulosti a vyzvala ju pokračovať v pátraní. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
