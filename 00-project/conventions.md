@@ -1,0 +1,183 @@
+# Project conventions
+
+These conventions define how the Entropia campaign chronicle is written, organized, and maintained.
+
+## 1. Language and editorial style
+
+- Project documentation and structured records are written in Slovak, unless a proper name or source quotation requires another language.
+- Keep the author's original narrative voice in corrected session notes.
+- Correct grammar, spelling, typos, punctuation, capitalization, and clearly faulty phrasing.
+- Do not change meaning, facts, chronology, emphasis, characterization, or tone.
+- Preserve humor, irony, expressive language, colloquialisms, and intentional informal wording.
+- Do not summarize or embellish session notes.
+- Keep dialogue distinguishable from narration.
+- If a correction requires guessing what the author meant, do not guess. Record the ambiguity for review.
+
+## 2. File and folder conventions
+
+- Use Markdown (`.md`) for project documents.
+- Use UTF-8 encoding.
+- Use LF line endings where possible.
+- Use descriptive filenames and keep existing source filenames unchanged.
+- Use lowercase folder names and hyphens for newly created technical identifiers and filenames, unless an established naming convention already exists.
+- Do not rename existing source-session files.
+- Keep one main subject per structured record where practical.
+
+### Main folders
+
+| Path | Purpose |
+|---|---|
+| `00-project/` | Instructions and conventions |
+| `01-source-sessions/` | Original, immutable session notes |
+| `02-corrected-sessions/` | Corrected copies of session notes |
+| `03-characters/` | NPC and character records |
+| `04-world/` | Locations, factions, items, and lore |
+| `05-timeline/` | In-world chronological events |
+
+## 3. Session files
+
+- The files in `01-source-sessions/` are the primary evidence and must remain unchanged.
+- Put corrected copies in `02-corrected-sessions/`.
+- Keep the original filename for the corrected copy to make the relationship obvious.
+- A corrected file contains the complete corrected session, not a summary or excerpt.
+- Do not add unsupported headings, dates, scene descriptions, or context.
+- If the source contains an unclear passage, preserve it as faithfully as possible and note the issue separately.
+
+## 4. Source references
+
+Use the original session filename as the source reference in structured records.
+
+Recommended format:
+
+`Source: [20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md)`
+
+Adapt the relative path to the location of the file containing the reference.
+
+- Every character, location, faction, item, lore, and timeline entry must include at least one source reference.
+- When an entry is supported by multiple sessions, list all relevant sources.
+- A source reference shows where the information appears; it does not automatically mean that every statement in the source is objectively true.
+- Attribute rumors, claims, and opinions to the person or group that expressed them.
+
+## 5. Information status
+
+Use explicit wording to distinguish evidence levels. Recommended labels:
+
+- **Potvrdené:** directly established by events or unambiguous narration in the notes.
+- **Tvrdenie:** information reported by an NPC or another character.
+- **Domnienka:** suspicion, theory, or interpretation held by a character or the party.
+- **Neznáme:** not established by the available source material.
+- **Rozpor:** conflicting accounts or notes that cannot currently be reconciled.
+
+Do not use **Potvrdené** for rumors, NPC claims, or player-character theories unless other source material independently confirms them.
+
+## 6. Character records
+
+- Create one Markdown file per NPC.
+- Assign a stable ID in the format `npc-001`, `npc-002`, and so on.
+- Never reuse an ID, even if a character is removed from the active register.
+- Keep the register in `03-characters/README.md`.
+- Group character files into `major/`, `important/`, or `minor/`.
+- Importance is an organizational classification, not a statement about a character's power, morality, or hidden role.
+- Move a file between categories if necessary, but keep its ID unchanged.
+- Do not create a separate record for an uncertain duplicate; flag the possible identity instead.
+
+### Recommended character template
+
+```markdown
+# Character name
+
+- **ID:** npc-001
+- **Category:** major / important / minor
+- **Other names:** 
+- **First known appearance:** 
+- **Status:** known status based on the notes; otherwise unknown
+
+## Description
+Only details explicitly present in the source notes.
+
+## Known information
+Information available to the player/character. Attribute claims to their source.
+
+## Interactions with the party
+Relevant interactions described in the sessions.
+
+## Timeline
+Important appearances or events involving this character, with session references.
+
+## Open questions
+Unresolved identity, contradictory descriptions, or other uncertainty.
+
+## Sources
+- [Session filename](../../01-source-sessions/session-filename.md)
+```
+
+Omit empty sections when they add no value. Do not fill them with guesses.
+
+## 7. World records
+
+Keep the following files as focused registers:
+
+- `04-world/locations.md` – settlements, buildings, regions, dungeons, and other places.
+- `04-world/factions.md` – organizations, groups, orders, and factions.
+- `04-world/items.md` – significant objects, artifacts, equipment, and other notable items.
+- `04-world/lore.md` – history, customs, beliefs, world rules, and other setting information explicitly present in the notes.
+
+For each entry, use a consistent structure:
+
+```markdown
+## Name
+
+- **Status:** Potvrdené / Tvrdenie / Domnienka / Neznáme / Rozpor
+- **Description:** Only what the source supports.
+- **Related entries:** Links to relevant project records, if any.
+- **Sources:** Links to the original session files.
+```
+
+Do not add generic D&D setting information unless it is explicitly present in the campaign notes.
+
+## 8. Timeline conventions
+
+- `05-timeline/timeline.md` records events in the campaign world, not the real-world dates on which sessions were played.
+- Use the in-world date exactly as given in the notes.
+- If no in-world date is known, use an explicitly approximate or undated entry rather than inventing a date.
+- Keep the event description concise but do not omit details needed to preserve its meaning.
+- Attribute uncertain accounts and reported information.
+- Link every event to its source session.
+
+Recommended format:
+
+```markdown
+## In-world date (or "Dátum neznámy")
+
+- **Udalosť:** Brief description of what happened.
+- **Status:** Potvrdené / Tvrdenie / Domnienka / Rozpor
+- **Zúčastnené postavy:** Links to character records, when available.
+- **Miesto:** Link to a location record, when available.
+- **Zdroj:** Link to the original session.
+```
+
+## 9. Linking and cross-references
+
+- Use relative Markdown links for files within this repository.
+- Link to existing character and world records instead of duplicating their full descriptions.
+- Check that a target file exists before adding a link.
+- Do not create links to files that have not yet been created.
+- Keep source links pointed at `01-source-sessions/`, not at corrected copies, when documenting evidence.
+
+## 10. Handling contradictions and uncertainty
+
+- Never silently resolve contradictions between sessions.
+- Record both accounts and cite both sources.
+- Distinguish a change in circumstances from a genuine contradiction when the notes make that distinction clear.
+- If the distinction is not clear, flag it for the user.
+- Keep uncertain character identities separate until there is sufficient evidence to connect them.
+- Do not turn missing information into a negative fact.
+
+## 11. Change management
+
+- Never modify files in `01-source-sessions/`.
+- Make the smallest reasonable set of changes for each session.
+- Do not rewrite unrelated records or reformat the entire repository without a reason.
+- Keep the character register and individual character files synchronized.
+- Summarize created and modified files after each batch.
+- Report any operation that could not be completed; do not imply that it succeeded.
