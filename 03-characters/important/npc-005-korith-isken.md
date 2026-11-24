@@ -22,6 +22,10 @@ Nemŕtvy v plátovej zbroji, s taseným mečom a kapucňou, pod ktorou bola vidi
 
 Najprv družinu vypočúval a preveroval jej úmysly. Po tom, čo družina porazila tvory prázdnoty, požiadal ju o pomoc s Kraganom. Nebol úplne spokojný s tým, že družina Kragana oklamala, ale napokon jej dovolil zostať cez noc.
 
+## Časová os
+
+- **Eleint 18th, 1499 DR:** Stretol sa s družinou pri bráne Myth Eithné, predstavil jej mesto a požiadal ju o pomoc s Kraganom. Po tom, čo Kragan prešiel cez bránu, poskytol družine nocľah v opustenom dome. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+
 ## Otvorené otázky
 
 - Je Gorimova identifikácia Koritha ako baelnorna presná?
