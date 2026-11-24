@@ -92,7 +92,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
 
 
-## Eleint 22nd, 1499 DR  – stretnutie s Ulkoriou
+## Eleint 22nd, 1499 DR – stretnutie s Ulkoriou a pátranie po Tajuplných tajomstvách
 
 - Družina navštívila Bronwyn, ktorá Gorimovi napísala odporúčací list pre Ulkoriu Kameňodreň, šéfku Bedlivého rádu strážcov a magikov. Vďaka listu sa dostali do Ulkoriiných osobných komnát.
 - V Ulkoriinej pracovni našli Ulkoriu chránenú Otilukovou nepoddajnou guľou a útočiaci sliz. Ukázalo sa, že išlo o jej experiment; Ulkoria požiadala družinu, aby jej pomohla sliz zničiť. Družina sliz porazila.
@@ -102,7 +102,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)</sub>
 
 
-## Eleint 22nd, 1499 DR – pátranie po Tajuplných tajomstvách
+### Pokračovanie dňa
 
 - Po obede družina navštívila Cech prekladateľov a tlmočníkov pri veľkom trhu. Gorim odovzdal prepis slov veliteľky prepadovej jednotky na preklad. Cech nedokázal poskytnúť výsledok na počkanie, ale prisľúbil ďalšie informácie do nasledujúceho dňa.
 - Družina začala pátrať po obchode Tajuplné tajomstvá pomocou magických vĺn a pozorovania správania ľudí, podľa postupu sprostredkovaného Stefenom. Gorim zachytával magickú stopu, zatiaľ čo Kalten a Tristan pozorovali ľudí.
@@ -111,7 +111,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
   <sub>Zdroj: [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
-## Eleint 23rd, 1499 DR – nájdenie Tajuplných tajomstiev
+## Eleint 23rd, 1499 DR – Tajuplné tajomstvá a návšteva Čiernoprútovej veže
 
 - Ráno družina pokračovala v pátraní. Gorim si všimol, že magická stopa slabne, a upozornil ostatných, že obchod sa môže opäť presunúť.
 - Pred štvrtou hodinou družina našla uličku, v ktorej sa obchod nachádzal. Kaltenova ochranná aura spôsobila, že si ho Gorim s Kaltenom takmer nevšimli; Tristan však ilúzii odolal a priviedol ich k priečeliu obchodu.
@@ -122,7 +122,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
 
-## Eleint 23rd, 1499 DR – vyšetrovanie Tajuplných tajomstiev a návšteva Čiernoprútovej veže
+### Pokračovanie dňa
 
 - Po porážke démona družina našla truhličku s tajomnými runami a pekelnými rezíduami. Gorim usúdil, že v nej mohol byť démon pôvodne väznený predtým, ako ho uzavreli do tela Kasvina. Kalten uviedol, že zničenie tela znemožnilo prípadné oživenie démona.
 - V majiteľovej pracovni a spálni družina našla pobité quasity a stránku, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*. Následne objavila Zaryxa, quasita, ktorý sa ukrýval v sklade. Zaryx potvrdil, že majiteľom obchodu bol gnóm Kasvin Čiernoruký. Útočníci podľa neho niečo hľadali, no nevedel uviesť ich počet ani opísať ich vzhľad.
