@@ -22,7 +22,7 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 
 - **Eleint 22nd, 1499 DR:** Družina ju navštívila na základe odporúčacieho listu od Bronwyn. Po spoločnom zvládnutí jej experimentu sa s Gorimom rozprávala a zistili, že sú vzdialení príbuzní. Gorim následne získal povolenie na používanie mágie v Hlbine.
 
-## Udalosti
+## Časová os
 
 - **Eleint 20th, 1499 DR:** Bronwyn povedala Kaltenovi a Tristanovi, že Ulkoria je jej dobrou známou a šéfkou Bedlivého rádu strážcov a magikov. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 22nd, 1499 DR:** Prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí Gorim získal povolenie na používanie mágie v Hlbine. [Sedenie 008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
