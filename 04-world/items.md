@@ -130,4 +130,4 @@ Pri pridávaní ďalších významných predmetov používaj podľa dostupnosti 
 - **Súvisiace záznamy:** Prepojené postavy, miesta, frakcie alebo dejové línie.
 - **Zdroje:** Odkazy na pôvodné sedenia.
 
-Bežnú osobnú výbavu postáv neeviduj automaticky. Ak bude potrebné sledovať aj inventár družiny, použi samostatný [prehľad vybavenia družiny](party-equipment.md), ktorý zatiaľ nie je založený.
+Bežnú osobnú výbavu postáv neeviduj automaticky. Ak bude potrebné sledovať aj inventár družiny, použi samostatný súbor `party-equipment.md` (zatiaľ nezaložený).
