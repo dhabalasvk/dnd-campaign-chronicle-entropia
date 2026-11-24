@@ -31,6 +31,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ## 2. Tasha/Iggwylv a jej minulé kontakty s Uriasom
 
+- **Stav:** Otvorená
+
 - **Posledný známy stav:** Družina sa priklonila k možnosti vyhľadať Tashu a pokúsiť sa s ňou dohodnúť. Zatiaľ sa s ňou nestretla.
 - **Potvrdené udalosti a poznatky:**
   - Tristan si všimol, že text na schránke, v ktorej bol predtým väznený démon, a text originálneho *Demonomiconu* písala rovnaká ruka. Elminster s tým súhlasil.
