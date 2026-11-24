@@ -24,6 +24,12 @@ Dostupné zápisy neposkytujú fyzický opis.
 - Pomáhal v boji na nádvorí Čiernoprútovej veže.
 - Zostal s Beatry pri Delovi, zatiaľ čo ostatní pokračovali na vyššie poschodie.
 
+## Časová os
+
+- **Dátum neznámy:** Cestoval s družinou z Halagaru pri neúspešnej teleportácii. [Sedenie 001](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
+- **Eleint 18th, 1499 DR:** Počas noci v Myth Eithné rozprával Gorimovi o zmenách vo svete počas jeho uväznenia. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+- **Eleint 19th, 1499 DR:** Pomáhal pri obrane Čiernoprútovej veže. Po nájdení Dela zostal pri ňom spolu s Beatry. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+
 ## Otvorené otázky
 
 - Ktorá organizácia ho vyslala na výpravu?
