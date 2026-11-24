@@ -135,3 +135,26 @@ Eleint 23rd, 1499 DR družina podľa magickej stopy našla uličku, v ktorej sa 
 ## Zdroje
 
 - [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+
+
+## Udalosti Eleint 23rd, 1499 DR – vyšetrovanie Tajuplných tajomstiev
+
+Po porážke démona družina preskúmala ďalšie miestnosti obchodu. V majiteľovej pracovni a spálni našla pobité quasity a stránku, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*. Zaryx, quasit ukrývajúci sa v sklade, družine povedal, že majiteľom obchodu bol gnóm Kasvin Čiernoruký. Útočníci podľa neho niečo hľadali, no Kasvin im nič nepovedal. Zaryx nevedel uviesť ich počet ani vzhľad.
+
+V sklade družina našla aj železnú Balorovu lebku a malý flakónik. Po rozbití flakónika sa jeho esencia presunula najprv do Tristanovej kopije a potom do Kaltenovho obojručného meča. Esencia sa predstavila ako Xanarius *volačo-volačo* Veľký. Podľa jeho vlastných slov ho Kasvin predtým vyextrahoval z dýky pomocou zariadenia, ktoré sám vyrobil. Xanarius označil toto vyextrahovanie za skúšku pred niečím väčším.
+
+Družina odniesla Balorovu lebku a telo Kasvina do Čiernoprútovej veže. Vajra lebku preskúmala a zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. Ampulka v lebke chýbala, no družina našla dôkazy, že bola vybratá len nedávno.
+
+Gorim vyslovil hypotézu, že za udalosťami stojí Urias a že útočníci mohli byť jeho ľuďmi. Xanarius Uriasa označil za osobu, ktorá ho dala vyextrahovať z dýky, ale Gorim výslovne považoval Xanaria za nedôveryhodný zdroj. Kus sivej látky nájdený na mieste útoku sa podľa Gorima podobal látke na plášťoch Šedej sily. Ani toto spojenie nebolo potvrdené. Družina plánovala nastražiť pascu na tých, ktorí sa pokúsia získať lebku.
+
+## Súvisiace záznamy
+
+- [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- [Zaryx](../03-characters/minor/npc-022-zaryx.md)
+- [Xanarius](../03-characters/minor/npc-023-xanarius.md)
+- [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
+- [Urias](../03-characters/important/npc-011-urias.md)
+
+## Zdroje
+
+- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)

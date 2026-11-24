@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Eleint 20th, 1499 DR zverila družine diskrétne pátranie po príčine slabnutia Čierneho prúta. Ďalší stav nie je v dostupných zápisoch uvedený.
+- **Posledný stav:** Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku a zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Ďalší stav nie je v dostupných zápisoch uvedený.
 
 ## Opis
 
@@ -23,6 +23,7 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Vajra družine povedala, že pred rokmi bola učeníčkou a milenkou vtedajšieho Čierneho prúta, Samarka. Počas pokusu o prevrat vedeného rebelantským mágom Samark zahynul a Vajra padla do zajatia. Po vyslobodení sa pomstila tým, že pomocou kúzla „spektrálni vlci čierneho lovu“ zabila vodcu povstania. Ide o jej vlastné podanie udalostí.
 - Podľa Vajry Čierny prút v posledných rokoch postupne stráca svoju moc. Palica je zároveň odznakom jej postavenia a slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
 - Vajra požiadala družinu, aby diskrétne zistila príčinu slabnutia Čierneho prúta a možnosti nápravy. Elminster jej s tým nevedel poradiť.
+- Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku, ktorú družina priniesla z obchodu Tajuplné tajomstvá. Zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov a že ich prítomnosť v nej spôsobovala postupnú stratu moci Čierneho prúta. Ampulka v lebke chýbala, ale družina našla dôkazy, že bola vybratá len nedávno. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Interakcie s družinou
 
@@ -36,6 +37,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Eleint 20th, 1499 DR:** Prijala družinu spolu s Elminsterom. Kalten jej odovzdal kubickú bránu ako kráľovský dar. Oznámila družine audienciu u Laeral Striebrorukej a požiadala ju o neskoršiu návštevu kvôli bližšie neurčenej službe. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 - **Eleint 20th, 1499 DR:** Družine vysvetlila okolnosti svojho nástupu do úradu a zverila jej pátranie po príčine slabnutia Čierneho prúta. Nasmerovala ju do Zívajúceho portálu, aby tam získala informácie o obchode Tajuplné tajomstvá. [Sedenie 007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Eleint 23rd, 1499 DR:** Preskúmala železnú Balorovu lebku prinesenú družinou a zistila, že uchovávala duše bývalých Čiernych prútov. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Otvorené otázky
 

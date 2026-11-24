@@ -36,6 +36,9 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-018 | Durnan | important | Sedenie 007 (spomenutý) | [Profil](./important/npc-018-durnan.md) |
 | npc-019 | Stefen | minor | Sedenie 007 | [Profil](./minor/npc-019-stefen.md) |
 | npc-020 | Methrammar Aerasumeus | major | Sedenie 007 | [Profil](./major/npc-020-methrammar-aerasumeus.md) |
+| npc-021 | Kasvin Čiernoruký | minor | Sedenie 010 | [Profil](./minor/npc-021-kasvin-ciernoruky.md) |
+| npc-022 | Zaryx | minor | Sedenie 010 | [Profil](./minor/npc-022-zaryx.md) |
+| npc-023 | Xanarius | minor | Sedenie 010 | [Profil](./minor/npc-023-xanarius.md) |
 
 ## Pravidlá
 

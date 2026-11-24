@@ -57,3 +57,32 @@
 - **Popis:** Magická palica a odznak úradu Čierneho prúta, ktorú v súčasnosti nosí Vajra Safahr. Podľa jej slov v posledných rokoch postupne stráca svoju moc. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+
+## Železná Balorova lebka
+
+- **Stav:** Družina ju odniesla do Čiernoprútovej veže; jej ďalší stav nie je známy
+- **Popis:** Železná lebka, ktorú družina našla v skladisku obchodu Tajuplné tajomstvá. Zaryx upozornil družinu, že ju útočníci hľadali. Vajra pri jej preskúmaní zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. V lebke sa nenachádzala ampulka, no družina našla dôkazy, že bola vybratá len nedávno. Gorim spája pôvod lebky s Uriasom, ale presný vzťah nie je potvrdený.
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Urias](../03-characters/important/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+## Flakónik s esenciou Xanaria
+
+- **Stav:** Rozbitý
+- **Popis:** Malý svetielkujúci flakónik nájdený v hromade predmetov v skladisku Tajuplných tajomstiev. Po rozbití sa jeho esencia presunula najprv do Tristanovej kopije a následne do Kaltenovho obojručného meča. Esencia sa predstavila ako Xanarius *volačo-volačo* Veľký. Podľa jeho tvrdenia ho Kasvin predtým vyextrahoval z dýky pomocou zariadenia, ktoré vyrobil.
+- **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+## Stránka z Manuálu golemov
+
+- **Stav:** V držbe družiny podľa Gorimovho zápisu
+- **Popis:** Stránka popísaná záhadným písmom, ktorú Tristan našiel pod posteľou v Kasvinovej pracovni a spálni. Gorim ju podľa svojich vedomostí identifikoval ako súčasť Manuálu golemov.
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+## Dýka s esenciou Xanaria
+
+- **Stav:** Osud dýky neznámy
+- **Popis:** Dýka, v ktorej bola podľa Xanariovho tvrdenia usídlená jeho esencia predtým, ako ju Kasvin pomocou vlastného zariadenia vyextrahoval. Družina dýku v tomto sedení nenašla.
+- **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
+- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
