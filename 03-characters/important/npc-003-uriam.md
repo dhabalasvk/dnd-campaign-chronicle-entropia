@@ -13,7 +13,7 @@ Dostupné zápisy neposkytujú fyzický opis.
 ## Čo o postave vieme
 
 - Bol vyslaný na hlbinskú výpravu organizáciou, ktorej názov nie je uvedený.
-- Poznal troch z mágov, ktorí zahynuli na nádvorí Čiernoprútovej veže, a identifikoval Dela ako učňa veže.
+- Traja zo štyroch mágov, ktorí zahynuli na nádvorí Čiernoprútovej veže, boli podľa zápisu Uriamovi neznámi; štvrtého, učňa Liama, poznal.
 - V boji pri veži použil ohnivú guľu.
 - Počas noci v Myth Eithné rozprával Gorimovi o zmenách vo svete, ku ktorým došlo počas Gorimovho uväznenia.
 
