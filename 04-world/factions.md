@@ -82,7 +82,7 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 - **Vzťahy a väzby:** Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou.
 - **Vzťah k družine:** Družina ich videla pri príchode do Čiernoprútovej veže. Pri Tajuplných tajomstvách si Gorim všimol podobnosť sivej látky s látkou na ich plášťoch; táto podobnosť sama osebe nespája útočníkov so Šedými rukami.
 - **Otvorené otázky:** Aké úlohy plnia, aká je ich početnosť a aký je presný vzťah ich velenia k Čiernoprútovej veži?
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Šedá sila
 
