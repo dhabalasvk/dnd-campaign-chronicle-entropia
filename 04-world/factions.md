@@ -76,30 +76,30 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 
 ## Šedé ruky
 
-- **Stav:** Spomenuté v doteraz spracovaných zápisoch; bližšie informácie neúplné
-- **Účel:** Neznámy.
-- **Vedenie a členovia:** Neznámi.
-- **Vzťahy a väzby:** Zatiaľ nie je potvrdené, či majú spojenie so Šedou silou alebo inou skupinou.
-- **Vzťah k družine:** Nie je doložený priamy kontakt.
-- **Otvorené otázky:** Aký je ich účel a súvis s ostatnými pomenovanými skupinami?
-- **Zdroje:** Doteraz spracované sedenia; konkrétne prepojenie na udalosť treba doplniť až po opätovnom overení príslušného zápisu.
+- **Stav:** Existencia a základné postavenie potvrdené Gorimovým zápisom
+- **Účel:** Bojovníci, ktorí podľa Gorimovho zápisu priamo podliehajú Vajre Safahr.
+- **Vedenie a členovia:** Vajra je ich nadriadenou podľa informácie zaznamenanej Gorimom. Ďalšie zloženie ani vnútorná štruktúra nie sú známe.
+- **Vzťahy a väzby:** Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou.
+- **Vzťah k družine:** Družina ich videla pri príchode do Čiernoprútovej veže. Pri Tajuplných tajomstvách si Gorim všimol podobnosť sivej látky s látkou na ich plášťoch; táto podobnosť sama osebe nespája útočníkov so Šedými rukami.
+- **Otvorené otázky:** Aké úlohy plnia, aká je ich početnosť a aký je presný vzťah ich velenia k Čiernoprútovej veži?
+- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Šedá sila
 
-- **Stav:** Spomenutá; príslušnosť osôb k skupine nie je potvrdená
-- **Účel:** Neznámy.
-- **Vedenie a členovia:** Neznámi.
-- **Vzťahy a väzby:** Gorim si všimol podobnosť sivej látky nájdenej v Tajuplných tajomstvách s látkou na plášťoch, ktoré spájal so Šedou silou. Táto podobnosť nepotvrdzuje, že útočníci patrili k skupine.
-- **Vzťah k družine:** Družina vyslovila podozrenie na možné spojenie s útokom na Tajuplné tajomstvá.
-- **Otvorené otázky:** Patrila látka skutočne Šedej sile? Kto ju zanechal v obchode?
+- **Stav:** Existencia a postavenie potvrdené Gorimovým zápisom; spojenie útočníkov s ňou nepotvrdené
+- **Účel:** Elitná odnož Šedých rúk.
+- **Vedenie a členovia:** Podlieha Šedým rukám, ktoré podľa Gorimovho zápisu priamo podliehajú Vajre Safahr. Mená členov ani podrobnejšia štruktúra nie sú známe.
+- **Vzťahy a väzby:** Gorim si všimol podobnosť sivej látky nájdenej v Tajuplných tajomstvách s látkou na plášťoch príslušníkov Šedej sily.
+- **Vzťah k družine:** Družina vyslovila podozrenie na možné spojenie Šedej sily s útokom na Tajuplné tajomstvá. Samotná podobnosť látky nie je dôkazom, že útočníci patrili k skupine.
+- **Otvorené otázky:** Kto zanechal látku v obchode a či išlo o člena Šedej sily?
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
-## Čierne prúty
+## Čierne prúty – nositelia úradu
 
-- **Stav:** Pomenovanie úradu a jeho nositeľov potvrdené; rozsah prípadnej organizácie neznámy
-- **Účel:** Čierny prút je úrad spojený s magickou palicou a obranou Hlbiny. Nie je potvrdené, či „Čierne prúty“ označuje aj samostatnú organizáciu.
+- **Stav:** Existencia úradu a jeho bývalých nositeľov potvrdená; samostatná organizácia nie je doložená
+- **Účel:** Čierny prút je magická palica a odznak postavenia jej nositeľa, spojený s ovládaním pohyblivých sôch a obranou Hlbiny.
 - **Vedenie a členovia:** Vajra Safahr je súčasnou nositeľkou úradu; Samark bol jej predchodcom podľa Vajrinho rozprávania.
-- **Vzťahy a väzby:** Podľa Vajry sa v minulosti uchovávali duše bývalých Čiernych prútov v železnej Balorovej lebke.
+- **Vzťahy a väzby:** Podľa Vajry sa duše bývalých Čiernych prútov uchovávali v železnej Balorovej lebke. Nejde o potvrdenie samostatnej frakcie s názvom Čierne prúty.
 - **Vzťah k družine:** Vajra požiadala družinu o diskrétne pátranie po príčine slabnutia Čierneho prúta.
 - **Otvorené otázky:** Aký je presný mechanizmus úradu a kto vybral ampulku z lebky?
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
