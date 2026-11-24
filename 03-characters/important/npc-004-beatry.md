@@ -19,6 +19,11 @@ V sedení 003 je uvedené, že v boji používala palcát.
 
 Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom.
 
+## Časová os
+
+- **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. [Sedenie 001](../../01-source-sessions/20201223-001-Uvodne_slovo_od_Dungeon_Mastera.md)
+- **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+
 ## Otvorené otázky
 
 - Aké je jej postavenie a vzťah k družine?
