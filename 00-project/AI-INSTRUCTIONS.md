@@ -101,50 +101,67 @@ Follow the existing repository structure:
 - `04-world/factions.md` – organizations, groups, and factions explicitly mentioned.
 - `04-world/items.md` – significant objects, equipment, artifacts, and other items explicitly mentioned.
 - `04-world/lore.md` – world information, history, customs, and other lore explicitly stated in the notes.
-- `05-timeline/timeline.md` – chronological record of events in the campaign world.
+- `05-timeline/timeline.md` – chronological record of events in the campaign world, organized by in-world days.
 - `00-project/` – project instructions and conventions.
 
 Do not create duplicate records. Search existing project files before adding a new character, place, faction, item, or lore entry.
 
 ## 8. Timeline and dates
 
+- The campaign timeline is a readable chronological narrative, not a session index or a database table.
+- Organize `05-timeline/timeline.md` by **in-world day**. Use one heading per known date; group all events from that day together in the order they happened.
+- Do not create a separate timeline section for every session. If multiple sessions describe the same in-world day, combine their events under that day's heading.
+- If the in-world date is unknown, use a clearly labelled undated section and place it in the best-supported chronological position. Do not guess its date.
+- Write the important events as consecutive, concise bullet points. Each bullet should read naturally and explain what happened, without repetitive labels such as “Udalosť”, “Stav”, “Zúčastnené postavy”, “Miesto” or “Zdroj”.
+- Include character and location names naturally in the narrative. Link to their project records when useful.
+- Put source-session links unobtrusively after the relevant group of bullets or at the end of a bullet. Every timeline fact must remain traceable to its source.
+- Preserve uncertainty in the wording itself: attribute claims and suspicions to the character who expressed them. Do not add repetitive status fields to every bullet.
 - Distinguish the real-world date when a session was played or written from the in-world date.
-- Use in-world dates for the campaign timeline whenever the notes provide them.
-- Never calculate or invent a missing in-world date.
-- If the date is approximate or uncertain, preserve that uncertainty.
-- Keep events in chronological order where dates allow it. Do not imply a precise order when the source does not establish one.
+- Use in-world dates exactly as given in the notes. Never calculate or invent a missing in-world date.
+- When multiple events occur on one day, preserve their known sequence. Do not imply a precise order where the source does not establish one.
 
-## 9. Workflow for processing a session
+## 9. NPC personal timelines
+
+- When an NPC appears in more than one session, maintain a concise **Časová os** section in that NPC's profile.
+- Record the NPC's significant appearances, actions, changes of status, and interactions in chronological order by in-world date.
+- Each entry should be a short bullet with the date (or “Dátum neznámy”), a concise description, and a link to the source session.
+- Include a single-appearance NPC's personal timeline when it helps preserve a meaningful event or status change; otherwise omit the section rather than add filler.
+- Do not copy the entire campaign timeline into an NPC profile. Include only events directly involving that NPC or materially changing their known status.
+- Do not infer where an NPC was or what they did between appearances.
+- If an NPC is absent from later notes, do not assume what happened to them; retain the last known status and mark the subsequent status unknown.
+- Keep the character register and individual character files synchronized.
+
+## 10. Workflow for processing a session
 
 For each session:
-
 1. Read the complete original source file.
 2. Check relevant existing character and world records to avoid duplicates and preserve continuity.
 3. Create or update the corrected copy in `02-corrected-sessions/`.
 4. Extract only information supported by that session.
 5. Create or update relevant character records and the character register.
 6. Update relevant world files: locations, factions, items, and lore.
-7. Add supported events to the in-world timeline.
-8. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.
-9. Check that every new or changed structured fact cites its source session.
-10. Verify that the original source file remains untouched.
+7. Add supported events to the in-world day-based timeline.
+8. Update personal timelines of NPCs affected by the session.
+9. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.
+10. Check that every new or changed structured fact cites its source session.
+11. Verify that the original source file remains untouched.
 
 Update only files affected by the current session. Do not regenerate or rewrite the entire knowledge base for every session.
 
-## 10. Expected output for each processed session
+## 11. Expected output for each processed session
 
 Provide the following:
-
 1. **Corrected session:** the complete corrected text, saved as a separate file.
-2. **Characters:** new or updated character records and register changes.
-3. **Timeline:** new or updated events, with in-world dates when known.
-4. **World information:** changes to locations, factions, items, and lore.
-5. **Ambiguities and conflicts:** unclear passages, contradictions, uncertain attributions, and facts that need user confirmation.
-6. **Change summary:** a concise list of files created or modified.
+2. **Complete correction log:** list the changes made to the source text. Group mechanical corrections (such as punctuation and recurring spelling fixes) where practical, but list substantive phrasing changes individually with before/after examples. Explicitly say if no changes were made to a category.
+3. **Characters:** new or updated character records and register changes.
+4. **Timeline:** new or updated day-based events and relevant NPC personal timelines.
+5. **World information:** changes to locations, factions, items, and lore.
+6. **Ambiguities and conflicts:** unclear passages, contradictions, uncertain attributions, and facts that need user confirmation.
+7. **Change summary:** a concise list of files created or modified.
 
 If a category has no supported changes, explicitly state that there are none. Do not create filler content.
 
-## 11. Batch processing and quality control
+## 12. Batch processing and quality control
 
 - Process sessions in small, reviewable batches.
 - Start with a pilot batch and wait for the user's approval of the correction style and extraction approach before applying them broadly.
