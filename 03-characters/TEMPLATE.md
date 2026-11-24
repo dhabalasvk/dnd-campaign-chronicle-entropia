@@ -4,7 +4,7 @@
 - **ID:** npc-XXX
 - **Kategória:** major / important / minor
 - **Iné mená:**
-- **Prvé známe výskyt:**
+- **Prvý známe výskyt:**
 - **Posledný stav:**
 
 ## Opis
