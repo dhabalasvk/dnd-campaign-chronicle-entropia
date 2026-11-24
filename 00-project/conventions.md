@@ -13,6 +13,17 @@ These conventions define how the Entropia campaign chronicle is written, organiz
 - Keep dialogue distinguishable from narration.
 - If a correction requires guessing what the author meant, do not guess. Record the ambiguity for review.
 
+## 1.1. Adventuring party and narrator
+
+The chronicle is narrated from the perspective of **Gorim**, the player's character, a dwarf wizard. The other player characters are **Kalten**, a paladin, and **Tristan**, a barbarian.
+
+- First-person narration refers to Gorim and describes his actions, observations, thoughts, opinions, and experiences.
+- Gorim, Kalten, and Tristan are player characters and members of the adventuring party; they are not NPCs.
+- All other characters in the notes are treated as NPCs unless the user explicitly clarifies otherwise.
+- Do not add the three player characters to the NPC register or assign `npc-XXX` identifiers.
+- Attribute actions, statements, knowledge, and opinions to the correct party member whenever the source makes this clear.
+- Gorim's assumptions or opinions are recorded as his perspective, not as objective confirmation.
+
 ## 2. File and folder conventions
 
 - Use Markdown (`.md`) for project documents.
