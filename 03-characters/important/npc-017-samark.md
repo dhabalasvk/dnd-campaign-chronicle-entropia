@@ -16,7 +16,7 @@ Podľa Vajry bol Samark predchádzajúcim Čiernym prútom, učeníkom a milenco
 - V čase povstania bola Vajra jeho učeníčkou a milenkou.
 - Všetky známe informácie pochádzajú z Vajrinho rozprávania.
 
-## Udalosti
+## Časová os
 
 - **Dátum neznámy:** Zahynul počas povstania v Hlbine. [Sedenie 007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
