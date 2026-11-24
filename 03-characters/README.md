@@ -29,6 +29,9 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-011 | Urias | important | Sedenie 004 (spomenutý) | [Profil](./important/npc-011-urias.md) |
 | npc-012 | Alathene Mesačný svit | minor | Sedenie 004 | [Profil](./minor/npc-012-alathene-mesacny-svit.md) |
 | npc-013 | Vanrak | minor | Sedenie 005 (spomenutý) | [Profil](./minor/npc-013-vanrak.md) |
+| npc-014 | Elminster | major | Sedenie 006 | [Profil](./major/npc-014-elminster.md) |
+| npc-015 | Laeral Striebroruká | major | Sedenie 006 | [Profil](./major/npc-015-laeral-striebroruka.md) |
+| npc-016 | Ulkoria Kameňodreň | important | Sedenie 006 (spomenutá) | [Profil](./important/npc-016-ulkoria-kamenodren.md) |
 
 ## Pravidlá
 
