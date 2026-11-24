@@ -39,7 +39,7 @@ The repository documents the campaign from the perspective of a **player charact
 - Files in `01-source-sessions/` are original source material. **Never change their contents, delete them, or replace them with corrected text.** Their paths may be renamed only to apply or maintain the agreed filename convention; preserve the original Git blob/content.
 - Corrected versions belong in `02-corrected-sessions/`.
 - Use the same standardized filename for the corresponding corrected session as for its source session.
-- Session filenames use `NNN-DD.MM.YYYY-title.md`, for example `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`. `NNN` is the three-digit session number, followed by the real-world session date and the existing descriptive title. Preserve the title; do not infer or change dates.
+- Session filenames use `NNN-DD.MM.YYYY-title.md`, for example `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`. `NNN` is the three-digit session number, followed by the real-world session date and the existing descriptive title. Preserve the title; do not infer or change dates. For in-game dates in corrected session records, character profiles, world records, and the campaign timeline, consistently use the Forgotten Realms calendar format `Eleint 20th, 1499 DR`. Do not append a Gregorian date in parentheses or use Slovak Gregorian date wording. Keep real-world session dates only in session filenames and source references. Never edit the immutable source-session files.
 - Do not silently replace source material with a corrected version.
 - If a source file is empty, unreadable, incomplete, or appears to be duplicated, report the issue instead of reconstructing its contents.
 

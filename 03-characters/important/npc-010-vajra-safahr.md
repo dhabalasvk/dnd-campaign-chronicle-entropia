@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** 20. septembra 1499 DR zverila družine diskrétne pátranie po príčine slabnutia Čierneho prúta. Ďalší stav nie je v dostupných zápisoch uvedený.
+- **Posledný stav:** Eleint 20th, 1499 DR zverila družine diskrétne pátranie po príčine slabnutia Čierneho prúta. Ďalší stav nie je v dostupných zápisoch uvedený.
 
 ## Opis
 

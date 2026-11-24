@@ -15,7 +15,7 @@ Učeň Čiernoprútovej veže. Družina ho našla na prvom poschodí v bezvedom�
 - Uriam ho identifikoval ako Dela.
 - Po Kaltenovom liečivom dotyku sa prebral.
 - Po prebudení si nespomínal na nič zo svojho života ani na svoje meno.
-- Keď ho družina 20. septembra 1499 DR opäť stretla pri vstupe do Čiernoprútovej veže, ukázalo sa, že jeho predchádzajúce bezvedomie spôsobila iba reakcia na šok a strach; podľa Gorimovho zápisu mu nikto v skutočnosti neublížil.
+- Keď ho družina Eleint 20th, 1499 DR opäť stretla pri vstupe do Čiernoprútovej veže, ukázalo sa, že jeho predchádzajúce bezvedomie spôsobila iba reakcia na šok a strach; podľa Gorimovho zápisu mu nikto v skutočnosti neublížil.
 
 ## Interakcie s družinou
 

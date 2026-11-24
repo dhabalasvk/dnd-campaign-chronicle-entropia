@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný stav:** Po stretnutí s družinou 20. septembra 1499 DR sa s Gorimom vybral do Zdroja znalostí pátrať po informáciách o nepriateľovi. Ďalší stav nie je uvedený.
+- **Posledný stav:** Po stretnutí s družinou Eleint 20th, 1499 DR sa s Gorimom vybral do Zdroja znalostí pátrať po informáciách o nepriateľovi. Ďalší stav nie je uvedený.
 
 ## Opis
 

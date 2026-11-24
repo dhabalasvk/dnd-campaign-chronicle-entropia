@@ -13,7 +13,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
   <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); doplňujúce údaje o Gorimovom väznení poskytol používateľ 24. 11. 2026.</sub>
 
-## Eleint 18th, 1499 DR (18. 9. 1499) – Myth Eithné
+## Eleint 18th, 1499 DR  – Myth Eithné
 
 - Po boji s tvormi prázdnoty si **Gorim** zapísal slová ich vodkyne, ktoré pred útokom vyslovila.
 - Družina preskúmala čistinu pri lese. Našla zlatú bránu s ochrannou bariérou a za ňou elfské budovy. **Tristan** zistil, že za bránou sa nachádza mocný nemŕtvy a v okolí viacero celestiálov. **Gorim** spoznal kvety, ktoré predtým videl v Myth Drannore.
@@ -25,7 +25,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
   <sub>Zdroj: [Sedenie 002 – Myth Eithne](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)</sub>
 
-## Eleint 19th, 1499 DR (19. 9. 1499) – odchod z Myth Eithné a Čiernoprútova veža
+## Eleint 19th, 1499 DR  – odchod z Myth Eithné a Čiernoprútova veža
 
 - Ráno družinu z Myth Eithné vyprevadil honosne odetý elf, ktorého meno nepoznala. Podľa **Kaltenovho** vnímania božstva išlo o božskú bytosť. Elf družine poďakoval, poprial jej veľa šťastia, udelil požehnanie označené ako „blessing of wound closure“ a pomocou jednorožca ju preniesol do Hlbiny.
 - Pred odchodom si **Gorim** odtrhol niekoľko kvetov z údolia na pamiatku a ako potenciálny kotevný predmet pre teleportáciu. Elf ho upozornil, že cestu späť už nenájde.
@@ -61,7 +61,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
 
 
-## Eleint 20th, 1499 DR (20. 9. 1499) – stretnutie s Elminsterom a audiencia u Laeral
+## Eleint 20th, 1499 DR  – stretnutie s Elminsterom a audiencia u Laeral
 
 - Ráno družina navštívila Čiernoprútovu vežu. Pri vstupe ju cez magický komunikátor ohlásili a uviedol ju Del, učeň, ktorého deň predtým našli v bezvedomí. Podľa nového vysvetlenia išlo o šok; nikto mu v skutočnosti neublížil a od strachu sa zosypal.
 - U Vajry Safahr družina stretla **Elminstera**, ktorý podľa Gorimovho zápisu zastáva úlohu Ochrancu Hlbiny. Kalten a Tristan mu spolu s Vajrou porozprávali o temných entitách väznených v Barovii. Gorim predložil prepis slov veliteľky prepadovej jednotky, ktorá na družinu zaútočila pri pokuse o teleportáciu k Bráne dvoch bratov. Elminster jazyku nerozumel a odporučil Gorimovi obrátiť sa na Cech prekladateľov. Elminsterovi sa nepodarilo spojiť s Mordenkainenom.
@@ -82,7 +82,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
 
-## Eleint 21st, 1499 DR (21. 9. 1499) – Deň blyštivých mečov
+## Eleint 21st, 1499 DR  – Deň blyštivých mečov
 
 - Družina sa ubytovala v hostinci U červenookej sovy. Ráno sa začala mestská slávnosť Dňa blyštivých mečov, počas ktorej boli naplánované ukážky bojových umení, simulovaný boj proti nepriateľskej armáde pred mestskými bránami a lodné manévre v prístave.
 - Cestou do prístavu Kalten pristihol zlodejíčka, ktorý sa mu pokúsil ukradnúť mešec. Gorimov mešec už bol stratený. Zlodejíček sa pokúsil družinu odškodniť tým, že ju zaviedol na Hlbinskú horu, odkiaľ mala dobrý výhľad na slávnostné atrakcie. Kalten mu dal zlaťák.
@@ -92,7 +92,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
 
 
-## Eleint 22nd, 1499 DR (22. 9. 1499) – stretnutie s Ulkoriou
+## Eleint 22nd, 1499 DR  – stretnutie s Ulkoriou
 
 - Družina navštívila Bronwyn, ktorá Gorimovi napísala odporúčací list pre Ulkoriu Kameňodreň, šéfku Bedlivého rádu strážcov a magikov. Vďaka listu sa dostali do Ulkoriiných osobných komnát.
 - V Ulkoriinej pracovni našli Ulkoriu chránenú Otilukovou nepoddajnou guľou a útočiaci sliz. Ukázalo sa, že išlo o jej experiment; Ulkoria požiadala družinu, aby jej pomohla sliz zničiť. Družina sliz porazila.

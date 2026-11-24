@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 007
-- **Posledný stav:** Po priateľskom súboji s družinou na Kolbišti triumfu 21. septembra 1499 DR kapituloval. Po súboji družinu pochválil.
+- **Posledný stav:** Po priateľskom súboji s družinou na Kolbišti triumfu Eleint 21st, 1499 DR kapituloval. Po súboji družinu pochválil.
 
 ## Opis
 

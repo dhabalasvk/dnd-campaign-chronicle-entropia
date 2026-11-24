@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný stav:** Po niekoľkohodinovom výsluchu 20. septembra 1499 DR vyzvala družinu, aby pokračovala v pátraní a sledovala Vajru Safahr a jej ďalšie kroky.
+- **Posledný stav:** Po niekoľkohodinovom výsluchu Eleint 20th, 1499 DR vyzvala družinu, aby pokračovala v pátraní a sledovala Vajru Safahr a jej ďalšie kroky.
 
 ## Opis
 

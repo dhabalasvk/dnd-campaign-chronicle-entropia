@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006 (spomenutá)
-- **Posledný stav:** Po stretnutí s družinou 22. septembra 1499 DR jej pomohla vybaviť Gorimovo povolenie na používanie mágie v Hlbine.
+- **Posledný stav:** Po stretnutí s družinou Eleint 22nd, 1499 DR jej pomohla vybaviť Gorimovo povolenie na používanie mágie v Hlbine.
 
 ## Opis
 

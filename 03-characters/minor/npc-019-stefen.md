@@ -17,7 +17,7 @@ Muž, s ktorým sa družina rozprávala v Zívajúcom portáli. Ďalšie podrobn
 
 ## Interakcie s družinou
 
-Družina sa s ním stretla v Zívajúcom portáli 20. septembra 1499 DR.
+Družina sa s ním stretla v Zívajúcom portáli Eleint 20th, 1499 DR.
 
 ## Udalosti
 

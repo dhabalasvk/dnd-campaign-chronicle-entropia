@@ -4,7 +4,7 @@ Samostatný záznam o meste, v ktorom sa bude odohrávať významná časť kamp
 
 ## Príchod družiny
 
-Družina sa do Hlbiny dostala z Myth Eithné 19. septembra 1499 DR. Honosne odetý elf ju tam preniesol pomocou jednorožca. Družina sa objavila v magickom kruhu na nádvorí Čiernoprútovej veže. [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+Družina sa do Hlbiny dostala z Myth Eithné Eleint 19th, 1499 DR. Honosne odetý elf ju tam preniesol pomocou jednorožca. Družina sa objavila v magickom kruhu na nádvorí Čiernoprútovej veže. [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Obyvatelia a spoločenské pomery
 
@@ -16,7 +16,7 @@ Podľa jeho pozorovania obyvatelia bežne nenosia zbrane a bezpečnosť zabezpe�
 
 Podľa Gorimovho zápisu je mágia v meste zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Presné znenie pravidiel ani názov cechu zatiaľ nie sú známe.
 
-Počas návštevy úradu 19. septembra 1499 DR Gorimovi odmietli vybaviť povolenie na čarovanie. Ako dôvod uviedli aktuálnu magickú krízu súvisiacu s teleportáciou a pozastavenie vybavovania takýchto žiadostí. Nie je známe, dokedy toto opatrenie platilo ani či sa týkalo všetkých žiadateľov.
+Počas návštevy úradu Eleint 19th, 1499 DR Gorimovi odmietli vybaviť povolenie na čarovanie. Ako dôvod uviedli aktuálnu magickú krízu súvisiacu s teleportáciou a pozastavenie vybavovania takýchto žiadostí. Nie je známe, dokedy toto opatrenie platilo ani či sa týkalo všetkých žiadateľov.
 
 ## Obrana mesta
 
@@ -34,13 +34,13 @@ Gorim pri prehliadke mesta zaznamenal:
 - chrámy ľudských bohov;
 - široké a rušné bulváre.
 
-Družina sa 19. septembra 1499 DR ubytovala v hostinci **Zlomený drevec**.
+Družina sa Eleint 19th, 1499 DR ubytovala v hostinci **Zlomený drevec**.
 
 **Sieň spravodlivosti** je chrám Tyra. Kalten ju navštívil, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril, čo bol zač Thalazar.
 
 ## Rod Alathene Mesačného svitu a Vanrak
 
-Nasledujúce informácie pochádzajú z rozprávania Uriama, ktoré Gorim zaznamenal 19. septembra 1499 DR. V kronike zatiaľ nie sú nezávisle potvrdené.
+Nasledujúce informácie pochádzajú z rozprávania Uriama, ktoré Gorim zaznamenal Eleint 19th, 1499 DR. V kronike zatiaľ nie sú nezávisle potvrdené.
 
 Jeden z predkov Alathene, Vanrak, podľa Uriama zavrhol Selune a obrátil sa na Shar. Vybudoval si armádu žoldnierov. Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu. Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu; pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune. Útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť. Útoky napokon prestali, no Vanrakov osud zostal neznámy. Uriam uviedol, že sa to stalo približne pred 300 rokmi.
 
@@ -48,7 +48,7 @@ Podľa Uriamovho rozprávania má rod aj ďalšie zvláštnosti: majetok dedí v
 
 ## Udalosti pred vilou Alathene Mesačného svitu
 
-19. septembra 1499 DR sa pred vilou Alathene Mesačného svitu, príslušníčky starého a významného rodu, zhromaždil dav s pochodňami. Dav ju obviňoval z paktovania sa so zlom, ale Gorim nezaznamenal konkrétne dôkazy ani podrobnosti obvinenia. Kalten sa pokúsil situáciu upokojiť a približne polovicu davu rozohnal presviedčaním alebo zastrašovaním. Zvyšok, povzbudzovaný štváčmi, sa napokon vrhol na vilu.
+Eleint 19th, 1499 DR sa pred vilou Alathene Mesačného svitu, príslušníčky starého a významného rodu, zhromaždil dav s pochodňami. Dav ju obviňoval z paktovania sa so zlom, ale Gorim nezaznamenal konkrétne dôkazy ani podrobnosti obvinenia. Kalten sa pokúsil situáciu upokojiť a približne polovicu davu rozohnal presviedčaním alebo zastrašovaním. Zvyšok, povzbudzovaný štváčmi, sa napokon vrhol na vilu.
 
 Gorim vytvoril silovú stenu pozdĺž priečelia domu. Keď sa dav presunul k zadnej strane, družina sa dostala cez dom na zadný dvor a bránila ho pred útočiacimi mešťanmi. Snažila sa nikoho vážne nezraniť; podľa Gorimovej poznámky sa takto nesprávali dvaja strážcovia domu. Po boji Kalten ošetril zranených, hoci jednému už nebolo pomoci. Štváči, ktorí dav podnecovali, sa boja nezúčastnili a zmizli. Privolaná mestská stráž družine nerobila problémy, ale nevedela vysvetliť, kto by mohol chcieť Alathene ublížiť.
 
@@ -81,20 +81,20 @@ Gorim si všimol, že miestne obchody tlačia papierové reklamy a rozhadzujú i
 
 ## Ďalšie miesta a inštitúcie
 
-- **Hlbinský palác:** Centrum miestnej byrokracie a miesto, kde sa 20. septembra 1499 DR konala audiencia družiny u Laeral Striebrorukej. Pred vstupom družinu dôkladne prehľadali a odobrali jej magické predmety.
-- **Zdroj znalostí:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom 20. septembra 1499 DR, aby pátrali po informáciách o nepriateľovi.
+- **Hlbinský palác:** Centrum miestnej byrokracie a miesto, kde sa Eleint 20th, 1499 DR konala audiencia družiny u Laeral Striebrorukej. Pred vstupom družinu dôkladne prehľadali a odobrali jej magické predmety.
+- **Zdroj znalostí:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom Eleint 20th, 1499 DR, aby pátrali po informáciách o nepriateľovi.
 - **Bedlivý rád strážcov a magikov:** Inštitúcia, v ktorej Gorim žiadal o povolenie na čarovanie. Jej šéfkou je podľa Bronwyn Ulkoria Kameňodreň. Gorim sa domnieval, že predchádzajúce odmietnutie jeho žiadosti bolo v súlade s Vajrinými nariadeniami.
 - **Cech prekladateľov:** Elminster odporučil Gorimovi obrátiť sa na tento cech s prepisom neznámeho jazyka, ktorým hovorila veliteľka prepadovej jednotky. Družina ho zatiaľ nenavštívila.
-- **Nová Olamova akadémia hudby a iných umení:** Inštitúcia, ktorej absolventom sa podľa vlastných slov predstavil bard, ktorého Gorim počul v hostinci 19. septembra 1499 DR.
+- **Nová Olamova akadémia hudby a iných umení:** Inštitúcia, ktorej absolventom sa podľa vlastných slov predstavil bard, ktorého Gorim počul v hostinci Eleint 19th, 1499 DR.
 
-## Udalosti 20. septembra 1499 DR
+## Udalosti Eleint 20th, 1499 DR
 
 Družina ráno navštívila Vajru Safahr v Čiernoprútovej veži a stretla tam Elminstera, ktorý podľa Gorimovho zápisu zastáva úlohu Ochrancu Hlbiny. Po rozhovore sa Gorim s Elminsterom vybral do Zdroja znalostí, zatiaľ čo Kalten a Tristan navštívili Bronwyn. Neskôr družina absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej v Hlbinskom paláci. Pri návrate k veži sa pokúsila zadržať neznámeho špeha, no ten zahynul po tom, čo ho portál odsekol od nôh. Podrobnosti sú zaznamenané v sedení 006.
 
 
 ## Deň blyštivých mečov
 
-Dňa 21. septembra 1499 DR sa v Hlbine konala slávnosť nazvaná Deň blyštivých mečov. Program zahŕňal ukážky bojových umení, simulovaný boj proti nepriateľskej armáde pred mestskými bránami a manévre lodí v prístave. Hlavná udalosť sa konala na Kolbišti triumfu, kde Laeral Striebroruká predniesla príhovor a predstavila svojho synovca Methrammara Aerasumea. [Sedenie 007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+Dňa Eleint 21st, 1499 DR sa v Hlbine konala slávnosť nazvaná Deň blyštivých mečov. Program zahŕňal ukážky bojových umení, simulovaný boj proti nepriateľskej armáde pred mestskými bránami a manévre lodí v prístave. Hlavná udalosť sa konala na Kolbišti triumfu, kde Laeral Striebroruká predniesla príhovor a predstavila svojho synovca Methrammara Aerasumea. [Sedenie 007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Zívajúci portál a Tajuplné tajomstvá
 
@@ -107,7 +107,7 @@ Po slávnosti Dňa blyštivých mečov sa družina ubytovala v Gunárovej tavern
 
 ## Povolenie na používanie mágie
 
-Dňa 22. septembra 1499 DR družina navštívila Bronwyn, ktorá Gorimovi napísala odporúčací list pre Ulkoriu Kameňodreň, šéfku Bedlivého rádu strážcov a magikov. Vďaka listu sa dostali až do Ulkoriiných osobných komnát. Po stretnutí s Ulkoriou bolo získanie Gorimovho povolenia na používanie mágie v meste formalitou; výmenou zaň poskytol niekoľko vlasov. Zápis neuvádza presný administratívny postup ani podmienky povolenia.
+Dňa Eleint 22nd, 1499 DR družina navštívila Bronwyn, ktorá Gorimovi napísala odporúčací list pre Ulkoriu Kameňodreň, šéfku Bedlivého rádu strážcov a magikov. Vďaka listu sa dostali až do Ulkoriiných osobných komnát. Po stretnutí s Ulkoriou bolo získanie Gorimovho povolenia na používanie mágie v meste formalitou; výmenou zaň poskytol niekoľko vlasov. Zápis neuvádza presný administratívny postup ani podmienky povolenia.
 
 ## Súvisiace záznamy
 

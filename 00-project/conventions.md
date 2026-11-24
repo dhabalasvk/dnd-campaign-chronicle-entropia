@@ -170,7 +170,7 @@ Do not add generic D&D setting information unless it is explicitly present in th
 - Attribute claims, interpretations, and suspicions in the prose itself. Do not add a status field to every bullet.
 - Use only in-world dates from the notes. Never calculate or invent missing dates.
 - Preserve the known order of events, but do not imply a precise sequence when the source does not establish one.
-- Keep real-world session/play dates separate from in-world dates.
+- Keep real-world session/play dates separate from in-world dates. Write every known in-world date in the Forgotten Realms calendar format `Eleint 20th, 1499 DR`; do not add a Gregorian equivalent in parentheses or switch to Slovak Gregorian date wording.
 
 ## 9. Linking and cross-references
 

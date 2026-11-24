@@ -38,14 +38,14 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 ## Zlomený drevec
 
 - **Stav:** Potvrdené
-- **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala 19. septembra 1499 DR.
+- **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala Eleint 19th, 1499 DR.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Sieň spravodlivosti
 
 - **Stav:** Potvrdené
-- **Popis:** Chrám Tyra v Hlbine. Kalten ho navštívil 19. septembra 1499 DR, aby hľadal rozhrešenie za svoje činy a preveril Thalazarovu povahu.
+- **Popis:** Chrám Tyra v Hlbine. Kalten ho navštívil Eleint 19th, 1499 DR, aby hľadal rozhrešenie za svoje činy a preveril Thalazarovu povahu.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
@@ -74,14 +74,14 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 ## Hlbinský palác
 
 - **Stav:** Potvrdené
-- **Popis:** Centrum miestnej byrokracie v Hlbine. Družina tu 20. septembra 1499 DR absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej.
+- **Popis:** Centrum miestnej byrokracie v Hlbine. Družina tu Eleint 20th, 1499 DR absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Hlbina](hlbina.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Zdroj znalostí
 
 - **Stav:** Potvrdené
-- **Popis:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom 20. septembra 1499 DR pri pátraní po informáciách o nepriateľovi.
+- **Popis:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom Eleint 20th, 1499 DR pri pátraní po informáciách o nepriateľovi.
 - **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
@@ -96,7 +96,7 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 ## Hlbinský palác
 
 - **Stav:** Potvrdené
-- **Popis:** Centrum miestnej byrokracie, v ktorom družina absolvovala audienciu u Laeral Striebrorukej 20. septembra 1499 DR.
+- **Popis:** Centrum miestnej byrokracie, v ktorom družina absolvovala audienciu u Laeral Striebrorukej Eleint 20th, 1499 DR.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
@@ -118,7 +118,7 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 ## U červenookej sovy
 
 - **Stav:** Potvrdené
-- **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala v noci z 20. na 21. septembra 1499 DR.
+- **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala v noci z 20. na Eleint 21st, 1499 DR.
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Hlbinská hora
@@ -138,6 +138,6 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 ## Gunárova taverna
 
 - **Stav:** Potvrdené
-- **Popis:** Taverna v Hlbine, neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Družina sa tu ubytovala v noci z 21. na 22. septembra 1499 DR.
+- **Popis:** Taverna v Hlbine, neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Družina sa tu ubytovala v noci z 21. na Eleint 22nd, 1499 DR.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md); [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
