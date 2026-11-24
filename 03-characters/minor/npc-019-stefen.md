@@ -19,7 +19,7 @@ Muž, s ktorým sa družina rozprávala v Zívajúcom portáli. Ďalšie podrobn
 
 Družina sa s ním stretla v Zívajúcom portáli Eleint 20th, 1499 DR.
 
-## Udalosti
+## Časová os
 
 - **Eleint 20th, 1499 DR:** Poskytol družine informáciu o údajnom spôsobe, akým iní vypátrali Tajuplné tajomstvá. [Sedenie 007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
