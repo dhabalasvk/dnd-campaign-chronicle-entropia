@@ -104,7 +104,7 @@ Po obede družina navštívila Cech prekladateľov a tlmočníkov pri veľkom tr
 
 Družina podľa magickej stopy našla obchod Tajuplné tajomstvá. Vnútri našla prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V sklade objavila stopy po prehľadávaní a telo gnóma, ktorý bol zavraždený a predtým mučený. Zaryx neskôr potvrdil, že majiteľom obchodu bol Kasvin Čiernoruký. Družinu napadli Neviditeľní stopári a z tela gnóma sa vynoril démon; družina ich porazila. Kto obchod prepadol a čo sa stalo s jeho majiteľom, zostáva neznáme. [Sedenia 009 a 010](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 
-V ten istý deň družina navštívila Vajru a Elminstera, vyzdvihla preklad od Cechu prekladateľov, dozvedela sa informácie o Tashovi/Iggwylv a stretla Astris Všetečnú a neznámeho muža, ktorého považovala za ovládaného Uriasom. Podrobnosti a nevyriešené otázky sú v [časovej osi kampane](../05-timeline/timeline.md#eleint-23rd-1499-dr--tajuplné-tajomstvá-a-návšteva-čiernoprútovej-veže) a v [aktívnych dejových líniách](../06-campaign/active-threads.md).
+V ten istý deň družina navštívila Vajru a Elminstera, vyzdvihla preklad od Cechu prekladateľov, dozvedela sa informácie o Tashovi/Iggwylv a stretla Astris Všetečnú a neznámeho muža, ktorého považovala za ovládaného Uriasom. Podrobnosti a nevyriešené otázky sú v [časovej osi kampane](../05-timeline/timeline.md) a v [aktívnych dejových líniách](../06-campaign/active-threads.md).
 
 ## Súvisiace záznamy
 
