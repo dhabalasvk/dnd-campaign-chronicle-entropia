@@ -102,7 +102,6 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)</sub>
 
 
-### Pokračovanie dňa
 
 - Po obede družina navštívila Cech prekladateľov a tlmočníkov pri veľkom trhu. Gorim odovzdal prepis slov veliteľky prepadovej jednotky na preklad. Cech nedokázal poskytnúť výsledok na počkanie, ale prisľúbil ďalšie informácie do nasledujúceho dňa.
 - Družina začala pátrať po obchode Tajuplné tajomstvá pomocou magických vĺn a pozorovania správania ľudí, podľa postupu sprostredkovaného Stefenom. Gorim zachytával magickú stopu, zatiaľ čo Kalten a Tristan pozorovali ľudí.
@@ -122,7 +121,6 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
 
-### Pokračovanie dňa
 
 - Po porážke démona družina našla truhličku s tajomnými runami a pekelnými rezíduami. Gorim usúdil, že v nej mohol byť démon pôvodne väznený predtým, ako ho uzavreli do tela Kasvina. Kalten uviedol, že zničenie tela znemožnilo prípadné oživenie démona.
 - V majiteľovej pracovni a spálni družina našla pobité quasity a stránku, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*. Následne objavila Zaryxa, quasita, ktorý sa ukrýval v sklade. Zaryx potvrdil, že majiteľom obchodu bol gnóm Kasvin Čiernoruký. Útočníci podľa neho niečo hľadali, no nevedel uviesť ich počet ani opísať ich vzhľad.
