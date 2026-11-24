@@ -49,7 +49,7 @@ Use the original session filename as the source reference in structured records.
 
 Recommended format:
 
-`Source: [20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md)`
+`Zdroj: [20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md)`
 
 Adapt the relative path to the location of the file containing the reference.
 
@@ -84,30 +84,30 @@ Do not use **Potvrdené** for rumors, NPC claims, or player-character theories u
 ### Recommended character template
 
 ```markdown
-# Character name
+# Meno postavy
 
 - **ID:** npc-001
-- **Category:** major / important / minor
-- **Other names:** 
-- **First known appearance:** 
-- **Status:** known status based on the notes; otherwise unknown
+- **Kategória:** major / important / minor
+- **Iné mená:** 
+- **Prvý známy výskyt:** 
+- **Posledný stav:** known status based on the notes; otherwise unknown
 
-## Description
+## Popis
 Only details explicitly present in the source notes.
 
-## Known information
+## Známe informácie
 Information available to the player/character. Attribute claims to their source.
 
-## Interactions with the party
+## Interakcie s družinou
 Relevant interactions described in the sessions.
 
-## Timeline
+## Časová os
 Important appearances or events involving this character, with session references.
 
-## Open questions
+## Otvorené otázky
 Unresolved identity, contradictory descriptions, or other uncertainty.
 
-## Sources
+## Zdroje
 - [Session filename](../../01-source-sessions/session-filename.md)
 ```
 
@@ -125,12 +125,12 @@ Keep the following files as focused registers:
 For each entry, use a consistent structure:
 
 ```markdown
-## Name
+## Názov
 
-- **Status:** Potvrdené / Tvrdenie / Domnienka / Neznáme / Rozpor
-- **Description:** Only what the source supports.
-- **Related entries:** Links to relevant project records, if any.
-- **Sources:** Links to the original session files.
+- **Stav:** Potvrdené / Tvrdenie / Domnienka / Neznáme / Rozpor
+- **Popis:** Only what the source supports.
+- **Súvisiace záznamy:** Links to relevant project records, if any.
+- **Zdroje:** Links to the original session files.
 ```
 
 Do not add generic D&D setting information unless it is explicitly present in the campaign notes.
@@ -150,7 +150,7 @@ Recommended format:
 ## In-world date (or "Dátum neznámy")
 
 - **Udalosť:** Brief description of what happened.
-- **Status:** Potvrdené / Tvrdenie / Domnienka / Rozpor
+- **Stav:** Potvrdené / Tvrdenie / Domnienka / Rozpor
 - **Zúčastnené postavy:** Links to character records, when available.
 - **Miesto:** Link to a location record, when available.
 - **Zdroj:** Link to the original session.
