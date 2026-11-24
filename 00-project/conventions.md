@@ -46,6 +46,7 @@ The chronicle is narrated from the perspective of **Gorim**, the player's charac
 | `03-characters/` | NPC and character records |
 | `04-world/` | Locations, factions, items, and lore |
 | `05-timeline/` | In-world chronological events |
+| `06-campaign/` | Current campaign state and active story threads |
 
 ## 3. Session files
 
@@ -204,3 +205,27 @@ Do not add generic D&D setting information unless it is explicitly present in th
 - Keep the character register and individual character files synchronized.
 - Summarize created and modified files after each batch.
 - Report any operation that could not be completed; do not imply that it succeeded.
+
+
+## 12. Player characters
+
+- Keep Gorim, Kalten, and Tristan in `03-characters/party.md`; they are player characters, not NPCs.
+- Do not assign them `npc-XXX` identifiers or list them in the NPC register.
+- Record only established character details. Keep personal abilities, equipment, relationships, history, and goals distinct from assumptions or incomplete recollections.
+- The party file is a concise overview, not a substitute for session narratives or item records.
+
+## 13. Active campaign threads
+
+- Maintain `06-campaign/active-threads.md` as a concise snapshot of significant ongoing objectives, investigations, leads, and unresolved questions.
+- For each thread, distinguish confirmed events, NPC claims, party theories, and unknowns.
+- Include the last known state and links to relevant character, location, faction, item, lore, and source-session records.
+- Update or close a thread when later sessions establish a change. Do not assume that an unresolved thread is still actively pursued if the notes do not say so.
+- Do not duplicate the full timeline or session narrative. The thread document is a navigation and campaign-state aid.
+
+## 14. World-document boundaries
+
+- `04-world/locations.md` is a concise index of places. Use `04-world/hlbina.md` for the detailed city profile.
+- Keep city-specific government, security, laws, districts, institutions, and local history in `hlbina.md`. Keep general cosmology, magic phenomena, broader history, religions, and threats in `lore.md`; link between them rather than duplicating long descriptions.
+- `factions.md` is for organizations and groups. Do not assign an individual NPC to a faction without evidence, and do not merge similarly named groups without confirmation.
+- `items.md` is for significant objects, not every mundane item carried by a character. Record the last known holder or location, status, known properties, origin/history, related records, and sources where available.
+- Use `03-characters/TEMPLATE.md` consistently for NPC profiles, including `Vzťahy a väzby` and `Časová os`. Omit sections that have no supported information.
