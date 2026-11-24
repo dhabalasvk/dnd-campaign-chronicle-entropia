@@ -1,27 +1,30 @@
-
 # Meno postavy
 
 - **ID:** npc-XXX
 - **Kategória:** major / important / minor
 - **Iné mená:**
-- **Prvý známe výskyt:**
-- **Posledný stav:**
+- **Prvý známy výskyt:**
+- **Posledný známy stav:**
 
 ## Opis
 
 Vzhľad, povaha a ďalšie charakteristiky výslovne uvedené v zápisoch.
 
-## Čo o postave vieme
+## Známe informácie
 
-Informácie dostupné našej postave alebo hráčom. Tvrdenia NPC musia byť pripísané ich zdroju.
+Informácie dostupné hráčom alebo postavám. Tvrdenia NPC musia byť pripísané ich zdroju; domnienky postáv sa označujú ako domnienky.
 
 ## Interakcie s družinou
 
 Dôležité stretnutia, rozhovory, konflikty a spolupráca.
 
-## Udalosti
+## Vzťahy a väzby
 
-Dôležité udalosti spojené s touto postavou v chronologickom poradí.
+Len vzťahy a prepojenia výslovne uvedené v zápisoch. Pri neistých väzbách uveď, kto ich predpokladá alebo tvrdí.
+
+## Časová os
+
+Významné udalosti spojené s postavou v chronologickom poradí. Každá položka má dátum (alebo „Dátum neznámy“) a odkaz na zdrojové sedenie. Podrobné bojové sekvencie ani taktiky sa sem nezapisujú.
 
 ## Otvorené otázky
 
