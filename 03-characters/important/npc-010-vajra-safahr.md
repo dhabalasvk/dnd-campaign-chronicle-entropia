@@ -21,6 +21,10 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 
 Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Po boji sa mal uskutočniť rozhovor s družinou.
 
+## Časová os
+
+- **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. Po boji mal nasledovať rozhovor s Gorimom a ostatnými; jeho priebeh nie je v dostupnom zápise zachytený. [Sedenie 003](../../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)
+
 ## Otvorené otázky
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
