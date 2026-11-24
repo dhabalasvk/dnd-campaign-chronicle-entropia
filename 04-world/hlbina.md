@@ -119,3 +119,19 @@ Dňa Eleint 22nd, 1499 DR družina navštívila Bronwyn, ktorá Gorimovi napísa
 ## Zdroje
 
 - [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+
+
+## Pátranie po Tajuplných tajomstvách
+
+Eleint 22nd, 1499 DR družina začala pátrať po obchode Tajuplné tajomstvá pomocou magických vĺn a pozorovania správania ľudí, podľa postupu, o ktorom sa dozvedela od Stefena. Kalten s Tristanom pri pátraní navštívili Seldarinský chrám. Pri soche elfa, ktorý družinu vyprevádzal z Myth Eithné, sa dozvedeli, že ide o Corellona Larethiana, najvyššieho elfského boha. Informácia pochádza z ich návštevy chrámu a nie je v zápise ďalej rozvedená.
+
+Eleint 23rd, 1499 DR družina podľa magickej stopy našla uličku, v ktorej sa obchod nachádzal. Jeho priečelie vyzeralo ako skromný obchod s popraskanými stenami a zlatým otáznikom na vývesnom štíte. Vnútri našla prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V nadväzujúcom sklade objavila stopy po prehľadávaní, telo zavraždeného a predtým mučeného gnóma a ďalšie dvere. Družinu následne napadla pätica Neviditeľných stopárov. Počas boja sa z tela gnóma vynoril démon, ktorého družina porazila. Zápis neobjasňuje, kto obchod prepadol ani čo sa stalo s jeho majiteľom.
+
+## Súvisiace záznamy
+
+- [Seldarinský chrám](locations.md#seldarinský-chrám)
+- [Tajuplné tajomstvá](locations.md#tajuplné-tajomstvá)
+
+## Zdroje
+
+- [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)

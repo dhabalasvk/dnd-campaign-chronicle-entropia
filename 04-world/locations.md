@@ -141,3 +141,16 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 - **Popis:** Taverna v Hlbine, neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Družina sa tu ubytovala v noci z 21. na Eleint 22nd, 1499 DR.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md); [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+
+
+## Seldarinský chrám
+
+- **Stav:** Potvrdené
+- **Popis:** Chrám v Hlbine, ktorý Kalten a Tristan navštívili počas pátrania po Tajuplných tajomstvách. Pri soche elfa, ktorý družinu vyprevádzal z Myth Eithné, sa dozvedeli, že ide o Corellona Larethiana, najvyššieho elfského boha.
+- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+
+## Tajuplné tajomstvá
+
+- **Stav:** Existencia a miesto nájdenia potvrdené; aktuálny stav a osud majiteľa neznáme
+- **Popis:** Obchod v Hlbine, ktorý sa podľa skorších informácií magicky presúva a je skrytý pred bežnými zrakmi. Družina ho našla Eleint 23rd, 1499 DR podľa magickej stopy. Priečelie malo popraskané steny a zlatý otáznik na vývesnom štíte. Vnútri boli prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V sklade našla družina stopy po prehľadávaní a telo zavraždeného a predtým mučeného gnóma, ktorý bol podľa Gorimovho zápisu majiteľom obchodu. Družinu následne napadli Neviditeľní stopári a z tela gnóma sa vynoril démon. Zápis neobjasňuje, kto obchod prepadol ani čo sa stalo s jeho majiteľom.
+- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)

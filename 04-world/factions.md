@@ -36,11 +36,11 @@
 - **Súvisiace záznamy:** [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 
-## Cech prekladateľov
+## Cech prekladateľov a tlmočníkov
 
-- **Stav:** Spomenutý; ďalšie podrobnosti neznáme
-- **Popis:** Elminster odporučil Gorimovi obrátiť sa na tento cech s prepisom neznámeho jazyka veliteľky prepadovej jednotky. Družina ho zatiaľ nenavštívila.
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Stav:** Potvrdená existencia; ďalšie podrobnosti neznáme
+- **Popis:** Cech v Hlbine, ktorý Elminster odporučil Gorimovi navštíviť s prepisom neznámeho jazyka veliteľky prepadovej jednotky. Družina ho navštívila Eleint 22nd, 1499 DR a odovzdala prepis na preklad. Na počkanie jej nevedeli pomôcť; prisľúbili, že do nasledujúceho dňa budú mať viac informácií.
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 
 ## Nová Olamova akadémia hudby a iných umení
 

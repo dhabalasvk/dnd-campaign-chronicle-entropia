@@ -100,3 +100,23 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Gorim získal povolenie na používanie mágie v Hlbine. Podľa zápisu bolo jeho vybavenie formalitou výmenou za niekoľko vlasov.
 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)</sub>
+
+
+## Eleint 22nd, 1499 DR – pátranie po Tajuplných tajomstvách
+
+- Po obede družina navštívila Cech prekladateľov a tlmočníkov pri veľkom trhu. Gorim odovzdal prepis slov veliteľky prepadovej jednotky na preklad. Cech nedokázal poskytnúť výsledok na počkanie, ale prisľúbil ďalšie informácie do nasledujúceho dňa.
+- Družina začala pátrať po obchode Tajuplné tajomstvá pomocou magických vĺn a pozorovania správania ľudí, podľa postupu sprostredkovaného Stefenom. Gorim zachytával magickú stopu, zatiaľ čo Kalten a Tristan pozorovali ľudí.
+- Kalten s Tristanom navštívili Seldarinský chrám. Pri soche elfa, ktorý družinu vyprevádzal z Myth Eithné, sa dozvedeli, že ide o Corellona Larethiana, najvyššieho elfského boha.
+- Družina večer strávila v Zívajúcom portáli a prenocovala v hostinci U červenookej sovy.
+
+  <sub>Zdroj: [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
+
+## Eleint 23rd, 1499 DR – nájdenie Tajuplných tajomstiev
+
+- Ráno družina pokračovala v pátraní. Gorim si všimol, že magická stopa slabne, a upozornil ostatných, že obchod sa môže opäť presunúť.
+- Pred štvrtou hodinou družina našla uličku, v ktorej sa obchod nachádzal. Kaltenova ochranná aura spôsobila, že si ho Gorim s Kaltenom takmer nevšimli; Tristan však ilúzii odolal a priviedol ich k priečeliu obchodu.
+- Vnútri našli prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V sklade objavili stopy po prehľadávaní a telo gnóma, ktorý bol zavraždený a predtým mučený.
+- Družinu napadla pätica Neviditeľných stopárov. Počas boja jeden z útočníkov roztrhol telo gnóma, z ktorého sa následne vynoril démon sľubujúci zotročenie ľudstva. Družina porazila stopárov aj démona.
+- Nie je známe, kto obchod prepadol, prečo bol gnóm zavraždený ani čo sa stalo s pôvodným majiteľom obchodu.
+
+  <sub>Zdroj: [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
