@@ -24,7 +24,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Ako a prečo lebka ovplyvňuje moc Čierneho prúta?
   - Sú útočníci zo Šedej sily, Šedých rúk alebo inej skupiny?
   - Čo Urias skutočne zamýšľa?
-- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md#čierne-prúty)
+- **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); používateľovo upresnenie z 24. 11. 2026
 
 ## 2. Tasha/Iggwylv a jej minulé kontakty s Uriasom
