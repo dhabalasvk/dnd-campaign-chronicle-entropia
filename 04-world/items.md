@@ -54,7 +54,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Známe účinky alebo vlastnosti:** Gorim poznamenal, že získanie lebky Balora je mimoriadne náročné, pretože Balor po smrti exploduje.
 - **Pôvod a história:** Gorim dodal, že je „od toho Uriasa“. Presný význam tejto poznámky nie je vysvetlený.
 - **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve-kroky_v_Hlbine.md)
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Kubická brána
 
