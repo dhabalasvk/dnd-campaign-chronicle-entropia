@@ -1,9 +1,8 @@
-
 # Register postáv – Entropia
 
 Tento súbor slúži ako centrálny register NPC a ďalších významných postáv, ktoré sa objavili v našich zápisoch z kampane.
 
-Informácie sa zaznamenávajú výhradne na základe dostupných zápisov. Neznáme informácie sa nedopĺňajú odhadom.
+Informácie sa zaznamenávajú výhradne na základe dostupných zápisov. Neznáme informácie sa nedopĺňajú odhadom. Gorim, Kalten a Tristan sú hráčske postavy, preto nie sú súčasťou tohto registra.
 
 ## Kategórie
 
@@ -11,13 +10,22 @@ Informácie sa zaznamenávajú výhradne na základe dostupných zápisov. Nezn�
 - **Important:** Postavy s dôležitou úlohou v konkrétnych udalostiach alebo príbehových líniách.
 - **Minor:** Vedľajšie postavy, ktoré sa objavili v zápisoch, ale zatiaľ nemajú výraznejšiu úlohu.
 
-Zaradenie je organizačné a môže sa časom zmeniť.
+Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID postavy sa pri zmene kategórie nemení.
 
 ## Register
 
 | ID | Meno | Kategória | Prvé známe vystúpenie | Súbor |
 |---|---|---|---|---|
-| – | Zatiaľ bez záznamov | – | – | – |
+| npc-001 | Vran | important | Sedenie 001 | [Profil](./important/npc-001-vran.md) |
+| npc-002 | Bronwyn | important | Sedenie 001 | [Profil](./important/npc-002-bronwyn.md) |
+| npc-003 | Uriam | important | Sedenie 001 | [Profil](./important/npc-003-uriam.md) |
+| npc-004 | Beatry | important | Sedenie 001 | [Profil](./important/npc-004-beatry.md) |
+| npc-005 | Korith Isken | important | Sedenie 002 | [Profil](./important/npc-005-korith-isken.md) |
+| npc-006 | Kragan | minor | Sedenie 002 | [Profil](./minor/npc-006-kragan.md) |
+| npc-007 | Neznámy honosne odetý elf z Myth Eithné | minor | Sedenie 002 | [Profil](./minor/npc-007-neznamy-elf-z-myth-eithne.md) |
+| npc-008 | Liam | minor | Sedenie 003 | [Profil](./minor/npc-008-liam.md) |
+| npc-009 | Del | minor | Sedenie 003 | [Profil](./minor/npc-009-del.md) |
+| npc-010 | Vajra Safahr | important | Sedenie 003 | [Profil](./important/npc-010-vajra-safahr.md) |
 
 ## Pravidlá
 
