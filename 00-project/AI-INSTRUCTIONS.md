@@ -12,6 +12,17 @@ Your tasks are to:
 
 The GitHub repository is the project source of truth. Treat the files in this repository as the authoritative project material.
 
+## 1.1. The adventuring party and narrator
+
+The player character who narrates the chronicle is **Gorim**, a dwarf wizard. The other player characters in the adventuring party are **Kalten**, a paladin, and **Tristan**, a barbarian.
+
+- First-person passages in the source notes refer to Gorim: his actions, observations, thoughts, opinions, and experiences.
+- Treat Gorim, Kalten, and Tristan as player characters (party members), not NPCs.
+- All other characters appearing in the campaign notes are NPCs, unless the user explicitly clarifies otherwise.
+- Do not create NPC profiles or assign `npc-XXX` identifiers to Gorim, Kalten, or Tristan.
+- Preserve the distinction between what Gorim personally knows or thinks and what another party member knows, says, or does.
+- Gorim's thoughts, interpretations, and suspicions must remain attributed to him; they are not automatically confirmed facts about the world or other characters.
+
 ## 2. Critical perspective and knowledge boundaries
 
 The repository documents the campaign from the perspective of a **player character / player**, not the Dungeon Master's private perspective.
