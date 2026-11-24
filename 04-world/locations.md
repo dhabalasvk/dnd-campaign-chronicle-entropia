@@ -154,3 +154,18 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 - **Stav:** Existencia a miesto nájdenia potvrdené; aktuálny stav a osud majiteľa neznáme
 - **Popis:** Obchod v Hlbine, ktorý sa podľa skorších informácií magicky presúva a je skrytý pred bežnými zrakmi. Družina ho našla Eleint 23rd, 1499 DR podľa magickej stopy. Priečelie malo popraskané steny a zlatý otáznik na vývesnom štíte. Vnútri boli prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V sklade našla družina stopy po prehľadávaní a telo zavraždeného a predtým mučeného gnóma, ktorý bol podľa Gorimovho zápisu majiteľom obchodu. Družinu následne napadli Neviditeľní stopári a z tela gnóma sa vynoril démon. Zápis neobjasňuje, kto obchod prepadol ani čo sa stalo s jeho majiteľom.
 - **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+
+
+## Veľký opilec
+
+- **Stav:** Potvrdené
+- **Popis:** Hostinec v Hlbine, v ktorom družina Eleint 23rd, 1499 DR rozoberala výsledok prekladu slov „koleno“, „prach“, „lízať“ a „entropia“ pri medovine a pive.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## Morská štvrť
+
+- **Stav:** Existencia štvrte spomenutá; tvrdenia o zmiznutiach neoverené
+- **Popis:** Štvrť Hlbiny, v ktorej podľa Astris Všetečnej dochádza k tajuplným zmiznutiam ľudí. Ide o jej tvrdenie, ktoré zápis nijako nepotvrdzuje.
+- **Súvisiace záznamy:** [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Hlbina](hlbina.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)

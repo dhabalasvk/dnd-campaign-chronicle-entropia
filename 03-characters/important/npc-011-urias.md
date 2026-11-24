@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt v dostupných zápisoch:** Sedenie 004 (spomenutý)
-- **Posledný stav:** Podľa používateľovho upresnenia ho družina porazila v Halagare, ale unikol. Jeho ďalší stav nie je známy.
+- **Posledný stav:** Po udalostiach Eleint 23rd, 1499 DR družina usúdila, že Urias ovládal neznámeho muža, ktorý ju oslovil v Hlbine. Uriasov skutočný aktuálny stav a miesto pobytu zostávajú neznáme.
 
 ## Opis
 
@@ -16,6 +16,9 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 - V sedení 004 Gorim uvádza, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. Presný význam tejto poznámky nie je v zápise vysvetlený.
 - V sedení 010 Gorim vyslovil hypotézu, že Urias stojí za plánom oslabiť obranyschopnosť Hlbiny a zneužiť moc bývalých Čiernych prútov. Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky, no Gorim výslovne upozornil, že Xanarius je nedôveryhodný zdroj. Uriasova účasť na udalostiach preto zostáva nepotvrdenou hypotézou.
 - Je otcom Uriama.
+- Eleint 23rd, 1499 DR družina usúdila, že neznámy muž, ktorý ju oslovil v Hlbine, bol priamo ovládaný Uriasom. Muž v rozhovore odkazoval na zmarený pokus o získanie Balorovej lebky, tvrdil, že ju Urias nepotrebuje, a snažil sa družinu získať na svoju stranu. Išlo o záver družiny podľa mužových pohybov a slov; samotný Urias sa pred ňou neobjavil.
+- Muž tvrdil, že Urias sa usiluje o záchranu sveta a jeho skazu videl v Oku. Družine dal dva dni na rozmyslenie. Pravdivosť jeho slov nie je potvrdená.
+- Počas rozhovoru družina nadobudla dojem, že muž/Urias je zamilovaný do Tashe. Ide o interpretáciu družiny.
 
 ## Interakcie s družinou
 
@@ -26,14 +29,20 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 - **Dátum neznámy:** Družina ho porazila v Halagare, no unikol. Udalosť a jeho vzťah k Uriamovi potvrdil používateľ; dostupné zápisy neuvádzajú presný dátum ani podrobnosti.
 - **Eleint 19th, 1499 DR:** Gorim sa zmienil, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - **Eleint 23rd, 1499 DR:** Gorim vyslovil podozrenie, že Urias stojí za udalosťami v Tajuplných tajomstvách. Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; toto tvrdenie však pochádza od postavy, ktorú Gorim považuje za nedôveryhodnú. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Eleint 23rd, 1499 DR:** Družina usúdila, že Urias prostredníctvom ovládaného muža nadviazal kontakt a snažil sa ju získať na svoju stranu. Muž jej dal dva dni na rozmyslenie. Uriasova priama účasť zostáva záverom družiny, nie nezávisle potvrdenou skutočnosťou. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Otvorené otázky
 
 - Kedy presne sa odohral boj s družinou v Halagare?
 - Ako Urias unikol a kde sa nachádza?
+- Bol neznámy muž skutočne priamo ovládaný Uriasom?
+- Čo Urias videl v Oku a čo presne zamýšľa?
+- Aký bol jeho vzťah s Tashou a prečo sa ich cesty rozišli?
 - Aký je presný pôvod a súvis lebky Balora s Uriasom?
 
 ## Zdroje
 
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - Používateľovo upresnenie z 24. 11. 2026 (identita Uriasa, jeho vzťah k Uriamovi a výsledok stretnutia v Halagare).

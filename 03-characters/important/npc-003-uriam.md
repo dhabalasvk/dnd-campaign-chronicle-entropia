@@ -39,6 +39,7 @@ Dostupné zápisy neposkytujú fyzický opis.
 ## Otvorené otázky
 
 - Ktorá organizácia ho vyslala na výpravu?
+- Vie Uriam niečo o minulých kontaktoch svojho otca Uriasa s Tashou/Iggwylv? Družina uvažovala, že by sa ho na to mohla opýtať; zápis nepotvrdzuje, že tak už urobila.
 - Aké informácie poskytol Gorimovi o svete počas jeho uväznenia? V týchto troch sedeniach nie sú rozpísané.
 - Ktoré časti rodinnej histórie Alathene, ako ju opísal, možno nezávisle potvrdiť?
 
@@ -49,4 +50,5 @@ Dostupné zápisy neposkytujú fyzický opis.
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - Používateľovo upresnenie z 24. 11. 2026 (Uriamov vzťah k Uriasovi).

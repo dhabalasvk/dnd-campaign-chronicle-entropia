@@ -115,3 +115,18 @@
 - **Popis:** Vajra oznámila družine, že Čierny prút v posledných rokoch postupne stráca svoju moc. Keďže sa ním ovládajú pohyblivé sochy, ktoré tvoria hlavný obranný mechanizmus Hlbiny, považuje to za vážny problém. Družinu požiadala o diskrétne zistenie príčiny a možností nápravy.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Čierny prút](items.md#čierny-prút)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+
+## Tasha/Iggwylv, Demonomicon a démonova schránka
+
+- **Stav:** Informácie sprostredkované Elminsterom; spojenie rukopisov podporené Tristanovým pozorovaním
+- **Popis:** Pri porovnaní textu na schránke, v ktorej bol predtým väznený démon, s originálnym *Demonomiconom* Tristan usúdil, že oba texty písala rovnaká ruka. Elminster s tým súhlasil a podľa svojich informácií označil Natashu aka Tashu aka Iggwylv za autorku knihy a osobu, ktorá démona spútala. Podľa Elminstera Tasha nikdy neprebývala na Faerûne a v súčasnosti by sa mala zdržiavať v Háde, kde sa venuje démonológii. V minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nie sú známe. Družina zvažovala, že ju vyhľadá a pokúsi sa s ňou dohodnúť. Jej poloha, ciele a skutočný vzťah s Uriasom nie sú nezávisle overené.
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Urias](../03-characters/important/npc-011-urias.md); [Elminster](../03-characters/major/npc-014-elminster.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## Informácie o teleportačnej kríze a Jantárovom chráme
+
+- **Stav:** Informácie sprostredkované Elminsterom
+- **Popis:** Eleint 23rd, 1499 DR Elminster družine povedal, že teleportácia sa už zdá byť úplne nemožná, s Mordenkainenom sa mu nedarí spojiť a na mieste Jantárového chrámu sa nachádza veľká čierna sféra. Zápis neobjasňuje pôvod sféry ani príčinu teleportačnej krízy.
+- **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md); [Jantárový chrám](locations.md#jantárový-chrám)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)

@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný stav:** Po prebudení trpel stratou pamäti; zostal v Čiernoprútovej veži s Uriamom a Beatry.
+- **Posledný stav:** Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okolnosti nie sú známe.
 
 ## Opis
 
@@ -27,6 +27,8 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 
 - **Eleint 20th, 1499 DR:** Pri vstupe do Čiernoprútovej veže družinu uviedol k Vajre. Gorim zaznamenal, že Delovo predchádzajúce bezvedomie bolo dôsledkom šoku a strachu, nie fyzického ublíženia. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
+- **Eleint 23rd, 1499 DR:** Pri odchode družiny z Čiernoprútovej veže ju Del zastavil a pozval na nasledujúci deň k svojim rodičom na večeru. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
 ## Otvorené otázky
 
 - Čo spôsobilo Delovo bezvedomie a stratu pamäti?
@@ -37,3 +39,4 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)

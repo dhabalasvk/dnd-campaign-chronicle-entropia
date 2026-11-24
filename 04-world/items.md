@@ -86,3 +86,11 @@
 - **Popis:** Dýka, v ktorej bola podľa Xanariovho tvrdenia usídlená jeho esencia predtým, ako ju Kasvin pomocou vlastného zariadenia vyextrahoval. Družina dýku v tomto sedení nenašla.
 - **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+
+## Demonomicon
+
+- **Stav:** Originál si prezrel Elminster; ďalší stav a umiestnenie nie sú známe
+- **Popis:** Kniha, ktorej originál Elminster ukázal družine v súkromných komnatách. Tristan si všimol, že text v nej a text na schránke, v ktorej bol predtým väznený démon, písala rovnaká ruka. Elminster s tým súhlasil a podľa svojich informácií označil Tashu/Iggwylv za autorku knihy a osobu, ktorá démona spútala.
+- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)

@@ -39,6 +39,8 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-021 | Kasvin Čiernoruký | minor | Sedenie 010 | [Profil](./minor/npc-021-kasvin-ciernoruky.md) |
 | npc-022 | Zaryx | minor | Sedenie 010 | [Profil](./minor/npc-022-zaryx.md) |
 | npc-023 | Xanarius | minor | Sedenie 010 | [Profil](./minor/npc-023-xanarius.md) |
+| npc-024 | Astris Všetečná | minor | Sedenie 011 | [Profil](./minor/npc-024-astris-vsetecna.md) |
+| npc-025 | Natasha aka Tasha aka Iggwylv | important | Sedenie 011 (spomenutá) | [Profil](./important/npc-025-tasha-iggwylv.md) |
 
 ## Pravidlá
 
