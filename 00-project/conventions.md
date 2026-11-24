@@ -60,7 +60,7 @@ Use the original session filename as the source reference in structured records.
 
 Recommended format:
 
-`Zdroj: [20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/20211012-031-Konecne_v_taverne_(s_lichom_miesto_demona).md)`
+`Zdroj: [20211012-031-Konecne_v_taverne.md](../01-source-sessions/20211012-031-Konecne_v_taverne.md)`
 
 Adapt the relative path to the location of the file containing the reference.
 
@@ -99,11 +99,11 @@ Do not use **Potvrdené** for rumors, NPC claims, or player-character theories u
 
 - **ID:** npc-001
 - **Kategória:** major / important / minor
-- **Iné mená:** 
-- **Prvý známy výskyt:** 
+- **Iné mená:**
+- **Prvý známy výskyt:**
 - **Posledný stav:** known status based on the notes; otherwise unknown
 
-## Popis
+## Opis
 Only details explicitly present in the source notes.
 
 ## Známe informácie
@@ -113,7 +113,7 @@ Information available to the player/character. Attribute claims to their source.
 Relevant interactions described in the sessions.
 
 ## Časová os
-Important appearances or events involving this character, with session references.
+Important appearances or events involving this character, with in-world dates and session references.
 
 ## Otvorené otázky
 Unresolved identity, contradictory descriptions, or other uncertainty.
@@ -123,6 +123,15 @@ Unresolved identity, contradictory descriptions, or other uncertainty.
 ```
 
 Omit empty sections when they add no value. Do not fill them with guesses.
+
+### NPC personal timelines
+
+- Add a concise `Časová os` section when an NPC appears in multiple sessions or has a meaningful sequence of events worth tracking.
+- List only events directly involving that NPC or materially changing their known status.
+- Order entries by in-world date. Each entry contains a date (or `Dátum neznámy`), a short description, and a link to the source session.
+- Do not duplicate the full campaign timeline in every NPC profile.
+- Do not invent activity or whereabouts between appearances.
+- For a one-off NPC, include the section only if it adds useful chronological context; otherwise omit it.
 
 ## 7. World records
 
@@ -146,26 +155,19 @@ For each entry, use a consistent structure:
 
 Do not add generic D&D setting information unless it is explicitly present in the campaign notes.
 
-## 8. Timeline conventions
+## 8. Campaign timeline
 
-- `05-timeline/timeline.md` records events in the campaign world, not the real-world dates on which sessions were played.
-- Use the in-world date exactly as given in the notes.
-- If no in-world date is known, use an explicitly approximate or undated entry rather than inventing a date.
-- Keep the event description concise but do not omit details needed to preserve its meaning.
-- Attribute uncertain accounts and reported information.
-- Link every event to its source session.
-
-Recommended format:
-
-```markdown
-## In-world date (or "Dátum neznámy")
-
-- **Udalosť:** Brief description of what happened.
-- **Stav:** Potvrdené / Tvrdenie / Domnienka / Rozpor
-- **Zúčastnené postavy:** Links to character records, when available.
-- **Miesto:** Link to a location record, when available.
-- **Zdroj:** Link to the original session.
-```
+- `05-timeline/timeline.md` is a readable chronological narrative of events in the campaign world, not a session index, event database, or list of metadata fields.
+- Organize the timeline by **in-world day**: one heading per date, with that day's events listed underneath in their chronological order.
+- Combine events from different session notes under the same in-world date when they happened on that day. Do not make a separate section for each session.
+- If a date is unknown, use a clearly labelled `Dátum neznámy` heading and place it where chronology supports; do not guess a date.
+- Use consecutive, concise bullet points. Write naturally, explaining what happened without repetitive labels such as `Udalosť`, `Stav`, `Zúčastnené postavy`, `Miesto`, or `Zdroj`.
+- Mention characters and places naturally in the prose and link to their profiles or location records when useful.
+- Put source links discreetly at the end of the relevant bullet or group of bullets. Every event still needs a traceable source.
+- Attribute claims, interpretations, and suspicions in the prose itself. Do not add a status field to every bullet.
+- Use only in-world dates from the notes. Never calculate or invent missing dates.
+- Preserve the known order of events, but do not imply a precise sequence when the source does not establish one.
+- Keep real-world session/play dates separate from in-world dates.
 
 ## 9. Linking and cross-references
 
