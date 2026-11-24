@@ -1,96 +1,133 @@
 # Predmety a významné objekty
 
+Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo stav družiny. Nie je to úplný inventár osobnej výbavy. Pri každom predmete sa podľa dostupných informácií uvádza jeho posledný známy držiteľ alebo umiestnenie; ak to zápisy neurčujú, zostáva údaj neznámy.
+
 ## Kvety z Myth Eithné
 
-- **Stav:** Potvrdené
-- **Popis:** Gorim spoznal na čistine pri Myth Eithné kvety, ktoré predtým videl rásť v Myth Drannore. Niekoľko si odtrhol na pamiatku a ako potenciálny kotevný predmet pre teleportáciu.
+- **Stav:** Gorim si ich odniesol; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Gorim (posledný známy držiteľ)
+- **Známe účinky alebo vlastnosti:** Kvety, ktoré Gorim spoznal z Myth Drannoru. Odtrhol si ich na pamiatku a ako potenciálny kotevný predmet pre teleportáciu.
+- **Pôvod a história:** Čistina pri Myth Eithné; Gorim ich predtým videl rásť v Myth Drannore.
 - **Súvisiace záznamy:** [Myth Eithné](locations.md#myth-eithné); [Myth Drannor](locations.md#myth-drannor)
 - **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Palica Khelbena Arunsuna
 
-- **Stav:** Potvrdené podľa Gorimovho zápisu
-- **Popis:** Palicu, ktorú Gorim označuje ako palicu Khelbena Arunsuna, držala Vajra Safahr. Gorim uvádza Khelbena Arunsuna ako zakladateľa Čiernoprútovej veže.
+- **Stav:** Naposledy ju držala Vajra Safahr
+- **Držiteľ / umiestnenie:** Vajra Safahr
+- **Známe účinky alebo vlastnosti:** Gorim ju označil ako palicu Khelbena Arunsuna.
+- **Pôvod a história:** Gorim uvádza Khelbena Arunsuna ako zakladateľa Čiernoprútovej veže. Ďalšie okolnosti nie sú známe.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Helm of Brilliance
 
-- **Stav:** Identifikácia potvrdená používateľom; použitie zaznamenané v sedení
-- **Popis:** Prilba patriaca Tristanovi, ktorá mu umožňuje zosielať kúzla. Počas boja v podzemí Čiernoprútovej veže ju použil na zoslanie steny ohňa, ktorou zranil protivníka.
-- **Súvisiace záznamy:** [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); používateľovo upresnenie z 24. 11. 2026.
+- **Stav:** Posledný známy držiteľ Tristan; aktuálny stav neznámy
+- **Držiteľ / umiestnenie:** Tristan
+- **Známe účinky alebo vlastnosti:** Prilba mu umožňuje zosielať kúzla. Počas boja v podzemí Čiernoprútovej veže ju použil na zoslanie steny ohňa.
+- **Pôvod a história:** V dostupných zápisoch neuvedené.
+- **Súvisiace záznamy:** [Tristan – prehľad družiny](../03-characters/party.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); používateľovo upresnenie z 24. 11. 2026
 
 ## Zvitok kúzla Vyčerpanie
 
-- **Stav:** Darovaný družine; držiteľ nie je určený
-- **Popis:** Zvitok s kúzlom, ktorý Alathene Mesačný svit darovala družine po tom, čo jej pomohla ubrániť vilu pred davom. Gorim uvádza, že kúzlo patrí do nekromancie. Názov je zapísaný v podobe „Vyčerpanie“; presná identifikácia ani ďalšie vlastnosti nie sú v zápise rozvedené.
+- **Stav:** Darovaný družine; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neurčený člen družiny
+- **Známe účinky alebo vlastnosti:** Zvitok s kúzlom, ktoré Gorim označil za nekromantické. Názov je v zápise „Vyčerpanie“; presná identifikácia ani ďalšie vlastnosti nie sú rozvedené.
+- **Pôvod a história:** Darovala ho Alathene Mesačný svit po tom, čo družina pomohla ubrániť jej vilu.
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Zvitok kúzla Abi-dalzimovo strašlivé sucho
 
-- **Stav:** Darovaný družine; držiteľ nie je určený
-- **Popis:** Zvitok s kúzlom, ktorý Alathene Mesačný svit darovala družine po tom, čo jej pomohla ubrániť vilu pred davom. Gorim uvádza, že kúzlo patrí do nekromancie.
+- **Stav:** Darovaný družine; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neurčený člen družiny
+- **Známe účinky alebo vlastnosti:** Zvitok s kúzlom, ktoré Gorim označil za nekromantické.
+- **Pôvod a história:** Darovala ho Alathene Mesačný svit po tom, čo družina pomohla ubrániť jej vilu.
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Lebka Balora
 
-- **Stav:** Tvrdenie zaznamenané Gorimom
-- **Popis:** Podľa Uriamových slov sa v Čiernoprútovej veži nachádza lebka Balora. Gorim poznamenáva, že jej získanie je mimoriadne náročné, pretože Balor po smrti exploduje, a dodáva, že je „od toho Uriasa“. Presný kontext tejto poznámky nie je v zápise vysvetlený.
+- **Stav:** Podľa Uriamových slov sa nachádzala v Čiernoprútovej veži; vzťah k železnej lebke nie je úplne objasnený
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Gorim poznamenal, že získanie lebky Balora je mimoriadne náročné, pretože Balor po smrti exploduje.
+- **Pôvod a história:** Gorim dodal, že je „od toho Uriasa“. Presný význam tejto poznámky nie je vysvetlený.
 - **Súvisiace záznamy:** [Urias](../03-characters/important/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve-kroky_v_Hlbine.md)
 
 ## Kubická brána
 
 - **Stav:** Odovzdaná Vajre Safahr
-- **Popis:** Magický predmet umožňujúci cestovanie do iných rovín existencie. Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Zápis neuvádza jeho ďalšie vlastnosti ani pôvod.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-
+- **Držiteľ / umiestnenie:** Vajra Safahr (posledný známy držiteľ)
+- **Známe účinky alebo vlastnosti:** Magický predmet umožňujúci cestovanie do iných rovín existencie.
+- **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Družina neskôr zvažovala využiť Kubickú bránu z Halagaru na cestu za Tashou; nie je potvrdené, že išlo o ten istý predmet.
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Čierny prút
 
-- **Stav:** Existencia a slabnutie potvrdené Vajriným tvrdením
-- **Popis:** Magická palica a odznak úradu Čierneho prúta, ktorú v súčasnosti nosí Vajra Safahr. Podľa jej slov v posledných rokoch postupne stráca svoju moc. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
+- **Stav:** Vajra Safahr ho nosila; podľa jej slov postupne slabne
+- **Držiteľ / umiestnenie:** Vajra Safahr
+- **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
+- **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Príčina nie je známa.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
 - **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
-
 ## Železná Balorova lebka
 
-- **Stav:** Družina ju odniesla do Čiernoprútovej veže; jej ďalší stav nie je známy
-- **Popis:** Železná lebka, ktorú družina našla v skladisku obchodu Tajuplné tajomstvá. Zaryx upozornil družinu, že ju útočníci hľadali. Vajra pri jej preskúmaní zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. V lebke sa nenachádzala ampulka, no družina našla dôkazy, že bola vybratá len nedávno. Gorim spája pôvod lebky s Uriasom, ale presný vzťah nie je potvrdený.
+- **Stav:** Družina ju odniesla do Čiernoprútovej veže; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Naposledy v Čiernoprútovej veži, po preskúmaní Vajrou
+- **Známe účinky alebo vlastnosti:** Podľa Vajrinho preskúmania slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. V lebke sa ampulka nenachádzala.
+- **Pôvod a história:** Družina ju našla v skladisku Tajuplných tajomstiev. Zaryx upozornil, že ju útočníci hľadali. Družina našla dôkazy, že ampulka bola vybratá len nedávno. Gorim spája pôvod lebky s Uriasom, ale presný vzťah nie je potvrdený.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Urias](../03-characters/important/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Flakónik s esenciou Xanaria
 
 - **Stav:** Rozbitý
-- **Popis:** Malý svetielkujúci flakónik nájdený v hromade predmetov v skladisku Tajuplných tajomstiev. Po rozbití sa jeho esencia presunula najprv do Tristanovej kopije a následne do Kaltenovho obojručného meča. Esencia sa predstavila ako Xanarius *volačo-volačo* Veľký. Podľa jeho tvrdenia ho Kasvin predtým vyextrahoval z dýky pomocou zariadenia, ktoré vyrobil.
+- **Držiteľ / umiestnenie:** Flakónik zničený; esencia sa presunula do Tristanovej kopije a následne do Kaltenovho obojručného meča.
+- **Známe účinky alebo vlastnosti:** Obsahoval esenciu, ktorá sa predstavila ako Xanarius *volačo-volačo* Veľký.
+- **Pôvod a história:** Nájdený v hromade predmetov v skladisku Tajuplných tajomstiev. Podľa Xanariovho tvrdenia ho Kasvin predtým vyextrahoval z dýky pomocou zariadenia, ktoré vyrobil.
 - **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Stránka z Manuálu golemov
 
 - **Stav:** V držbe družiny podľa Gorimovho zápisu
-- **Popis:** Stránka popísaná záhadným písmom, ktorú Tristan našiel pod posteľou v Kasvinovej pracovni a spálni. Gorim ju podľa svojich vedomostí identifikoval ako súčasť Manuálu golemov.
+- **Držiteľ / umiestnenie:** Družina; konkrétny držiteľ neurčený
+- **Známe účinky alebo vlastnosti:** Stránka popísaná záhadným písmom, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*.
+- **Pôvod a história:** Tristan ju našiel pod posteľou v Kasvinovej pracovni a spálni.
 - **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Dýka s esenciou Xanaria
 
 - **Stav:** Osud dýky neznámy
-- **Popis:** Dýka, v ktorej bola podľa Xanariovho tvrdenia usídlená jeho esencia predtým, ako ju Kasvin pomocou vlastného zariadenia vyextrahoval. Družina dýku v tomto sedení nenašla.
+- **Držiteľ / umiestnenie:** Neznáme; družina ju nenašla.
+- **Známe účinky alebo vlastnosti:** Podľa Xanariovho tvrdenia v nej bola usídlená jeho esencia.
+- **Pôvod a história:** Kasvin mal podľa Xanaria pomocou vlastného zariadenia esenciu z dýky vyextrahovať.
 - **Súvisiace záznamy:** [Xanarius](../03-characters/minor/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/minor/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
-
 ## Demonomicon
 
-- **Stav:** Originál si prezrel Elminster; ďalší stav a umiestnenie nie sú známe
-- **Popis:** Kniha, ktorej originál Elminster ukázal družine v súkromných komnatách. Tristan si všimol, že text v nej a text na schránke, v ktorej bol predtým väznený démon, písala rovnaká ruka. Elminster s tým súhlasil a podľa svojich informácií označil Tashu/Iggwylv za autorku knihy a osobu, ktorá démona spútala.
+- **Stav:** Originál si prezrel Elminster; ďalšie umiestnenie neznáme
+- **Držiteľ / umiestnenie:** Naposledy u Elminstera
+- **Známe účinky alebo vlastnosti:** Tristan si všimol, že text v knihe a text na schránke, v ktorej bol predtým väznený démon, písala rovnaká ruka.
+- **Pôvod a história:** Podľa Elminsterových informácií je autorkou knihy Natasha aka Tasha aka Iggwylv, ktorá podľa neho démona aj spútala.
 - **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/important/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## Odporúčaný záznamový formát
+
+Pri pridávaní ďalších významných predmetov používaj podľa dostupnosti tieto údaje:
+
+- **Stav:** V držbe družiny / u konkrétnej postavy alebo NPC / odovzdaný / zničený / stratený / neznámy.
+- **Držiteľ / umiestnenie:** Posledný známy držiteľ alebo miesto; neznáme, ak zdroj údaj neposkytuje.
+- **Známe účinky alebo vlastnosti:** Len účinky potvrdené zápisom alebo výslovne pripísané ich zdroju.
+- **Pôvod a história:** Známy pôvod, nález, odovzdanie a významné zmeny.
+- **Súvisiace záznamy:** Prepojené postavy, miesta, frakcie alebo dejové línie.
+- **Zdroje:** Odkazy na pôvodné sedenia.
+
+Bežnú osobnú výbavu postáv neeviduj automaticky. Ak bude potrebné sledovať aj inventár družiny, použi samostatný [prehľad vybavenia družiny](party-equipment.md), ktorý zatiaľ nie je založený.
