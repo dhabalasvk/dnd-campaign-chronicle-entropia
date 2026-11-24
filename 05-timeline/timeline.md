@@ -4,6 +4,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
 ## Dátum neznámy – Halagar a neúspešná teleportácia
 
+- Ešte pred udalosťami zaznamenanými v prvom zápise družina v Halagare porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Táto informácia bola potvrdená používateľom pri spracovaní sedenia 004; presný dátum a okolnosti boja v dostupných zápisoch nie sú rozpísané.
 - V Halagare sa družina rozlúčila s **Vranom**. Ten sa vydal po svojich do Jantárového chrámu, aby sledoval entitu, o ktorej podľa svojich slov a videnia tvrdil, že sa oslobodila.
 - **Gorim, Kalten a Tristan** sa spolu s **Bronwyn, Uriamom a Beatry** rozhodli teleportovať k Bráne dvoch bratov. Odtiaľ plánovali pokračovať do tábora hlbinskej výpravy, informovať ju o udalostiach v Halagare a následne sa dostať do Hlbiny.
 - Teleportácia neprebehla podľa plánu. Postavy sa na chvíľu ocitli v temnom medzipriestore bez vzduchu a napokon sa objavili na neznámom mieste.
@@ -34,3 +35,14 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Po boji **Gorim** čakal v laboratóriu na rozhovor s Vajrou. Zápis sa končí pred týmto rozhovorom.
 
   <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom](../01-source-sessions/20210109-003-Ciernoprutova_veza_pod_utokom.md)</sub>
+
+- Vajra družine vysvetlila, že tvory prázdnoty podľa jej poznatkov útočia na každého, kto použije teleportačné kúzlo. Gorim preto prehodnotil svoju pôvodnú teóriu, že nepriatelia cielene sledujú práve ich družinu.
+- Vajra nechala útočníkov drancovať vežu, aby svojich žiakov ochránila silovou klietkou. Následne znefunkčnila teleportačný kruh a požiadala družinu, aby skontrolovala podzemie.
+- V podzemí družina bojovala s tieňovými elementálmi prázdnoty a jednookým tvorom podobným beholderovi, ktorý útočil lúčmi a odrážal kúzla späť na zosielateľa. Kalten bol paralyzovaný, Gorim utrpel vážne zranenia a Tristan bol vystrašený. Tristan pomocou svojej prilby zoslal stenu ohňa, ktorá poranila protivníka; Kalten napokon prelomil paralýzu a boj ukončil.
+- Vajra následne pomocou zvitku zoslala na pozostatky jedného z tieňov kúzlo *Zlomenie kliatby*, aby sa protivník po niekoľkých hodinách neobnovil. Oznámila družine, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s ňou stretnutie na nasledujúce ráno. Správu o tom, že niečo preniklo cez múr veže do mesta, jej družina odovzdala prostredníctvom Uriama.
+- Uriam ponúkol družine pomoc s ubytovaním, priniesol mapu mesta a zaviedol ju do hostinca. Vajra jej poskytla aj sprievodcu mestom.
+- Pri prehliadke Hlbiny Gorim zaznamenal, že obyvatelia rôznych rás sa považujú predovšetkým za Hlbiňanov. Podľa jeho pozorovania sa v meste bežne nenosia zbrane a bezpečnosť zabezpečuje slabo ozbrojená hliadka. Mágia je podľa jeho zápisu zakázaná s výnimkou sebaobrany, pokiaľ sa jej používateľ nezaregistruje v cechu.
+- Družina videla sto stôp vysokú sochu sahuagína, ktorá sa podľa miestnych informácií môže v prípade ohrozenia mesta ožiť. Gorim uvádza, že podobných sôch je v meste ešte šesť a údajne ich vytvoril Khelben Arunsun. Družina tiež zazrela jazdcov na grifoch, veľkú arénu, v ktorej sa stovka bojovníkov pripravovala na slávnosť nasledujúceho dňa, chrámy ľudských bohov a rušné široké bulváre.
+- Na jednom z bulvárov družina našla dav s pochodňami zhromaždený pred vilou **Alathene Mesačného svitu**. Dav ju obviňoval z paktovania sa so zlom, no Gorim neuvádza žiadne konkrétne dôkazy. Keď sa mestská stráž ukázala ako neúčinná, Kalten sa pokúsil dav rozohnať. Približne polovicu ľudí presvedčil alebo zastrašil, zvyšok, povzbudzovaný niekoľkými štváčmi, sa vrhol na vilu. Gorim sa rozhodol zasiahnuť kúzlom; zápis sa končí v okamihu, keď sa chystá kúzlo zoslať.
+
+  <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../01-source-sessions/20210124-004-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
