@@ -19,6 +19,8 @@ Dostupné zápisy neuvádzajú jej vzhľad ani bližšiu charakteristiku.
 
 Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 
+- **Eleint 20th, 1499 DR:** Kalten a Tristan ju navštívili, prevzali si odmenu za získanie trpasličieho rohu a pýtali sa na možnosti získania magických predmetov. Kalten hľadal prsteň uchovávania kúziel a Tristan trpasličí opasok. Bronwyn im povedala, že jej dobrou známou je Ulkoria Kameňodreň, šéfka Bedlivého rádu strážcov a magikov. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
 ## Otvorené otázky
 
 - Aká je jej úloha a vzťah k družine?
@@ -27,3 +29,4 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 ## Zdroje
 
 - [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
