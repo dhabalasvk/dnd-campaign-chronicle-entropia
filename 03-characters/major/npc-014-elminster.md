@@ -26,7 +26,7 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 
 Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu Oghmy, pátrať po informáciách o nepriateľovi.
 
-## Udalosti
+## Časová os
 
 - **Eleint 20th, 1499 DR:** Stretol sa s družinou u Vajry Safahr. Vypočul si informácie o entitách z Barovie a Gorimov prepis neznámeho jazyka. Neskôr sa s Gorimom vybral do Zdroja znalostí. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 23rd, 1499 DR:** Družine sprostredkoval informácie o teleportačnej kríze, čiernej sfére na mieste Jantárového chrámu a svojom neúspešnom pokuse spojiť sa s Mordenkainenom. Pri porovnaní textu na démonovej schránke s *Demonomiconom* súhlasil s Tristanovým záverom o rovnakom rukopise. Tashu/Iggwylv označil za autorku knihy a osobu, ktorá démona spútala; podporil zámer družiny vyhľadať ju. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
