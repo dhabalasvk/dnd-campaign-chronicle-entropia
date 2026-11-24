@@ -32,8 +32,22 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 
 - **Stav:** Potvrdené
 - **Popis:** Mesto, do ktorého družina dorazila z Myth Eithné. Podrobnejší samostatný záznam vrátane známych pomerov, pravidiel a významných miest sa nachádza v súbore [Hlbina](hlbina.md).
-- **Súvisiace záznamy:** [Podrobný záznam Hlbiny](hlbina.md); [Čiernoprútova veža](#čiernoprútova-veža); [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Súvisiace záznamy:** [Podrobný záznam Hlbiny](hlbina.md); [Čiernoprútova veža](#čiernoprútova-veža); [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md); [Vanrak](../03-characters/minor/npc-013-vanrak.md)
+- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+
+## Zlomený drevec
+
+- **Stav:** Potvrdené
+- **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala 19. septembra 1499 DR.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md)
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+
+## Sieň spravodlivosti
+
+- **Stav:** Potvrdené
+- **Popis:** Chrám Tyra v Hlbine. Kalten ho navštívil 19. septembra 1499 DR, aby hľadal rozhrešenie za svoje činy a preveril Thalazarovu povahu.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md)
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Myth Eithné
 

@@ -1,0 +1,43 @@
+# Vanrak
+
+- **ID:** npc-013
+- **Kategória:** minor
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 005 (spomenutý)
+- **Posledný stav:** Jeho osud zostáva neznámy. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
+
+## Opis
+
+Historická postava a predok Alathene Mesačného svitu. Fyzický opis nie je známy. Podľa Uriamovho rozprávania sa pri jednom z útokov na Hlbinu objavil na tieňovom drakovi.
+
+## Čo o postave vieme
+
+Všetky nasledujúce informácie pochádzajú z Uriamovho rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
+
+- Vanrak zavrhol bohyňu Selune a obrátil sa na Shar.
+- Vybudoval si armádu žoldnierov.
+- Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu.
+- Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu. Pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune.
+- Jeho útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť.
+- Útoky napokon prestali, no Vanrakov osud zostal neznámy.
+- Podľa Uriama sa to odohralo približne pred 300 rokmi. Rodina Alathene dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude.
+- Uriam uviedol aj rodinnú zvláštnosť: majetok rodu vraj vždy dedí niekto, kto žije mimo Hlbiny.
+
+## Interakcie s družinou
+
+Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
+
+## Časová os
+
+- **Približne pred 300 rokmi (presný dátum neznámy):** Podľa Uriamovho rozprávania Vanrak opakovane útočil na Hlbinu, pričom pri jednom útoku zničil chrám Selune. Neskôr útoky ustali a jeho osud zostal neznámy. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+
+## Otvorené otázky
+
+- Čo sa s Vanrakom skutočne stalo?
+- Kde sa nachádza Sharin chrám, do ktorého sa podľa Uriamovho rozprávania stiahol?
+- Sú Uriamove informácie o Vanrakovi presné a úplné?
+- Prečo rodina Alathene posiela výpravy do Podhoria a aké výsledky priniesli?
+
+## Zdroje
+
+- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)

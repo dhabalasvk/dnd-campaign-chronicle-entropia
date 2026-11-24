@@ -28,6 +28,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-010 | Vajra Safahr | important | Sedenie 003 | [Profil](./important/npc-010-vajra-safahr.md) |
 | npc-011 | Urias | important | Sedenie 004 (spomenutý) | [Profil](./important/npc-011-urias.md) |
 | npc-012 | Alathene Mesačný svit | minor | Sedenie 004 | [Profil](./minor/npc-012-alathene-mesacny-svit.md) |
+| npc-013 | Vanrak | minor | Sedenie 005 (spomenutý) | [Profil](./minor/npc-013-vanrak.md) |
 
 ## Pravidlá
 

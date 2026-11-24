@@ -1,5 +1,19 @@
 # Svet a známe súvislosti
 
+## Pôvod Kaltena a Tristana
+
+- **Stav:** Informácia potvrdená používateľom
+- **Popis:** Kalten a Tristan prišli na Faerûn z iného sveta, ktorý sa volá **Asterion**. V Asterione existuje odlišný panteón bohov. Kalten je paladinom **Lamiusa**, boha z tohto panteónu; Lamius na Faerûne neexistuje. Preto Gorim v sedení 005 prirovnal Tyrův chrám v Hlbine k „tunajšej verzii jeho Lamiusa“.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md)
+- **Zdroje:** Používateľovo upresnenie z 24. 11. 2026; [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+
+## Gorimovo väznenie v Halagare
+
+- **Stav:** Informácia potvrdená používateľom
+- **Popis:** Gorim bol približne tisíc rokov väznený v Halagare pomocou kúzla *Uväznenie* (*Imprisonment*). Družina ho vyslobodila pred udalosťami zachytenými v ďalších zápisoch kampane. Starší zdrojový zápis zachytáva jeho vyslobodenie, nie však dĺžku ani presný spôsob väznenia.
+- **Súvisiace záznamy:** [Halagar](locations.md#halagar)
+- **Zdroje:** Používateľovo upresnenie z 24. 11. 2026; [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+
 ## Myth Eithné a odpočinok elfských hrdinov
 
 - **Stav:** Tvrdenie
@@ -58,7 +72,6 @@
 - **Popis:** Gorim z jej zásahu vyvodzoval možnú špecializáciu na evokáciu alebo vrodenú schopnosť čarovať. Uvažoval aj o tom, či nie je čarodejkou namiesto kúzelníčky. Ide výhradne o Gorimove dohady.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-
 
 ## Nebezpečenstvo teleportačných kúziel
 

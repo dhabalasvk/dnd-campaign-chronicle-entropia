@@ -14,13 +14,26 @@
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
-
 ## Helm of Brilliance
 
 - **Stav:** Identifikácia potvrdená používateľom; použitie zaznamenané v sedení
 - **Popis:** Prilba patriaca Tristanovi, ktorá mu umožňuje zosielať kúzla. Počas boja v podzemí Čiernoprútovej veže ju použil na zoslanie steny ohňa, ktorou zranil protivníka.
 - **Súvisiace záznamy:** [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 - **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); používateľovo upresnenie z 24. 11. 2026.
+
+## Zvitok kúzla Vyčerpanie
+
+- **Stav:** Darovaný družine; držiteľ nie je určený
+- **Popis:** Zvitok s kúzlom, ktorý Alathene Mesačný svit darovala družine po tom, čo jej pomohla ubrániť vilu pred davom. Gorim uvádza, že kúzlo patrí do nekromancie. Názov je zapísaný v podobe „Vyčerpanie“; presná identifikácia ani ďalšie vlastnosti nie sú v zápise rozvedené.
+- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+
+## Zvitok kúzla Abi-dalzimovo strašlivé sucho
+
+- **Stav:** Darovaný družine; držiteľ nie je určený
+- **Popis:** Zvitok s kúzlom, ktorý Alathene Mesačný svit darovala družine po tom, čo jej pomohla ubrániť vilu pred davom. Gorim uvádza, že kúzlo patrí do nekromancie.
+- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Lebka Balora
 

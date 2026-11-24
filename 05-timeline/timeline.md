@@ -4,13 +4,14 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 
 ## Dátum neznámy – Halagar a neúspešná teleportácia
 
-- V neznámom čase v Halagare družina porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Túto udalosť a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004; presný dátum a okolnosti boja nie sú v dostupných zápisoch rozpísané. [Spomenutie Uriasa v sedení 004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- Pred udalosťami zaznamenanými v kampani bol **Gorim** približne tisíc rokov väznený v Halagare pomocou kúzla *Uväznenie* (*Imprisonment*). Družina ho napokon vyslobodila. Tento údaj doplnil používateľ 24. 11. 2026; v zdrojovom zápise 001 je zachytené jeho vyslobodenie, nie dĺžka ani presný spôsob väznenia.
+- V neznámom čase v Halagare družina porazila mocného zlého čarodejníka **Uriasa**, otca **Uriama**. Urias však unikol. Túto udalosť a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004; presný dátum a okolnosti boja nie sú v dostupných zápisoch rozpísané.
 - V Halagare sa družina rozlúčila s **Vranom**. Ten sa vydal po svojich do Jantárového chrámu, aby sledoval entitu, o ktorej podľa svojich slov a videnia tvrdil, že sa oslobodila.
 - **Gorim, Kalten a Tristan** sa spolu s **Bronwyn, Uriamom a Beatry** rozhodli teleportovať k Bráne dvoch bratov. Odtiaľ plánovali pokračovať do tábora hlbinskej výpravy, informovať ju o udalostiach v Halagare a následne sa dostať do Hlbiny.
 - Teleportácia neprebehla podľa plánu. Postavy sa na chvíľu ocitli v temnom medzipriestore bez vzduchu a napokon sa objavili na neznámom mieste.
 - Na neznámom mieste ich napadli nepriateľsky naladené tvory hovoriace neznámym jazykom. Po krátkom, urputnom boji zostali nažive iba hrdinovia. Kde sa nachádzajú a kto ich napadol, zatiaľ nevedeli.
 
-  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)</sub>
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); doplňujúce údaje o Gorimovom väznení poskytol používateľ 24. 11. 2026.</sub>
 
 ## Eleint 18th, 1499 DR (18. 9. 1499) – Myth Eithné
 
@@ -46,3 +47,11 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Na jednom z bulvárov družina našla dav s pochodňami zhromaždený pred vilou **Alathene Mesačného svitu**. Dav ju obviňoval z paktovania sa so zlom, no Gorim neuvádza žiadne konkrétne dôkazy. Keď sa mestská stráž ukázala ako neúčinná, Kalten sa pokúsil dav rozohnať. Približne polovicu ľudí presvedčil alebo zastrašil, zvyšok, povzbudzovaný niekoľkými štváčmi, sa vrhol na vilu. Gorim sa rozhodol zasiahnuť kúzlom; zápis sa končí v okamihu, keď sa chystá kúzlo zoslať.
 
   <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
+
+- **Obrana vily Alathene:** Gorim vytvoril silovú stenu pozdĺž priečelia domu. Keď sa dav presunul k zadnej strane, družina sa dostala cez dom na zadný dvor a bránila ho pred útočiacimi mešťanmi. Snažila sa nikoho vážne nezraniť; podľa Gorimovej poznámky sa takto nesprávali dvaja strážcovia domu. Po boji Kalten ošetril zranených, hoci jednému už nebolo pomoci. Štváči, ktorí dav podnecovali, sa boja nezúčastnili a zmizli. Privolaná mestská stráž družine nerobila problémy, ale nevedela vysvetliť, kto by mohol chcieť Alathene ublížiť.
+- **Stretnutie s Alathene:** Tristanova sovička pri prieskume zazrela na streche levitujúceho mága, ktorý pomocou vodného elementála hasil požiare. Po boji Alathene prijala družinu, poďakovala sa jej a darovala jej dva zvitky kúziel: **Vyčerpanie** a **Abi-dalzimovo strašlivé sucho**. Počas stretnutia zostala za závesom a neposkytla informácie o útočníkoch ani ich motíve.
+- **Vanrakova história:** Cestou do hostinca Zlomený drevec Uriam porozprával družine o Vanrakovi, predkovi Alathene, ktorý podľa jeho slov pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Po ústupe do Podhoria a neskorších útokoch Vanrak zmizol a jeho osud zostal neznámy. Uriam spomenul aj rodinnú tradíciu posielať výpravy do Podhoria a zvláštnosť dedenia majetku mimo mesta. Ide o Uriamovo podanie, ktoré zatiaľ nie je nezávisle overené.
+- **Rozdelenie družiny:** Po ubytovaní v Zlomenom drevci sa členovia družiny rozišli. Kalten navštívil Sieň spravodlivosti, chrám Tyra, kde hľadal rozhrešenie a preveroval Thalazarovu povahu. Gorim sa pokúsil získať povolenie na čarovanie, no úrad žiadosti pre aktuálnu magickú krízu súvisiacu s teleportáciou nevybavoval. Neskôr nakúpil chýbajúce vybavenie, magické suroviny a miestne špeciality. Tristan zostal v hostinci.
+- **Večer:** Gorim si vyčaroval familiára v podobe pestrofarebného papagája, ktorého videl na trhu, a študoval Vajrin manuskript o meste. Na nasledujúce ráno bolo naplánované dôležité stretnutie.
+
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>

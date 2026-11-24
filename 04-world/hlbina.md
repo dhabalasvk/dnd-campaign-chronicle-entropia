@@ -16,6 +16,8 @@ Podľa jeho pozorovania obyvatelia bežne nenosia zbrane a bezpečnosť zabezpe�
 
 Podľa Gorimovho zápisu je mágia v meste zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Presné znenie pravidiel ani názov cechu zatiaľ nie sú známe.
 
+Počas návštevy úradu 19. septembra 1499 DR Gorimovi odmietli vybaviť povolenie na čarovanie. Ako dôvod uviedli aktuálnu magickú krízu súvisiacu s teleportáciou a pozastavenie vybavovania takýchto žiadostí. Nie je známe, dokedy toto opatrenie platilo ani či sa týkalo všetkých žiadateľov.
+
 ## Obrana mesta
 
 - V meste sa nachádza sedem vysokých sôch sahuagínov.
@@ -32,15 +34,36 @@ Gorim pri prehliadke mesta zaznamenal:
 - chrámy ľudských bohov;
 - široké a rušné bulváre.
 
+Družina sa 19. septembra 1499 DR ubytovala v hostinci **Zlomený drevec**.
+
+**Sieň spravodlivosti** je chrám Tyra. Kalten ju navštívil, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril, čo bol zač Thalazar.
+
+## Rod Alathene Mesačného svitu a Vanrak
+
+Nasledujúce informácie pochádzajú z rozprávania Uriama, ktoré Gorim zaznamenal 19. septembra 1499 DR. V kronike zatiaľ nie sú nezávisle potvrdené.
+
+Jeden z predkov Alathene, Vanrak, podľa Uriama zavrhol Selune a obrátil sa na Shar. Vybudoval si armádu žoldnierov. Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu. Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu; pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune. Útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť. Útoky napokon prestali, no Vanrakov osud zostal neznámy. Uriam uviedol, že sa to stalo približne pred 300 rokmi.
+
+Podľa Uriamovho rozprávania má rod aj ďalšie zvláštnosti: majetok dedí vždy niekto žijúci mimo mesta a rodina dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude.
+
 ## Udalosti pred vilou Alathene Mesačného svitu
 
-19. septembra 1499 DR sa pred vilou Alathene Mesačného svitu, príslušníčky starého a významného rodu, zhromaždil dav s pochodňami. Dav ju obviňoval z paktovania sa so zlom, ale Gorim nezaznamenal konkrétne dôkazy ani podrobnosti obvinenia. Kalten sa pokúsil situáciu upokojiť a približne polovicu davu rozohnal presviedčaním alebo zastrašovaním. Zvyšok, povzbudzovaný štváčmi, sa napokon vrhol na vilu. Zápis sa končí vo chvíli, keď sa Gorim chystal zasiahnuť kúzlom; ďalší priebeh nie je v tomto zápise zachytený.
+19. septembra 1499 DR sa pred vilou Alathene Mesačného svitu, príslušníčky starého a významného rodu, zhromaždil dav s pochodňami. Dav ju obviňoval z paktovania sa so zlom, ale Gorim nezaznamenal konkrétne dôkazy ani podrobnosti obvinenia. Kalten sa pokúsil situáciu upokojiť a približne polovicu davu rozohnal presviedčaním alebo zastrašovaním. Zvyšok, povzbudzovaný štváčmi, sa napokon vrhol na vilu.
 
-Obvinenie davu nie je potvrdením, že Alathene skutočne uzavrela pakt so zlom.
+Gorim vytvoril silovú stenu pozdĺž priečelia domu. Keď sa dav presunul k zadnej strane, družina sa dostala cez dom na zadný dvor a bránila ho pred útočiacimi mešťanmi. Snažila sa nikoho vážne nezraniť; podľa Gorimovej poznámky sa takto nesprávali dvaja strážcovia domu. Po boji Kalten ošetril zranených, hoci jednému už nebolo pomoci. Štváči, ktorí dav podnecovali, sa boja nezúčastnili a zmizli. Privolaná mestská stráž družine nerobila problémy, ale nevedela vysvetliť, kto by mohol chcieť Alathene ublížiť.
+
+Tristanova sovička pri prieskume zazrela na streche levitujúceho mága, ktorý pomocou vodného elementála hasil požiare. Po boji Alathene prijala družinu, poďakovala sa jej a darovala jej dva zvitky kúziel: Vyčerpanie a Abi-dalzimovo strašlivé sucho. Počas stretnutia zostala za závesom a neposkytla informácie o útočníkoch ani ich motíve.
+
+Gorim usúdil, že Alathene nejaví záujem o dianie v meste a väčšinu času trávi doma. Jeho domnienka, že útok mohol súvisieť s majetkom, nebola potvrdená.
+
+## Ďalšie pozorovania
+
+Gorim si všimol, že miestne obchody tlačia papierové reklamy a rozhadzujú ich po uliciach. Považoval to za zbytočné plytvanie.
 
 ## Súvisiace záznamy
 
 - [Alathene Mesačný svit](../03-characters/minor/npc-012-alathene-mesacny-svit.md)
+- [Vanrak](../03-characters/minor/npc-013-vanrak.md)
 - [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
 - [Čiernoprútova veža](locations.md#čiernoprútova-veža)
 
@@ -49,3 +72,4 @@ Obvinenie davu nie je potvrdením, že Alathene skutočne uzavrela pakt so zlom.
 - [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
