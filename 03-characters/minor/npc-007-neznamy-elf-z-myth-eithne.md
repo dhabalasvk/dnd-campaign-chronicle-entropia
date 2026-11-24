@@ -23,6 +23,10 @@ Honosne odetý elf. Jeho meno družine neoznámil.
 
 Vyprevadil družinu z mesta, požehnal ju a zabezpečil jej presun do Hlbiny. Keď si Gorim odtrhol kvety z údolia, upozornil ho, že cestu späť už nenájde.
 
+## Časová os
+
+- **Eleint 19th, 1499 DR:** Vyprevadil družinu z Myth Eithné, udelil jej požehnanie a pomocou jednorožca ju preniesol do Hlbiny. [Sedenie 002](../../01-source-sessions/20210103-002-Myth_Eithne.md)
+
 ## Otvorené otázky
 
 - Aké je jeho meno a skutočná identita?
