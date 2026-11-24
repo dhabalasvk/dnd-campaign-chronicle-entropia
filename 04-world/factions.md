@@ -27,3 +27,23 @@
 - **Popis:** Označenie nepriateľov, s ktorými družina bojovala na nádvorí a vnútri Čiernoprútovej veže. V zápise sa spomínajú aj postavy s bielymi maskami a bojovníci s prázdnou tvárou.
 - **Stav informácie o ich príslušnosti a pôvode:** Neznáme.
 - **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+
+
+## Bedlivý rád strážcov a magikov
+
+- **Stav:** Potvrdená existencia; ďalšie podrobnosti obmedzené
+- **Popis:** Inštitúcia v Hlbine, v ktorej Gorim žiadal o povolenie na čarovanie. Jej šéfkou je podľa Bronwyn Ulkoria Kameňodreň. Gorim uviedol, že pri jeho predchádzajúcej návšteve konali podľa Vajriných nariadení.
+- **Súvisiace záznamy:** [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md); [Vajra Safahr](../03-characters/important/npc-010-vajra-safahr.md)
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+## Cech prekladateľov
+
+- **Stav:** Spomenutý; ďalšie podrobnosti neznáme
+- **Popis:** Elminster odporučil Gorimovi obrátiť sa na tento cech s prepisom neznámeho jazyka veliteľky prepadovej jednotky. Družina ho zatiaľ nenavštívila.
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+## Nová Olamova akadémia hudby a iných umení
+
+- **Stav:** Spomenutá; ďalšie podrobnosti neznáme
+- **Popis:** Inštitúcia, ktorej absolventom sa podľa vlastných slov predstavil bard, ktorého Gorim počul v hostinci v Hlbine. Jej presný názov a ďalšie informácie nie sú v zápise nezávisle overené.
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
