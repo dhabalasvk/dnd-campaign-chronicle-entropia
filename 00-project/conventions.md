@@ -148,7 +148,9 @@ Keep the following files as focused registers:
 - `04-world/hlbina.md` – dedicated record for Hlbina, the campaign's central city.
 - `04-world/factions.md` – organizations, groups, orders, and factions.
 - `04-world/items.md` – significant objects, artifacts, equipment, and other notable items.
-- `04-world/lore.md` – history, customs, beliefs, world rules, and other setting information explicitly present in the notes.
+- `04-world/lore.md` – cosmology, magic phenomena, broader history, religions, threats, and other general setting information explicitly present in the notes.
+- `03-characters/party.md` – overview of player characters, separate from the NPC register.
+- `06-campaign/active-threads.md` – current campaign state, significant investigations, leads, and unresolved questions.
 
 For each entry, use a consistent structure:
 
