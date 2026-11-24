@@ -54,14 +54,12 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - **Rozdelenie družiny:** Po ubytovaní v Zlomenom drevci sa členovia družiny rozišli. Kalten navštívil Sieň spravodlivosti, chrám Tyra, kde hľadal rozhrešenie a preveroval Thalazarovu povahu. Gorim sa pokúsil získať povolenie na čarovanie, no úrad žiadosti pre aktuálnu magickú krízu súvisiacu s teleportáciou nevybavoval. Neskôr nakúpil chýbajúce vybavenie, magické suroviny a miestne špeciality. Tristan zostal v hostinci.
 - **Večer:** Gorim si vyčaroval familiára v podobe pestrofarebného papagája, ktorého videl na trhu, a študoval Vajrin manuskript o meste. Na nasledujúce ráno bolo naplánované dôležité stretnutie.
 
-  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
-
-
-## Eleint 19th, 1499 DR (19. 9. 1499) – večer v hostinci
-
 - Gorim sa pôvodne chcel venovať štúdiu pojednania o Hlbine, no pozornosť mu odviedli hostia v hostinci a napokon aj bard, ktorý sa predstavil ako absolvent „Novej Olamovej akadémie hudby a iných umení“. Gorim si z jeho rozprávania odniesol viac informácií o obyvateľoch Hlbiny a ich povahe než zo samotného manuskriptu.
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)</sub>
+
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
+
 
 ## Eleint 20th, 1499 DR (20. 9. 1499) – stretnutie s Elminsterom a audiencia u Laeral
 
