@@ -84,3 +84,25 @@ Záznamy obsahujú iba informácie uvedené v zdrojových sedeniach. Neznáme ge
 - **Popis:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom 20. septembra 1499 DR pri pátraní po informáciách o nepriateľovi.
 - **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md)
 - **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+
+## Bedlivý rád strážcov a magikov
+
+- **Stav:** Potvrdená existencia
+- **Popis:** Inštitúcia v Hlbine, ktorej šéfkou je podľa Bronwyn Ulkoria Kameňodreň.
+- **Súvisiace záznamy:** [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+## Hlbinský palác
+
+- **Stav:** Potvrdené
+- **Popis:** Centrum miestnej byrokracie, v ktorom družina absolvovala audienciu u Laeral Striebrorukej 20. septembra 1499 DR.
+- **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+
+## Zdroj znalostí
+
+- **Stav:** Potvrdené
+- **Popis:** Chrám Oghmy, boha vedomostí, ktorý navštívil Gorim s Elminsterom pri pátraní po informáciách o nepriateľovi.
+- **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
