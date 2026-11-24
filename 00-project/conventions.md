@@ -7,6 +7,8 @@ These conventions define how the Entropia campaign chronicle is written, organiz
 - Project documentation and structured records are written in Slovak, unless a proper name or source quotation requires another language.
 - Keep the author's original narrative voice in corrected session notes.
 - Correct grammar, spelling, typos, punctuation, capitalization, and clearly faulty phrasing.
+- In `02-corrected-sessions/`, make only linguistic corrections: no content additions or deletions, no structural changes, no added context, and no date normalization.
+- Preserve all dates exactly as they appear in the source, including Gregorian dates in parentheses (for example `(23.9.1499)`).
 - Do not change meaning, facts, chronology, emphasis, characterization, or tone.
 - Preserve humor, irony, expressive language, colloquialisms, and intentional informal wording.
 - Do not summarize or embellish session notes.
@@ -51,6 +53,8 @@ The chronicle is narrated from the perspective of **Gorim**, the player's charac
 - Put corrected copies in `02-corrected-sessions/`.
 - Use the same standardized filename for the corrected copy to make the relationship obvious.
 - A corrected file contains the complete corrected session, not a summary or excerpt.
+- Preserve the source's structure and all content; only language-level corrections are allowed.
+- Preserve every date exactly as written in the source, including parenthetical Gregorian dates. Do not convert, standardize, add, or remove dates.
 - Do not add unsupported headings, dates, scene descriptions, or context.
 - If the source contains an unclear passage, preserve it as faithfully as possible and note the issue separately.
 
@@ -162,7 +166,8 @@ Do not add generic D&D setting information unless it is explicitly present in th
 
 - `05-timeline/timeline.md` is a readable chronological narrative of events in the campaign world, not a session index, event database, or list of metadata fields.
 - Organize the timeline by **in-world day**: one heading per date, with that day's events listed underneath in their chronological order.
-- Combine events from different session notes under the same in-world date when they happened on that day. Do not make a separate section for each session.
+- There must be exactly one main date heading for each in-world day, regardless of how many session notes cover that day.
+- Combine events from different session notes under the same in-world date, appending later events to the existing date section in chronological order. Never create duplicate main headings for the same date or session-specific subheadings just to separate sessions.
 - If a date is unknown, use a clearly labelled `Dátum neznámy` heading and place it where chronology supports; do not guess a date.
 - Use consecutive, concise bullet points. Write naturally, explaining what happened without repetitive labels such as `Udalosť`, `Stav`, `Zúčastnené postavy`, `Miesto`, or `Zdroj`.
 - Mention characters and places naturally in the prose and link to their profiles or location records when useful.
@@ -170,7 +175,7 @@ Do not add generic D&D setting information unless it is explicitly present in th
 - Attribute claims, interpretations, and suspicions in the prose itself. Do not add a status field to every bullet.
 - Use only in-world dates from the notes. Never calculate or invent missing dates.
 - Preserve the known order of events, but do not imply a precise sequence when the source does not establish one.
-- Keep real-world session/play dates separate from in-world dates. Write every known in-world date in the Forgotten Realms calendar format `Eleint 20th, 1499 DR`; do not add a Gregorian equivalent in parentheses or switch to Slovak Gregorian date wording.
+- Keep real-world session/play dates separate from in-world dates in the timeline and structured records. In corrected session copies, however, preserve the source's date wording and parenthetical Gregorian dates exactly; do not normalize them.
 
 ## 9. Linking and cross-references
 
@@ -192,7 +197,9 @@ Do not add generic D&D setting information unless it is explicitly present in th
 ## 11. Change management
 
 - Never modify the contents of files in `01-source-sessions/`. User-approved filename normalization is allowed only if original blob contents are preserved and all cross-references are updated.
+- Before any repository write for a session, show the complete proposed corrected text and correction log to the user and wait for explicit approval.
 - Make the smallest reasonable set of changes for each session.
+- Commit the corrected session and all related structured updates for that session together in one Git commit.
 - Do not rewrite unrelated records or reformat the entire repository without a reason.
 - Keep the character register and individual character files synchronized.
 - Summarize created and modified files after each batch.

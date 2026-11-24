@@ -39,7 +39,7 @@ The repository documents the campaign from the perspective of a **player charact
 - Files in `01-source-sessions/` are original source material. **Never change their contents, delete them, or replace them with corrected text.** Their paths may be renamed only to apply or maintain the agreed filename convention; preserve the original Git blob/content.
 - Corrected versions belong in `02-corrected-sessions/`.
 - Use the same standardized filename for the corresponding corrected session as for its source session.
-- Session filenames use `NNN-DD.MM.YYYY-title.md`, for example `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`. `NNN` is the three-digit session number, followed by the real-world session date and the existing descriptive title. Preserve the title; do not infer or change dates. For in-game dates in corrected session records, character profiles, world records, and the campaign timeline, consistently use the Forgotten Realms calendar format `Eleint 20th, 1499 DR`. Do not append a Gregorian date in parentheses or use Slovak Gregorian date wording. Keep real-world session dates only in session filenames and source references. Never edit the immutable source-session files.
+- Session filenames use `NNN-DD.MM.YYYY-title.md`, for example `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`. `NNN` is the three-digit session number, followed by the real-world session date and the existing descriptive title. Preserve the title and the dates already present; do not infer, normalize, convert, or remove dates. In corrected session text, preserve every in-world and Gregorian date exactly as it appears in the source, including parenthetical dates such as `(23.9.1499)`. Corrected copies are language-corrected versions, not date-standardized or restructured editions. In structured world records and the campaign timeline, use the Forgotten Realms calendar format for in-world dates where established by the project. Keep real-world session dates in filenames and source references. Never edit the immutable source-session files.
 - Do not silently replace source material with a corrected version.
 - If a source file is empty, unreadable, incomplete, or appears to be duplicated, report the issue instead of reconstructing its contents.
 
@@ -62,7 +62,7 @@ When correcting a session note, correct:
 - If a sentence is ambiguous and correcting it would require guessing its intended meaning, leave it unchanged and list it under ambiguities for the user.
 - If a stylistic change could alter emphasis, tone, characterization, or meaning, prefer the original wording.
 
-The corrected session should remain recognizably the author's text, with language errors fixed—not become an AI rewrite.
+The corrected session should remain recognizably the author's text, with language errors fixed—not become an AI rewrite. In `02-corrected-sessions/`, make only spelling, typo, grammar, punctuation, capitalization, and clearly linguistic/stylistic corrections. Do not make structural edits, add or remove content, add context, normalize dates, or otherwise alter the note. Preserve its original structure and all information. If a proposed change goes beyond language correction, do not make it without the user's explicit approval.
 
 ## 5. Evidence, attribution, and uncertainty
 
@@ -140,17 +140,18 @@ Do not create duplicate records. Search existing project files before adding a n
 For each session:
 1. Read the complete original source file.
 2. Check relevant existing character and world records to avoid duplicates and preserve continuity.
-3. Create or update the corrected copy in `02-corrected-sessions/`.
-4. Extract only information supported by that session.
-5. Create or update relevant character records and the character register.
-6. Update relevant world files: locations, factions, items, and lore.
-7. Add supported events to the in-world day-based timeline.
-8. Update personal timelines of NPCs affected by the session.
-9. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.
-10. Check that every new or changed structured fact cites its source session.
-11. Verify that the original source file remains untouched.
+3. Prepare the complete language-corrected text and a correction log. Show both to the user and wait for explicit approval before writing anything to the repository.
+4. After approval, create or update the corrected copy in `02-corrected-sessions/`.
+5. Extract only information supported by that session.
+6. Create or update relevant character records and the character register.
+7. Update relevant world files: locations, factions, items, and lore.
+8. Add supported events to the in-world day-based timeline.
+9. Update personal timelines of NPCs affected by the session.
+10. Record ambiguities, contradictions, uncertain identities, and unresolved references for the user.
+11. Check that every new or changed structured fact cites its source session.
+12. Verify that the original source file remains untouched.
 
-Update only files affected by the current session. Do not regenerate or rewrite the entire knowledge base for every session.
+Update only files affected by the current session. Do not regenerate or rewrite the entire knowledge base for every session. Commit all repository changes for one processed session (the approved corrected copy and its related structured updates) together in a single Git commit. Verify the commit and the unchanged source file before reporting completion.
 
 ## 11. Expected output for each processed session
 
