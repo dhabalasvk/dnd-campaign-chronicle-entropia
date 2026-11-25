@@ -19,6 +19,10 @@ This repository maintains the player-facing D&D 5e campaign chronicle **Entropia
 ## Approval and safety boundaries
 
 - Show the complete proposed corrected session and correction log and wait for the user's explicit approval before writing session-related content to the repository.
+- If a corrected session already exists, compare it with the source first and propose only specific remaining language errors or unintended deviations; do not automatically produce a competing full rewrite.
+- In test, dry-run, or preview mode, make no file, Git, or remote-state changes. First identify the rules and materials reviewed, then present evidence-based proposals and uncertainty classifications. Do not propose a branch or commit unless requested.
+- Verify repository root, current branch, and a clean worktree before state-changing operations. Stop on unexpected or ambiguous Git state; never reset, clean, overwrite, or discard local changes.
+- Compare dates directly in source and corrected files. Never infer a missing date from differing formats or convert/normalize dates; quote both excerpts when uncertain.
 - Do not treat approval of wording as approval to merge. Never merge a pull request without explicit merge approval.
 - Keep all changes for one processed session in one session branch and one pull request, following the project workflow.
 - Preserve the user's editorial constraints: no invented campaign facts, no DM-only information, and no content or structural edits to corrected session copies beyond permitted language corrections.
