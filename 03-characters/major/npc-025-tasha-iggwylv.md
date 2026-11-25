@@ -1,8 +1,8 @@
-# Natasha aka Tasha aka Iggwylv
+# Natasha aka Tasha aka Iggwilv
 
 - **ID:** npc-025
 - **Kategória:** major
-- **Iné mená:** Natasha; Tasha; Iggwylv
+- **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
 - **Posledný známy stav:** Podľa informácií sprostredkovaných Elminsterom by sa mala zdržiavať v Háde; jej aktuálny stav nie je nezávisle potvrdený.
 
@@ -20,7 +20,7 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 
 ## Interakcie s družinou
 
-Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus o dohodu; družina zvažovala využiť Kubickú bránu z Halagaru.
+Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus o dohodu. Eleint 24th, 1499 DR sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 ## Vzťahy a väzby
 
@@ -33,13 +33,14 @@ Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus
 ## Časová os
 
 - **Eleint 23rd, 1499 DR:** Elminster družine sprostredkoval informácie o Tashinom autorstve *Demonomiconu*, jej úlohe pri spútaní démona a možnom pobyte v Háde. Družina sa rozhodla zvážiť jej vyhľadanie. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Eleint 24th, 1499 DR:** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. Uriam nevedel nič konkrétne o spojení svojho otca s Iggwilv, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 ## Otvorené otázky
 
 - Kde sa Tasha v skutočnosti nachádza?
 - Aké sú jej ciele a aké podmienky by si stanovila za pomoc?
 - Aký bol jej vzťah s Uriasom a prečo sa skončil?
-- Je možné kontaktovať ju pomocou Kubickej brány z Halagaru?
+- Aké podmienky by si stanovila za pomoc proti Uriasovi?
 
 ## Zdroje
 
