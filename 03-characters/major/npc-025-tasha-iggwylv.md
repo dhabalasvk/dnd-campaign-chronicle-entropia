@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný známy stav:** Podľa informácií sprostredkovaných Elminsterom by sa mala zdržiavať v Háde; jej aktuálny stav nie je nezávisle potvrdený.
+- **Posledný známy stav:** Podľa informácií sprostredkovaných Elminsterom by sa mala zdržiavať v Háde. Eleint 25th, 1499 DR družina otvorila portál, ktorý mal viesť priamo k nej, no po prechode sa ocitla v cele v neznámej veži. S Iggwilv sa zatiaľ nestretla.
 
 ## Opis
 
@@ -20,7 +20,7 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 
 ## Interakcie s družinou
 
-Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus o dohodu. Eleint 24th, 1499 DR sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus o dohodu. Eleint 24th, 1499 DR sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)\n\nEleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, ktorý mal viesť priamo k Iggwilv. Družina ním prešla, no ocitla sa v cele v neznámej kamennej veži. Stretnutie s Iggwilv sa zatiaľ neuskutočnilo. [Sedenie 020](../../01-source-sessions/${src})
 
 ## Vzťahy a väzby
 
@@ -33,7 +33,7 @@ Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus
 ## Časová os
 
 - **Eleint 23rd, 1499 DR:** Elminster družine sprostredkoval informácie o Tashinom autorstve *Demonomiconu*, jej úlohe pri spútaní démona a možnom pobyte v Háde. Družina sa rozhodla zvážiť jej vyhľadanie. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
-- **Eleint 24th, 1499 DR:** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. Uriam nevedel nič konkrétne o spojení svojho otca s Iggwilv, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+- **Eleint 24th, 1499 DR:** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. Uriam nevedel nič konkrétne o spojení svojho otca s Iggwilv, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)\n- **Eleint 25th, 1499 DR:** Družina použila Kubickú bránu a prešla portálom do Hádu, ktorý mal viesť priamo k Iggwilv. Po prechode sa ocitla v cele; k stretnutiu s ňou zatiaľ nedošlo. [Sedenie 020](../../01-source-sessions/${src})
 
 ## Otvorené otázky
 
@@ -44,4 +44,4 @@ Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus
 
 ## Zdroje
 
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [${src}](../../01-source-sessions/${src})
