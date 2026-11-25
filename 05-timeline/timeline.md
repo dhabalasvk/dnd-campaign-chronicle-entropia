@@ -232,6 +232,13 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Vajra družine oznámila, že Beatry si vzali ľudia pracujúci pre jedného zo zahalených lordov. Gorimovo podozrenie padlo na Corylusa Thana, Beatryinho predchádzajúceho zamestnávateľa; totožnosť týchto ľudí ani spojenie s Thanom nie sú potvrdené.
 - Družina prenocovala v celách adeptov priamo v Čiernoprútovej veži. Gorim identifikoval predmety nájdené v tuneloch – iounský kameň, koženú zbroj a masívny luk; zápis neuvádza výsledky identifikácie iounského kameňa. Za použiteľný pre družinu považoval iba nemagický luk. Gorim sa so Zaryxom dohodol, že sa za zlaťák stane jeho familiárom. Kalten mal vážny rozhovor so svojím mečom.
 
+- Po oslobodení z cely družina preskúmala priľahlú miestnosť s veľkým množstvom krvi. Kalten v nej svojimi božskými zmyslami vnímal intenzívne utrpenie a prítomnosť duchov umučených ľudí, s ktorými nebolo možné komunikovať. Rozhodol sa vykonať očistný rituál.
+- Gorim zoslal na Kaltena kúzlo *Predtucha* a následne rituálne vytvoril *Raryho telepatické puto*. Začal tiež povolávať späť Zaryxa. Tristan medzitým zabezpečil omráčeného Dretcha za silovou bariérou v cele a vyslal sovičku na prieskum.
+- Tristanova sovička objavila ďalších Dretchov a zachytila výkriky bolesti v elfštine. Družina prerušila prípravu rituálov a vyrazila za ich zdrojom. Po prekvapivom útoku porazila Dretchov; v predsieni mučiarne následne väčšinu strážnych démonov omámil Gorimov *Hamringov hypnovzor* a zvyšných družina porazila.
+- V hlavnej sále mučiarne sa družina stretla s dvoma Nycalothmi, troma tieňovými démonmi, Yagnolothom a Oinolothom. Na konci sedenia boli Yagnoloth a Oinoloth porazení, no obaja Nycalothi zostávali nažive a boj pokračoval. Nie je známe, komu patrili výkriky v elfštine ani či sa družine podarilo nájsť alebo zachrániť ich pôvodcu.
+
+  <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
+
   <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
 
 ## Eleint 25th, 1499 DR
