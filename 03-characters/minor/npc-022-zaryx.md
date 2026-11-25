@@ -34,7 +34,7 @@ Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informá
 
 ## Otvorené otázky
 
-- Kde sa Zaryx nachádza po udalostiach v obchode?
+- Dá sa Zaryx po zásahu plameňmi v cele privolať späť?
 - Čo vie o ďalších Kasvinových pokusoch a zariadení?
 
 ## Zdroje
