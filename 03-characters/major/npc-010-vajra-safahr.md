@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku a zistila, že slúžila na uchovávanie duší bývalých Čiernych prútov. Ďalší stav nie je v dostupných zápisoch uvedený.
+- **Posledný známy stav:** Eleint 24th, 1499 DR sa stretla s družinou v žalári Čiernoprútovej veže. Po útoku strážnych golemov bola otrasená; podľa Gorimovho záveru Čierny prút už nedokázal ovládať staré Khelbenove konštrukty. Ďalší stav nie je v dostupných zápisoch uvedený.
 
 ## Opis
 
@@ -23,6 +23,10 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Vajra družine povedala, že pred rokmi bola učeníčkou a milenkou vtedajšieho Čierneho prúta, Samarka. Počas pokusu o prevrat vedeného rebelantským mágom Samark zahynul a Vajra padla do zajatia. Po vyslobodení sa pomstila tým, že pomocou kúzla „spektrálni vlci čierneho lovu“ zabila vodcu povstania. Ide o jej vlastné podanie udalostí.
 - Podľa Vajry Čierny prút v posledných rokoch postupne stráca svoju moc. Palica je zároveň odznakom jej postavenia a slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
 - Vajra požiadala družinu, aby diskrétne zistila príčinu slabnutia Čierneho prúta a možnosti nápravy. Elminster jej s tým nevedel poradiť.
+- Po zadržaní družiny Šedými rukami ju vypočula v žalári Čiernoprútovej veže. Kritizovala jej postup v dome sklárskeho majstra, no po vypočutí vysvetlenia jej vrátila zabavené veci. Družina jej ukázala mapu Hlbiny s vyznačenými miestami, ktoré považovala za významné napájadlá, a požiadala ju o ich ochranu pred možným otrávením. Kalten ju informoval o podozrení voči niektorým príslušníkom Šedých rúk; toto podozrenie nebolo potvrdené.
+- Vajra uviedla, že Del zmizol a od útoku na vežu sa správal čudne. Pátranie po ňom pokračuje.
+- Ponúkla družine výber medzi výpravou do Hádu na záchranu moci Čierneho prúta a zásahom proti Agralakovmu komplotu. Družina si vybrala výpravu do Hádu a Vajra sa zaviazala zabezpečiť jej potrebné vybavenie po odpočinku.
+- Pri odchode zaútočili na družinu a Vajru strážne golemy, ktoré ignorovali jej príkazy. Dvere výsluchovej miestnosti sa na jej príkaz neotvorili; Vajre sa napokon podarilo otvoriť cestu iným spôsobom. Po úniku bola otrasená. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 - Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku, ktorú družina priniesla z obchodu Tajuplné tajomstvá. Zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov a že ich prítomnosť v nej spôsobovala postupnú stratu moci Čierneho prúta. Ampulka v lebke chýbala, ale družina našla dôkazy, že bola vybratá len nedávno. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Interakcie s družinou
@@ -35,7 +39,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Elminster:** Družina si všimla ich familiárny vzťah; jeho povaha nie je potvrdená.
 - **Samark:** Podľa Vajry bol jej niekdajším učiteľom a milencom.
-- **Družina:** Požiadala ju o pomoc a neskôr jej zverila pátranie po príčine slabnutia Čierneho prúta.
+- **Družina:** Požiadala ju o pomoc a neskôr jej zverila pátranie po príčine slabnutia Čierneho prúta. V sedení 019 jej oznámila podozrenie voči niektorým Šedým rukám a prijala jej ponuku vydať sa do Hádu zachrániť moc Čierneho prúta.
 
 ## Postoj k družine
 
@@ -51,6 +55,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Eleint 20th, 1499 DR:** Družine vysvetlila okolnosti svojho nástupu do úradu a zverila jej pátranie po príčine slabnutia Čierneho prúta. Nasmerovala ju do Zívajúceho portálu, aby tam získala informácie o obchode Tajuplné tajomstvá. [Sedenie 007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 - **Eleint 23rd, 1499 DR:** Preskúmala železnú Balorovu lebku prinesenú družinou a zistila, že uchovávala duše bývalých Čiernych prútov. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 - **Eleint 24th, 1499 DR:** Súhlasila, že družine poskytne Kubickú bránu na cestu za Iggwilv. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+- **Eleint 24th, 1499 DR:** Vypočula družinu v žalári veže, ponúkla jej výpravu do Hádu a po útoku strážnych golemov s ňou unikla z výsluchovej miestnosti. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 ## Otvorené otázky
 
@@ -65,3 +70,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [007-18.02.2021-Den_blystivych_mecov.md](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- [019-30.06.2021-Grilovanie_u_Vajry.md](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
