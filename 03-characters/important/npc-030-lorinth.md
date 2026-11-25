@@ -38,7 +38,7 @@ Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho pre
 
 ## Časová os
 
-- **Eleint 24th, 1499 DR:** Družina sa s Lorinthom stretla v stokách po boji s jeho prenasledovateľmi. Lorinth jej poskytol informácie o Agralakovi a tajomnom zadávateľovi a eskortoval ju k tajnému východu na povrch. [Sedenie 018](../../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Eleint 24th, 1499 DR:** Družina sa s Lorinthom stretla v stokách po boji s jeho prenasledovateľmi. Lorinth jej poskytol informácie o Agralakovi a tajomnom zadávateľovi a eskortoval ju k tajnému východu na povrch. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
 ## Otvorené otázky
 
