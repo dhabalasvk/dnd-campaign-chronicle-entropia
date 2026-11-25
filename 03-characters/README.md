@@ -44,6 +44,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-026 | Draven | minor | Sedenie 013 | [Profil](./minor/npc-026-draven.md) |
 | npc-027 | Dellov otec (meno neznáme) | important | Sedenie 013 | [Profil](./important/npc-027-dellov-otec.md) |
 | npc-028 | Kraken | minor | Sedenie 015 | [Profil](./minor/npc-028-kraken.md) |
+| npc-029 | Illina Draslen | important | Sedenie 017 | [Profil](./important/npc-029-illina-draslen.md) |
 
 ## Pravidlá registra
 

@@ -110,9 +110,9 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 ### Dusivé spóry v podzemí
 
 - **Stav:** Pozorované javy potvrdené; pôvod a povaha spór neznáme
-- **Popis:** V dome sklárskeho majstra sa nachádzala agresívna pleseň, pri ktorej dotyku sa uvoľňovali oblaky dusivých spór. V stokách družina narazila na spóry, ktoré sa podobali tým z domu. Usádzali sa v Gorimovej rane a začali ju rozožierať. Ocot z alchymistického džbánu pôsobil lepšie než čistá voda, no ranu napokon vyliečil Kalten. Spóry sa postupne hromadili vo vzduchu a obmedzovali dohľad. Tristan pozoroval, že sa vyhýbajú ohňu z lampáša a pochodne. Nie je potvrdené, či ide o ten istý druh spór alebo či majú spoločný pôvod.
+- **Popis:** V dome sklárskeho majstra sa nachádzala agresívna pleseň, pri ktorej dotyku sa uvoľňovali oblaky dusivých spór. V stokách družina narazila na spóry, ktoré sa podobali tým z domu. Usádzali sa v Gorimovej rane a začali ju rozožierať. Ocot z alchymistického džbánu pôsobil lepšie než čistá voda, no ranu napokon vyliečil Kalten. Spóry sa postupne hromadili vo vzduchu a obmedzovali dohľad. Tristan pozoroval, že sa vyhýbajú ohňu z lampáša a pochodne. Nie je potvrdené, či ide o ten istý druh spór alebo či majú spoločný pôvod. V sedení 017 Gorim zistil, že spóry v danej oblasti stúpajú zo zelenej vody.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); ${srcLink}
 
 ## História a významné udalosti
 
@@ -175,6 +175,13 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Popis:** Počas útoku v Tajuplných tajomstvách sa z tela zavraždeného gnóma vynoril démon, ktorého družina porazila. Predtým bol podľa následného zistenia družiny spútaný v schránke. Jeho meno ani ďalší pôvod nie sú v zápisoch uvedené.
 - **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md); [Demonomicon](items.md#demonomicon)
 - **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+### Premeny väzňov a zelená voda
+
+- **Stav:** Pozorovanie družiny a tvrdenia oslobodených väzňov; príčina neznáma
+- **Popis:** V podzemí sa nachádza nazelenalo svietiaca voda, z ktorej podľa Gorimovho pozorovania stúpajú spóry. Oslobodení väzni tvrdili, že ľudia odvedení k tejto vode sa vracajú premenení a s červeným prísvitom v očiach. Podľa ich slov pri vode sídli niekto, kto premeny spôsobuje. Gorim pomocou Trebbeho oka zazrel v oblasti pri vode prastarého bledého Illithida s ťažkou knihou a usúdil, že by mohol byť za premeny zodpovedný. Totožnosť Illithida ani jeho zodpovednosť však nie sú potvrdené. V tej istej oblasti videl tri modré slaady pri mŕtvolách tvorov podobných elfom, ktoré označil za Shadar-kai, ďalšie bytosti známe z domu sklárskeho majstra a obrovského pavúka s veľkými potomkami. V priľahlej jaskyni družina našla dvoch mŕtvych myconidov a zvýšenú koncentráciu spór. Ich smrť pripísal Gorim plesni podľa ich stavu.
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Zdroje:** [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
 
 ## Súvisiace záznamy
 
