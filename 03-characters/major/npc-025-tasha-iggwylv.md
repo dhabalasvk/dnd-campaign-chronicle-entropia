@@ -38,7 +38,7 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 - **Eleint 23rd, 1499 DR:** Elminster družine sprostredkoval informácie o Tashinom autorstve *Demonomiconu*, jej úlohe pri spútaní démona a možnom pobyte v Háde. Družina sa rozhodla zvážiť jej vyhľadanie. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - **Eleint 24th, 1499 DR:** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. Uriam nevedel nič konkrétne o spojení svojho otca s Iggwilv, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 - **Eleint 25th, 1499 DR:** Družina použila Kubickú bránu a prešla portálom do Hádu, ktorý mal viesť priamo k Iggwilv. Po prechode sa ocitla v cele; k stretnutiu s ňou zatiaľ nedošlo. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
-- **Eleint 25th, 1499 DR:** Sorikin počas Zóny pravdy priznal, že svoj skorší príbeh o pokuse zabiť Tashu a o jej očarení vymyslel. Uviedol, že bol inkubom v Tashiných službách niekoľko rokov a že mu Tasha podľa jeho slov nedovolila zomrieť. Jeho nové tvrdenia nie sú nezávisle potvrdené. [Sedenie 024](../../01-source-sessions/${source})
+- **Eleint 25th, 1499 DR:** Sorikin počas Zóny pravdy priznal, že svoj skorší príbeh o pokuse zabiť Tashu a o jej očarení vymyslel. Uviedol, že bol inkubom v Tashiných službách niekoľko rokov a že mu Tasha podľa jeho slov nedovolila zomrieť. Jeho nové tvrdenia nie sú nezávisle potvrdené. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
 
 ## Otvorené otázky
 
@@ -49,4 +49,4 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 
 ## Zdroje
 
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [${source}](../../01-source-sessions/${source})
+- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
