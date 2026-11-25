@@ -228,6 +228,8 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 019 – Grilovanie u Vajry](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)</sub>
 
 
+### Sedenie 020 – Kubickou kockou do basy
+
 - Vajra sa s družinou dohodla na príprave výpravy do Hádu. Kalten jej odovzdal zoznam potrebných lektvarov, Gorim požiadal o magický štít a prilbu na porozumenie jazykom a Tristan o vyzdvihnutie opasku od Bronwyn. Po vysvetlení, že družina odíde až na druhý deň na obed, Vajra súhlasila, že vybavenie zabezpečí.
 - Vajra družine oznámila, že Beatry si vzali ľudia pracujúci pre jedného zo zahalených lordov. Gorimovo podozrenie padlo na Corylusa Thana, Beatryinho predchádzajúceho zamestnávateľa; totožnosť týchto ľudí ani spojenie s Thanom nie sú potvrdené.
 - Družina prenocovala v celách adeptov priamo v Čiernoprútovej veži. Gorim identifikoval predmety nájdené v tuneloch – iounský kameň, koženú zbroj a masívny luk; zápis neuvádza výsledky identifikácie iounského kameňa. Za použiteľný pre družinu považoval iba nemagický luk. Gorim sa so Zaryxom dohodol, že sa za zlaťák stane jeho familiárom. Kalten mal vážny rozhovor so svojím mečom.
@@ -235,6 +237,8 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
 
 ## Eleint 25th, 1499 DR
+
+### Sedenie 020 – pokračovanie
 
 - Ráno družina našla pripravené a zaplatené vybavenie, no Vajra nebola prítomná. Uriam jej neprítomnosť vysvetlil tým, že bola predvolaná k Laeral Striebrorukej; zároveň družinu upozornil, aby sa nezdržiavala, pretože si môžu poslať aj po ňu. Dell naďalej chýbal.
 - Uriam družine oznámil, že Šedé ruky v noci úspešne zaútočili na Illithidovo hniezdo a zajali Agralaka. Podľa jeho informácií kládol malý odpor a bol eskortovaný do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Družina mala obavy, že zajatie môže byť lesť, keďže podľa predchádzajúcich informácií Agralak dokáže ovplyvňovať mysle. Ide o správu sprostredkovanú Uriamom; družina sa útoku ani zajatia nezúčastnila.
