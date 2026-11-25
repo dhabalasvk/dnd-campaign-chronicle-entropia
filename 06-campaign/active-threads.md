@@ -56,7 +56,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Prečo Uriama neprekvapila možnosť, že jeho otec mal spojenie s Iggwilv?
   - Prečo portál nepriviedol družinu na očakávané miesto a kde sa nachádza cela, v ktorej sa ocitla?
 - **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## 3. Teleportačná kríza a čierna sféra pri Jantárovom chráme
 
