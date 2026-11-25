@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** Družina ju našla v dome sklárskeho majstra v plátovom brnení a celotvárovej prilbe. Po oslobodení ju vzala so sebou; po návrate do domu ju uložila do komory. Jej ďalší stav na konci sedenia nie je uvedený.
+- **Posledný známy stav:** Po udalostiach v dome sklárskeho majstra ju družina uložila do komory. Podľa informácie, ktorú Vajra poskytla v sedení 020, si ju následne vzali ľudia pracujúci pre jedného zo zahalených lordov. Jej aktuálny stav a miesto pobytu nie sú známe.
 
 ## Opis
 
@@ -16,7 +16,7 @@ V sedení 003 je uvedené, že v boji používala palcát. V sedení 014 ju dru�
 - Pomáhala v boji na nádvorí Čiernoprútovej veže aj na jej druhom poschodí.
 - V sedení 014 ju družina našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po omráčení sa ukázalo, že ide o Beatry.
 - Po prebudení bola vydesená, hovorila o smrti a prosila družinu, aby ju zabila. Podľa Gorimovho pozorovania nebola pod vplyvom kúzla; príčina jej stavu nie je známa.
-- Kalten ju opätovne omráčil. Družina ju vzala so sebou a po návrate do domu ju uložila do komory. Jej ďalší stav nie je uvedený.
+- Kalten ju opätovne omráčil. Družina ju vzala so sebou a po návrate do domu ju uložila do komory. Vajra neskôr družine povedala, že si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Totožnosť týchto ľudí ani ďalšie okolnosti nie sú známe. Gorimovo podozrenie padlo na Corylusa Thana, jej predchádzajúceho zamestnávateľa, no spojenie nie je potvrdené.
 
 ## Interakcie s družinou
 
@@ -34,7 +34,7 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 - **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. [Sedenie 001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- **Eleint 24th, 1499 DR:** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; Kalten ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. [Sedenie 014](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+- **Eleint 24th, 1499 DR:** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; Kalten ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. [Sedenie 014](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)\n- **Eleint 24th, 1499 DR:** Podľa Vajriných slov si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie na Corylusa Thana, no totožnosť únoscov nebola potvrdená. [Sedenie 020](../../01-source-sessions/${src})
 
 ## Otvorené otázky
 
@@ -48,4 +48,4 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 - [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+- [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [${src}](../../01-source-sessions/${src})
