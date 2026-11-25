@@ -133,8 +133,8 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 
 ## 7. Pátranie v stokách pod domom sklárskeho majstra
 
-- **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa spolu s pätnástimi oslobodenými väzňami preplížila z oblasti zelenej vody a dostala sa k tajnému východu na povrch, ktorý jej ukázal Lorinth. Väzňov prepustila a vydala sa do Čiernoprútovej veže, no cestou ju zadržali Šedé ruky a odviezli na vypočúvanie. Na konci sedenia povoz zastavoval pred vežou; družina ešte nebola vypočutá. Družina má zároveň od Lorintha sprostredkované informácie o Agralakovi a požiadala o stretnutie s jeho tajomným zadávateľom.
+- **Stav:** Otvorená
+- **Posledný známy stav:** Družina sa spolu s pätnástimi oslobodenými väzňami dostala na povrch a následne ju zadržali Šedé ruky. Po vypočúvaní u Vajry sa rozhodla uprednostniť výpravu do Hádu na záchranu moci Čierneho prúta. Pátranie v stokách a pri zelenej vode zatiaľ nemá potvrdený ďalší postup; jeho pokračovanie zostáva otvorené.
 - **Potvrdené udalosti a poznatky:**
   - Vstup do stôk sa nachádza za ilúziou záchoda v dome sklárskeho majstra. K vstupu viedli krvavé šmuhy a niekto tadiaľ odtiahol omráčených služobníkov.
   - Stoky tvoria labyrint. Družina v nich stratila orientáciu a Kalten začal zakresľovať mapu.
@@ -167,16 +167,16 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
   - Družina sa rozhodla ísť do Čiernoprútovej veže informovať Vajru o udalostiach v dome sklárskeho majstra a zistiť, čo sa stalo s Beatry. Cestou ju zadržali Šedé ruky pre mŕtvoly zanechané v dome. Družina odovzdala zbrane a ďalšie bojové predmety a bola odvezená na vypočúvanie do veže.
   - Na konci sedenia družina ešte nebola vypočutá. Jej ďalší postup v súvislosti s Illithidovým brlohom a návratom do stôk nie je známy.
 - **Tvrdenia a domnienky:** Spóry v stokách sa podobali tým z domu sklárskeho majstra, no ich totožnosť ani spoločný pôvod nie sú potvrdené. Výpovede väzňov o premene ľudí pri zelenej vode a o niekom, kto ju spôsobuje, nie sú nezávisle overené. Gorimova identifikácia prastarého Illithida ako pôvodcu premien je jeho záver z pozorovania cez Trebbeho oko. Predpoklad, že sa kanál napája na more, je iba domnienkou.
-- **Možné stopy / ďalšie kroky:** Zistiť výsledok vypočúvania v Čiernoprútovej veži; rozhodnúť, či sa družina vráti do stôk a preskúma oblasť zelenej vody alebo Illithidov brloh; preveriť Lorinthove informácie o Agralakovi a počkať na prípadné sprostredkovanie stretnutia s jeho tajomným zadávateľom.
+- **Možné stopy / ďalšie kroky:** Po návrate z výpravy do Hádu rozhodnúť, či sa družina vráti do stôk a preskúma oblasť zelenej vody alebo Illithidov brloh; preveriť Lorinthove informácie o Agralakovi a prípadne sa vrátiť k pátraniu po tajnom východe a jeho okolí.
 - **Otvorené otázky:** Kto alebo čo vydáva kroky na drevenom povrchu? Kam vedie tok vody a či ústi do mora? Aký je pôvod spór a prečo sa vyhýbajú ohňu? Kto je prastarý Illithid videný cez Trebbeho oko a aký je jeho skutočný podiel na premenách? Je tento Illithid Agralakom, o ktorom hovoril Lorinth? Kto sú fanatikovia a aké sú ich väzby na Illithidov, Illinu a dom sklárskeho majstra? Kto sú mocní spojenci, ktorými sa Illina vyhrážala? Aký veľký konflikt sa pripravuje alebo už prebieha? Aký je ďalší plán družiny po zadržaní Šedými rukami?
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Illina Draslen](../03-characters/important/npc-029-illina-draslen.md); [Kraken](../03-characters/minor/npc-028-kraken.md); [Strieborný roh](../04-world/items.md#strieborný-roh); [Iounský kameň](../04-world/items.md#iounský-kameň); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Agralak](../03-characters/important/npc-031-agralak.md)
-- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 
 ## 8. Lorinthov tajomný zadávateľ a Agralak
 
-- **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom neznámom, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina požiadala Lorintha, aby jej s týmto neznámym vybavil stretnutie. Lorinth odmietol prezradiť jeho totožnosť, no družinu eskortoval k tajnému východu na povrch.
+- **Stav:** Otvorená
+- **Posledný známy stav:** Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom neznámom, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina požiadala Lorintha, aby jej s týmto neznámym vybavil stretnutie. Lorinth odmietol prezradiť jeho totožnosť, no družinu eskortoval k tajnému východu na povrch. V sedení 019 si družina zvolila výpravu do Hádu namiesto okamžitého zásahu proti Agralakovi; prípadné stretnutie so zadávateľom zatiaľ nie je potvrdené.
 - **Potvrdené udalosti a poznatky:**
   - Lorinth sa predstavil ako Shadar-kai. Uviedol, že spolu so svojimi druhmi pripravili v tuneloch pascu na slaadov, ktorá nevyšla podľa plánu.
   - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
@@ -187,10 +187,26 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
   - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
   - Podľa Lorintha sa zadávateľ pokúsil portálom preniesť svojho človeka k sebe; družina sa prenos pokúsila prekaziť a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
   - Gorim predtým pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov. Nie je potvrdené, že ide o Agralaka.
-- **Možné stopy / ďalšie kroky:** Počkať, či Lorinth sprostredkuje stretnutie; zistiť viac o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
+- **Možné stopy / ďalšie kroky:** Po návrate z Hádu zistiť, či Lorinth sprostredkoval stretnutie; získať ďalšie informácie o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
 - **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim?
 - **Súvisiace záznamy:** [Lorinth](../03-characters/important/npc-030-lorinth.md); [Agralak](../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
-- **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
+
+## 9. Výprava do Hádu a záchrana moci Čierneho prúta
+
+- **Stav:** Aktívna
+- **Posledný známy stav:** Vajra ponúkla družine výber medzi výpravou do Hádu na záchranu moci Čierneho prúta a zásahom proti Agralakovmu komplotu. Družina si vybrala výpravu do Hádu. Pred odchodom si má oddýchnuť a Vajra jej má zabezpečiť čo najviac potrebného vybavenia.
+- **Potvrdené udalosti a poznatky:**
+  - Vajra uviedla, že Čierny prút stráca svoju moc a družina má v Háde pomôcť túto moc zachrániť.
+  - Družina si zvolila výpravu do Hádu namiesto okamžitého zásahu proti Agralakovi.
+  - Vajra sa zaviazala zabezpečiť družine potrebné vybavenie po odpočinku. Lektvary od Dravena a otrušík však nebudú k dispozícii.
+  - Počas odchodu z výsluchovej miestnosti zaútočili strážne golemy. Vajra nedokázala otvoriť dvere svojím príkazom; napokon sa jej podarilo otvoriť cestu iným spôsobom a družina unikla.
+  - Vajra bola po útoku otrasená. Podľa Gorimovho záveru Čierny prút stratil takmer všetku svoju moc a nedokázal ovládať staré Khelbenove konštrukty.
+- **Tvrdenia a domnienky:** Gorim usúdil, že golemy chránilo antimagické pole, ktoré neutralizovalo účinok Kaltenovej magickej zbrane, a odhadol, že ich možno zraniť iba adamantiom. Ide o Gorimovu interpretáciu pozorovaného účinku, nie o potvrdenú vlastnosť všetkých golemov.
+- **Možné stopy / ďalšie kroky:** Oddýchnuť si, prevziať vybavenie zabezpečené Vajrou a vydať sa do Hádu.
+- **Otvorené otázky:** Ako sa dá moc Čierneho prúta zachrániť? Čo spôsobilo jeho výrazné oslabenie? Aké nebezpečenstvá a prekážky čakajú družinu v Háde?
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Čierny prút](../04-world/items.md#čierny-prút); [Čiernoprútova veža](../04-world/locations.md#čiernoprútova-veža)
+- **Zdroje:** [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 ## Uzavreté línie
 

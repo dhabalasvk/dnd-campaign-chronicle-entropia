@@ -67,12 +67,12 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 
 ## Čierny prút
 
-- **Stav:** Vajra Safahr ho nosila; podľa jej slov postupne slabne
+- **Stav:** Vajra Safahr ho nosí; podľa jej zistení postupne stráca moc. Po udalostiach Eleint 24th, 1499 DR už podľa Gorimovho záveru nedokázal ovládať staré Khelbenove konštrukty.
 - **Držiteľ / umiestnenie:** Vajra Safahr
-- **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny.
-- **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Príčina nie je známa.
+- **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny. Podľa udalostí v Čiernoprútovej veži jej oslabenie môže ovplyvňovať aj schopnosť ovládať staré Khelbenove konštrukty.
+- **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Po útoku strážnych golemov vo výsluchovej miestnosti Gorim usúdil, že Čierny prút stratil takmer všetku svoju moc. Príčina slabnutia ani spôsob nápravy zatiaľ nie sú známe.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 ## Železná Balorova lebka
 

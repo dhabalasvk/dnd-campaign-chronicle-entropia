@@ -66,9 +66,9 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Čiernoprútova veža
 
 - **Stav:** Potvrdené
-- **Popis:** Veža v Hlbine, ktorej majsterkou je Vajra Safahr. Družina sa objavila v magickom kruhu na jej nádvorí. V zápise je opísaná ako stavba s dvoma poschodiami a nádvorím obohnaným hradbou. Na prvom poschodí sa nachádzali cely učeníkov a na druhom laboratórium.
+- **Popis:** Veža v Hlbine, ktorej majsterkou je Vajra Safahr. Družina sa objavila v magickom kruhu na jej nádvorí. V zápise je opísaná ako stavba s dvoma poschodiami a nádvorím obohnaným hradbou. Na prvom poschodí sa nachádzali cely učeníkov a na druhom laboratórium. Súčasťou veže sú aj priestory nachádzajúce sa mimo bežnej reality; nachádza sa v nich žalár s výsluchovou miestnosťou a strážnymi golemami. V žalári je aj cela, v ktorej bol kedysi väznený Urias.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Liam](../03-characters/minor/npc-008-liam.md); [Del](../03-characters/important/npc-009-del.md)
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 ## Hlbinský palác
 
