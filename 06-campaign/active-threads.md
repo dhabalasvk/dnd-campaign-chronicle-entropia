@@ -34,7 +34,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Čo Urias skutočne zamýšľa?
   - Bol Sarizar skutočne Urias a nachádzal sa Urias v čase útoku osobne v Hlbine?
 - **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); používateľovo upresnenie z 24. 11. 2026
 
 ## 2. Tasha/Iggwilv a jej minulé kontakty s Uriasom
 
@@ -46,6 +46,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Elminster označil Natashu aka Tashu aka Iggwilv za autorku knihy a osobu, ktorá démona spútala.
   - Podľa Elminstera nikdy neprebývala na Faerûne a mala by sa zdržiavať v Háde, kde sa venuje démonológii.
   - Elminster uviedol, že v minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nepozná.
+  - Eleint 25th, 1499 DR Gorim otvoril pomocou Kubickej brány portál do Hádu, ktorý mal viesť priamo k Iggwilv. Portál bol nestály, no Gorim ho podľa svojich znalostí arkány považoval za bezpečný. Družina ním prešla, ale ocitla sa v cele v neznámej veži a s Iggwilv sa nestretla.
 - **Tvrdenia a domnienky:** Elminsterove informácie o jej pobyte a minulosti sú sprostredkované tvrdenia. Družina nadobudla dojem, že Urias je do Tashy zamilovaný; ide o interpretáciu družiny.
 - **Možné stopy / ďalšie kroky:** Dostať sa z cely a pokračovať v hľadaní Iggwilv. Elminster podporil jej vyhľadanie a Vajra súhlasila poskytnúť Kubickú bránu. Uriamovi položila otázku o spojení jeho otca s Iggwilv; nevedel o ňom nič konkrétne, hoci ho táto možnosť neprekvapila.
 - **Otvorené otázky:**
@@ -53,7 +54,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Aké sú jej ciele a za akých podmienok by bola ochotná pomôcť?
   - Aký bol jej vzťah s Uriasom a prečo sa rozišli?
   - Prečo Uriama neprekvapila možnosť, že jeho otec mal spojenie s Iggwilv?
-  - Je možné a bezpečné použiť Kubickú bránu na cestu za ňou?
+  - Prečo portál nepriviedol družinu na očakávané miesto a kde sa nachádza cela, v ktorej sa ocitla?
 - **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 
