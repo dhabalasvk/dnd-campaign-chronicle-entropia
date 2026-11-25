@@ -45,6 +45,9 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-027 | Dellov otec (meno neznáme) | important | Sedenie 013 | [Profil](./important/npc-027-dellov-otec.md) |
 | npc-028 | Kraken | minor | Sedenie 015 | [Profil](./minor/npc-028-kraken.md) |
 | npc-029 | Illina Draslen | important | Sedenie 017 | [Profil](./important/npc-029-illina-draslen.md) |
+| npc-030 | Lorinth | important | Sedenie 018 | [Profil](./important/npc-030-lorinth.md) |
+| npc-031 | Agralak | important | Sedenie 018 (spomenutý) | [Profil](./important/npc-031-agralak.md) |
+| npc-032 | Billeas | minor | Sedenie 018 | [Profil](./minor/npc-032-billeas.md) |
 
 ## Pravidlá registra
 
