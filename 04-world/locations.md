@@ -143,3 +143,11 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Popis:** Štvrť Hlbiny, v ktorej podľa Astris Všetečnej dochádza k tajuplným zmiznutiam ľudí. Ide o jej tvrdenie, ktoré zápis nijako nepotvrdzuje.
 - **Súvisiace záznamy:** [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Hlbina](hlbina.md)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+
+## Stoky pod Hlbinou
+
+- **Stav:** Vstup a časť stôk potvrdené; rozsah a ďalšie priestory neznáme
+- **Popis:** Podzemné stoky pod mestom. V dome sklárskeho majstra družina objavila iluzórny záchod zakrývajúci dieru vedúcu do stôk. K vstupu viedli krvavé šmuhy a niekto tadiaľ odtiahol omráčených služobníkov. Tristan do stôk zostúpil a na konci sedenia tam zostal na stráži. Družina sa rozhodla pokračovať po stopách utečencov, ktoré viedli do stôk. Ich cieľ ani totožnosť osôb, ktoré tadiaľ prešli, nie sú známe.
+- **Súvisiace záznamy:** [Aktívne dejové línie – Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)

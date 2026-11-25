@@ -164,3 +164,16 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Na konci dňa družina ešte nemala späť vybavenie odovzdané pri vstupe a plánovala uniknúť z domu až po jeho získaní. Totožnosť hostiteľovej „panej“, dôvod útoku a ďalšie osoby v dome zostávajú neznáme.
 
   <sub>Zdroj: [Sedenie 013 – Prekvapenie pri večeri](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)</sub>
+
+### Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra
+
+- Družina sa stretla s ďalšími posadnutými služobníkmi domu a neznámou postavou v plátovom brnení. V boji zabila približne pätnásť služobníkov; postavu v brnení sa Gorimovi podarilo zhypnotizovať.
+- Po skončení boja družina odhalila, že obrnenou postavou bola **Beatry**. Po krátkom súboji ju Kalten omráčil. Keď ju družina neskôr prebrala, bola vydesená, hovorila o smrti a prosila, aby ju zabili. Podľa Gorimovho pozorovania nebola pod vplyvom kúzla; príčina jej stavu zostala neznáma. Kalten ju opätovne omráčil.
+- V knižnici družina narazila na zdeformovaných humanoidov. Gorim ich identifikoval ako tvory žijúce v prázdnote medzi hviezdami, ktoré boli pritiahnuté do prírodnej sféry a ukotvené v ľuďoch. Družina sa s nimi nepustila do boja; oddelila ich od seba silovou stenou a unikla z domu.
+- Gorim poslal papagája so správou Vajre a žiadosťou, aby čo najrýchlejšie zorganizovala pomoc. Doručenie správy ani príchod posíl nie sú potvrdené.
+- Družina sa neskôr vrátila do domu. Beatry uložila do komory, kde predtým mala odložené zbrane. Zistila, že omráčení služobníci zmizli a niekto ich odtiahol k iluzórnemu záchodu, ktorý zakrýval vstup do stôk. Tristan zostúpil do stôk a zostal tam na stráži pri krvavých stopách.
+- Pri prieskume domu družina našla pozvánky na večere od významných obyvateľov Hlbiny, knihu o meste s vyznačenými miestami a stokami, rozsiahlu literatúru o mágii, náboženstvách a anatómii, krv medzi dlaždicami a ľudské vlasy v odpadkovom koši. Na poschodí našla plesne a rozklad, no aj známky bežného používania. Pani domu sa tam nenachádzala.
+- V spálni objavila za falošnou stenou truhličku s pascou a cennosťami v hodnote niekoľkých tisíc zlaťákov. Družina ich ponechala na mieste. V malej miestnosti našla apokalyptické čmáranice, z ktorých Kalten vyčítal slová „voda je zlá“ a „oči v zapáchajúcej temnote“.
+- Družina sa rozhodla nečakať na prípadné Vajrine posily a pokračovať po stopách utečencov do stôk pod mestom.
+
+  <sub>Zdroj: [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)</sub>

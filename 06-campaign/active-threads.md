@@ -128,16 +128,30 @@ Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, �
 
 Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md#cech-prekladateľov-a-tlmočníkov). Zdroje: [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
-## 7. Únik z domu Dellových rodičov
+## 7. Pátranie v stokách pod domom sklárskeho majstra
 
 - **Stav:** Aktívna
-- **Posledný známy stav:** Po útoku počas večere zostal v dome jeden zo služobníkov, ktorý po neúspešnom pokuse zoslať kúzlo siedmej úrovne utiekol. V dome bolo počuť ďalší pohyb. Družina sa rozhodla dostať preč, ale najprv potrebuje získať späť vybavenie odovzdané pri vstupe. Na konci zápisu ešte nemala svoje veci späť.
-- **Potvrdené udalosti a poznatky:** Dellov otec a jeho služobníci zaútočili na družinu. Dellov otec a ďalší dvaja útočníci boli zabití Kaltenom; Tristan zabil ďalších dvoch služobníkov a Gorim troch ďalších spálil ohnivými lúčmi. Jeden služobník utiekol. Zbroje družina pri vstupe neodovzdala, ostatné vybavenie áno.
-- **Tvrdenia a domnienky:** Hostiteľ vyhlásil, že družina sa už nebude pliesť jeho panej do cesty. Totožnosť jeho panej ani dôvod útoku nie sú známe. Gorim mal podozrenie, že aromatické rastliny mohli prekrývať iný pach, no nič nepotvrdil.
-- **Možné stopy / ďalšie kroky:** Získať späť odovzdané vybavenie a uniknúť z domu.
-- **Otvorené otázky:** Kde sa nachádza odovzdané vybavenie? Kto je „pani“, ktorú hostiteľ spomenul? Kto ďalší sa nachádza v dome a čo zamýšľa? Čo sa stalo s Dellom po tom, ako sa vytratil z večere?
+- **Posledný známy stav:** Družina objavila v dome iluzórny záchod zakrývajúci vstup do stôk. Krvavé šmuhy viedli do otvoru a niekto tadiaľ odtiahol omráčených služobníkov. Tristan zostúpil do stôk a zostal tam na stráži. Družina sa rozhodla pokračovať po stopách utečencov do stôk namiesto čakania na prípadné Vajrine posily.
+- **Potvrdené udalosti a poznatky:**
+  - Vstup do stôk sa nachádza za ilúziou záchoda v dome sklárskeho majstra.
+  - Omráčení služobníci zmizli; niekto ich odtiahol k vstupu. K otvoru viedli krvavé šmuhy.
+  - Tristan zostúpil do stôk. Podľa jeho krátkeho prieskumu tam okrem zapáchajúceho sajrajtu nič nečíhalo.
+  - V pracovni sa našla kniha o Hlbine s vyznačenými miestami a zvýraznenými stokami. V malej miestnosti na poschodí Kalten prečítal nápisy „voda je zlá“ a „oči v zapáchajúcej temnote“.
+- **Tvrdenia a domnienky:** Družina usúdila, že stopy utečencov vedú do stôk. Kto tadiaľ odišiel a či súvisí s odtiahnutými služobníkmi, zatiaľ nie je potvrdené.
+- **Možné stopy / ďalšie kroky:** Pokračovať po stopách utečencov v stokách a zistiť, kam vedú.
+- **Otvorené otázky:** Kam vedú stopy? Kto odtiahol omráčených služobníkov? Kto sú utečenci? Čo sa nachádza v stokách a ako to súvisí s dianím v dome? Aký význam majú vyznačené miesta na mape a nápisy o vode a očiach?
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md)
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+
+## Uzavreté línie
+
+### Únik z domu Dellových rodičov
+
+- **Stav:** Uzavretá
+- **Výsledok:** Družina získala späť svoje vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Únik z bezprostredného nebezpečenstva sa podaril; pátranie po tom, čo sa v dome dialo, pokračuje v samostatnej aktívnej línii zameranej na stoky.
+- **Nevyriešené otázky, ktoré zostávajú relevantné:** Totožnosť hostiteľovej „panej“, osud Della a ďalšie súvislosti domu zostávajú neznáme.
 - **Súvisiace záznamy:** [Del](../03-characters/important/npc-009-del.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Cech sklárov](../04-world/factions.md#cech-sklárov)
-- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
 
 ## Pravidlá priebežnej údržby
 
