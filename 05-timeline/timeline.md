@@ -145,3 +145,10 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Počas rozhovoru s mužom družina nadobudla dojem, že Urias je zamilovaný do Tashy. Ide o interpretáciu družiny, nie o potvrdenú skutočnosť.
 
   <sub>Zdroj: [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)</sub>
+
+- Po vypočutí očarovaného muža, ktorého družina spoznala ako toho istého človeka, ktorý ju predtým oslovil v Hlbine, Gorim privolal Astris Všetečnú. Dohodli sa, že nebude nič publikovať o prípade Uriasa, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a priebežne ju informovať; Astris ponúkla pomoc so získavaním informácií. Správy jej majú nechávať v Seldarinskom chráme.
+- Družina sa s mužom vrátila do uličky, kde ho predtým oslovili, aby hľadala stopy. Tam ju prepadlo šesť útočníkov. Jeden z mágov zahynul, druhého Tristan omráčil; bojovníčka s rapírom upadla do bezvedomia, bojovník s glaivou sa vzdal a tulák s klerikom unikli.
+- Po boji sa v uličke objavila ilúzia, ktorú Gorim pripísal Uriasovi. Varovala družinu, aby sa mu nestavala do cesty. Zajatí útočníci pri výsluchu uviedli, že ich v ten deň ráno v Zívajúcom portáli naverboval muž zamaskovaný za mladého elfa menom **Sarizar** a každému sľúbil 1 000 zlatých za likvidáciu družiny. Ide o výpovede útočníkov; družina z nich usúdila, že Urias je osobne v Hlbine, no jeho fyzická prítomnosť ani totožnosť so Sarizarom neboli nezávisle potvrdené.
+- Družina sa po útoku vrátila do Zlomeného drevca. Astris cestou nevidela a po náročnom dni sa uložila na odpočinok. Gorim uzavrel deň rozhodnutím, že Uriasa treba riešiť bezodkladne.
+
+  <sub>Zdroj: [Sedenie 012 – Prepadnutie v Kradmej uličke](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)</sub>
