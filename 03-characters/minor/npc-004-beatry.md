@@ -34,7 +34,8 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 - **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. [Sedenie 001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- **Eleint 24th, 1499 DR:** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; Kalten ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. [Sedenie 014](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)\n- **Eleint 24th, 1499 DR:** Podľa Vajriných slov si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie na Corylusa Thana, no totožnosť únoscov nebola potvrdená. [Sedenie 020](../../01-source-sessions/${src})
+- **Eleint 24th, 1499 DR:** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; Kalten ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. [Sedenie 014](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+- **Eleint 24th, 1499 DR:** Podľa Vajriných slov si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie na Corylusa Thana, no totožnosť únoscov nebola potvrdená. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Otvorené otázky
 
@@ -48,4 +49,4 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 - [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [${src}](../../01-source-sessions/${src})
+- [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
