@@ -35,6 +35,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 
 Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Následne požiadala družinu, aby skontrolovala podzemie veže. Po jej vyčistení sa rozhodla varovať mágov v meste pred teleportáciou a dohodla si s družinou stretnutie na nasledujúce ráno.
 
+- **Eleint 24th, 1499 DR:** Vypočula družinu v žalári veže, vrátila jej zabavené veci a ponúkla jej výpravu do Hádu na záchranu moci Čierneho prúta. Po útoku strážnych golemov unikla spolu s družinou z výsluchovej miestnosti. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
+
 ## Vzťahy a väzby
 
 - **Elminster:** Družina si všimla ich familiárny vzťah; jeho povaha nie je potvrdená.
