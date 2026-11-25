@@ -265,3 +265,11 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Sorikin upozornil na kľúče, ktoré mal žalárnik zabitý v mučiarni. Tristan sa po ne vrátil a priniesol aj bližšie neurčenú knihu. Na konci sedenia družina ešte nevedela, či sa jej podarí bránu otvoriť.
 
   <sub>Zdroj: [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)</sub>
+
+- Družina odomkla skryté dvere za kamennou bránou a preskúmala chodbu zabezpečenú viacerými magickými a mechanickými pascami. Gorim rozpoznal kúzlo *Symbol* a usúdil, že účinok *Nystulovej magickej aury* zrejme maskuje prítomnú mágiu. Kniha získaná od žalárnika obsahovala nejasné zápisky o stávke týkajúcej sa kráľovnej, podpísané menom Aštarot, a samostatnú poznámku „Stoj a poslúchaj, katastrofa je tu.“ Význam týchto záznamov zostal neznámy.
+- Po tom, čo Kalten pri pokuse preskočiť pasce aktivoval viacero nástrah, družina vyslala vodného elementála, ktorý väčšinu z nich aktivoval a pomohol uvoľniť cestu. Družina následne prešla chodbou; Tristan sa vyhol ďalším silovým oštepom, no na niektorých úsekoch ho aj jeho spoločníkov spomalili alebo znehybnili ďalšie mechanizmy.
+- Pri vodnej priekope družina odhalila ilúziou zamaskované kamenné dvere. Pasca vyvolala výbuch a okamžité zamrznutie vody; mráz zasiahol družinu, no nikto do vody nespadol.
+- Za dverami družina našla riadiacu miestnosť s ovládacím panelom, kryštálom a pákou. Panel bol súčasťou konštrukcie golema. Kryštál zobrazoval pohľady z pozorovacích senzorov a páka umožňovala prepínať medzi nimi. Družina tak zistila, že tri väzenské cely sú obsadené: v jednej bol Solar so spálenými krídlami, v druhej kostra licha a v tretej mäsovitá bytosť s množstvom očí.
+- Gorim podľa svojich znalostí označil poslednú bytosť za tvora obývajúceho priestor medzi hviezdami. Sorikin odporúčal väzňov vypustiť, no družina sa na konci sedenia ešte nerozhodla, čo urobí, a nevedela, ako panel ovládať. Gorim vyjadril rastúce pochybnosti o Sorikinovom pláne aj o jeho predchádzajúcom rozprávaní.
+
+  <sub>Zdroj: [Sedenie 023 – Najzapasovanejšia chodba v tejto sfére existencie](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)</sub>
