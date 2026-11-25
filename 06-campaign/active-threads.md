@@ -183,7 +183,7 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
   - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
   - Podľa Lorintha existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú nebezpečné plány so svetom.
   - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
-  - Podľa Lorintha sa sledovateľ pokúsil portálom preniesť k zadávateľovi; družina tomu zabránila a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
+  - Podľa Lorintha sa zadávateľ pokúsil portálom preniesť svojho človeka k sebe; družina sa prenos pokúsila prekaziť a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
   - Gorim predtým pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov. Nie je potvrdené, že ide o Agralaka.
 - **Možné stopy / ďalšie kroky:** Počkať, či Lorinth sprostredkuje stretnutie; zistiť viac o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
 - **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim?
