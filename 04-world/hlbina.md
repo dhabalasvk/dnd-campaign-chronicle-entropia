@@ -127,3 +127,8 @@ V ten istý deň družina navštívila Vajru a Elminstera, vyzdvihla preklad od 
 - [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 - [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 - [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+
+### Eleint 24th, 1499 DR – večera a útok v dome Dellových rodičov
+
+Družina sa počas dňa stretla s Uriamom, Vajrou a Bronwyn a pripravovala cestu za Iggwilv. Večer prijala pozvanie na večeru k Dellovým rodičom. Hostiteľ, ktorý bol hlavou cechu sklárov, dal družinu spútať a spolu so služobníkmi na ňu zaútočil. Družina sa ubránila, ale odovzdané vybavenie zostalo v dome. Na konci zápisu sa pripravovala na únik. Dôvod útoku ani totožnosť hostiteľovej „panej“ nie sú známe. [Sedenie 013](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
