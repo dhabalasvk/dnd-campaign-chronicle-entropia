@@ -198,7 +198,7 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 ## 9. Výprava do Hádu a záchrana moci Čierneho prúta
 
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa pripravila na cestu a Eleint 25th, 1499 DR použila Kubickú bránu na otvorenie portálu do Hádu, ktorý mal viesť priamo k Iggwilv. Po prechode sa ocitla v cele v neznámej kamennej veži na skalnom brale. Podarilo sa jej rozptýliť bariéru a oslobodiť sa z cely; na konci sedenia sa ešte len rozhodovala, ako pokračovať.
+- **Posledný známy stav:** Družina sa pripravila na cestu a Eleint 25th, 1499 DR použila Kubickú bránu na otvorenie portálu do Hádu, ktorý mal viesť priamo k Iggwilv. Po prechode sa ocitla v cele v neznámej kamennej veži na skalnom brale. Podarilo sa jej rozptýliť bariéru a preskúmať časť podzemia. Po začutí výkrikov bolesti v elfštine zaútočila na démonov v mučiarni. Na konci sedenia porazila Yagnolotha a Oinolotha, no v boji zostávali dvaja Nycalothi; osud osoby, ktorej výkriky začula, nie je známy.
 - **Potvrdené udalosti a poznatky:**
   - Vajra uviedla, že Čierny prút stráca svoju moc a družina má v Háde pomôcť túto moc zachrániť.
   - Družina si zvolila výpravu do Hádu namiesto okamžitého zásahu proti Agralakovi.
@@ -212,7 +212,9 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 - **Možné stopy / ďalšie kroky:** Preskúmať chodbu a vežu, zistiť, kde sa družina nachádza, nájsť cestu k Iggwilv a podľa možností privolať späť Zaryxa.
 - **Otvorené otázky:** Ako sa dá moc Čierneho prúta zachrániť? Čo spôsobilo jeho výrazné oslabenie? Aké nebezpečenstvá a prekážky čakajú družinu v Háde?
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Čierny prút](../04-world/items.md#čierny-prút); [Čiernoprútova veža](../04-world/locations.md#čiernoprútova-veža)
-- **Zdroje:** [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+-  - Po začutí výkrikov bolesti v elfštine družina prerušila prípravu rituálov a vyrazila za ich zdrojom. V predsieni mučiarne prekvapila skupinu Dretchov a strážnych démonických „psov“; väčšinu omámil Gorimov *Hamringov hypnovzor* a zvyšných družina porazila.
+  - V hlavnej sále mučiarne sa družina pustila do boja s dvoma Nycalothmi, troma tieňovými démonmi, Yagnolothom a Oinolothom. Na konci sedenia boli Yagnoloth a Oinoloth porazení, no obaja Nycalothi zostávali nažive a boj pokračoval. Osud osoby, ktorej výkriky družina začula, zatiaľ nie je známy.
+- **Zdroje:** [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021-22.07.2021-Cez_demonov_za_zachranou_elfa.md](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)
 
 ## Uzavreté línie
 
