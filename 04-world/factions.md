@@ -109,3 +109,14 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. Dostupné zápisy zatiaľ nepotvrdzujú ich príslušnosť k Služobníkom prázdnoty, Šedej sile ani inej skupine. Kým sa neobjaví dôkaz, evidujú sa ako samostatne pomenovaní protivníci v záznamoch udalostí, nie ako potvrdená frakcia.
 
 **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+
+## Cech sklárov
+
+- **Stav:** Existencia potvrdená; rozsah činnosti a vnútorná štruktúra neznáme
+- **Účel:** Neznámy. Cech vykúpil všetok otrušík používaný pri výrobe elixírov, čím skomplikoval Dravenovu dodávku alchymistických výrobkov.
+- **Vedenie a členovia:** Hlavou cechu je podľa informácie zaznamenanej družinou Dellov otec. Jeho meno nie je známe.
+- **Vzťahy a väzby:** Dellov otec hostil družinu na večeri. Počas stretnutia sa ukázal ako nepriateľský a zaútočil na ňu. Nie je potvrdené, že by útok organizoval alebo podporoval cech ako celok, ani že sa na ňom podieľali ďalší členovia.
+- **Vzťah k družine:** Nepriateľský postoj prejavil Dellov otec; postoj ostatných členov cechu nie je známy.
+- **Otvorené otázky:** Prečo cech vykúpil všetok otrušík? Aký bol dôvod útoku Dellovho otca na družinu? Vedeli o ňom alebo sa na ňom podieľali ďalší členovia cechu?
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
