@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 022
-- **Posledný známy stav:** Družina ho zachránila z mučiarne v neznámej veži v Háde. V sedení 024 sa počas Zóny pravdy ukázalo, že je inkubus a že sa predtým vydával za elfa a Tormovho paladina. Družina ho po odhalení vzala na milosť; Sorikin jej vysvetlil svoj motív pomsty a odporúčal vypustiť väzňov. Jeho ďalšia poloha ani pohyb po skončení sedenia 024 nie sú známe.
+- **Posledný známy stav:** Počas úteku z väzenskej časti veže v Háde ho Tristan niesol na ramenách. Družina následne pokračovala cez vyššie podlažia až na vrchol. Jeho stav po skončení sedenia 025 nie je bližšie opísaný.
 
 ## Opis
 
@@ -26,7 +26,7 @@ Sorikinove tvrdenia o rokoch služby Tashe, mučení a jej konaní sú jeho vlas
 
 ## Interakcie s družinou
 
-Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. V sedení 024 ho dovliekla do riadiacej miestnosti a podrobila Zóne pravdy; Sorikin priznal, že je inkubus a že jeho predchádzajúci príbeh bol vymyslený. Družina ho napriek tomu vzala na milosť. Jeho ďalší pohyb po skončení sedenia 024 nie je zaznamenaný.
+Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. V sedení 024 ho dovliekla do riadiacej miestnosti a podrobila Zóne pravdy; Sorikin priznal, že je inkubus a že jeho predchádzajúci príbeh bol vymyslený. Družina ho napriek tomu vzala na milosť. V sedení 025 ho Tristan niesol na ramenách počas úteku pred mäsovitou bytosťou. Jeho stav po skončení sedenia 025 nie je bližšie opísaný.
 
 ## Vzťahy a väzby
 
@@ -44,6 +44,7 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 - **Eleint 25th, 1499 DR:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Sorikin jej porozprával o svojej minulosti, Tashinom údajnom očarení a skrytom podlaží pod kobkami. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. [Sedenie 022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
 - **Eleint 25th, 1499 DR:** Pri prieskume chodby pod skrytými dverami družina nechala Sorikina na zemi pred pascami. Neskôr odporúčal vypustiť väzňov, ktorých družina pozorovala cez riadiaci panel. [Sedenie 023](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
 - **Eleint 25th, 1499 DR:** Počas Zóny pravdy Sorikin priznal, že je inkubus a že svoju predchádzajúcu identitu elfa a Tormovho paladina aj príbeh o Tashinom očarení vymyslel. Uviedol, že družinu si vybral ako nástroj pomsty a odporúčal vypustiť väzňov. Družina ho vzala na milosť. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
+- **Eleint 25th, 1499 DR:** Po oslobodení mäsovitej bytosti ho Tristan niesol na ramenách počas úteku z väzenskej časti veže. [Sedenie 025](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)
 
 ## Otvorené otázky
 
