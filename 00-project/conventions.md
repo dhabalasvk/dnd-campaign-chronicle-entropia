@@ -65,7 +65,7 @@ Use the original session filename as the source reference in structured records.
 
 Recommended format:
 
-`Zdroj: [031-12.10.2021-Konecne_v_taverne.md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne.md)`
+`Zdroj: [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne.md)`
 
 Adapt the relative path to the location of the file containing the reference.
 
