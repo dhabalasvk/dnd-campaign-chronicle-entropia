@@ -16,7 +16,7 @@ Shadar-kai. Na rukách má tetovanie so symbolom bohyne Shar.
 - Podľa Lorintha slaadi slúžia prastarému Illithidovi menom Agralak.
 - Lorinth tvrdil, že o Agralakovi a jeho stúpencoch sa dozvedel od tajomného neznámeho, ktorý mu prikázal proti nim bojovať.
 - Podľa Lorintha jeho zadávateľ vedel o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
-- Lorinth uviedol, že sledovateľ sa pokúsil preniesť portálom k zadávateľovi. Družina sa tomu pokúsila zabrániť a muž prišiel o nohy.
+- Lorinth uviedol, že jeho zadávateľ sa pokúsil portálom preniesť sledovateľa k sebe. Družina sa prenos pokúsila prekaziť a muž prišiel o nohy.
 - Lorinth mal rovnaké tetovanie so symbolom Shar ako tento sledovateľ.
 - O totožnosti svojho zadávateľa odmietol hovoriť.
 - Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k Illithidovmu brlohu. Požiadal ju, aby o ich stretnutí nikomu nehovorila.
