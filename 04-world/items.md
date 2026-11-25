@@ -58,12 +58,12 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 
 ## Kubická brána
 
-- **Stav:** Odovzdaná Vajre Safahr
-- **Držiteľ / umiestnenie:** Vajra Safahr (posledný známy držiteľ)
+- **Stav:** Vajra ju poskytla družine na cestu za Iggwilv; družina ju použila na otvorenie portálu do Hádu a po prechode ju Gorim našiel v cele
+- **Držiteľ / umiestnenie:** Družina (posledný známy držiteľ; konkrétny držiteľ neurčený)
 - **Známe účinky alebo vlastnosti:** Magický predmet umožňujúci cestovanie do iných rovín existencie.
-- **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Družina neskôr zvažovala využiť Kubickú bránu z Halagaru na cestu za Tashou; nie je potvrdené, že išlo o ten istý predmet.
+- **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Vajra neskôr súhlasila, že poskytne družine Kubickú bránu na cestu za Iggwilv. Eleint 25th, 1499 DR Gorim ju použil na otvorenie portálu do Hádu; po prechode ju našiel v kúte cely.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md)
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Čierny prút
 
@@ -127,7 +127,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Známe účinky alebo vlastnosti:** Prostý oceľový prsteň ženskej veľkosti. Detekcia mágie neodhalila žiadne magické vlastnosti.
 - **Pôvod a história:** Nájdený Tristanom v miestnosti s čmáranicami v dome sklárskeho majstra. Jeho pôvod ani majiteľka nie sú známe.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Strieborný roh
 
@@ -142,9 +142,9 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 
 - **Stav:** Odnesený družinou; presný druh a ďalšie vlastnosti neznáme
 - **Držiteľ / umiestnenie:** Družina; konkrétny držiteľ neurčený
-- **Známe účinky alebo vlastnosti:** Predmet označený v zápise ako iounský kameň. Jeho presný druh, účinky ani prípadné magické vlastnosti nie sú uvedené.
+- **Známe účinky alebo vlastnosti:** Predmet označený v zápise ako iounský kameň. Gorim ho v sedení 020 identifikoval, no zápis neuvádza výsledok identifikácie. Jeho presný druh, účinky ani prípadné magické vlastnosti preto zostávajú v kronike neznáme.
 - **Pôvod a história:** Nájdený spolu so strieborným rohom v skrytej komôrke oltára v stokách. Družina ho odniesla.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/conventions.md#záznamy-predmetov).

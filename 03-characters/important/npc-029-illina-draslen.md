@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Lady Illina
 - **Prvý známy výskyt:** Sedenie 017
-- **Posledný známy stav:** Po smrti ju Kalten nechal oživiť zvitkom kúzla oživenia; ďalší stav a miesto pobytu nie sú známe.
+- **Posledný známy stav:** Po smrti ju Kalten nechal oživiť zvitkom kúzla oživenia. Podľa informácie od Uriama ju Šedé ruky neskôr odviedli do väzenia v Hlbinskom hrade; družina sa o tom dozvedela sprostredkovane.
 
 ## Opis
 
@@ -34,6 +34,7 @@ Družina sa s Illinou stretla v jaskyni v stokách. Počas boja použila nekroti
 ## Časová os
 
 - **Eleint 24th, 1499 DR:** Družina ju stretla v jaskyni v stokách. Počas boja zahynula; Kalten ju následne nechal oživiť a vypočul. [Sedenie 017](../../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
+- **Eleint 25th, 1499 DR:** Podľa informácie od Uriama ju Šedé ruky po útoku na Illithidovo hniezdo odviedli do väzenia v Hlbinskom hrade. Družina pri zásahu nebola. [Sedenie 020](../../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Otvorené otázky
 
@@ -41,8 +42,8 @@ Družina sa s Illinou stretla v jaskyni v stokách. Počas boja použila nekroti
 - Kto sú mocní spojenci, ktorými sa vyhrážala?
 - Aký je jej vzťah k fanatikom a Illithidom v jaskyni?
 - Čo vie o premenách väzňov a zelenej vode?
-- Aký je jej ďalší osud po výsluchu?
+- Aký je jej ďalší osud po výsluchu a po prevoze do väzenia v Hlbinskom hrade?
 
 ## Zdroje
 
-- [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
+- [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)

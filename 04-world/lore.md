@@ -21,10 +21,10 @@ Pri každej položke sa zachováva pôvod informácie: pozorovanie, tvrdenie kon
 
 ### Hád
 
-- **Stav:** Informácia sprostredkovaná Elminsterom
-- **Popis:** Podľa Elminsterových informácií by sa Tasha/Iggwylv mala zdržiavať v Háde, kde sa venuje démonológii. Jej skutočná poloha nie je potvrdená.
+- **Stav:** Informácia sprostredkovaná Elminsterom; vstup družiny do Hádu zaznamenaný
+- **Popis:** Podľa Elminsterových informácií by sa Tasha/Iggwilv mala zdržiavať v Háde, kde sa venuje démonológii. Eleint 25th, 1499 DR družina otvorila portál, ktorý mal viesť priamo k nej. Po prechode sa však ocitla v cele v neznámej kamennej veži na skalnom brale. Presná poloha veže ani miesto pobytu Iggwilv nie sú potvrdené.
 - **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Mágia a magické javy
 

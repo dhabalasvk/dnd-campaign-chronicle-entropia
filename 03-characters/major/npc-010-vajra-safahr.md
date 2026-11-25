@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Eleint 24th, 1499 DR sa stretla s družinou v žalári Čiernoprútovej veže. Po útoku strážnych golemov bola otrasená; podľa Gorimovho záveru Čierny prút už nedokázal ovládať staré Khelbenove konštrukty. Ďalší stav nie je v dostupných zápisoch uvedený.
+- **Posledný známy stav:** Eleint 25th, 1499 DR podľa Uriamových informácií nebola v Čiernoprútovej veži, pretože ju Laeral Striebroruká predvolala na audienciu. Pred odpočinkom družine zabezpečila vybavenie na cestu do Hádu. Ďalší stav nie je v dostupných zápisoch uvedený.
 
 ## Opis
 
@@ -25,6 +25,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Vajra požiadala družinu, aby diskrétne zistila príčinu slabnutia Čierneho prúta a možnosti nápravy. Elminster jej s tým nevedel poradiť.
 - Po zadržaní družiny Šedými rukami ju vypočula v žalári Čiernoprútovej veže. Kritizovala jej postup v dome sklárskeho majstra, no po vypočutí vysvetlenia jej vrátila zabavené veci. Družina jej ukázala mapu Hlbiny s vyznačenými miestami, ktoré považovala za významné napájadlá, a požiadala ju o ich ochranu pred možným otrávením. Kalten ju informoval o podozrení voči niektorým príslušníkom Šedých rúk; toto podozrenie nebolo potvrdené.
 - Vajra uviedla, že Del zmizol a od útoku na vežu sa správal čudne. Pátranie po ňom pokračuje.
+- Pri príprave výpravy do Hádu Kalten odovzdal Vajre zoznam potrebných lektvarov, Gorim požiadal o magický štít a prilbu na porozumenie jazykom a Tristan o vyzdvihnutie opasku od Bronwyn. Vajra spočiatku namietala, no po vysvetlení časového plánu súhlasila, že vybavenie zabezpečí.
+- O Beatry povedala, že si ju vzali ľudia pracujúci pre jedného zo zahalených lordov. Ďalšie informácie neposkytla. Družina vyslovila podozrenie na Corylusa Thana, jej predchádzajúceho zamestnávateľa; spojenie nebolo potvrdené.
 - Ponúkla družine výber medzi výpravou do Hádu na záchranu moci Čierneho prúta a zásahom proti Agralakovmu komplotu. Družina si vybrala výpravu do Hádu a Vajra sa zaviazala zabezpečiť jej potrebné vybavenie po odpočinku.
 - Pri odchode zaútočili na družinu a Vajru strážne golemy, ktoré ignorovali jej príkazy. Dvere výsluchovej miestnosti sa na jej príkaz neotvorili; Vajre sa napokon podarilo otvoriť cestu iným spôsobom. Po úniku bola otrasená. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 - Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku, ktorú družina priniesla z obchodu Tajuplné tajomstvá. Zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov a že ich prítomnosť v nej spôsobovala postupnú stratu moci Čierneho prúta. Ampulka v lebke chýbala, ale družina našla dôkazy, že bola vybratá len nedávno. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
@@ -36,6 +38,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Následne požiadala družinu, aby skontrolovala podzemie veže. Po jej vyčistení sa rozhodla varovať mágov v meste pred teleportáciou a dohodla si s družinou stretnutie na nasledujúce ráno.
 
 - **Eleint 24th, 1499 DR:** Vypočula družinu v žalári veže, vrátila jej zabavené veci a ponúkla jej výpravu do Hádu na záchranu moci Čierneho prúta. Po útoku strážnych golemov unikla spolu s družinou z výsluchovej miestnosti. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
+- **Eleint 24th, 1499 DR:** Dohodla sa s družinou na zabezpečení vybavenia pre cestu do Hádu a informovala ju, že Beatry si vzali ľudia pracujúci pre jedného zo zahalených lordov. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Eleint 25th, 1499 DR:** Podľa Uriamových informácií bola predvolaná na audienciu k Laeral Striebrorukej. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Vzťahy a väzby
 
@@ -72,4 +76,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [007-18.02.2021-Den_blystivych_mecov.md](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
-- [019-30.06.2021-Grilovanie_u_Vajry.md](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
+- [019-30.06.2021-Grilovanie_u_Vajry.md](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
