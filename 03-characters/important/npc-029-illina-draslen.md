@@ -33,8 +33,8 @@ Družina sa s Illinou stretla v jaskyni v stokách. Počas boja použila nekroti
 
 ## Časová os
 
-- **Eleint 24th, 1499 DR:** Družina ju stretla v jaskyni v stokách. Počas boja zahynula; Kalten ju následne nechal oživiť a vypočul. [Sedenie 017](../../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
-- **Eleint 25th, 1499 DR:** Podľa informácie od Uriama ju Šedé ruky po útoku na Illithidovo hniezdo odviedli do väzenia v Hlbinskom hrade. Družina pri zásahu nebola. [Sedenie 020](../../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Eleint 24th, 1499 DR:** Družina ju stretla v jaskyni v stokách. Počas boja zahynula; Kalten ju následne nechal oživiť a vypočul. [Sedenie 017](../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
+- **Eleint 25th, 1499 DR:** Podľa informácie od Uriama ju Šedé ruky po útoku na Illithidovo hniezdo odviedli do väzenia v Hlbinskom hrade. Družina pri zásahu nebola. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Otvorené otázky
 

@@ -1,0 +1,297 @@
+#!/usr/bin/env python3
+"""Deterministic repository checks for the Entropia chronicle.
+
+Usage:
+    python scripts/validate.py                    # run all checks
+    python scripts/validate.py --write-manifest   # (re)create the source manifest
+    python scripts/validate.py --git-base main    # also diff 01-source-sessions against a Git ref
+
+Exit code 1 if any ERROR was found, otherwise 0. WARNINGs never fail the run.
+Stdlib only, Python 3.9+.
+"""
+from __future__ import annotations
+
+import argparse
+import re
+import subprocess
+import sys
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _common import (ROOT, SESSION_RE, anchors, links, md_files, read, rel,  # noqa: E402
+                     sha256_normalized, mask_fences)
+
+SRC = ROOT / "01-source-sessions"
+COR = ROOT / "02-corrected-sessions"
+MANIFEST = ROOT / "00-project" / "source-manifest.sha256"
+NPC_FILE_RE = re.compile(r"^(npc-(\d{3,}))-.+\.md$")
+DATE_FILE_RE = re.compile(r"^\d{3,4}-[a-z]+-\d{1,2}\.md$")
+
+errors, warnings = [], []
+err = lambda m: errors.append(m)
+warn = lambda m: warnings.append(m)
+
+
+def check_links():
+    cache = {}
+    for p in md_files():
+        if p.name == "TEMPLATE.md":
+            continue  # templates contain placeholder links (they are copied one level deeper)
+        text = read(p)
+        for no, target in links(text):
+            if re.match(r"^[a-z][a-z0-9+.-]*:", target, re.I) or target.startswith("//"):
+                continue  # http(s), mailto, ...
+            path_part, _, frag = target.partition("#")
+            path_part = urllib.parse.unquote(path_part)
+            if not path_part:
+                dest = p
+            else:
+                dest = (p.parent / path_part).resolve()
+            try:
+                dest.relative_to(ROOT)
+            except ValueError:
+                err("%s:%d link leaves the repository: %s" % (rel(p), no, target))
+                continue
+            if not dest.exists():
+                err("%s:%d broken link: %s" % (rel(p), no, target))
+                continue
+            if frag and dest.suffix == ".md" and dest.is_file():
+                if dest not in cache:
+                    cache[dest] = anchors(read(dest))
+                if urllib.parse.unquote(frag).lower() not in cache[dest]:
+                    warn("%s:%d anchor not found: %s" % (rel(p), no, target))
+
+
+def check_source_links():
+    """Evidence links must point to 01-source-sessions, not to corrected copies."""
+    for p in md_files(exclude_top=("00-project", "01-source-sessions", "02-corrected-sessions")):
+        for no, target in links(read(p)):
+            if "02-corrected-sessions/" in urllib.parse.unquote(target):
+                err("%s:%d source reference points to a corrected copy: %s" % (rel(p), no, target))
+
+
+def check_sessions():
+    src = {p.name: p for p in SRC.glob("*.md")} if SRC.exists() else {}
+    cor = {p.name: p for p in COR.glob("*.md")} if COR.exists() else {}
+    nums = {}
+    for name in src:
+        m = SESSION_RE.match(name)
+        if not m:
+            warn("01-source-sessions/%s does not match NNN-DD.MM.YYYY-title.md" % name)
+            continue
+        nums.setdefault(m.group(1), []).append(name)
+    for n, names in nums.items():
+        if len(names) > 1:
+            err("duplicate session number %s in 01-source-sessions: %s" % (n, ", ".join(names)))
+    for name in cor:
+        if not SESSION_RE.match(name):
+            warn("02-corrected-sessions/%s does not match the session filename convention" % name)
+        if name not in src:
+            err("02-corrected-sessions/%s has no source file with the same name" % name)
+    if nums:
+        ints = sorted(int(n) for n in nums)
+        gaps = sorted(set(range(ints[0], ints[-1] + 1)) - set(ints))
+        if gaps:
+            warn("gaps in source session numbering: %s" % ", ".join("%03d" % g for g in gaps))
+
+
+def check_manifest(write: bool):
+    files = sorted(SRC.glob("*.md")) if SRC.exists() else []
+    current = {p.name: sha256_normalized(p) for p in files}
+    if write:
+        MANIFEST.write_text("".join("%s  %s\n" % (h, n) for n, h in sorted(current.items())),
+                            encoding="utf-8", newline="\n")
+        print("Manifest written: %s (%d files)" % (rel(MANIFEST), len(current)))
+        return
+    if not MANIFEST.exists():
+        warn("source manifest missing - run `python scripts/validate.py --write-manifest` on a trusted "
+             "state of main and commit it; until then source immutability cannot be verified")
+        return
+    saved = {}
+    for line in read(MANIFEST).splitlines():
+        if line.strip():
+            h, _, n = line.partition("  ")
+            saved[n.strip()] = h.strip()
+    for n, h in saved.items():
+        if n not in current:
+            err("source file missing or renamed: %s" % n)
+        elif current[n] != h:
+            err("SOURCE FILE CONTENT CHANGED: 01-source-sessions/%s" % n)
+    for n in current:
+        if n not in saved:
+            warn("source file not in manifest (new or renamed; update the manifest only after user approval): %s" % n)
+
+
+def check_git_base(base: str):
+    try:
+        out = subprocess.run(["git", "diff", "--name-status", "-M", base, "--", "01-source-sessions"],
+                             cwd=ROOT, capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.SubprocessError) as e:
+        warn("git comparison skipped: %s" % e)
+        return
+    if out.returncode != 0:
+        warn("git comparison skipped: %s" % out.stderr.strip())
+        return
+    for line in out.stdout.splitlines():
+        status = line.split("\t")[0]
+        if status.startswith("R100"):
+            warn("source renamed with identical content (needs user approval): " + line)
+        else:
+            err("01-source-sessions differs from %s: %s" % (base, line))
+
+
+def check_npcs():
+    chars = ROOT / "03-characters"
+    reg = chars / "README.md"
+    files = {}
+    for cat in ("major", "important", "minor"):
+        for p in sorted((chars / cat).glob("*.md")) if (chars / cat).exists() else []:
+            m = NPC_FILE_RE.match(p.name)
+            if not m:
+                warn("%s does not match npc-NNN-slug.md" % rel(p))
+                continue
+            npc_id = m.group(1)
+            if npc_id in files:
+                err("duplicate NPC id %s: %s and %s" % (npc_id, rel(files[npc_id][0]), rel(p)))
+            files[npc_id] = (p, cat)
+            text = read(p)
+            idm = re.search(r"\*\*ID:\*\*\s*(npc-\d+)", text)
+            catm = re.search(r"\*\*Kategória:\*\*\s*(major|important|minor)", text, re.I)
+            if not idm:
+                warn("%s has no **ID:** field" % rel(p))
+            elif idm.group(1) != npc_id:
+                err("%s: ID field %s does not match filename" % (rel(p), idm.group(1)))
+            if catm and catm.group(1).lower() != cat:
+                err("%s: category %s does not match folder %s/" % (rel(p), catm.group(1), cat))
+            if "01-source-sessions/" not in text:
+                warn("%s has no link to a source session" % rel(p))
+            if "## Postoj k družine" not in text:
+                warn("%s has no 'Postoj k družine' section" % rel(p))
+    if not reg.exists():
+        err("03-characters/README.md (register) missing")
+        return
+    rtext = read(reg)
+    reg_ids = set(re.findall(r"\bnpc-\d{3,}\b", rtext))
+    for npc_id, (p, cat) in files.items():
+        if npc_id not in reg_ids:
+            err("%s is not in the NPC register" % rel(p))
+        elif ("%s/%s" % (cat, p.name)) not in urllib.parse.unquote(rtext):
+            warn("register does not link %s/%s (category or path may be out of sync)" % (cat, p.name))
+    for npc_id in sorted(reg_ids - set(files)):
+        warn("register mentions %s but no profile file exists" % npc_id)
+    for pname in ("gorim", "kalten", "tristan"):
+        if re.search(r"npc-\d+-%s\b" % pname, rtext, re.I):
+            err("player character %s appears in the NPC register" % pname)
+    if files:
+        nums = sorted(int(i.split("-")[1]) for i in files)
+        gaps = sorted(set(range(1, nums[-1] + 1)) - set(nums))
+        if gaps:
+            warn("NPC id gaps (fine if ids were retired): %s" % ", ".join("npc-%03d" % g for g in gaps))
+
+
+def check_timeline():
+    tl = ROOT / "05-timeline"
+    idx = tl / "timeline.md"
+    dates = tl / "dates"
+    if not dates.exists():
+        return
+    names = sorted(p.name for p in dates.glob("*.md"))
+    itext = urllib.parse.unquote(read(idx)) if idx.exists() else ""
+    if not idx.exists():
+        err("05-timeline/timeline.md missing")
+    for n in names:
+        if n != "unknown.md" and not DATE_FILE_RE.match(n):
+            warn("05-timeline/dates/%s does not look like YYYY-month-DD.md" % n)
+        if idx.exists() and n not in itext:
+            err("timeline index does not link 05-timeline/dates/%s" % n)
+        text = read(dates / n)
+        if "01-source-sessions/" not in text:
+            warn("05-timeline/dates/%s has no source-session link" % n)
+        if "02-corrected-sessions/" in text:
+            err("05-timeline/dates/%s links a corrected copy" % n)
+        if re.search(r"\]\((?:\.\./)?(?:03-characters|04-world|01-source-sessions)/", text):
+            err("05-timeline/dates/%s uses a link without the required ../../ prefix" % n)
+    for m in re.finditer(r"dates/([\w\-.]+\.md)", itext):
+        if m.group(1) not in names:
+            err("timeline index links missing date file %s" % m.group(1))
+
+
+def check_world_sources():
+    skip_titles = {"súvisiace záznamy", "zdroje", "súvisiace"}
+    for f in ("locations", "factions", "items", "lore", "hlbina"):
+        p = ROOT / "04-world" / ("%s.md" % f)
+        if not p.exists():
+            continue
+        text = mask_fences(read(p))
+        if f == "hlbina":
+            # thematic profile: sections may share sources; require at least some source links in the file
+            if "01-source-sessions/" not in text:
+                warn("04-world/hlbina.md has no source-session link at all")
+            continue
+        for b in re.split(r"(?m)^(?=##\s)", text):
+            if not b.startswith("## "):
+                continue
+            title = b.split("\n", 1)[0][3:].strip()
+            if title.lower() in skip_titles:
+                continue
+            if "01-source-sessions/" not in b:
+                warn("04-world/%s.md: entry '%s' has no source-session link" % (f, title))
+    hl = ROOT / "04-world" / "hlbina.md"
+    if hl.exists() and re.search(r"(?m)^\s*[-*]?\s*\**\d{1,2}\.\s?\d{1,2}\.\s?\d{4}", read(hl)):
+        warn("04-world/hlbina.md contains lines that look like dated events (hlbina must be non-chronological)")
+
+
+def check_line_endings():
+    """Warn about CRLF in what Git stores (index), not in the Windows working tree.
+
+    01-source-sessions is excluded from this warning: never change those files just to fix line endings.
+    Falls back to the working tree when Git is not available.
+    """
+    bad, how = [], "index"
+    try:
+        out = subprocess.run(["git", "ls-files", "--eol"], cwd=ROOT, capture_output=True, text=True, timeout=30)
+        if out.returncode != 0:
+            raise OSError(out.stderr)
+        for line in out.stdout.splitlines():
+            meta, _, path = line.partition("\t")
+            if path.endswith(".md") and not path.startswith("01-source-sessions/") \
+                    and re.match(r"i/(crlf|mixed)\b", meta.strip()):
+                bad.append(path)
+    except (OSError, subprocess.SubprocessError):
+        how = "working tree"
+        bad = [rel(p) for p in md_files(exclude_top=("01-source-sessions",)) if b"\r\n" in p.read_bytes()]
+    if bad:
+        warn("%d Markdown files have CRLF line endings in the %s (outside 01-source-sessions), e.g. %s. "
+             "Fix once: commit .gitattributes, then `git add --renormalize .` in a separate commit"
+             % (len(bad), how, ", ".join(bad[:3])))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--write-manifest", action="store_true")
+    ap.add_argument("--git-base", metavar="REF")
+    a = ap.parse_args()
+    if a.write_manifest:
+        check_manifest(True)
+        return 0
+    check_links()
+    check_source_links()
+    check_sessions()
+    check_manifest(False)
+    if a.git_base:
+        check_git_base(a.git_base)
+    check_npcs()
+    check_timeline()
+    check_world_sources()
+    check_line_endings()
+    for m in warnings:
+        print("WARNING  " + m)
+    for m in errors:
+        print("ERROR    " + m)
+    print("\nvalidate: %d error(s), %d warning(s)" % (len(errors), len(warnings)))
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
