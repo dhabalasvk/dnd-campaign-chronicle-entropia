@@ -40,7 +40,9 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-022 | Zaryx | minor | Sedenie 010 | [Profil](./minor/npc-022-zaryx.md) |
 | npc-023 | Xanarius | important | Sedenie 010 | [Profil](./important/npc-023-xanarius.md) |
 | npc-024 | Astris Všetečná | minor | Sedenie 011 | [Profil](./minor/npc-024-astris-vsetecna.md) |
-| npc-025 | Natasha aka Tasha aka Iggwylv | major | Sedenie 011 (spomenutá) | [Profil](./major/npc-025-tasha-iggwylv.md) |
+| npc-025 | Natasha aka Tasha aka Iggwilv | major | Sedenie 011 (spomenutá) | [Profil](./major/npc-025-tasha-iggwylv.md) |
+| npc-026 | Draven | minor | Sedenie 013 | [Profil](./minor/npc-026-draven.md) |
+| npc-027 | Dellov otec (meno neznáme) | important | Sedenie 013 | [Profil](./important/npc-027-dellov-otec.md) |
 
 ## Pravidlá registra
 
