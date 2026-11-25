@@ -15,7 +15,8 @@ Podľa Lorintha prastarý Illithid s veľkou mocou nad mysľou. Ďalší opis ni
 - Lorinth tvrdil, že slaadi slúžia Agralakovi.
 - Podľa Lorintha má Agralak veľkú moc nad mysľou.
 - Lorinth uviedol, že existujú aj ďalší podobní Illithidi, z ktorých každý sa špecializuje na niečo iné, a spoločne majú so svetom nebezpečné plány. Ide o sprostredkované tvrdenie, nie o nezávisle potvrdenú skutočnosť.
-- Družina zatiaľ nemá vlastné potvrdenie Agralakovej existencie ani jeho úlohy.\n- Uriam v sedení 020 informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo a Agralaka zajali. Podľa Uriama kládol malý odpor a bol eskortovaný do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o sprostredkovanú informáciu; družina sa útoku ani zajatia nezúčastnila.
+- Družina zatiaľ nemá vlastné potvrdenie Agralakovej existencie ani jeho úlohy.
+- Uriam v sedení 020 informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo a Agralaka zajali. Podľa Uriama kládol malý odpor a bol eskortovaný do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o sprostredkovanú informáciu; družina sa útoku ani zajatia nezúčastnila.
 
 ## Interakcie s družinou
 
@@ -32,7 +33,8 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 
 ## Časová os
 
-- **Eleint 24th, 1499 DR:** Lorinth družine povedal, že slaadi slúžia prastarému Illithidovi menom Agralak a že ho jeho tajomný zadávateľ poveril bojovať proti Agralakovi a jeho stúpencom. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na-povrchu-a-zatknuti.md)\n- **Eleint 25th, 1499 DR:** Uriam informoval družinu, že Šedé ruky Agralaka zajali pri útoku na Illithidovo hniezdo a odviedli ho do väzenia v Hlbinskom hrade. Družina sa obáva možnej lesti. [Sedenie 020](../../01-source-sessions/${src})
+- **Eleint 24th, 1499 DR:** Lorinth družine povedal, že slaadi slúžia prastarému Illithidovi menom Agralak a že ho jeho tajomný zadávateľ poveril bojovať proti Agralakovi a jeho stúpencom. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Eleint 25th, 1499 DR:** Uriam informoval družinu, že Šedé ruky Agralaka zajali pri útoku na Illithidovo hniezdo a odviedli ho do väzenia v Hlbinskom hrade. Družina sa obáva možnej lesti. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Otvorené otázky
 
@@ -43,4 +45,4 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 
 ## Zdroje
 
-- [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [${src}](../../01-source-sessions/${src})
+- [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
