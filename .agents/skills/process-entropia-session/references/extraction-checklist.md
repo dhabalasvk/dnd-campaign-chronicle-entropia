@@ -5,11 +5,37 @@ Use this checklist when processing a session. It supplements, and never override
 ## Source and narrative
 
 - [ ] Read the complete original source session.
+- [ ] Check whether a corrected copy already exists; if so, compare it with the source before proposing text changes and use it as the baseline.
 - [ ] Keep the original source immutable.
 - [ ] Preserve the author's structure, voice, dates, chronology, and all content in the corrected copy.
 - [ ] Make language-level corrections only.
+- [ ] For an existing corrected copy, propose only specific remaining errors or unintended deviations; do not produce a competing full rewrite by default.
 - [ ] Flag ambiguous passages instead of guessing.
 - [ ] Prepare a complete correction log.
+
+## Dates
+
+- [ ] Inspect date strings directly in both source and corrected files.
+- [ ] Do not call a date missing just because the files use different forms.
+- [ ] Do not convert, normalize, infer, add, or remove dates.
+- [ ] If a date discrepancy or correspondence is uncertain, quote the exact excerpts from both files and flag it without guessing.
+
+## Test / dry-run mode
+
+- [ ] Make no file, Git, or remote-state changes, including fetch, branch creation, staging, commits, pushes, or PRs.
+- [ ] First identify the project rules, skill references, source files, and existing records reviewed.
+- [ ] Present proposals with reasons and evidence; do not create a competing corrected copy for an already-processed session.
+- [ ] Distinguish confirmed events, attributed claims, character/party interpretations, and unknowns.
+- [ ] Do not suggest a branch or commit unless the user requests that planning.
+- [ ] State explicitly that no files were changed.
+
+## Git preflight and branch choice
+
+- [ ] Before state-changing Git or file operations, confirm repository root, current branch, and a clean working tree.
+- [ ] Stop and report unexpected or ambiguous state; never reset, clean, overwrite, or discard user changes.
+- [ ] New, unprocessed session: `session/NNN-short-title`.
+- [ ] Follow-up correction to an existing processed session: `fix/session-NNN-description`.
+- [ ] Documentation-only changes: `docs/description`.
 
 ## Evidence quality
 
