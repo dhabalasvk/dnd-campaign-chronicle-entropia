@@ -30,7 +30,7 @@ Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho pre
 - **Tajomný zadávateľ:** Podľa Lorinthových slov mu prikázal bojovať proti Agralakovi a jeho stúpencom. Jeho totožnosť ani motívy nie sú známe.
 - **Agralak:** Lorinth ho označil za pána slaadov a nepriateľa, proti ktorému má bojovať.
 - **Shadar-kai:** Lorinth uviedol, že pascu na slaadov pripravil spolu so svojimi druhmi. Ich mená ani ďalšie okolnosti nie sú známe.
-- **Neznámy sledovateľ:** Lorinth tvrdil, že išlo o jedného z ľudí jeho zadávateľa. Mal rovnaké tetovanie so symbolom Shar ako Lorinth; jeho totožnosť nie je známa.
+- **Neznámy sledovateľ:** Lorinth tvrdil, že išlo o jedného z ľudí jeho zadávateľa. Zadávateľ sa ho podľa Lorintha pokúsil portálom preniesť k sebe, čomu družina zabránila; muž prišiel o nohy. Mal rovnaké tetovanie so symbolom Shar ako Lorinth; jeho totožnosť nie je známa.
 
 ## Postoj k družine
 
