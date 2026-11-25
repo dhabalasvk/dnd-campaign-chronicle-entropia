@@ -255,3 +255,13 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - V hlavnej sále mučiarne sa družina stretla s dvoma Nycalothmi, troma tieňovými démonmi, Yagnolothom a Oinolothom. Na konci sedenia boli Yagnoloth a Oinoloth porazení, no obaja Nycalothi zostávali nažive a boj pokračoval. Nie je známe, komu patrili výkriky v elfštine ani či sa družine podarilo nájsť alebo zachrániť ich pôvodcu.
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
+
+- Družina dokončila boj v mučiarni a porazila zostávajúcich Nycalothov aj tieňových démonov. Omráčených démonov z predsiene následne poslala späť do Abyssu.
+- Zachránený elf sa predstavil ako Sorikin. Jeho telo bolo zohavené, mal vylúpené oči a odrezané uši a nebol pohyblivý. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia; Sorikin následne získal chuť žiť a ponúkol družine pomoc so znalosťou démonického jazyka a informáciami získanými počas väznenia.
+- Sorikin tvrdil, že kedysi prišiel so skupinou do tejto veže, aby zabil Tashu. Podľa jeho rozprávania ho Tasha očarovala a on jej vydal svojich druhov na smrť; následne sa od neho odvrátil jeho boh Torm a odmietol prijať jeho dušu. Sorikin tiež varoval pred vstupom do veže bez vhodného daru pre Tashu. Ide o Sorikinovo svedectvo; prítomnosť Tashy vo veži ani ďalšie okolnosti jeho príbehu nie sú nezávisle potvrdené.
+- Sorikin uviedol, že podľa toho, čo začul od démonov, sa pod kobkami nachádza ďalšie podlažie ukryté za sochou. Majú tam byť väznené mimoriadne nebezpečné bytosti, ktorých vypustenie by mohlo odpútať pozornosť. Družina sa rozhodla toto podlažie preskúmať.
+- Počas odpočinku Tristan odsunul telá porazených Dretchov do predsiene a vyslal sovičku na stráž. Keď sa približne po dvadsiatich minútach objavili dvaja ďalší Dretchi, Tristan ich porazil.
+- Družina sa vydala chodbami na juh a obišla niekoľko neznámych osôb, ktoré sa podľa Gorimovho pozorovania snažili zavďačiť akémusi bohu. V susednej miestnosti našla veľkú sochu Demogorgona. Po jej otočení smerom k stene sa objavila kamenná brána s ochrannými runami, ktoré Gorim identifikoval ako súčasť kúzla brániaceho tomu, aby sa niečo dostalo spoza brány von.
+- Sorikin upozornil na kľúče, ktoré mal žalárnik zabitý v mučiarni. Tristan sa po ne vrátil a priniesol aj bližšie neurčenú knihu. Na konci sedenia družina ešte nevedela, či sa jej podarí bránu otvoriť.
+
+  <sub>Zdroj: [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)</sub>
