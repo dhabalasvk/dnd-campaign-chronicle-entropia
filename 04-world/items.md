@@ -127,7 +127,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Známe účinky alebo vlastnosti:** Prostý oceľový prsteň ženskej veľkosti. Detekcia mágie neodhalila žiadne magické vlastnosti.
 - **Pôvod a história:** Nájdený Tristanom v miestnosti s čmáranicami v dome sklárskeho majstra. Jeho pôvod ani majiteľka nie sú známe.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Strieborný roh
 
@@ -142,7 +142,7 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 
 - **Stav:** Odnesený družinou; presný druh a ďalšie vlastnosti neznáme
 - **Držiteľ / umiestnenie:** Družina; konkrétny držiteľ neurčený
-- **Známe účinky alebo vlastnosti:** Predmet označený v zápise ako iounský kameň. Jeho presný druh, účinky ani prípadné magické vlastnosti nie sú uvedené.
+- **Známe účinky alebo vlastnosti:** Predmet označený v zápise ako iounský kameň. Gorim ho v sedení 020 identifikoval, no zápis neuvádza výsledok identifikácie. Jeho presný druh, účinky ani prípadné magické vlastnosti preto zostávajú v kronike neznáme.
 - **Pôvod a história:** Nájdený spolu so strieborným rohom v skrytej komôrke oltára v stokách. Družina ho odniesla.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
 - **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
