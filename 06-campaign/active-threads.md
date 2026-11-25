@@ -1,6 +1,6 @@
 # Aktívne a otvorené dejové línie
 
-Tento dokument zachytáva aktuálne známe ciele družiny, rozpracované vyšetrovania a nevyriešené otázky. Nie je náhradou za úplné zápisy sedení ani za tematické záznamy postáv a sveta. Každá línia uvádza, čo je potvrdené, čo bolo iba tvrdené alebo odvodené a aké otázky zostali otvorené.
+Tento dokument je stručným prehľadom aktuálne známych cieľov družiny, rozpracovaných vyšetrovaní, stôp a nevyriešených otázok. Nie je druhou časovou osou ani náhradou za úplné zápisy sedení či tematické záznamy postáv a sveta. Pri každej línii zachovaj rozdiel medzi potvrdenými udalosťami, tvrdeniami a domnienkami, ale podrobný chronologický opis nechaj v príslušnom dokumente `05-timeline/dates/` a odkazuj naň.
 
 Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že družina sa naďalej aktívne venuje každej veci. Po ďalších sedeniach sa má aktualizovať.
 
@@ -240,7 +240,8 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 
 ## Pravidlá priebežnej údržby
 
-- Po každom novom spracovanom sedení skontroluj všetky existujúce línie a aktualizuj posledný známy stav, dôkazy, tvrdenia, domnienky, stopy a odpovede na otvorené otázky.
+- Po každom novom spracovanom sedení skontroluj všetky existujúce línie a aktualizuj posledný známy stav, nové dôkazy, tvrdenia, domnienky, stopy a odpovede na otvorené otázky.
+- Udržuj tento dokument ako stručný stavový prehľad. Neopakuj celé sledy udalostí, ktoré sú už zachytené v časovej osi; ponechaj len kontext potrebný na pochopenie línie, jej aktuálny stav a ďalšie kroky. Odkazuj na konkrétne dátumové dokumenty časovej osi.
 - Označ líniu ako **Aktívna** iba vtedy, keď zápis potvrdzuje, že sa jej družina venuje; ako **Otvorená**, ak zostáva nevyriešená, ale aktuálne konanie družiny nie je potvrdené; a ako **Uzavretá**, ak neskoršie dôkazy vyriešili jej jadro.
 - Vyriešené línie presuň do sekcie **Uzavreté línie**, nevymazávaj ich. Zachovaj stručný výsledok a zdroje.
 - Pri nových zisteniach zachovaj rozdiel medzi potvrdenou udalosťou, tvrdením NPC a domnienkou družiny. Nevymazávaj skoršie omyly ani rozpory; vysvetli zmenu poznania.
