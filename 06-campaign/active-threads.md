@@ -131,17 +131,22 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 ## 7. Pátranie v stokách pod domom sklárskeho majstra
 
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina objavila v dome iluzórny záchod zakrývajúci vstup do stôk. Krvavé šmuhy viedli do otvoru a niekto tadiaľ odtiahol omráčených služobníkov. Tristan zostúpil do stôk a zostal tam na stráži. Družina sa rozhodla pokračovať po stopách utečencov do stôk namiesto čakania na prípadné Vajrine posily.
+- **Posledný známy stav:** Družina stratila pôvodnú stopu utečencov v hlbokom toku splaškov. V čistejších častiach stôk našla oltár a stretla Krakena, ktorý jej poradil, aby „išla za vodou“. Pri pokuse nájsť cestu von ju napadli chuulovia; výsledok boja nie je známy.
 - **Potvrdené udalosti a poznatky:**
-  - Vstup do stôk sa nachádza za ilúziou záchoda v dome sklárskeho majstra.
-  - Omráčení služobníci zmizli; niekto ich odtiahol k vstupu. K otvoru viedli krvavé šmuhy.
-  - Tristan zostúpil do stôk. Podľa jeho krátkeho prieskumu tam okrem zapáchajúceho sajrajtu nič nečíhalo.
-  - V pracovni sa našla kniha o Hlbine s vyznačenými miestami a zvýraznenými stokami. V malej miestnosti na poschodí Kalten prečítal nápisy „voda je zlá“ a „oči v zapáchajúcej temnote“.
-- **Tvrdenia a domnienky:** Družina usúdila, že stopy utečencov vedú do stôk. Kto tadiaľ odišiel a či súvisí s odtiahnutými služobníkmi, zatiaľ nie je potvrdené.
-- **Možné stopy / ďalšie kroky:** Pokračovať po stopách utečencov v stokách a zistiť, kam vedú.
-- **Otvorené otázky:** Kam vedú stopy? Kto odtiahol omráčených služobníkov? Kto sú utečenci? Čo sa nachádza v stokách a ako to súvisí s dianím v dome? Aký význam majú vyznačené miesta na mape a nápisy o vode a očiach?
-- **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md)
-- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+  - Vstup do stôk sa nachádza za ilúziou záchoda v dome sklárskeho majstra. K vstupu viedli krvavé šmuhy a niekto tadiaľ odtiahol omráčených služobníkov.
+  - Stoky tvoria labyrint. Družina v nich stratila orientáciu a Kalten začal zakresľovať mapu.
+  - Stopy sledovaných osôb vstúpili do hlbokého toku splaškov; družina ich ďalší postup určovala podľa nepriamych dôkazov a pôvodnú stopu napokon stratila.
+  - V čistejších častiach stôk sa nachádzali drobné svetielka na strope, približne 70 stôp široká diera v kanáli a kamenný mostík vedúci k vyhladenému kameňu pripomínajúcemu oltár.
+  - Na oltári bol nápis v jazyku Primordial: „Hlbočina večná, vyslyš náš rev!“ Po zaliatí kameňa vodou a dotyku nápisu sa otvorila komôrka so strieborným rohom a iounským kameňom.
+  - Po vyslovení nápisu sa objavil Kraken. Ten tvrdil, že v podzemí pôsobia „šediváci“ a zlodeji a že príchod ďalších osôb vyvolal konflikt. Podľa jeho slov osoby, ktoré družina sledovala, do tejto časti stôk nikdy neprišli.
+  - Kraken družine poradil, aby „išla za vodou“. Jeho tvrdenia o dianí v podzemí a totožnosti zúčastnených skupín neboli nezávisle overené.
+  - Dvojica zmutovaných humanoidov s črtami rýb a morských živočíchov sa objavila v tuneli, no ilúziu steny neodhalila a odišla.
+  - Pri mostíku napadlo družinu niekoľko chuulov. Sedenie sa skončilo počas útoku.
+- **Tvrdenia a domnienky:** Krakenove informácie o „šedivákoch“, zlodejoch a konflikte pochádzajú výhradne od neho. Nie je známe, či sú presné ani či majú sledované osoby s týmto dianím nejakú spojitosť.
+- **Možné stopy / ďalšie kroky:** Dostať sa z bezprostredného nebezpečenstva a pokračovať v orientácii v stokách. Krakenova rada „ísť za vodou“ môže byť stopou, jej význam však nie je známy.
+- **Otvorené otázky:** Čo sa stalo so sledovanými osobami a kam pokračovať? Čo znamená Krakenova rada? Čo sa nachádza v hlbších častiach stôk? Aký je pôvod oltára a jeho predmetov? Aký bude výsledok boja s chuulmi?
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Kraken](../03-characters/minor/npc-028-kraken.md); [Strieborný roh](../04-world/items.md#strieborný-roh); [Iounský kameň](../04-world/items.md#iounský-kameň)
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
 
 ## Uzavreté línie
 

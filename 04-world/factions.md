@@ -120,3 +120,13 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 - **Vzťah k družine:** Nepriateľský postoj prejavil Dellov otec; postoj ostatných členov cechu nie je známy.
 - **Otvorené otázky:** Prečo cech vykúpil všetok otrušík? Aký bol dôvod útoku Dellovho otca na družinu? Vedeli o ňom alebo sa na ňom podieľali ďalší členovia cechu?
 - **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+
+
+## Kult uctievačov Krakena
+
+- **Stav:** Existencia kultu uvedená v zápise; členovia a organizácia neznáme
+- **Účel:** Neznámy. Zápis uvádza, že okolo Krakena sa v stokách vytvoril kult uctievačov.
+- **Vedenie a členovia:** Kraken je opisovaný ako stredobod kultu. Stúpenci sa približovali k družine z okolitých tunelov; ich počet, totožnosť a vzťah k ďalším humanoidom v stokách nie sú známe.
+- **Vzťah k družine:** Kraken ponechal družinu napospas blížiacim sa stúpencom. K priamemu stretu s nimi v tomto sedení nedošlo.
+- **Otvorené otázky:** Zápis neposkytuje ďalšie potvrdené informácie o fungovaní kultu; jeho ďalšia činnosť ani význam pre družinu nie sú známe.
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
