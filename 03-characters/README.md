@@ -51,6 +51,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-033 | Sorikin | important | Sedenie 022 | [Profil](./important/npc-033-sorikin.md) |
 | npc-034 | Solar Admus | important | Sedenie 024 | [Profil](./important/npc-034-solar-admus.md) |
 | npc-035 | Ssazaram | minor | Sedenie 025 | [Profil](./minor/npc-035-ssazaram.md) |
+| npc-036 | Marilith (tvrdí, že je Aštarot) | important | Sedenie 026 | [Profil](./important/npc-036-marilith.md) |
 
 ## Pravidlá registra
 
