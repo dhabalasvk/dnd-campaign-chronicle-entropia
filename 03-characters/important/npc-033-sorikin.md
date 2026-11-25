@@ -4,49 +4,51 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 022
-- **Posledný známy stav:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Jeho telo je vážne zohavené a podľa Gorimovho opisu nie je pohyblivý. Ponúkol družine pomoc so znalosťou démonického jazyka a informáciami získanými počas väznenia. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri ďalšom postupe družina nechala Sorikina na zemi pred pascami; jeho neskorší pohyb ani poloha na konci sedenia 023 nie sú známe.
+- **Posledný známy stav:** Družina ho zachránila z mučiarne v neznámej veži v Háde. V sedení 024 sa počas Zóny pravdy ukázalo, že je inkubus a že sa predtým vydával za elfa a Tormovho paladina. Družina ho po odhalení vzala na milosť; Sorikin jej vysvetlil svoj motív pomsty a odporúčal vypustiť väzňov. Jeho ďalšia poloha ani pohyb po skončení sedenia 024 nie sú známe.
 
 ## Opis
 
-Elf s vážne zohaveným telom. Mal vylúpené oči a odrezané uši; podľa Gorimovho opisu to neboli jediné následky mučenia. Nie je pohyblivý, presná povaha jeho obmedzenia však nie je známa.
+Démon – inkubus. Pred družinou sa vydával za elfa a Tormovho paladina. Jeho telo bolo vážne zohavené; mal vylúpené oči a odrezané uši. Presný rozsah zranení a povaha jeho pohybového obmedzenia nie sú známe.
 
 ## Známe informácie
 
-- Sorikin uviedol, že kedysi dávno prišiel so skupinou do veže v Háde s cieľom zabiť Tashu, ktorú považoval za zodpovednú za zlo, ktoré *Demonomicon* priniesol na Faerûn.
-- Podľa jeho rozprávania sa plížil vežou a vyhýbal démonickým hliadkam. Keď sa dostal pred Tashu, očarovala ho a on jej následne ochotne vydal svojich druhov na smrť.
-- Sorikin tvrdil, že tento čin ľutoval a jeho boh Torm sa od neho odvrátil a odmietol prijať jeho dušu. Podľa Sorikinovho vysvetlenia mu preto nebolo umožnené zomrieť ani počas krutého mučenia v kobkách veže.
-- Po rokoch väznenia ho družina našla v mučiarni. Kalten mu udelil rozhrešenie za jeho hriechy a vyliečil niektoré zranenia svojou božskou mocou. Sorikin následne opäť získal chuť žiť.
+- V sedení 022 sa Sorikin predstavil ako elf a Tormov paladin. Tvrdil, že kedysi prišiel so skupinou do veže v Háde s cieľom zabiť Tashu, ktorá podľa neho zodpovedala za zlo, ktoré *Demonomicon* priniesol na Faerûn. Rozprával, že ho Tasha očarovala a on jej vydal svojich druhov na smrť; následne ho mal Torm zavrhnúť.
+- V sedení 024 ho Kalten podrobil Zóne pravdy, ktorá podľa zápisu zafungovala na druhý pokus. Sorikin priznal, že vôbec nie je elf ani Tormov paladin a že svoju predchádzajúcu identitu aj príbeh o pokuse zabiť Tashu, očarení, zrade druhov a Tormovom odmietnutí vymyslel, aby získal sympatie družiny.
+- Sorikin uviedol, že v skutočnosti je démon – inkubus – a niekoľko rokov slúžil Tashe. Tvrdil, že keď raz prejavil milosrdenstvo, ostatní démoni mu to dali pocítiť a začali ho mučiť. Podľa jeho slov mu jeho zlomyseľná pani nedovolila zomrieť.
+- Sorikin uviedol, že družinu si vybral ako nástroj svojej pomsty. Tvrdil, že s väzňami v celách nemá žiadne väzby a že boli uväznení ešte predtým, než sa tam Tasha usídlila.
+- Podľa Sorikinovho vysvetlenia Tasha nemá záujem o démonov, ale vypustenie väznených entít a chaos, ktorý by nasledoval, by mohli vzbudiť jej záujem o družinu.
+- Po rokoch väznenia ho družina našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia; Sorikin následne opäť získal chuť žiť.
 - Ponúkol družine pomoc svojou znalosťou démonického jazyka a informáciami, ktoré zachytil počas rokov väznenia.
-- Varoval družinu pred pokusom preplížiť sa do veže bez poriadneho daru pre Tashu. Hovoril o nej ako o stelesnenom zle.
-- Uviedol, že od démonov zachytil informáciu o ďalšom podlaží pod kobkami, ukrytom za sochou. Podľa neho sú tam väznené mimoriadne nebezpečné bytosti, ktorých vypustenie by mohlo spôsobiť chaos a odpútať pozornosť.
-- Sorikin upozornil, že žalárnik zabitý v mučiarni mal kľúče. Družina ich následne získala spolu s bližšie neurčenou knihou z jeho tela.
-- Pri prieskume chodby pod skrytými dverami Sorikin odporúčal družine vypustiť väzňov z ciel. Družina však na konci sedenia 023 ešte nebola rozhodnutá, či tak urobí.
+- Upozornil, že žalárnik zabitý v mučiarni mal kľúče. Družina ich následne získala spolu s bližšie neurčenou knihou z jeho tela.
+- Počas prieskumu chodby pod skrytými dverami odporúčal družine vypustiť väzňov z ciel. V sedení 024 zopakoval túto radu a vysvetlil svoj motív; družina sa rozhodla oslobodiť ešte mäsovitú bytosť, nie však licha.
 
-Všetky informácie o jeho minulosti, Tashinom konaní, Tormovom postoji a väznených bytostiach pochádzajú zo Sorikinovho rozprávania alebo z toho, čo podľa vlastných slov začul od démonov. Nie sú nezávisle potvrdené.
+Sorikinove tvrdenia o rokoch služby Tashe, mučení a jej konaní sú jeho vlastnou výpoveďou. Priznanie, že jeho predchádzajúca identita a príbeh zo sedenia 022 boli vymyslené, zaznamenala družina počas Zóny pravdy.
 
 ## Interakcie s družinou
 
-Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. Ďalší Sorikinov pohyb nie je zaznamenaný.
+Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. V sedení 024 ho dovliekla do riadiacej miestnosti a podrobila Zóne pravdy; Sorikin priznal, že je inkubus a že jeho predchádzajúci príbeh bol vymyslený. Družina ho napriek tomu vzala na milosť. Jeho ďalší pohyb po skončení sedenia 024 nie je zaznamenaný.
 
 ## Vzťahy a väzby
 
-- **Tasha:** Sorikin tvrdí, že ho v minulosti očarovala a prinútila vydať jej jeho druhov na smrť. Jeho svedectvo nie je nezávisle potvrdené.
-- **Torm:** Sorikin označil Torma za svojho boha a tvrdil, že sa od neho po zrade druhov odvrátil a odmietol prijať jeho dušu.
+- **Tasha:** Sorikin uviedol, že niekoľko rokov slúžil Tashe a po prejavení milosrdenstva ho ostatní démoni začali mučiť. Tvrdil, že mu Tasha nedovolila zomrieť. Jeho výpoveď nie je nezávisle potvrdená.
+- **Torm:** Sorikin sa predtým vydával za Tormovho paladina a tvrdil, že ho Torm zavrhol. V sedení 024 priznal, že táto identita aj príbeh boli vymyslené.
+- **Väzni veže:** Sorikin tvrdí, že s nimi nemá nijaké väzby a že boli uväznení ešte predtým, než sa tam Tasha usídlila.
 - **Jeho bývalí druhovia:** Sorikin uviedol, že ich vydal Tashinej moci. Ich mená, osud ani totožnosť skupiny nie sú známe.
 
 ## Postoj k družine
 
-**Naklonený** — Po záchrane prijal Kaltenovu pomoc a ponúkol družine vlastnú znalosť démonického jazyka a informácie, ktoré získal počas väznenia.
+**Neznámy** — Sorikin s družinou spolupracuje, no priznal, že si ju vybral ako nástroj svojej pomsty. Jeho skutočný postoj k družine preto nemožno spoľahlivo určiť.
 
 ## Časová os
 
 - **Eleint 25th, 1499 DR:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Sorikin jej porozprával o svojej minulosti, Tashinom údajnom očarení a skrytom podlaží pod kobkami. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. [Sedenie 022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
-- **Eleint 25th, 1499 DR:** Pri prieskume chodby pod skrytými dverami družina nechala Sorikina na zemi pred pascami. Neskôr odporúčal vypustiť väzňov, ktorých družina pozorovala cez riadiaci panel. Jeho ďalší pohyb ani poloha na konci sedenia nie sú známe. [Sedenie 023](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
+- **Eleint 25th, 1499 DR:** Pri prieskume chodby pod skrytými dverami družina nechala Sorikina na zemi pred pascami. Neskôr odporúčal vypustiť väzňov, ktorých družina pozorovala cez riadiaci panel. [Sedenie 023](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
+- **Eleint 25th, 1499 DR:** Počas Zóny pravdy Sorikin priznal, že je inkubus a že svoju predchádzajúcu identitu elfa a Tormovho paladina aj príbeh o Tashinom očarení vymyslel. Uviedol, že družinu si vybral ako nástroj pomsty a odporúčal vypustiť väzňov. Družina ho vzala na milosť. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
 
 ## Otvorené otázky
 
 - Kto boli Sorikinovi bývalí druhovia a čo sa s nimi stalo?
-- Je jeho rozprávanie o Tashe a Tormovi presné?
+- Je jeho nové rozprávanie o rokoch služby Tashe a následnom mučení presné?
 - Prečo mu nebolo umožnené zomrieť a aký je presný rozsah jeho zranení?
 - Aké informácie získal počas väznenia a dokáže družine skutočne pomáhať s démonickým jazykom?
 - Čo sa nachádza v ďalších priestoroch veže a aké bytosti sú v troch pozorovaných celách väznené?
@@ -55,3 +57,4 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 
 - [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
 - [023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
+- [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
