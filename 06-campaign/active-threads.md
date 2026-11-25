@@ -170,6 +170,26 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Illina Draslen](../03-characters/important/npc-029-illina-draslen.md); [Kraken](../03-characters/minor/npc-028-kraken.md); [Strieborný roh](../04-world/items.md#strieborný-roh); [Iounský kameň](../04-world/items.md#iounský-kameň); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Agralak](../03-characters/important/npc-031-agralak.md)
 - **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
+
+## 8. Lorinthov tajomný zadávateľ a Agralak
+
+- **Stav:** Aktívna
+- **Posledný známy stav:** Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom neznámom, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina požiadala Lorintha, aby jej s týmto neznámym vybavil stretnutie. Lorinth odmietol prezradiť jeho totožnosť, no družinu eskortoval k tajnému východu na povrch.
+- **Potvrdené udalosti a poznatky:**
+  - Lorinth sa predstavil ako Shadar-kai. Uviedol, že spolu so svojimi druhmi pripravili v tuneloch pascu na slaadov, ktorá nevyšla podľa plánu.
+  - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
+  - Lorinth mal na rukách tetovanie so symbolom bohyne Shar, rovnaké ako muž, ktorého družina predtým stretla a ktorý sa pokúsil preniesť portálom.
+- **Tvrdenia a domnienky:**
+  - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
+  - Podľa Lorintha existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú nebezpečné plány so svetom.
+  - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
+  - Podľa Lorintha sa sledovateľ pokúsil portálom preniesť k zadávateľovi; družina tomu zabránila a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
+  - Gorim predtým pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov. Nie je potvrdené, že ide o Agralaka.
+- **Možné stopy / ďalšie kroky:** Počkať, či Lorinth sprostredkuje stretnutie; zistiť viac o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
+- **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim?
+- **Súvisiace záznamy:** [Lorinth](../03-characters/important/npc-030-lorinth.md); [Agralak](../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+
 ## Uzavreté línie
 
 ### Únik z domu Dellových rodičov
