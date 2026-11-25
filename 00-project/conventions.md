@@ -261,7 +261,7 @@ Do not add generic D&D setting information unless it is explicitly present in th
 ## 14. World-document boundaries
 
 - `04-world/locations.md` is a concise index of places. Use `04-world/hlbina.md` for the detailed city profile.
-- Keep city-specific government, security, laws, districts, institutions, and local history in `hlbina.md`. Keep general cosmology, magic phenomena, broader history, religions, and threats in `lore.md`; link between them rather than duplicating long descriptions.
+- Keep `hlbina.md` as a thematic, non-chronological city profile: government, social conditions, security, laws, institutions, districts, and notable places. Do not include dated events, visit histories, event summaries, or any other chronological narrative there. Put all campaign events in `05-timeline/timeline.md`. Put broader historical narratives and general cosmology, magic phenomena, religions, and threats in `lore.md`; link between records rather than duplicating descriptions.
 - `factions.md` is for organizations and groups. Do not assign an individual NPC to a faction without evidence, and do not merge similarly named groups without confirmation.
 - `items.md` is for significant objects, not every mundane item carried by a character. Record the last known holder or location, status, known properties, origin/history, related records, and sources where available.
 - Use `03-characters/TEMPLATE.md` consistently for NPC profiles, including `Vzťahy a väzby` and `Časová os`. Omit sections that have no supported information.
