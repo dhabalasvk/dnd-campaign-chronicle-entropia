@@ -103,11 +103,11 @@ Follow the existing repository structure:
 - `02-corrected-sessions/` – language-corrected copies of source sessions.
 - `03-characters/` – NPC records grouped by importance, plus `party.md` for the player characters.
 - `04-world/locations.md` – location register.
-- `04-world/hlbina.md` – dedicated record for the city of Hlbina.
+- `04-world/hlbina.md` – thematic, strictly non-chronological profile of Hlbina (government, society, security, rules, institutions, districts, and notable places). Do not put dated events, visit histories, event summaries, or other chronological information here; all campaign events belong in `05-timeline/timeline.md`.
 - `04-world/factions.md` – organizations, groups, and factions explicitly mentioned.
 - `04-world/items.md` – significant objects, equipment, artifacts, and other items explicitly mentioned.
 - `04-world/lore.md` – world information, history, customs, and other lore explicitly stated in the notes.
-- `05-timeline/timeline.md` – chronological record of events in the campaign world, organized by in-world days.
+- `05-timeline/timeline.md` – the sole chronological record of campaign events, organized by in-world days. Do not duplicate chronological event narratives in world profiles such as `hlbina.md`.
 - `06-campaign/active-threads.md` – current campaign state, active and unresolved story threads, leads, and open questions.
 - `00-project/` – project instructions and conventions.
 
