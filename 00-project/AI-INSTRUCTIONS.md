@@ -107,7 +107,8 @@ Follow the existing repository structure:
 - `04-world/factions.md` – organizations, groups, and factions explicitly mentioned.
 - `04-world/items.md` – significant objects, equipment, artifacts, and other items explicitly mentioned.
 - `04-world/lore.md` – world information, history, customs, and other lore explicitly stated in the notes.
-- `05-timeline/timeline.md` – the sole chronological record of campaign events, organized by in-world days. Do not duplicate chronological event narratives in world profiles such as `hlbina.md`.
+- `05-timeline/timeline.md` – navigation index for the sole chronological record of campaign events.
+- `05-timeline/dates/` – one chronological event document per in-world day, plus `unknown.md` for undated events. All campaign chronology belongs here; do not duplicate chronological event narratives in world profiles such as `hlbina.md`.
 - `06-campaign/active-threads.md` – current campaign state, active and unresolved story threads, leads, and open questions.
 - `00-project/` – project instructions and conventions.
 
@@ -116,12 +117,13 @@ Do not create duplicate records. Search existing project files before adding a n
 ## 8. Timeline and dates
 
 - The campaign timeline is a readable chronological narrative, not a session index or a database table.
-- Organize `05-timeline/timeline.md` by **in-world day**. Use one heading per known date; group all events from that day together in the order they happened.
-- Do not create a separate timeline section for every session. If multiple sessions describe the same in-world day, combine their events under that day's heading.
-- If the in-world date is unknown, use a clearly labelled undated section and place it in the best-supported chronological position. Do not guess its date.
+- Treat `05-timeline/timeline.md` as an index only; store chronology in `05-timeline/dates/`, with exactly one file per known in-world day and `dates/unknown.md` for undated events.
+- Use stable filenames such as `1499-eleint-25.md`. If multiple sessions describe the same in-world day, append their events to the existing date file rather than creating another one.
+- Update the index when a new date file is created. Never infer an unknown date or create session-specific date files.
 - Write the important events as consecutive, concise bullet points. Each bullet should read naturally and explain what happened, without repetitive labels such as “Udalosť”, “Stav”, “Zúčastnené postavy”, “Miesto” or “Zdroj”.
 - Include character and location names naturally in the narrative. Link to their project records when useful.
-- Put source-session links unobtrusively after the relevant group of bullets or at the end of a bullet. Every timeline fact must remain traceable to its source.
+- Put source-session links unobtrusively after the relevant group of bullets or at the end of a bullet. Every timeline fact must remain traceable to its original source in `01-source-sessions/`.
+- Date documents are one directory deeper than the index; use relative links such as `../../01-source-sessions/...`, `../../03-characters/...`, and `../../04-world/...`.
 - Preserve uncertainty in the wording itself: attribute claims and suspicions to the character who expressed them. Do not add repetitive status fields to every bullet.
 - Distinguish the real-world date when a session was played or written from the in-world date.
 - Use in-world dates exactly as given in the notes. Never calculate or invent a missing in-world date.
