@@ -10,6 +10,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 - **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Po útoku v uličke Eleint 23rd, 1499 DR dospela k záveru, že Urias je osobne v Hlbine, a rozhodla sa riešiť ho bezodkladne. Jeho fyzická prítomnosť však nebola nezávisle potvrdená.
 - **Potvrdené udalosti a poznatky:**
+  - Šedé ruky zadržali družinu pre mŕtvoly zanechané v dome sklárskeho majstra a odviezli ju na vypočúvanie do Čiernoprútovej veže. Billeas sa pokúsil presvedčiť svojho nadriadeného, aby ju neviezol za Vajrou. Gorim si všimol odtrhnutý kus Billeasovho plášťa.
   - Družina podľa používateľovho upresnenia porazila Uriasa v Halagare, ale unikol.
   - V sedení 004 Gorim poznamenal, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“; presný význam poznámky nie je vysvetlený.
   - Družina našla železnú Balorovu lebku v skladisku Tajuplných tajomstiev. Zaryx uviedol, že ju útočníci hľadali.
@@ -18,7 +19,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Družinu v uličke prepadlo šesť útočníkov. Boj sa skončil smrťou jedného z mágov, bezvedomím druhého mága a bojovníčky s rapírom, vzdaním sa bojovníka s glaivou a útekom tuláka a klerika.
   - Po boji sa objavila ilúzia, ktorú Gorim pripísal Uriasovi. Oznámila, že Urias videl zradu družiny v Oku, a varovala ju, aby sa mu nestavala do cesty.
 - **Tvrdenia a domnienky:**
-  - Šedé ruky zadržali družinu pre mŕtvoly zanechané v dome sklárskeho majstra. Billeas sa pokúsil presvedčiť svojho nadriadeného, aby ju neviezol za Vajrou. Gorim si všimol odtrhnutý kus Billeasovho plášťa a vyslovil podozrenie, že niektorí príslušníci Šedých rúk môžu pracovať pre Uriasa; dôkaz o takom spojení však nemá.
+  - Gorim vyslovil podozrenie, že niektorí príslušníci Šedých rúk môžu pracovať pre Uriasa; dôkaz o takom spojení však nemá.
+
   - Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; Gorim ho považoval za nedôveryhodný zdroj.
   - Gorim vyslovil hypotézu, že za udalosťami stojí Urias a že útočníci mohli byť jeho ľuďmi.
   - Podobnosť sivej látky nájdenej v obchode s látkou na plášťoch Šedej sily je Gorimovo pozorovanie, nie dôkaz príslušnosti útočníkov.
@@ -32,7 +34,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Čo Urias skutočne zamýšľa?
   - Bol Sarizar skutočne Urias a nachádzal sa Urias v čase útoku osobne v Hlbine?
 - **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); používateľovo upresnenie z 24. 11. 2026
 
 ## 2. Tasha/Iggwilv a jej minulé kontakty s Uriasom
 
