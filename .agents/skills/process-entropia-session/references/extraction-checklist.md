@@ -64,7 +64,9 @@ Do not record an inference as fact. If uncertain, preserve the uncertainty or as
 
 ## Timeline and campaign state
 
-- [ ] Add events under the correct in-world day; reuse an existing date heading.
+- [ ] Add events to the existing `05-timeline/dates/` file for the in-world day; reuse its date heading.
+- [ ] If the date is new, create one date file and update the `05-timeline/timeline.md` index.
+- [ ] Use `dates/unknown.md` when the in-world date is not established.
 - [ ] Do not invent or calculate missing in-world dates.
 - [ ] Preserve known event order without inventing precision.
 - [ ] Keep NPC personal timelines concise and limited to events involving that NPC.
@@ -78,7 +80,7 @@ Do not record an inference as fact. If uncertain, preserve the uncertainty or as
 
 - [ ] Every new or changed structured fact has a source-session reference.
 - [ ] Source links point to `01-source-sessions/`.
-- [ ] Relative links resolve.
+- [ ] Relative links resolve, including date-document links from the deeper `05-timeline/dates/` directory.
 - [ ] Registers and individual records are synchronized.
 - [ ] No unrelated records were rewritten.
 - [ ] Original source file remains unchanged.
