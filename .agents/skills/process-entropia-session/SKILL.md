@@ -35,6 +35,7 @@ Do not read the whole repository; use the INDEX files and `grep`.
    6. ambiguities and conflicts: unclear passages, contradictions, uncertain attributions or identities, deliberately excluded candidates, facts needing user confirmation;
    7. change summary: files to be created or modified, plus a proposed branch name (non-test only).
    Give enough detail per file to review it. Then stop until the user approves explicitly.
+   8. process report: files read; threads opened; each unaffected thread with a one-line reason; files for which "no change" is claimed (must have been read or covered by an INDEX entry); whether the scripts could be run.
 
 ## Phase B - apply approved changes only
 
