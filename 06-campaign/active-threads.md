@@ -31,27 +31,27 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Čo Urias skutočne zamýšľa?
   - Bol Sarizar skutočne Urias a nachádzal sa Urias v čase útoku osobne v Hlbine?
 - **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); používateľovo upresnenie z 24. 11. 2026
 
-## 2. Tasha/Iggwylv a jej minulé kontakty s Uriasom
+## 2. Tasha/Iggwilv a jej minulé kontakty s Uriasom
 
-- **Stav:** Otvorená
+- **Stav:** Aktívna
 
-- **Posledný známy stav:** Družina sa priklonila k možnosti vyhľadať Tashu a pokúsiť sa s ňou dohodnúť. Zatiaľ sa s ňou nestretla.
+- **Posledný známy stav:** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. Družina sa s ňou zatiaľ nestretla.
 - **Potvrdené udalosti a poznatky:**
   - Tristan si všimol, že text na schránke, v ktorej bol predtým väznený démon, a text originálneho *Demonomiconu* písala rovnaká ruka. Elminster s tým súhlasil.
-  - Elminster označil Natashu aka Tashu aka Iggwylv za autorku knihy a osobu, ktorá démona spútala.
+  - Elminster označil Natashu aka Tashu aka Iggwilv za autorku knihy a osobu, ktorá démona spútala.
   - Podľa Elminstera nikdy neprebývala na Faerûne a mala by sa zdržiavať v Háde, kde sa venuje démonológii.
   - Elminster uviedol, že v minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nepozná.
 - **Tvrdenia a domnienky:** Elminsterove informácie o jej pobyte a minulosti sú sprostredkované tvrdenia. Družina nadobudla dojem, že Urias je do Tashy zamilovaný; ide o interpretáciu družiny.
-- **Možné stopy / ďalšie kroky:** Elminster podporil jej vyhľadanie. Družina uvažovala o použití Kubickej brány z Halagaru. Gorim navrhol, že Uriam by mohol vedieť niečo o minulých kontaktoch svojho otca s Tashou.
+- **Možné stopy / ďalšie kroky:** Elminster podporil jej vyhľadanie. Družina sa rozhodla použiť Kubickú bránu, ktorú Vajra súhlasila poskytnúť. Uriamovi položila otázku o spojení jeho otca s Iggwilv; nevedel o ňom nič konkrétne, hoci ho táto možnosť neprekvapila.
 - **Otvorené otázky:**
   - Kde sa Tasha v skutočnosti nachádza?
   - Aké sú jej ciele a za akých podmienok by bola ochotná pomôcť?
   - Aký bol jej vzťah s Uriasom a prečo sa rozišli?
-  - Vie Uriam o ich minulosti niečo konkrétne?
+  - Prečo Uriama neprekvapila možnosť, že jeho otec mal spojenie s Iggwilv?
   - Je možné a bezpečné použiť Kubickú bránu na cestu za ňou?
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 
 ## 3. Teleportačná kríza a čierna sféra pri Jantárovom chráme
@@ -127,6 +127,17 @@ Súvisiace záznamy: [Astris Všetečná](../03-characters/minor/npc-024-astris-
 Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina si ich vyložila ako hrozbu ponížením a zajatím, ale význam posledného slova a zámer odosielateľov zostali nejasné.
 
 Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md#cech-prekladateľov-a-tlmočníkov). Zdroje: [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+## 7. Únik z domu Dellových rodičov
+
+- **Stav:** Aktívna
+- **Posledný známy stav:** Po útoku počas večere zostal v dome jeden zo služobníkov, ktorý po neúspešnom pokuse zoslať kúzlo siedmej úrovne utiekol. V dome bolo počuť ďalší pohyb. Družina sa rozhodla dostať preč, ale najprv potrebuje získať späť vybavenie odovzdané pri vstupe. Na konci zápisu ešte nemala svoje veci späť.
+- **Potvrdené udalosti a poznatky:** Dellov otec a jeho služobníci zaútočili na družinu. Dellov otec a ďalší dvaja útočníci boli zabití Kaltenom; Tristan zabil ďalších dvoch služobníkov a Gorim troch ďalších spálil ohnivými lúčmi. Jeden služobník utiekol. Zbroje družina pri vstupe neodovzdala, ostatné vybavenie áno.
+- **Tvrdenia a domnienky:** Hostiteľ vyhlásil, že družina sa už nebude pliesť jeho panej do cesty. Totožnosť jeho panej ani dôvod útoku nie sú známe. Gorim mal podozrenie, že aromatické rastliny mohli prekrývať iný pach, no nič nepotvrdil.
+- **Možné stopy / ďalšie kroky:** Získať späť odovzdané vybavenie a uniknúť z domu.
+- **Otvorené otázky:** Kde sa nachádza odovzdané vybavenie? Kto je „pani“, ktorú hostiteľ spomenul? Kto ďalší sa nachádza v dome a čo zamýšľa? Čo sa stalo s Dellom po tom, ako sa vytratil z večere?
+- **Súvisiace záznamy:** [Del](../03-characters/important/npc-009-del.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Cech sklárov](../04-world/factions.md#cech-sklárov)
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 ## Pravidlá priebežnej údržby
 

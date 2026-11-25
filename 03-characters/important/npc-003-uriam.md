@@ -17,6 +17,7 @@ Dostupné zápisy neposkytujú fyzický opis.
 - V boji pri veži použil ohnivú guľu.
 - Počas noci v Myth Eithné rozprával Gorimovi o zmenách vo svete, ku ktorým došlo počas Gorimovho väznenia.
 - Je synom Uriasa, mocného zlého čarodejníka, ktorého družina porazila v Halagare, hoci unikol. Tento vzťah a udalosť potvrdil používateľ; v dostupných starších zápisoch nie sú podrobnejšie opísané.
+- Uriam o spojení svojho otca Uriasa s Iggwilv nemal žiadne konkrétne informácie, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 - Podľa Uriamovho rozprávania bol Vanrak predkom Alathene Mesačného svitu. Uriam opísal jeho uctievanie Shar, vojenskú moc, ústup do Podhoria a opakované útoky na Hlbinu. Tieto historické informácie sú v kronike zachytené ako Uriamovo podanie.
 
 ## Interakcie s družinou
@@ -30,7 +31,7 @@ Dostupné zápisy neposkytujú fyzický opis.
 
 ## Vzťahy a väzby
 
-- **Urias:** Jeho otec.
+- **Urias:** Jeho otec. Uriam nevedel nič konkrétne o jeho spojení s Iggwilv, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 - **Vanrak a Alathene Mesačný svit:** Uriam družine sprostredkoval príbeh o Vanrakovi ako predkovi Alathene; ide o jeho podanie.
 
 ## Postoj k družine
@@ -44,11 +45,12 @@ Dostupné zápisy neposkytujú fyzický opis.
 - **Eleint 19th, 1499 DR:** Pomáhal pri obrane Čiernoprútovej veže. Po nájdení Dela zostal pri ňom spolu s Beatry. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - **Eleint 19th, 1499 DR:** Po rozhovore družiny s Vajrou jej prostredníctvom odovzdal správu o tom, že niečo preniklo cez múr veže do mesta. Následne ponúkol družine pomoc s ubytovaním, priniesol mapu Hlbiny a zaviedol ju do hostinca. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - **Eleint 19th, 1499 DR:** Počas udalostí pred vilou Alathene sa stiahol do úzadia. Neskôr sa pripojil k družine a porozprával jej o Vanrakovi a rodinnej histórii Alathene. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Eleint 24th, 1499 DR:** Družina sa ho pýtala na spojenie jeho otca Uriasa s Iggwilv. Uriam o ňom nemal žiadne konkrétne informácie, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 ## Otvorené otázky
 
 - Ktorá organizácia ho vyslala na výpravu?
-- Vie Uriam niečo o minulých kontaktoch svojho otca Uriasa s Tashou/Iggwylv? Družina uvažovala, že by sa ho na to mohla opýtať; zápis nepotvrdzuje, že tak už urobila.
+- Prečo Uriama neprekvapila možnosť, že jeho otec mal spojenie s Iggwilv?
 - Aké informácie poskytol Gorimovi o svete počas jeho uväznenia? V týchto troch sedeniach nie sú rozpísané.
 - Ktoré časti rodinnej histórie Alathene, ako ju opísal, možno nezávisle potvrdiť?
 
