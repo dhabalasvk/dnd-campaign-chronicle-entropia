@@ -48,6 +48,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-030 | Lorinth | important | Sedenie 018 | [Profil](./important/npc-030-lorinth.md) |
 | npc-031 | Agralak | important | Sedenie 018 (spomenutý) | [Profil](./important/npc-031-agralak.md) |
 | npc-032 | Billeas | minor | Sedenie 018 | [Profil](./minor/npc-032-billeas.md) |
+| npc-033 | Sorikin | important | Sedenie 022 | [Profil](./important/npc-033-sorikin.md) |
 
 ## Pravidlá registra
 
