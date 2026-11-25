@@ -41,7 +41,7 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 ## Časová os
 
 - **Eleint 25th, 1499 DR:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Sorikin jej porozprával o svojej minulosti, Tashinom údajnom očarení a skrytom podlaží pod kobkami. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. [Sedenie 022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
-- **Eleint 25th, 1499 DR:** Pri prieskume chodby pod skrytými dverami družina nechala Sorikina na zemi pred pascami. Neskôr odporúčal vypustiť väzňov, ktorých družina pozorovala cez riadiaci panel. Jeho ďalší pohyb ani poloha na konci sedenia nie sú známe. [Sedenie 023]([023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md))
+- **Eleint 25th, 1499 DR:** Pri prieskume chodby pod skrytými dverami družina nechala Sorikina na zemi pred pascami. Neskôr odporúčal vypustiť väzňov, ktorých družina pozorovala cez riadiaci panel. Jeho ďalší pohyb ani poloha na konci sedenia nie sú známe. [Sedenie 023](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
 
 ## Otvorené otázky
 
