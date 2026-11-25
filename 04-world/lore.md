@@ -105,6 +105,15 @@ Podľa Gorimovho zápisu je mágia v Hlbine zakázaná s výnimkou sebaobrany a 
 
 Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmich sochách sahuagínov, ich schopnosti ožiť a pôvode od Khelbena Arunsuna mal informácie sprostredkované v meste. Podrobnosti a neistoty sú v [profile Hlbiny](hlbina.md#bezpečnosť-a-obrana-mesta).
 
+## Neobvyklé javy
+
+### Dusivé spóry v podzemí
+
+- **Stav:** Pozorované javy potvrdené; pôvod a povaha spór neznáme
+- **Popis:** V dome sklárskeho majstra sa nachádzala agresívna pleseň, pri ktorej dotyku sa uvoľňovali oblaky dusivých spór. V stokách družina narazila na spóry, ktoré sa podobali tým z domu. Usádzali sa v Gorimovej rane a začali ju rozožierať. Ocot z alchymistického džbánu pôsobil lepšie než čistá voda, no ranu napokon vyliečil Kalten. Spóry sa postupne hromadili vo vzduchu a obmedzovali dohľad. Tristan pozoroval, že sa vyhýbajú ohňu z lampáša a pochodne. Nie je potvrdené, či ide o ten istý druh spór alebo či majú spoločný pôvod.
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)
+
 ## História a významné udalosti
 
 ### Povstanie proti vládcom Hlbiny

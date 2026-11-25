@@ -191,3 +191,10 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Družina si z oltára odniesla strieborný roh a iounský kameň. Pri hľadaní cesty von ju pri mostíku napadlo niekoľko chuulov. Sedenie sa skončilo počas bezprostredného nebezpečenstva; výsledok boja nie je známy.
 
   <sub>Zdroj: [Sedenie 015 – Čau, tady Kraken](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)</sub>
+
+- Družina sa napokon dostala cez štvoricu chuulov, ktorí jej odrezali cestu; počas boja sa však z vody začali vynárať ďalší zdeformovaní humanoidi. Družina niekoľkých z nich zabila, ale pre ich rastúci počet sa rozhodla ustúpiť. Ich odporný škrek Gorima na chvíľu ochromil; na súši sa však pohybovali pomaly a družine sa podarilo uniknúť.
+- Po úniku sa družina na hodinu zastavila na odpočinok, ošetrila si zranenia a obnovila časť Gorimových magických kapacít. Rozhodla sa dostať na povrch a pozrieť si miesta vyznačené na mape nájdenej v dome sklárskeho majstra. Keďže stratila orientáciu v labyrinte stôk, pokračovala podľa Krakenovej rady a sledovala tok vody.
+- V ďalších tuneloch sa objavili dusivé spóry podobné tým, ktoré družina predtým pozorovala v dome sklárskeho majstra. Spóry sa usadili v Gorimovej rane a začali ju rozožierať. Ocot z alchymistického džbánu pôsobil lepšie než voda, no Kalten ranu napokon vyliečil.
+- Spóry postupne zhustli natoľko, že výrazne obmedzovali dohľad. Tristan zistil, že sa vyhýbajú ohňu z lampáša a pochodne. Družina odolala ich účinkom a pokračovala ďalej.
+- Tristan začul pred družinou osamelé kroky na drevenom povrchu. Keďže tok vody v kanáli výrazne zmohutnel, družina uvažovala, či sa v blízkosti nenachádza loďka alebo bárka. Rozhodla sa k neznámemu zdroju krokov potajme priblížiť; Kalten navrhol privolať vodného elementála z magickej misy. Sedenie sa končí počas približovania.
+  <sub>Zdroj: [Sedenie 016 – Od Chuulov až k spóram](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
