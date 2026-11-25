@@ -10,6 +10,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 - **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Po útoku v uličke Eleint 23rd, 1499 DR dospela k záveru, že Urias je osobne v Hlbine, a rozhodla sa riešiť ho bezodkladne. Jeho fyzická prítomnosť však nebola nezávisle potvrdená.
 - **Potvrdené udalosti a poznatky:**
+  - Šedé ruky zadržali družinu pre mŕtvoly zanechané v dome sklárskeho majstra a odviezli ju na vypočúvanie do Čiernoprútovej veže. Billeas sa pokúsil presvedčiť svojho nadriadeného, aby ju neviezol za Vajrou. Gorim si všimol odtrhnutý kus Billeasovho plášťa.
   - Družina podľa používateľovho upresnenia porazila Uriasa v Halagare, ale unikol.
   - V sedení 004 Gorim poznamenal, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“; presný význam poznámky nie je vysvetlený.
   - Družina našla železnú Balorovu lebku v skladisku Tajuplných tajomstiev. Zaryx uviedol, že ju útočníci hľadali.
@@ -18,6 +19,8 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Družinu v uličke prepadlo šesť útočníkov. Boj sa skončil smrťou jedného z mágov, bezvedomím druhého mága a bojovníčky s rapírom, vzdaním sa bojovníka s glaivou a útekom tuláka a klerika.
   - Po boji sa objavila ilúzia, ktorú Gorim pripísal Uriasovi. Oznámila, že Urias videl zradu družiny v Oku, a varovala ju, aby sa mu nestavala do cesty.
 - **Tvrdenia a domnienky:**
+  - Gorim vyslovil podozrenie, že niektorí príslušníci Šedých rúk môžu pracovať pre Uriasa; dôkaz o takom spojení však nemá.
+
   - Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; Gorim ho považoval za nedôveryhodný zdroj.
   - Gorim vyslovil hypotézu, že za udalosťami stojí Urias a že útočníci mohli byť jeho ľuďmi.
   - Podobnosť sivej látky nájdenej v obchode s látkou na plášťoch Šedej sily je Gorimovo pozorovanie, nie dôkaz príslušnosti útočníkov.
@@ -31,7 +34,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Čo Urias skutočne zamýšľa?
   - Bol Sarizar skutočne Urias a nachádzal sa Urias v čase útoku osobne v Hlbine?
 - **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); používateľovo upresnenie z 24. 11. 2026
 
 ## 2. Tasha/Iggwilv a jej minulé kontakty s Uriasom
 
@@ -131,7 +134,7 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 ## 7. Pátranie v stokách pod domom sklárskeho majstra
 
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina preskúmala jaskyňu v stokách, porazila tamojších nepriateľov a oslobodila časť väznených ľudí. Illinu Draslen nechala po smrti oživiť a vypočula ju, no nezískala od nej podstatné informácie. Gorim pomocou Trebbeho oka preskúmal oblasť pri zelenej vode a zazrel prastarého bledého Illithida, ktorého považuje za pravdepodobného pôvodcu premien väzňov. Družina zatiaľ nenašla cestu na povrch a musí rozhodnúť, kam sa vydá ďalej a ako vyvedie oslobodených väzňov.
+- **Posledný známy stav:** Družina sa spolu s pätnástimi oslobodenými väzňami preplížila z oblasti zelenej vody a dostala sa k tajnému východu na povrch, ktorý jej ukázal Lorinth. Väzňov prepustila a vydala sa do Čiernoprútovej veže, no cestou ju zadržali Šedé ruky a odviezli na vypočúvanie. Na konci sedenia povoz zastavoval pred vežou; družina ešte nebola vypočutá. Družina má zároveň od Lorintha sprostredkované informácie o Agralakovi a požiadala o stretnutie s jeho tajomným zadávateľom.
 - **Potvrdené udalosti a poznatky:**
   - Vstup do stôk sa nachádza za ilúziou záchoda v dome sklárskeho majstra. K vstupu viedli krvavé šmuhy a niekto tadiaľ odtiahol omráčených služobníkov.
   - Stoky tvoria labyrint. Družina v nich stratila orientáciu a Kalten začal zakresľovať mapu.
@@ -154,11 +157,40 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
   - Gorim pri bližšom skúmaní zistil, že spóry stúpajú zo zelenej vody. V priľahlej jaskyni družina našla zvýšenú koncentráciu spór a dvoch mŕtvych myconidov, ktorých podľa Gorimovho odhadu zabila pleseň.
   - V jaskyni sa nachádzali bedne so zbraňami a zvyšky bieleho prášku, pravdepodobne otrušíku. Väzni uviedli, že sa tadiaľto premlelo veľa ľudí a bolo tam veľa debien s výzbrojou.
   - Družina usudzovala, že sa môže chystať veľký boj alebo už prebieha. Cestu na povrch nenašla. V jaskyni bola pristavená loďka; možnosť, že kanál čoskoro ústi do mora, zostáva iba domnienkou.
+
+  - Družina sa spolu s pätnástimi zachránenými preplížila okolo jaskýň s Illithidovými služobníkmi a slaadmi. Po približne štvrťhodine sa dostala z najhustejšieho výskytu spór.
+  - Po stretnutí s prenasledovanými Shadar-kai družina pomohla prežiť Lorinthovi; druhý Shadar-kai zahynul. Lorinth uviedol, že jeho skupina pripravila pascu na slaadov, ktorá nevyšla podľa plánu.
+  - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou. Ďalej tvrdil, že existujú ďalší podobní Illithidi a spoločne majú nebezpečné plány. Ide o informácie sprostredkované Lorinthom, ktoré družina nezávisle neoverila.
+  - Podľa Lorintha ho k boju proti Agralakovi a jeho stúpencom poveril tajomný neznámy. Ten mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval. Lorinth tvrdil, že tento sledovateľ sa pokúsil preniesť portálom k zadávateľovi a pri zásahu družiny prišiel o nohy. Lorinth mal rovnaké tetovanie so symbolom Shar ako tento muž.
+  - Družina požiadala Lorintha, aby jej sprostredkoval stretnutie s tajomným zadávateľom. Lorinth o ňom odmietol hovoriť, ale následne družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k Illithidovmu brlohu. Požiadal ju o utajenie ich stretnutia.
+  - Družina vyviedla na povrch pätnásť zachránených väzňov a rozlúčila sa s nimi. Tristan im daroval mešec s peniazmi od zabitého polorka; Kalten ich varoval, aby sa preň nepobili.
+  - Družina sa rozhodla ísť do Čiernoprútovej veže informovať Vajru o udalostiach v dome sklárskeho majstra a zistiť, čo sa stalo s Beatry. Cestou ju zadržali Šedé ruky pre mŕtvoly zanechané v dome. Družina odovzdala zbrane a ďalšie bojové predmety a bola odvezená na vypočúvanie do veže.
+  - Na konci sedenia družina ešte nebola vypočutá. Jej ďalší postup v súvislosti s Illithidovým brlohom a návratom do stôk nie je známy.
 - **Tvrdenia a domnienky:** Spóry v stokách sa podobali tým z domu sklárskeho majstra, no ich totožnosť ani spoločný pôvod nie sú potvrdené. Výpovede väzňov o premene ľudí pri zelenej vode a o niekom, kto ju spôsobuje, nie sú nezávisle overené. Gorimova identifikácia prastarého Illithida ako pôvodcu premien je jeho záver z pozorovania cez Trebbeho oko. Predpoklad, že sa kanál napája na more, je iba domnienkou.
-- **Možné stopy / ďalšie kroky:** Rozhodnúť, kam sa družina vydá ďalej; nájsť cestu na povrch a vyviesť oslobodených väzňov; zvážiť ďalšie preskúmanie oblasti zelenej vody a miesta, kde sa podľa Gorimovho pozorovania nachádza prastarý Illithid.
-- **Otvorené otázky:** Kto alebo čo vydáva kroky na drevenom povrchu? Kam vedie tok vody a či ústi do mora? Aký je pôvod spór a prečo sa vyhýbajú ohňu? Kto je prastarý Illithid a aký je jeho skutočný podiel na premenách? Kto sú fanatikovia a aké sú ich väzby na Illithidov, Illinu a dom sklárskeho majstra? Kto sú mocní spojenci, ktorými sa Illina vyhrážala? Aký veľký konflikt sa pripravuje alebo už prebieha? Kde sa nachádza cesta na povrch?
-- **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Illina Draslen](../03-characters/important/npc-029-illina-draslen.md); [Kraken](../03-characters/minor/npc-028-kraken.md); [Strieborný roh](../04-world/items.md#strieborný-roh); [Iounský kameň](../04-world/items.md#iounský-kameň)
-- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
+- **Možné stopy / ďalšie kroky:** Zistiť výsledok vypočúvania v Čiernoprútovej veži; rozhodnúť, či sa družina vráti do stôk a preskúma oblasť zelenej vody alebo Illithidov brloh; preveriť Lorinthove informácie o Agralakovi a počkať na prípadné sprostredkovanie stretnutia s jeho tajomným zadávateľom.
+- **Otvorené otázky:** Kto alebo čo vydáva kroky na drevenom povrchu? Kam vedie tok vody a či ústi do mora? Aký je pôvod spór a prečo sa vyhýbajú ohňu? Kto je prastarý Illithid videný cez Trebbeho oko a aký je jeho skutočný podiel na premenách? Je tento Illithid Agralakom, o ktorom hovoril Lorinth? Kto sú fanatikovia a aké sú ich väzby na Illithidov, Illinu a dom sklárskeho majstra? Kto sú mocní spojenci, ktorými sa Illina vyhrážala? Aký veľký konflikt sa pripravuje alebo už prebieha? Aký je ďalší plán družiny po zadržaní Šedými rukami?
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Illina Draslen](../03-characters/important/npc-029-illina-draslen.md); [Kraken](../03-characters/minor/npc-028-kraken.md); [Strieborný roh](../04-world/items.md#strieborný-roh); [Iounský kameň](../04-world/items.md#iounský-kameň); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Agralak](../03-characters/important/npc-031-agralak.md)
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+
+
+## 8. Lorinthov tajomný zadávateľ a Agralak
+
+- **Stav:** Aktívna
+- **Posledný známy stav:** Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom neznámom, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina požiadala Lorintha, aby jej s týmto neznámym vybavil stretnutie. Lorinth odmietol prezradiť jeho totožnosť, no družinu eskortoval k tajnému východu na povrch.
+- **Potvrdené udalosti a poznatky:**
+  - Lorinth sa predstavil ako Shadar-kai. Uviedol, že spolu so svojimi druhmi pripravili v tuneloch pascu na slaadov, ktorá nevyšla podľa plánu.
+  - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
+  - Lorinth mal na rukách tetovanie so symbolom bohyne Shar, rovnaké ako muž, ktorého družina predtým stretla a ktorý sa pokúsil preniesť portálom.
+- **Tvrdenia a domnienky:**
+  - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
+  - Podľa Lorintha existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú nebezpečné plány so svetom.
+  - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
+  - Podľa Lorintha sa zadávateľ pokúsil portálom preniesť svojho človeka k sebe; družina sa prenos pokúsila prekaziť a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
+  - Gorim predtým pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov. Nie je potvrdené, že ide o Agralaka.
+- **Možné stopy / ďalšie kroky:** Počkať, či Lorinth sprostredkuje stretnutie; zistiť viac o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
+- **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim?
+- **Súvisiace záznamy:** [Lorinth](../03-characters/important/npc-030-lorinth.md); [Agralak](../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
 ## Uzavreté línie
 

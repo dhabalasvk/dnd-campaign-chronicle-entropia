@@ -183,6 +183,14 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
 - **Zdroje:** [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
 
+
+### Agralak a jemu podobní Illithidi
+
+- **Stav:** Tvrdenia sprostredkované Lorinthom; nezávisle nepotvrdené
+- **Popis:** Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý vládne veľkou mocou nad mysľou. Podľa jeho slov existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú so svetom nebezpečné plány. Lorinth tieto informácie získal od tajomného neznámeho, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina sa s Agralakom nestretla a tieto informácie zatiaľ nemá ako nezávisle overiť. Nie je potvrdené ani to, že Agralak je totožný s prastarým bledým Illithidom, ktorého Gorim zazrel cez Trebbeho oko.
+- **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Lorinthov tajomný zadávateľ a Agralak](../06-campaign/active-threads.md#8-lorinthov-tajomný-zadávateľ-a-agralak)
+- **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)
