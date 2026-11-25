@@ -8,7 +8,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 - **Stav:** Aktívna
 
-- **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Po útoku v uličke Eleint 23rd, 1499 DR dospela k záveru, že Urias je osobne v Hlbine, a rozhodla sa riešiť ho bezodkladne. Jeho fyzická prítomnosť však nebola nezávisle potvrdená.
+- **Posledný známy stav:** Družina preskúmala ďalšie priestory veže a zistila, že žena za závesom je podľa Ssazarama iba staré Simulacrum Tashy. Po boji s Hydrolothom a Marilith sa Marilith vzdala a družina ju vypočula. Marilith tvrdila, že skutočná Tasha je už pol storočia preč a veži vládne jej klon. Po odhalení, že sama je Aštarot, uviedla, že Tasha sa podľa nej môže nachádzať v starom sídle Masku; táto veža mala byť iba jeho žalárom. Sídlo má byť magicky skryté. Družina Marilith prepustila a zvažuje, či sa vráti k Simulacru Tashy a pokúsi sa získať odpovede. Marilithine informácie sú jej tvrdeniami a zatiaľ neboli nezávisle overené.
 - **Potvrdené udalosti a poznatky:**
   - Vajra poverila družinu výpravou do Hádu, aby pomohla zachrániť moc Čierneho prúta. Družina si túto úlohu zvolila namiesto okamžitého zásahu proti Agralakovi a pomocou Kubickej brány sa dostala do veže v Háde.
   - Po úniku z cely družina preskúmala mučiareň, porazila jej strážcov a zachránila Sorikina. Neskôr sa ukázalo, že Sorikin nie je elf ani Tormov paladin, ale inkubus; svoju pôvodnú identitu a príbeh zo sedenia 022 priznal ako vymyslené.
