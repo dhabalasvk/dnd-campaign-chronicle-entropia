@@ -146,6 +146,13 @@ Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil S
 
 O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov pri teleportácii pozri [záznam frakcie](factions.md#tvory-prázdnoty) a vyššie uvedenú časť o teleportačných kúzlach.
 
+### Deformovaní humanoidi z prázdnoty
+
+- **Stav:** Gorimova identifikácia tvorov; ich presná totožnosť a súvislosti neznáme
+- **Popis:** V knižnici domu sklárskeho majstra družina narazila na zdeformovaných humanoidov, z ktorých dvaja mali obludné rozmery. Gorim ich identifikoval ako tvory žijúce v prázdnote medzi hviezdami, ktoré boli pritiahnuté do prírodnej sféry a ukotvené v ľuďoch. Podľa jeho poznatkov ich ukotvenie po niekoľkých hodinách zmenilo na monštrá. Zápis nepotvrdzuje, či ide o tú istú skupinu alebo druh ako už známe tvory prázdnoty.
+- **Súvisiace záznamy:** [Tvory prázdnoty](factions.md#tvory-prázdnoty); [Aktívne dejové línie](../06-campaign/active-threads.md)
+- **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+
 ### Tasha/Iggwylv, Demonomicon a démonova schránka
 
 - **Stav:** Informácie sprostredkované Elminsterom; spojenie rukopisov podporené Tristanovým pozorovaním
