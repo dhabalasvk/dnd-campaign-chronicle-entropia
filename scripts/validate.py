@@ -123,22 +123,67 @@ def check_manifest(write: bool):
             warn("source file not in manifest (new or renamed; update the manifest only after user approval): %s" % n)
 
 
+def _git(*args):
+    """Run git in the repository root and return stdout as bytes (raises on failure)."""
+    out = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, timeout=60)
+    if out.returncode != 0:
+        raise OSError(out.stderr.decode("utf-8", "replace").strip() or "git failed")
+    return out.stdout
+
+
+def _norm(b: bytes) -> bytes:
+    return b.replace(b"\r\n", b"\n")
+
+
 def check_git_base(base: str):
+    """Compare 01-source-sessions (working tree) with a Git ref.
+
+    Content is compared with CRLF and LF treated as equal:
+      identical content, different line endings -> one summarizing WARNING
+      different content / deleted file          -> ERROR per file
+      renamed with identical content            -> WARNING (needs user approval)
+      new file                                  -> WARNING (fine only for an approved new session)
+    """
     try:
-        out = subprocess.run(["git", "diff", "--name-status", "-M", base, "--", "01-source-sessions"],
-                             cwd=ROOT, capture_output=True, text=True, timeout=30)
+        raw = _git("diff", "--name-status", "-z", "-M", base, "--", "01-source-sessions")
     except (OSError, subprocess.SubprocessError) as e:
         warn("git comparison skipped: %s" % e)
         return
-    if out.returncode != 0:
-        warn("git comparison skipped: %s" % out.stderr.strip())
-        return
-    for line in out.stdout.splitlines():
-        status = line.split("\t")[0]
-        if status.startswith("R100"):
-            warn("source renamed with identical content (needs user approval): " + line)
+    tok = [t for t in raw.decode("utf-8").split("\0") if t != ""]
+    eol_only, i = [], 0
+    while i < len(tok):
+        status = tok[i]
+        if status[0] in "RC":
+            old, new, i = tok[i + 1], tok[i + 2], i + 3
         else:
-            err("01-source-sessions differs from %s: %s" % (base, line))
+            old = new = tok[i + 1]
+            i += 2
+        if status[0] == "A":
+            warn("new source file (OK only for an approved new session): %s" % new)
+        elif status[0] == "D":
+            err("source file deleted compared to %s: %s" % (base, old))
+        elif status[0] in "MRC":
+            try:
+                before = _git("show", "%s:%s" % (base, old))
+                after = (ROOT / new).read_bytes()
+            except (OSError, subprocess.SubprocessError) as e:
+                warn("could not compare %s: %s" % (new, e))
+                continue
+            same_text = _norm(before) == _norm(after)
+            if status[0] == "R":
+                if same_text:
+                    warn("source renamed with identical content (needs user approval): %s -> %s" % (old, new))
+                else:
+                    err("source renamed AND content changed: %s -> %s" % (old, new))
+            elif not same_text:
+                err("SOURCE CONTENT differs from %s: %s" % (base, new))
+            elif before != after:
+                eol_only.append(new)
+        else:
+            err("01-source-sessions: unexpected change '%s' for %s" % (status, new))
+    if eol_only:
+        warn("%d source file(s) differ from %s only in line endings (content identical), e.g. %s"
+             % (len(eol_only), base, ", ".join(eol_only[:3])))
 
 
 def check_npcs():
