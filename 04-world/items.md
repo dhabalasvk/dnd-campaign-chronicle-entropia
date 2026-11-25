@@ -119,4 +119,32 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
+
+## Oceľový prsteň
+
+- **Stav:** Nájdený družinou; ďalší osud neznámy
+- **Držiteľ / umiestnenie:** Neurčený člen družiny (posledný známy nálezca Tristan)
+- **Známe účinky alebo vlastnosti:** Prostý oceľový prsteň ženskej veľkosti. Detekcia mágie neodhalila žiadne magické vlastnosti.
+- **Pôvod a história:** Nájdený Tristanom v miestnosti s čmáranicami v dome sklárskeho majstra. Jeho pôvod ani majiteľka nie sú známe.
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+
+## Strieborný roh
+
+- **Stav:** Odnesený družinou; ďalšie vlastnosti a stav neznáme
+- **Držiteľ / umiestnenie:** Družina; konkrétny držiteľ neurčený
+- **Známe účinky alebo vlastnosti:** Strieborný roh nájdený v skrytej komôrke oltára v stokách. Jeho účel ani prípadné účinky nie sú známe.
+- **Pôvod a história:** Komôrka sa otvorila po zaliatí kameňa vodou a dotyku vyrytého nápisu. Družina roh odniesla.
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+
+## Iounský kameň
+
+- **Stav:** Odnesený družinou; presný druh a ďalšie vlastnosti neznáme
+- **Držiteľ / umiestnenie:** Družina; konkrétny držiteľ neurčený
+- **Známe účinky alebo vlastnosti:** Predmet označený v zápise ako iounský kameň. Jeho presný druh, účinky ani prípadné magické vlastnosti nie sú uvedené.
+- **Pôvod a história:** Nájdený spolu so strieborným rohom v skrytej komôrke oltára v stokách. Družina ho odniesla.
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
+- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/conventions.md#záznamy-predmetov).

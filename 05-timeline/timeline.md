@@ -154,7 +154,7 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
   <sub>Zdroj: [Sedenie 012 – Prepadnutie v Kradmej uličke](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)</sub>
 
 
-## Eleint 24th, 1499 DR – Prekvapenie pri večeri
+## Eleint 24th, 1499 DR – dom sklárskeho majstra a stoky
 
 - Družina sa v Čiernoprútovej veži pýtala Uriama na možné spojenie jeho otca Uriasa s Iggwilv. Uriam o ňom nič konkrétne nevedel, hoci ho táto možnosť neprekvapila. Vajra súhlasila, že družine poskytne Kubickú bránu na cestu za Iggwilv a žiadosť o pomoc proti Uriasovi.
 - Bronwyn odporučila družine svojho priateľa, alchymistu Dravena, na nákup magického vybavenia a lektvarov. Súhlasila tiež s predajom šperkov družiny za 5-percentný poplatok. Draven upozornil, že dodávka môže byť problematická, pretože cech sklárov vykúpil všetok otrušík používaný pri výrobe elixírov. Družina prisľúbila, že sa pokúsi problém vyriešiť. Nákup vybavenia ani predaj šperkov zatiaľ nie sú potvrdené.
@@ -177,3 +177,17 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Družina sa rozhodla nečakať na prípadné Vajrine posily a pokračovať po stopách utečencov do stôk pod mestom.
 
   <sub>Zdroj: [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)</sub>
+
+
+### Sedenie 015 – Čau, tady Kraken
+
+- Pred zostupom do stôk družina znovu preskúmala miestnosť s čmáranicami. Porovnanie písma s knihami v dome vylúčilo, že by ich napísal pán domu alebo jeho syn. Tristan našiel prostý oceľový prsteň ženskej veľkosti; detekcia mágie neodhalila nič.
+- Gorim preskúmal pleseň na poschodí. Pôsobila agresívne, kameň zdanlivo odolával, drevo krehnelo a pri dotyku sa uvoľňovali dusivé oblaky spór. Jej pôvod ani povaha zostali neznáme.
+- Družina zostúpila do stôk. Tunely tvorili labyrint a družina čoskoro stratila prehľad o ceste späť. Kalten zakresľoval mapu, Tristan sledoval stopy a Gorim pozoroval okolie. Napriek známkam čulého života nikoho nestretli.
+- Stopy viedli do hlbokého toku splaškov; ďalší postup družina určovala podľa nepriamych dôkazov. Dostala sa do čistejších častí s kvalitnejšou vodou, kde boli tunely podľa stôp rušnejšie. Na strope sa objavili drobné svetielka pripomínajúce hviezdy.
+- Družina našla približne 70 stôp širokú dieru v kanáli a na opačnom brehu za kamenným mostíkom vyhladený kameň pripomínajúci oltár. Nápis na ňom bol v jazyku Primordial: „Hlbočina večná, vyslyš náš rev!“ Po zaliatí kameňa vodou a dotyku nápisu sa otvorila skrytá komôrka so strieborným rohom a iounským kameňom. Tristan vycítil v blízkosti prítomnosť ľudí.
+- Po tom, čo Gorim pred oltárom vyslovil preloženú vetu, z diery sa vynoril Kraken a telepaticky sa prihovoril družine. Okolo neho sa podľa zápisu vytvoril kult uctievačov. Kraken hovoril o „šedivákoch“, zlodejoch a nových prichádzajúcich; tvrdil, že medzi týmito skupinami vypukol konflikt. Zároveň uviedol, že osoby, ktoré družina sledovala, sa do tejto časti stôk nikdy nedostali. Jeho tvrdenia o dianí v podzemí neboli nezávisle overené.
+- Kraken sa tváril priateľsky, no družinu ponechal napospas svojim blížiacim sa stúpencom a poradil jej, aby „išla za vodou“. Družina sa vyhla stretu pomocou ilúzie steny; dvojica zmutovaných humanoidov s črtami rýb a morských živočíchov ilúziu neodhalila a odišla.
+- Družina si z oltára odniesla strieborný roh a iounský kameň. Pri hľadaní cesty von ju pri mostíku napadlo niekoľko chuulov. Sedenie sa skončilo počas bezprostredného nebezpečenstva; výsledok boja nie je známy.
+
+  <sub>Zdroj: [Sedenie 015 – Čau, tady Kraken](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)</sub>

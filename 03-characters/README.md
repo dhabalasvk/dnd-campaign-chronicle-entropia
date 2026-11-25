@@ -43,6 +43,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-025 | Natasha aka Tasha aka Iggwilv | major | Sedenie 011 (spomenutá) | [Profil](./major/npc-025-tasha-iggwylv.md) |
 | npc-026 | Draven | minor | Sedenie 013 | [Profil](./minor/npc-026-draven.md) |
 | npc-027 | Dellov otec (meno neznáme) | important | Sedenie 013 | [Profil](./important/npc-027-dellov-otec.md) |
+| npc-028 | Kraken | minor | Sedenie 015 | [Profil](./minor/npc-028-kraken.md) |
 
 ## Pravidlá registra
 

@@ -147,7 +147,7 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 ## Stoky pod Hlbinou
 
-- **Stav:** Vstup a časť stôk potvrdené; rozsah a ďalšie priestory neznáme
-- **Popis:** Podzemné stoky pod mestom. V dome sklárskeho majstra družina objavila iluzórny záchod zakrývajúci dieru vedúcu do stôk. K vstupu viedli krvavé šmuhy a niekto tadiaľ odtiahol omráčených služobníkov. Tristan do stôk zostúpil a na konci sedenia tam zostal na stráži. Družina sa rozhodla pokračovať po stopách utečencov, ktoré viedli do stôk. Ich cieľ ani totožnosť osôb, ktoré tadiaľ prešli, nie sú známe.
-- **Súvisiace záznamy:** [Aktívne dejové línie – Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
-- **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+- **Stav:** Vstup a viacero podzemných priestorov potvrdené; rozsah a ďalšie časti neznáme
+- **Popis:** Rozsiahla spleť podzemných kanálov a tunelov pod mestom. Niektoré úseky sú špinavé a zapáchajúce, iné majú čistejšiu vodu a pôsobia zdravšie. Tunely tvoria labyrint, v ktorom sa dá ľahko stratiť orientácia. V niektorých častiach sú na strope drobné svetielka pripomínajúce hviezdy. Známy priestor zahŕňa hlboký tok splaškov, približne 70 stôp širokú dieru v kanáli, kamenný mostík a vyhladený kameň pripomínajúci oltár. Oltár obsahuje skrytú komôrku, ktorá sa otvorí po zaliatí kameňa vodou a dotyku vyrytého nápisu. Prístup do stôk z domu sklárskeho majstra je ukrytý ilúziou záchoda. K tomuto vstupu viedli krvavé šmuhy.
+- **Súvisiace záznamy:** [Aktívne dejové línie – Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra); [Strieborný roh](items.md#strieborný-roh); [Iounský kameň](items.md#iounský-kameň)
+- **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
