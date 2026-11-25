@@ -208,12 +208,12 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
   - Gorim otvoril portál do Hádu pomocou Kubickej brány. Portál bol nestály a rozstrapkaný, no Gorim ho podľa svojich znalostí arkány považoval za bezpečný.
   - Družina po prechode skončila v cele s permanentnou zónou ticha, silovou bariérou a zamrežovaným oknom z adamantia a lintiru. Po prekonaní strážneho Dretcha a zničení bielej krištáľovej tyče, ktorá udržiavala ticho, Gorim našiel skryté tlačidlo, ktorým bariéru rozptýlil. Dretch zostal omráčený; ďalší postup družiny nie je známy.
   - Počas požiaru v cele sa Zaryx stratil. Družina zvažovala, či ho bude možné privolať späť.
+  - Po začutí výkrikov bolesti v elfštine družina prerušila prípravu rituálov a vyrazila za ich zdrojom. V predsieni mučiarne prekvapila skupinu Dretchov a strážnych démonických „psov“; väčšinu omámil Gorimov *Hamringov hypnovzor* a zvyšných družina porazila.
+  - V hlavnej sále mučiarne sa družina pustila do boja s dvoma Nycalothmi, troma tieňovými démonmi, Yagnolothom a Oinolothom. Na konci sedenia boli Yagnoloth a Oinoloth porazení, no obaja Nycalothi zostávali nažive a boj pokračoval. Osud osoby, ktorej výkriky družina začula, zatiaľ nie je známy.
 - **Tvrdenia a domnienky:** Gorim usúdil, že golemy chránilo antimagické pole, ktoré neutralizovalo účinok Kaltenovej magickej zbrane, a odhadol, že ich možno zraniť iba adamantiom. Ide o Gorimovu interpretáciu pozorovaného účinku, nie o potvrdenú vlastnosť všetkých golemov.
 - **Možné stopy / ďalšie kroky:** Preskúmať chodbu a vežu, zistiť, kde sa družina nachádza, nájsť cestu k Iggwilv a podľa možností privolať späť Zaryxa.
 - **Otvorené otázky:** Ako sa dá moc Čierneho prúta zachrániť? Čo spôsobilo jeho výrazné oslabenie? Aké nebezpečenstvá a prekážky čakajú družinu v Háde?
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Čierny prút](../04-world/items.md#čierny-prút); [Čiernoprútova veža](../04-world/locations.md#čiernoprútova-veža)
--  - Po začutí výkrikov bolesti v elfštine družina prerušila prípravu rituálov a vyrazila za ich zdrojom. V predsieni mučiarne prekvapila skupinu Dretchov a strážnych démonických „psov“; väčšinu omámil Gorimov *Hamringov hypnovzor* a zvyšných družina porazila.
-  - V hlavnej sále mučiarne sa družina pustila do boja s dvoma Nycalothmi, troma tieňovými démonmi, Yagnolothom a Oinolothom. Na konci sedenia boli Yagnoloth a Oinoloth porazení, no obaja Nycalothi zostávali nažive a boj pokračoval. Osud osoby, ktorej výkriky družina začula, zatiaľ nie je známy.
 - **Zdroje:** [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021-22.07.2021-Cez_demonov_za_zachranou_elfa.md](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)
 
 ## Uzavreté línie
