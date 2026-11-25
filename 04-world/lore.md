@@ -111,7 +111,7 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 - **Stav:** Pozorované javy potvrdené; pôvod a povaha spór neznáme
 - **Popis:** V dome sklárskeho majstra sa nachádzala agresívna pleseň, pri ktorej dotyku sa uvoľňovali oblaky dusivých spór. V stokách družina narazila na spóry, ktoré sa podobali tým z domu. Usádzali sa v Gorimovej rane a začali ju rozožierať. Ocot z alchymistického džbánu pôsobil lepšie než čistá voda, no ranu napokon vyliečil Kalten. Spóry sa postupne hromadili vo vzduchu a obmedzovali dohľad. Tristan pozoroval, že sa vyhýbajú ohňu z lampáša a pochodne. Nie je potvrdené, či ide o ten istý druh spór alebo či majú spoločný pôvod. V sedení 017 Gorim zistil, že spóry v danej oblasti stúpajú zo zelenej vody.
-- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
 - **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); ${srcLink}
 
 ## História a významné udalosti
@@ -167,7 +167,7 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 - **Stav:** Pozorovanie družiny; Gorimova identifikácia nie je nezávisle potvrdená
 - **Popis:** V jednej z väzenských ciel v neznámej veži v Háde družina cez pozorovací senzor zazrela nechutnú mäsovitú bytosť s množstvom očí. Bytosť si zjavne všimla, že ju družina pozoruje. Gorim ju podľa svojich znalostí označil za bytosť obývajúcu priestor medzi hviezdami. Po oslobodení prenasledovala družinu chodbami veže; Gorim ju na chvíľu zadržal kúzlom *Silová stena*. Družina neskôr sledovala jej stopu cez štyri podzemné podlažia. Na prízemí bola bytosť spolu so slizovitými sprievodcami porazená. Jej presná totožnosť, schopnosti ani prípadná súvislosť s deformovanými humanoidmi z domu sklárskeho majstra nie sú známe.
-- **Súvisiace záznamy:** [Neznáma veža v Háde](locations.md#neznáma-veža-v-háde); [Výprava do Hádu](../06-campaign/active-threads.md#9-výprava-do-hádu-a-záchrana-moci-čierneho-prúta)
+- **Súvisiace záznamy:** [Neznáma veža v Háde](locations.md#neznáma-veža-v-háde); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
 
 ### Tasha/Iggwylv, Demonomicon a démonova schránka
@@ -188,7 +188,7 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 - **Stav:** Pozorovanie družiny a tvrdenia oslobodených väzňov; príčina neznáma
 - **Popis:** V podzemí sa nachádza nazelenalo svietiaca voda, z ktorej podľa Gorimovho pozorovania stúpajú spóry. Oslobodení väzni tvrdili, že ľudia odvedení k tejto vode sa vracajú premenení a s červeným prísvitom v očiach. Podľa ich slov pri vode sídli niekto, kto premeny spôsobuje. Gorim pomocou Trebbeho oka zazrel v oblasti pri vode prastarého bledého Illithida s ťažkou knihou a usúdil, že by mohol byť za premeny zodpovedný. Totožnosť Illithida ani jeho zodpovednosť však nie sú potvrdené. V tej istej oblasti videl tri modré slaady pri mŕtvolách tvorov podobných elfom, ktoré označil za Shadar-kai, ďalšie bytosti známe z domu sklárskeho majstra a obrovského pavúka s veľkými potomkami. V priľahlej jaskyni družina našla dvoch mŕtvych myconidov a zvýšenú koncentráciu spór. Ich smrť pripísal Gorim plesni podľa ich stavu.
-- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/active-threads.md#7-pátranie-v-stokách-pod-domom-sklárskeho-majstra)
+- **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
 - **Zdroje:** [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
 
 
@@ -196,7 +196,7 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 - **Stav:** Tvrdenia sprostredkované Lorinthom; nezávisle nepotvrdené
 - **Popis:** Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý vládne veľkou mocou nad mysľou. Podľa jeho slov existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú so svetom nebezpečné plány. Lorinth tieto informácie získal od tajomného neznámeho, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina sa s Agralakom nestretla a tieto informácie zatiaľ nemá ako nezávisle overiť. Nie je potvrdené ani to, že Agralak je totožný s prastarým bledým Illithidom, ktorého Gorim zazrel cez Trebbeho oko.
-- **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Lorinthov tajomný zadávateľ a Agralak](../06-campaign/active-threads.md#8-lorinthov-tajomný-zadávateľ-a-agralak)
+- **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Lorinthov tajomný zadávateľ a Agralak](../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)
 - **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
 ## Súvisiace záznamy

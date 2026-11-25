@@ -90,7 +90,7 @@ Already-processed session (a corrected copy exists): compare the complete source
 | `03-characters/` | NPC profiles in `major/`, `important/`, `minor/`; register `README.md`; `TEMPLATE.md`; `party.md` (player characters) |
 | `04-world/` | `locations.md` (concise index of places), `hlbina.md`, `factions.md`, `items.md`, `lore.md` |
 | `05-timeline/` | `timeline.md` (index only) and `dates/` (one file per in-world day) |
-| `06-campaign/` | `active-threads.md` (current campaign state) |
+| `06-campaign/` | `active-threads.md` (entry page, maintenance rules), `INDEX.md` (generated), `threads/thread-NNN-*.md` (one file per thread) |
 | `scripts/` | `validate.py`, `session_diff.py`, `build_indexes.py` |
 
 Boundaries: campaign chronology lives only in `05-timeline/dates/`. `hlbina.md` is a thematic, non-chronological city profile (government, society, security, laws, institutions, districts, notable places) with no dated events, visit histories or event summaries. Broader history, cosmology, magic, religions and threats go to `lore.md`. `factions.md` is for organizations and groups; do not assign an NPC to a faction or merge similarly named groups without evidence. Link between records instead of duplicating descriptions.

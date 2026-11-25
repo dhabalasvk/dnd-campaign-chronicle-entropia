@@ -20,7 +20,7 @@ These are summaries; details are in `00-project/rules.md`.
 Do not read the whole repository or all of `00-project/`. Load only what the routing table below names.
 
 - Open `01-source-sessions/` and `02-corrected-sessions/` only for the sessions the task is about.
-- Do not read registers or `active-threads.md` end to end. Use `grep` and the index files (`04-world/INDEX.md`, `06-campaign/INDEX.md`, regenerate with `python scripts/build_indexes.py`), then read only the needed line range.
+- Do not read registers end to end. Use `grep` and the index files (`04-world/INDEX.md`, `06-campaign/INDEX.md`; regenerate with `python scripts/build_indexes.py`), then read only the needed block (world files) or the needed thread files (`06-campaign/threads/thread-NNN-*.md`). Never open all thread files.
 - Do not check links, IDs, dates or source immutability by reading files. Run `python scripts/validate.py`.
 - Compare a source session with its corrected copy using `python scripts/session_diff.py NNN`, not by reading both files.
 
@@ -31,7 +31,7 @@ Do not read the whole repository or all of `00-project/`. Load only what the rou
 | Process / correct / structure a session | skill `process-entropia-session` (`.agents/skills/process-entropia-session/SKILL.md`); it names the further files |
 | Create or edit an NPC | `00-project/format-npc.md`, `03-characters/README.md` (register), `03-characters/TEMPLATE.md` |
 | Locations, factions, items, lore, Hlbina, party | `00-project/format-world.md`, the matching INDEX entry and only the affected block |
-| Timeline, date documents, active threads | `00-project/format-timeline.md`, `05-timeline/timeline.md`, affected date documents, INDEX |
+| Timeline, date documents, active threads | `00-project/format-timeline.md`, `05-timeline/timeline.md`, affected date documents, `06-campaign/INDEX.md` and only the affected thread files |
 | Branch, commit, pull request, merge | `00-project/git-workflow.md` |
 | Anything else or unclear scope | `00-project/rules.md` |
 

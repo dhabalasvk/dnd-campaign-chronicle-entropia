@@ -4,8 +4,8 @@
 Writes:
     04-world/INDEX.md      one line per `##` entry of locations/factions/items/lore/hlbina
                            (file, line range, evidence status)
-    06-campaign/INDEX.md   one line per thread of active-threads.md
-                           (status, highest session number cited, line range)
+    06-campaign/INDEX.md   one line per thread file in 06-campaign/threads/
+                           (id, status, highest session cited in Zdroje, size, current state)
 
 Usage:
     python scripts/build_indexes.py          # write the indexes
@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _common import ROOT, headings, mask_fences, parse_threads, read, rel  # noqa: E402
+from _common import ROOT, SESSION_REF_RE, headings, mask_fences, read, rel  # noqa: E402
 
 WORLD_FILES = ["locations", "factions", "items", "lore", "hlbina"]
 EVIDENCE = re.compile(r"\*\*Stav:\*\*\s*([^\n]+)")
@@ -59,25 +59,65 @@ def world_index() -> str:
     return "\n".join(out) + "\n"
 
 
-def campaign_index() -> str:
-    p = ROOT / "06-campaign" / "active-threads.md"
-    out = [HEADER, "# Index dejových línií\n",
-           "Jeden riadok na líniu. Detail čítaj len pre línie, ktorých sa sedenie týka "
-           "(rozsah riadkov v `06-campaign/active-threads.md`). Pregeneruj: `python scripts/build_indexes.py`.\n"]
-    if not p.exists():
-        out.append("(active-threads.md neexistuje)")
-        return "\n".join(out) + "\n"
+STATUS_FIELD = re.compile(r"\*\*Stav:\*\*\s*(Aktívn\w*|Otvoren\w*|Uzavret\w*)", re.I)
+STATE_FIELDS = ("Posledný známy stav", "Výsledok")
+
+
+def _status(word: str) -> str:
+    w = word.lower()
+    return "Aktívna" if w.startswith("aktívn") else "Otvorená" if w.startswith("otvoren") else "Uzavretá"
+
+
+def _plain(s: str) -> str:
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)
+    return re.sub(r"[*`]", "", s)
+
+
+def thread_info(p: Path) -> dict:
     text = read(p)
-    ths = parse_threads(text)
-    out.append("Riadkov v súbore: %d; rozpoznaných línií: %d.\n" % (len(text.split("\n")), len(ths)))
-    out.append("| Línia | Stav | Posledné sedenie | Riadky |\n|---|---|---|---|")
-    order = {"Aktívna": 0, "Otvorená": 1, "Uzavretá": 2}
-    for t in sorted(ths, key=lambda t: (order[t["status"]], t["start"])):
-        ls = "%03d" % t["last_session"] if t["last_session"] else "?"
-        out.append("| %s | %s | %s | %d-%d |" % (clean(t["title"], 70), t["status"], ls, t["start"], t["end"]))
-    if not ths:
-        out.append("\n> Žiadna línia nebola rozpoznaná - formát súboru sa líši od očakávaného; "
-                   "pozri `format-timeline.md` alebo uprav `parse_threads` v `scripts/_common.py`.")
+    lines = text.split("\n")
+    title = next((l[2:].strip() for l in lines if l.startswith("# ")), p.stem)
+    idm = re.search(r"\*\*ID:\*\*\s*(thread-\d+)", text)
+    sm = STATUS_FIELD.search(text)
+    z = text.rfind("Zdroje")
+    nums = [int(x) for x in SESSION_REF_RE.findall(text[z:] if z >= 0 else text)]
+    state = ""
+    for f in STATE_FIELDS:
+        m = re.search(r"\*\*%s:\*\*\s*(.+)" % f, text)
+        if m:
+            state = m.group(1)
+            break
+    if not state:  # prose thread without fields: first plain paragraph after the metadata
+        for l in lines[1:]:
+            l = l.strip()
+            if l and not l.startswith(("-", "#")):
+                state = l
+                break
+    return {"id": idm.group(1) if idm else "?", "title": title, "file": p.name,
+            "status": _status(sm.group(1)) if sm else "?", "last": max(nums) if nums else None,
+            "kib": len(text.encode("utf-8")) / 1024.0, "state": clean(_plain(state), 110)}
+
+
+def campaign_index() -> str:
+    d = ROOT / "06-campaign" / "threads"
+    out = [HEADER, "# Index dejových línií\n",
+           "Každá línia je samostatný súbor v `06-campaign/threads/`. Najprv čítaj tento index, potom len súbory línií, "
+           "ktorých sa úloha týka. Pregeneruj: `python scripts/build_indexes.py`.\n"]
+    files = sorted(d.glob("thread-*.md")) if d.exists() else []
+    if not files:
+        out.append("> V `06-campaign/threads/` nie sú súbory línií (migrácia cez `scripts/split_threads.py` ešte nebola vykonaná).")
+        return "\n".join(out) + "\n"
+    infos = [thread_info(p) for p in files]
+    order = {"Aktívna": 0, "Otvorená": 1, "Uzavretá": 2, "?": 3}
+    cnt = {k: sum(1 for t in infos if t["status"] == k) for k in order}
+    out.append("Línií: %d (aktívnych %d, otvorených %d, uzavretých %d).\n" % (
+        len(infos), cnt["Aktívna"], cnt["Otvorená"], cnt["Uzavretá"]))
+    out.append("| ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |")
+    out.append("|---|---|---|---|---|---|")
+    for t in sorted(infos, key=lambda t: (order[t["status"]], t["id"])):
+        ls = "%03d" % t["last"] if t["last"] else "?"
+        out.append("| [%s](threads/%s) | %s | %s | %s | %.1f KiB | %s |" % (
+            t["id"], t["file"], clean(t["title"], 70), t["status"], ls, t["kib"], t["state"]))
     return "\n".join(out) + "\n"
 
 

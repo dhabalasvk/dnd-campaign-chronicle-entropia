@@ -287,6 +287,39 @@ def check_world_sources():
         warn("04-world/hlbina.md contains lines that look like dated events (hlbina must be non-chronological)")
 
 
+def check_threads():
+    d = ROOT / "06-campaign" / "threads"
+    if not d.exists():
+        return
+    seen = {}
+    for p in sorted(d.glob("*.md")):
+        m = re.match(r"^(thread-(\d{3,}))-.+\.md$", p.name)
+        if not m:
+            warn("%s does not match thread-NNN-slug.md" % rel(p))
+            continue
+        text = read(p)
+        idm = re.search(r"\*\*ID:\*\*\s*(thread-\d+)", text)
+        if not idm:
+            err("%s has no '- **ID:** thread-NNN' line" % rel(p))
+        elif idm.group(1) != m.group(1):
+            err("%s: ID field %s does not match the filename" % (rel(p), idm.group(1)))
+        if m.group(1) in seen:
+            err("duplicate thread id %s: %s and %s" % (m.group(1), seen[m.group(1)], rel(p)))
+        seen[m.group(1)] = rel(p)
+        if not re.search(r"\*\*Stav:\*\*\s*(Aktívn|Otvoren|Uzavret)", text):
+            err("%s has no valid '- **Stav:**' (Aktívna / Otvorená / Uzavretá)" % rel(p))
+        if "01-source-sessions/" not in text:
+            warn("%s has no source-session link" % rel(p))
+    idx = ROOT / "06-campaign" / "INDEX.md"
+    if not idx.exists():
+        warn("06-campaign/INDEX.md missing - run `python scripts/build_indexes.py`")
+    else:
+        itext = read(idx)
+        for p in sorted(d.glob("thread-*.md")):
+            if p.name not in itext:
+                warn("06-campaign/INDEX.md is stale: %s not listed - run `python scripts/build_indexes.py`" % p.name)
+
+
 def check_line_endings():
     """Warn about CRLF in what Git stores (index), not in the Windows working tree.
 
@@ -329,6 +362,7 @@ def main():
     check_npcs()
     check_timeline()
     check_world_sources()
+    check_threads()
     check_line_endings()
     for m in warnings:
         print("WARNING  " + m)

@@ -28,7 +28,7 @@ If uncertain, keep the uncertainty or ask the user.
 - [ ] Events go to the existing file for the in-world day (or one new file + index entry); undated events to `unknown.md`
 - [ ] No invented or calculated dates; no invented precision of order
 - [ ] NPC personal timelines concise; combat outcome only
-- [ ] Every thread reviewed; statuses `Aktívna` / `Otvorená` / `Uzavretá` per rules; resolved threads moved, not deleted
+- [ ] Every thread reviewed; statuses `Aktívna` / `Otvorená` / `Uzavretá` per rules; resolved threads marked Uzavretá in their file, not deleted
 
 ## Closing
 
