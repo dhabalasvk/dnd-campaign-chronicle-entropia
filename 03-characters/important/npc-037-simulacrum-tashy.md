@@ -43,7 +43,7 @@ Družina sa so Simulacrom stretla v sedení 027. Po zoznamovaní jej ponúklo po
 - Prečo ponúka pomoc pri hľadaní Uriasa, ktorého podľa vlastných slov vôbec nepozná?
 - Kto sú vyslanci kultu a nachádza sa Pazúr Revenancera skutočne v hostinci U Chechtajúceho démona?
 - Dokáže Simulacrum vytvoriť revenanta s opísanými vlastnosťami a dokázal by nájsť Uriasa?
-- Čo sa stalo s Aštarot po tom, čo Simulacrum prikázalo démonom odísť?
+- Čo sa stalo s Marilith po tom, čo Simulacrum prikázalo démonom odísť?
 
 ## Zdroje
 
