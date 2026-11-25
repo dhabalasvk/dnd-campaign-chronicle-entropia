@@ -145,6 +145,13 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 
+## Neznáma veža v Háde
+
+- **Stav:** Miesto navštívené družinou; presná poloha, názov a vlastník neznáme
+- **Popis:** Veľká kamenná veža stojaca na skalnom brale v Háde. Družina sa po prechode portálom z Kubickej brány ocitla v cele s permanentnou zónou ticha a silovou bariérou. V ďalších priestoroch našla chodby, mučiareň a miestnosť s veľkou sochou Demogorgona. Po otočení sochy sa objavila kamenná brána s jemnými runami, ktoré Gorim identifikoval ako ochranné kúzlo brániace tomu, aby sa niečo dostalo spoza brány von. Podľa Sorikinovho svedectva prišiel kedysi do tejto veže so skupinou s cieľom zabiť Tashu; nie je však potvrdené, že Tasha vežu vlastní alebo sa v nej nachádza.
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Sorikin](../03-characters/important/npc-033-sorikin.md); [Výprava do Hádu](../06-campaign/active-threads.md#9-výprava-do-hádu-a-záchrana-moci-čierneho-prúta)
+- **Zdroje:** [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021-22.07.2021-Cez_demonov_za_zachranou_elfa.md](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
+
 ## Stoky pod Hlbinou
 
 - **Stav:** Vstup a viacero podzemných priestorov potvrdené; rozsah a ďalšie časti neznáme
