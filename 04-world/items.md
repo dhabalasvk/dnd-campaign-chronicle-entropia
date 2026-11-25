@@ -147,4 +147,13 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
 - **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
+## Kniha posilovania
+
+- **Stav:** Tristan si ju vzal so súhlasom Simulacra Tashy; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Tristan
+- **Známe účinky alebo vlastnosti:** V zápise je opísaná ako kniha posilovania, respektíve manuál na posilňovanie. Konkrétne účinky ani spôsob použitia nie sú uvedené.
+- **Pôvod a história:** Družina ju našla v zanedbaných priestoroch veže v Háde. Tristan si pri odchode vypýtal povolenie vziať si ju a Simulacrum Tashy mu ho udelilo.
+- **Súvisiace záznamy:** [Tristan – prehľad družiny](../03-characters/party.md); [Simulacrum Tashy](../03-characters/important/npc-037-simulacrum-tashy.md)
+- **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
