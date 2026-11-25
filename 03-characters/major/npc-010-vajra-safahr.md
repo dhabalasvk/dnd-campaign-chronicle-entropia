@@ -27,6 +27,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 
 ## Interakcie s družinou
 
+- **Eleint 24th, 1499 DR:** Družina jej predstavila plán vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra bez problémov súhlasila, že na tento účel poskytne družine Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+
 Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom mozgového parazita. Následne požiadala družinu, aby skontrolovala podzemie veže. Po jej vyčistení sa rozhodla varovať mágov v meste pred teleportáciou a dohodla si s družinou stretnutie na nasledujúce ráno.
 
 ## Vzťahy a väzby
@@ -48,6 +50,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Eleint 20th, 1499 DR:** Družine vysvetlila okolnosti svojho nástupu do úradu a zverila jej pátranie po príčine slabnutia Čierneho prúta. Nasmerovala ju do Zívajúceho portálu, aby tam získala informácie o obchode Tajuplné tajomstvá. [Sedenie 007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 - **Eleint 23rd, 1499 DR:** Preskúmala železnú Balorovu lebku prinesenú družinou a zistila, že uchovávala duše bývalých Čiernych prútov. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Eleint 24th, 1499 DR:** Súhlasila, že družine poskytne Kubickú bránu na cestu za Iggwilv. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 ## Otvorené otázky
 
