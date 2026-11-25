@@ -16,7 +16,8 @@ Quasit a jeden z neporiadnych služobníkov Kasvina Čiernorukého v obchode Taj
 - Podľa vlastných slov nič nevidel a takmer nič nepočul. Nevedel uviesť počet útočníkov ani opísať ich oblečenie.
 - Počul, že útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
 - Družinu zaviedol k železnej Balorovej lebke, ktorú útočníci hľadali.
-- Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. Gorim z toho usúdil, že existencia obchodu mohla byť viazaná na Kasvinov život; ide o Gorimovu domnienku.\n- Gorim sa s ním v sedení 020 dohodol, že sa za zlaťák stane jeho familiárom. Družina očakávala, že Zaryx bude užitočným prekladateľom pri komunikácii s démonmi.
+- Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. Gorim z toho usúdil, že existencia obchodu mohla byť viazaná na Kasvinov život; ide o Gorimovu domnienku.
+- Gorim sa s ním v sedení 020 dohodol, že sa za zlaťák stane jeho familiárom. Družina očakávala, že Zaryx bude užitočným prekladateľom pri komunikácii s démonmi.
 
 ## Interakcie s družinou
 
@@ -24,7 +25,8 @@ Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informá
 
 ## Vzťahy a väzby
 
-- **Kasvin Čiernoruký:** Jeden z jeho služobníkov v obchode Tajuplné tajomstvá.\n- **Gorim:** Dohodol sa s ním, že sa za zlaťák stane jeho familiárom.
+- **Kasvin Čiernoruký:** Jeden z jeho služobníkov v obchode Tajuplné tajomstvá.
+- **Gorim:** Dohodol sa s ním, že sa za zlaťák stane jeho familiárom.
 
 ## Postoj k družine
 
@@ -37,4 +39,4 @@ Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informá
 
 ## Zdroje
 
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [${src}](../../01-source-sessions/${src})
+- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
