@@ -6,28 +6,32 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ## 1. Urias, Balorova lebka a možné oslabenie obrany Hlbiny
 
-- **Stav:** Otvorená
+- **Stav:** Aktívna
 
-- **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Eleint 23rd, 1499 DR ju družina odniesla do Čiernoprútovej veže, kde ju preskúmala Vajra.
+- **Posledný známy stav:** Družina má podozrenie, že Urias súvisí s udalosťami v Tajuplných tajomstvách a so železnou Balorovou lebkou. Po útoku v uličke Eleint 23rd, 1499 DR dospela k záveru, že Urias je osobne v Hlbine, a rozhodla sa riešiť ho bezodkladne. Jeho fyzická prítomnosť však nebola nezávisle potvrdená.
 - **Potvrdené udalosti a poznatky:**
   - Družina podľa používateľovho upresnenia porazila Uriasa v Halagare, ale unikol.
   - V sedení 004 Gorim poznamenal, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“; presný význam poznámky nie je vysvetlený.
   - Družina našla železnú Balorovu lebku v skladisku Tajuplných tajomstiev. Zaryx uviedol, že ju útočníci hľadali.
   - Vajra zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. Ampulka v lebke chýbala a dôkazy naznačovali, že bola vybratá len nedávno.
   - Vajra už skôr požiadala družinu, aby diskrétne zistila príčinu slabnutia Čierneho prúta a možnosti nápravy.
+  - Družinu v uličke prepadlo šesť útočníkov. Boj sa skončil smrťou jedného z mágov, bezvedomím druhého mága a bojovníčky s rapírom, vzdaním sa bojovníka s glaivou a útekom tuláka a klerika.
+  - Po boji sa objavila ilúzia, ktorú Gorim pripísal Uriasovi. Oznámila, že Urias videl zradu družiny v Oku, a varovala ju, aby sa mu nestavala do cesty.
 - **Tvrdenia a domnienky:**
   - Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; Gorim ho považoval za nedôveryhodný zdroj.
   - Gorim vyslovil hypotézu, že za udalosťami stojí Urias a že útočníci mohli byť jeho ľuďmi.
   - Podobnosť sivej látky nájdenej v obchode s látkou na plášťoch Šedej sily je Gorimovo pozorovanie, nie dôkaz príslušnosti útočníkov.
-- **Možné stopy / ďalšie kroky zaznamenané v kronike:** Družina plánovala nastražiť pascu na tých, ktorí sa pokúsia získať lebku. V sedení 011 ju neznámy muž v rozhovore s družinou označil za predmet zmareného pokusu o získanie.
+  - Útočníci pri výsluchu uviedli, že ich v deň útoku ráno v Zívajúcom portáli naverboval muž zamaskovaný za mladého elfa menom Sarizar. Podľa ich slov im sľúbil po 1 000 zlatých za likvidáciu družiny. Tieto informácie sú výpoveďami útočníkov; totožnosť Sarizara s Uriasom nie je nezávisle potvrdená.
+- **Možné stopy / ďalšie kroky zaznamenané v kronike:** Družina plánovala nastražiť pascu na tých, ktorí sa pokúsia získať lebku. V sedení 011 ju neznámy muž v rozhovore s družinou označil za predmet zmareného pokusu o získanie. Po výpovediach útočníkov a Uriasovej ilúzii družina výslovne uviedla, že Uriasa musí riešiť bezodkladne.
 - **Otvorené otázky:**
   - Aký je presný vzťah Uriasa k lebke a ampulke?
   - Kto ampulku vybral a kam ju odniesol?
   - Ako a prečo lebka ovplyvňuje moc Čierneho prúta?
   - Sú útočníci zo Šedej sily, Šedých rúk alebo inej skupiny?
   - Čo Urias skutočne zamýšľa?
+  - Bol Sarizar skutočne Urias a nachádzal sa Urias v čase útoku osobne v Hlbine?
 - **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Xanarius](../03-characters/important/npc-023-xanarius.md); [Železná Balorova lebka](../04-world/items.md#železná-balorova-lebka); [Čierne prúty](../04-world/factions.md)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); používateľovo upresnenie z 24. 11. 2026
 
 ## 2. Tasha/Iggwylv a jej minulé kontakty s Uriasom
 
@@ -48,7 +52,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
   - Vie Uriam o ich minulosti niečo konkrétne?
   - Je možné a bezpečné použiť Kubickú bránu na cestu za ňou?
 - **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Uriam](../03-characters/important/npc-003-uriam.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Demonomicon](../04-world/items.md#demonomicon)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 
 ## 3. Teleportačná kríza a čierna sféra pri Jantárovom chráme
 
@@ -91,13 +95,13 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 - **Stav:** Aktívna
 
-- **Posledný známy stav:** Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že ho po práci niekto oslovil na ulici. Družina sa rozhodla odprevadiť ho domov, preskúmať miesto oslovenia a na ďalší deň mu prehľadať spomienky.
-- **Potvrdené udalosti a poznatky:** Muž oslovil družinu, vyčítal jej zmarenie pokusu o získanie Balorovej lebky a dal jej dva dni na rozmyslenie. Po tom, čo prišiel k sebe, opísal svoju prácu a obmedzené spomienky.
+- **Posledný známy stav:** Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že ho po práci niekto oslovil na ulici. Družina ho odprevadila domov a v sedení 012 sa s ním vrátila na miesto, kde ho oslovili. V uličke ju však prepadli útočníci. Plánované preskúmanie mužových spomienok na nasledujúci deň zatiaľ nie je v dostupných zápisoch potvrdené.
+- **Potvrdené udalosti a poznatky:** Muž oslovil družinu, vyčítal jej zmarenie pokusu o získanie Balorovej lebky a dal jej dva dni na rozmyslenie. Po tom, čo prišiel k sebe, opísal svoju prácu a obmedzené spomienky. V sedení 012 družina potvrdila, že očarovaný hromotĺk, ktorého vypočula pred stretnutím s Astris, je tá istá postava. Vrátila sa s ním na miesto, kde ho oslovili, no namiesto ďalších stôp tam došlo k prepadnutiu.
 - **Tvrdenia a domnienky:**
   - Družina usúdila podľa jeho pohybov a slov, že ho priamo ovláda Urias. Urias sa však osobne neobjavil.
   - Muž tvrdil, že Urias sa usiluje o záchranu sveta a v Oku videl jeho skazu. Pravdivosť týchto tvrdení nie je potvrdená.
   - Družina nadobudla dojem, že Urias je zamilovaný do Tashy; ide o interpretáciu družiny.
-- **Možné stopy / ďalšie kroky:** Odprevadiť muža domov, preskúmať miesto, kde ho niekto oslovil, a pokúsiť sa preskúmať jeho spomienky.
+- **Možné stopy / ďalšie kroky:** Pokúsiť sa preskúmať mužove spomienky; tento zámer bol plánovaný na nasledujúci deň, ale jeho uskutočnenie nie je potvrdené.
 - **Otvorené otázky:**
   - Kto je muž a kde presne pracuje?
   - Kto ho oslovil a ako sa dostal pod kontrolu?
@@ -112,9 +116,9 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 - **Stav:** Otvorená
 
-Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleportačnú krízu a zmiznutia ľudí v Morskej štvrti. Zápis neuvádza dôkazy ani potvrdenie samotných zmiznutí. Nie je známe, či družina plánovala jej tvrdenia preveriť.
+Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleportačnú krízu a zmiznutia ľudí v Morskej štvrti. Zápis neuvádza dôkazy ani potvrdenie samotných zmiznutí. V sedení 012 sa s družinou dohodla, že nebude nič publikovať o prípade Uriasa, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a priebežne ju informovať; Astris na oplátku ponúkla pomoc so získavaním informácií, keď bude vedieť. Správy jej majú nechávať v Seldarinskom chráme. Neskôr sa stratila z dohľadu. Táto dohoda sama osebe nepotvrdzuje, že družina začala vyšetrovať zmiznutia v Morskej štvrti.
 
-Súvisiace záznamy: [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../04-world/locations.md#morská-štvrť). Zdroj: [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+Súvisiace záznamy: [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../04-world/locations.md#morská-štvrť). Zdroje: [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 
 ### Preklad neznámeho jazyka
 
