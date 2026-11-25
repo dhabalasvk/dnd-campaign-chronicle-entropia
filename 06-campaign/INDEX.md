@@ -8,9 +8,9 @@ Línií: 10 (aktívnych 3, otvorených 6, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 020 | 4.1 KiB | Družina preskúmala ďalšie priestory veže a zistila, že žena za závesom je podľa Ssazarama iba staré Simulacru… |
+| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 027 | 4.0 KiB | Družina stále nemá potvrdené informácie o aktuálnej polohe Uriasa ani o jeho osude. Simulacrum Tashy ponúklo … |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Aktívna | 011 | 2.0 KiB | Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že h… |
-| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 026 | 12.2 KiB | Družina preskúmala ďalšie priestory veže a zistila, že žena za závesom je podľa Ssazarama iba staré Simulacru… |
+| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 027 | 13.0 KiB | Družina sa po stretnutí so Simulacrom Tashy vydala cez zasnežený horský terén smerom k hostincu U Chechtajúce… |
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 011 | 2.2 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 010 | 1.9 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
 | [thread-006](threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md) | Astris Všetečná a zmiznutia v Morskej štvrti | Otvorená | 012 | 1.2 KiB | Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleport… |
