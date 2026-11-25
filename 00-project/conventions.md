@@ -65,7 +65,7 @@ Use the original session filename as the source reference in structured records.
 
 Recommended format:
 
-`Zdroj: [031-12.10.2021-Konecne_v_taverne.md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne.md)`
+`Zdroj: [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)`
 
 Adapt the relative path to the location of the file containing the reference.
 
@@ -99,35 +99,40 @@ Do not use **Potvrdené** for rumors, NPC claims, or player-character theories u
 
 ### Recommended character template
 
+Používaj rovnaké sekcie a ich poradie ako v `03-characters/TEMPLATE.md`. Nasledujúca ukážka zachytáva úplnú odporúčanú štruktúru; prázdne alebo nepodložené sekcie možno vynechať.
+
 ```markdown
 # Meno postavy
 
-- **ID:** npc-001
+- **ID:** npc-XXX
 - **Kategória:** major / important / minor
 - **Iné mená:**
 - **Prvý známy výskyt:**
-- **Posledný stav:** known status based on the notes; otherwise unknown
+- **Posledný známy stav:**
 
 ## Opis
-Only details explicitly present in the source notes.
 
 ## Známe informácie
-Information available to the player/character. Attribute claims to their source.
 
 ## Interakcie s družinou
-Relevant interactions described in the sessions.
+
+## Vzťahy a väzby
+
+## Postoj k družine
 
 ## Časová os
-Important appearances or events involving this character, with in-world dates and session references.
 
 ## Otvorené otázky
-Unresolved identity, contradictory descriptions, or other uncertainty.
 
 ## Zdroje
-- [Session filename](../../01-source-sessions/session-filename.md)
+
+- [Názov zdrojového sedenia](../../01-source-sessions/nazov-suboru.md)
 ```
 
-Omit empty sections when they add no value. Do not fill them with guesses.
+- `Vzťahy a väzby` obsahujú iba výslovne doložené vzťahy; neisté väzby musia byť pripísané tomu, kto ich tvrdí alebo predpokladá.
+- `Postoj k družine` hodnotí postoj NPC voči družine podľa definovanej škály. Uveď stručný dôvod a zdroj; pri neistom alebo nedoloženom postoji použi `Neznámy`.
+- `Časová os` obsahuje iba významné udalosti priamo spojené s NPC, nie kópiu kampanovej časovej osi.
+- Prázdne sekcie vynechaj. Neznáme údaje nedopĺňaj odhadom.
 
 ### NPC importance and attitude toward the party
 
@@ -198,18 +203,18 @@ Do not add generic D&D setting information unless it is explicitly present in th
 
 ## 8. Campaign timeline
 
-- `05-timeline/timeline.md` is a readable chronological narrative of events in the campaign world, not a session index, event database, or list of metadata fields.
-- Organize the timeline by **in-world day**: one heading per date, with that day's events listed underneath in their chronological order.
-- There must be exactly one main date heading for each in-world day, regardless of how many session notes cover that day.
-- Combine events from different session notes under the same in-world date, appending later events to the existing date section in chronological order. Never create duplicate main headings for the same date or session-specific subheadings just to separate sessions.
-- If a date is unknown, use a clearly labelled `Dátum neznámy` heading and place it where chronology supports; do not guess a date.
-- Use consecutive, concise bullet points. Write naturally, explaining what happened without repetitive labels such as `Udalosť`, `Stav`, `Zúčastnené postavy`, `Miesto`, or `Zdroj`.
-- Mention characters and places naturally in the prose and link to their profiles or location records when useful.
-- Put source links discreetly at the end of the relevant bullet or group of bullets. Every event still needs a traceable source.
-- Attribute claims, interpretations, and suspicions in the prose itself. Do not add a status field to every bullet.
-- Use only in-world dates from the notes. Never calculate or invent missing dates.
+- `05-timeline/timeline.md` is the navigation index for the campaign chronology. The actual events are stored in one Markdown file per in-world date under `05-timeline/dates/`.
+- Keep exactly one date document for each known in-world day, regardless of how many session notes cover that day. Use a stable filename such as `1499-eleint-25.md`; keep undated events in `dates/unknown.md`.
+- When processing a session, update the existing date document if that in-world day already exists. Create a new date document only for a genuinely new in-world day, then add it to the index.
+- Do not create session-specific subheadings or duplicate date documents. Combine events from different session notes under the same date heading, in their supported chronological order.
+- Each date document is a readable chronological narrative, not a session index, event database, or list of metadata fields.
+- Use consecutive, concise bullet points. Write naturally, without repetitive labels such as `Udalosť`, `Stav`, `Zúčastnené postavy`, `Miesto`, or `Zdroj`.
+- Mention characters and places naturally and link to their profiles or location records when useful. Because date documents are one directory deeper, use relative links from `dates/` (for example, `../../03-characters/...` and `../../01-source-sessions/...`).
+- Put source links discreetly at the end of the relevant bullet or group of bullets. Every event must remain traceable to its original source in `01-source-sessions/`.
+- Attribute claims, interpretations, and suspicions in the prose itself. Do not present them as confirmed facts.
+- If an in-world date is unknown, use `dates/unknown.md`; do not guess or calculate a date.
 - Preserve the known order of events, but do not imply a precise sequence when the source does not establish one.
-- Keep real-world session/play dates separate from in-world dates in the timeline and structured records. In corrected session copies, however, preserve the source's date wording and parenthetical Gregorian dates exactly; do not normalize them.
+- Keep real-world session/play dates separate from in-world dates. In corrected session copies, preserve the source's date wording and parenthetical Gregorian dates exactly; do not normalize them.
 
 ## 9. Linking and cross-references
 
@@ -249,14 +254,14 @@ Do not add generic D&D setting information unless it is explicitly present in th
 
 ## 13. Active campaign threads
 
-- Maintain `06-campaign/active-threads.md` as a concise snapshot of significant ongoing objectives, investigations, leads, and unresolved questions.
+- Maintain `06-campaign/active-threads.md` as a concise snapshot of significant ongoing objectives, investigations, leads, and unresolved questions. Use the timeline and session notes as the chronological record; do not reproduce long event-by-event narratives in thread entries.
 - For each thread, distinguish confirmed events, NPC claims, party theories, and unknowns.
 - Include the last known state and links to relevant character, location, faction, item, lore, and source-session records.
 - Review every thread after each processed session, even when no change appears likely. Update its last known state, new evidence, claims, theories, leads, and answers to open questions.
 - Mark a thread as **Aktívna** only when the notes confirm that the party is pursuing it; use **Otvorená** for unresolved matters without confirmed current activity; use **Uzavretá** when later evidence resolves its core question.
 - Move resolved threads to a **Uzavreté línie** section instead of deleting them. Retain a concise resolution and source references.
 - Do not assume that an unresolved thread is still actively pursued if the notes do not say so.
-- Do not duplicate the full timeline or session narrative. The thread document is a navigation and campaign-state aid.
+- Do not duplicate the full timeline or session narrative. Summarize only the evidence needed to understand the current state, attribute claims and theories, and link to the relevant date documents in `05-timeline/dates/`. The thread document is a navigation and campaign-state aid.
 
 ## 14. World-document boundaries
 

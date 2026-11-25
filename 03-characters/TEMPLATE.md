@@ -17,10 +17,10 @@ Informácie dostupné hráčom alebo postavám. Tvrdenia NPC musia byť pripísa
 ## Interakcie s družinou
 
 Dôležité stretnutia, rozhovory, konflikty a spolupráca.
+
 ## Vzťahy a väzby
 
 Len vzťahy a prepojenia výslovne uvedené v zápisoch. Pri neistých väzbách uveď, kto ich predpokladá alebo tvrdí.
-
 
 ## Postoj k družine
 
