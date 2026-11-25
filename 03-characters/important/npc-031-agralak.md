@@ -32,7 +32,7 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 
 ## Časová os
 
-- **Eleint 24th, 1499 DR:** Lorinth družine povedal, že slaadi slúžia prastarému Illithidovi menom Agralak a že ho jeho tajomný zadávateľ poveril bojovať proti Agralakovi a jeho stúpencom. [Sedenie 018](../../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Eleint 24th, 1499 DR:** Lorinth družine povedal, že slaadi slúžia prastarému Illithidovi menom Agralak a že ho jeho tajomný zadávateľ poveril bojovať proti Agralakovi a jeho stúpencom. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
 ## Otvorené otázky
 
