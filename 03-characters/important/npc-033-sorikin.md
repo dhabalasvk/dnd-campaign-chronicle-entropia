@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 022
-- **Posledný známy stav:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Jeho telo je vážne zohavené a podľa Gorimovho opisu nie je pohyblivý. Ponúkol družine pomoc so znalosťou démonického jazyka a informáciami získanými počas väznenia. Na konci sedenia ho Tristan niesol pripevneného v sieti.
+- **Posledný známy stav:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Jeho telo je vážne zohavené a podľa Gorimovho opisu nie je pohyblivý. Ponúkol družine pomoc so znalosťou démonického jazyka a informáciami získanými počas väznenia. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri ďalšom postupe družina nechala Sorikina na zemi pred pascami; jeho neskorší pohyb ani poloha na konci sedenia 023 nie sú známe.
 
 ## Opis
 
@@ -20,12 +20,13 @@ Elf s vážne zohaveným telom. Mal vylúpené oči a odrezané uši; podľa Gor
 - Varoval družinu pred pokusom preplížiť sa do veže bez poriadneho daru pre Tashu. Hovoril o nej ako o stelesnenom zle.
 - Uviedol, že od démonov zachytil informáciu o ďalšom podlaží pod kobkami, ukrytom za sochou. Podľa neho sú tam väznené mimoriadne nebezpečné bytosti, ktorých vypustenie by mohlo spôsobiť chaos a odpútať pozornosť.
 - Sorikin upozornil, že žalárnik zabitý v mučiarni mal kľúče. Družina ich následne získala spolu s bližšie neurčenou knihou z jeho tela.
+- Pri prieskume chodby pod skrytými dverami Sorikin odporúčal družine vypustiť väzňov z ciel. Družina však na konci sedenia 023 ešte nebola rozhodnutá, či tak urobí.
 
 Všetky informácie o jeho minulosti, Tashinom konaní, Tormovom postoji a väznených bytostiach pochádzajú zo Sorikinovho rozprávania alebo z toho, čo podľa vlastných slov začul od démonov. Nie sú nezávisle potvrdené.
 
 ## Interakcie s družinou
 
-Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia ho Tristan niesol pripevneného v sieti.
+Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. Ďalší Sorikinov pohyb nie je zaznamenaný.
 
 ## Vzťahy a väzby
 
@@ -40,6 +41,7 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 ## Časová os
 
 - **Eleint 25th, 1499 DR:** Družina ho zachránila z mučiarne v neznámej veži v Háde. Sorikin jej porozprával o svojej minulosti, Tashinom údajnom očarení a skrytom podlaží pod kobkami. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. [Sedenie 022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
+- **Eleint 25th, 1499 DR:** Pri prieskume chodby pod skrytými dverami družina nechala Sorikina na zemi pred pascami. Neskôr odporúčal vypustiť väzňov, ktorých družina pozorovala cez riadiaci panel. Jeho ďalší pohyb ani poloha na konci sedenia nie sú známe. [Sedenie 023](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
 
 ## Otvorené otázky
 
@@ -47,8 +49,9 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 - Je jeho rozprávanie o Tashe a Tormovi presné?
 - Prečo mu nebolo umožnené zomrieť a aký je presný rozsah jeho zranení?
 - Aké informácie získal počas väznenia a dokáže družine skutočne pomáhať s démonickým jazykom?
-- Čo sa nachádza za kamennou bránou a aké bytosti sú tam väznené?
+- Čo sa nachádza v ďalších priestoroch veže a aké bytosti sú v troch pozorovaných celách väznené?
 
 ## Zdroje
 
 - [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
+- [023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
