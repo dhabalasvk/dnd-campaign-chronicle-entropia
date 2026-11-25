@@ -167,7 +167,7 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 ## 9. Výprava do Hádu a záchrana moci Čierneho prúta
 
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina oslobodila aj licha Ssazarama, no odmietla jeho ponuku pridať sa k nej a nechala ho opustiť vežu samostatne. Oslobodená mäsovitá bytosť ju prenasledovala; po tom, čo ju Gorim zadržal *Silovou stenou*, družina sledovala jej stopu cez štyri podzemné podlažia. Na prízemí bola bytosť a jej slizovití sprievodcovia porazení. Družina vystúpila na vrchol veže, kde videla smrť Adimusa rukou dvoch ohavných strážcov Iggwilv. Následne porazila oboch strážcov a štyroch menších démonov. Na konci sedenia sa chystá pokračovať k panej veže.
+- **Posledný známy stav:** Družina preskúmala ďalšie priestory veže a zistila, že žena za závesom je podľa Ssazarama iba staré Simulacrum Tashy. Po boji s Hydrolothom a Marilith sa Marilith vzdala a družina ju vypočula. Marilith tvrdila, že skutočná Tasha je už pol storočia preč a veži vládne jej klon. Po odhalení, že sama je Aštarot, uviedla, že Tasha sa podľa nej môže nachádzať v starom sídle Masku; táto veža mala byť iba jeho žalárom. Sídlo má byť magicky skryté. Družina Marilith prepustila a zvažuje, či sa vráti k Simulacru Tashy a pokúsi sa získať odpovede. Marilithine informácie sú jej tvrdeniami a zatiaľ neboli nezávisle overené.
 
 - **Potvrdené udalosti a poznatky:**
   - Vajra uviedla, že Čierny prút stráca svoju moc a družina má v Háde pomôcť túto moc zachrániť.
