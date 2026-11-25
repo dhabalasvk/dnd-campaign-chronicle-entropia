@@ -31,7 +31,7 @@ Billeas bol jedným z príslušníkov Šedých rúk, ktorí odviezli družinu na
 
 ## Časová os
 
-- **Eleint 24th, 1499 DR:** Billeas sa zúčastnil prevozu družiny na vypočúvanie do Čiernoprútovej veže. Pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Eleint 24th, 1499 DR:** Billeas sa zúčastnil prevozu družiny na vypočúvanie do Čiernoprútovej veže. Pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
 ## Otvorené otázky
 
