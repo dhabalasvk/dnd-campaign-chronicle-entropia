@@ -4,20 +4,23 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** Po boji na druhom poschodí Čiernoprútovej veže zostala s Uriamom pri Delovi; ďalší stav nie je uvedený.
+- **Posledný známy stav:** Družina ju našla v dome sklárskeho majstra v plátovom brnení a celotvárovej prilbe. Po oslobodení ju vzala so sebou; po návrate do domu ju uložila do komory. Jej ďalší stav na konci sedenia nie je uvedený.
 
 ## Opis
 
-V sedení 003 je uvedené, že v boji používala palcát.
+V sedení 003 je uvedené, že v boji používala palcát. V sedení 014 ju družina našla v plátovom brnení a prilbe zakrývajúcej celú tvár.
 
 ## Známe informácie
 
 - Cestovala s družinou pri teleportácii z Halagaru.
 - Pomáhala v boji na nádvorí Čiernoprútovej veže aj na jej druhom poschodí.
+- V sedení 014 ju družina našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po omráčení sa ukázalo, že ide o Beatry.
+- Po prebudení bola vydesená, hovorila o smrti a prosila družinu, aby ju zabila. Podľa Gorimovho pozorovania nebola pod vplyvom kúzla; príčina jej stavu nie je známa.
+- Kalten ju opätovne omráčil. Družina ju vzala so sebou a po návrate do domu ju uložila do komory. Jej ďalší stav nie je uvedený.
 
 ## Interakcie s družinou
 
-Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom.
+Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. V sedení 014 ju družina našla v dome sklárskeho majstra v plátovom brnení. Po prebudení prejavovala silný strach a prosila o smrť; Kalten ju opätovne omráčil. Družina ju uložila do komory v dome.
 
 ## Vzťahy a väzby
 
@@ -31,13 +34,18 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 - **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. [Sedenie 001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Eleint 24th, 1499 DR:** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; Kalten ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. [Sedenie 014](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
 
 ## Otvorené otázky
 
 - Aké je jej postavenie a vzťah k družine?
-- Aký bol jej ďalší osud po udalostiach v Čiernoprútovej veži?
+- Čo sa jej stalo po udalostiach v Čiernoprútovej veži?
+- Prečo sa nachádzala v dome sklárskeho majstra v plátovom brnení?
+- Čo spôsobilo jej vydesený a rozorvaný psychický stav?
+- Aký bol jej ďalší osud po udalostiach v dome sklárskeho majstra?
 
 ## Zdroje
 
 - [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
