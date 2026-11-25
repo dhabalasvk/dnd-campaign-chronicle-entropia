@@ -116,7 +116,9 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 ### Vanrak a rod Alathene Mesačného svitu
 
-Informácie o Vanrakových útokoch na Hlbinu, jeho ústupe do Podhoria a rodinných tradíciách Alathene pochádzajú z Uriamovho rozprávania. Ich podrobnosti sú zachytené v [profile Hlbiny](hlbina.md#rod-alathene-mesačného-svitu-a-vanrak) a zatiaľ nie sú nezávisle potvrdené.
+- **Stav:** Tvrdenie sprostredkované Uriamom
+- **Popis:** Jeden z predkov Alathene, Vanrak, podľa Uriama zavrhol Selune a obrátil sa na Shar. Vybudoval si armádu žoldnierov. Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu. Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu; pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune. Útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť. Útoky napokon prestali, no Vanrakov osud zostal neznámy. Uriam uviedol, že sa to stalo približne pred 300 rokmi. Podľa Uriamovho rozprávania má rod aj ďalšie zvláštnosti: majetok dedí vždy niekto žijúci mimo mesta a rodina dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude. Tieto informácie nie sú nezávisle potvrdené.
+- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Náboženstvá a božstvá
 
@@ -136,7 +138,7 @@ Informácie o Vanrakových útokoch na Hlbinu, jeho ústupe do Podhoria a rodinn
 
 ### Lamius, Tyr, Selune a Shar
 
-Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil Sieň spravodlivosti, chrám Tyra, ktorý Gorim prirovnal k miestnej verzii Lamiusa. Uriamovo rozprávanie o Vanrakovi spája jeho príbeh so Selune a Shar. Podrobnosti, ktoré sa týkajú konkrétne Hlbiny a rodu Alathene, sú v [profile Hlbiny](hlbina.md#rod-alathene-mesačného-svitu-a-vanrak).
+Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil Sieň spravodlivosti, chrám Tyra, ktorý Gorim prirovnal k miestnej verzii Lamiusa. Uriamovo rozprávanie o Vanrakovi spája jeho príbeh so Selune a Shar. Podrobnosti o Vanrakovi a rode Alathene sú uvedené vyššie v časti [Vanrak a rod Alathene Mesačného svitu](#vanrak-a-rod-alathene-mesačného-svitu).
 
 ## Nepriateľské entity a hrozby
 
