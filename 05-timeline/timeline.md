@@ -215,3 +215,14 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Na konci sedenia povoz zastavoval pred Čiernoprútovou vežou. Družina ešte nebola vypočutá. Gorim zároveň počul slabé „ding“ a nadobudol pocit, že teraz zvládne aj najkomplikovanejšie kúzla; príčina tohto pocitu nebola vysvetlená.
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)</sub>
+
+
+### Sedenie 019 – Grilovanie u Vajry
+
+- Vajra vypočula družinu v jednej z priestorových častí Čiernoprútovej veže, ktorá sa podľa skorších informácií nachádza mimo reality. Viedla ju cez žalár s hliadkujúcimi golemami a ukázala jej celu, v ktorej bol kedysi väznený Urias.
+- Vajra vyčítala družine zabitie služobníkov v dome sklárskeho majstra a spôsob, akým naložila s Beatry. Družina jej opísala udalosti v dome a stokách, no zamlčala Lorintha a ostatných Shadar-kai. Ukázala jej mapu Hlbiny s vyznačenými miestami, ktoré podľa družiny predstavujú významné napájadlá a kam pravdepodobne smeroval otrušík. Požiadala Vajru, aby ich nechala strážiť a zabezpečila mágov schopných neutralizovať jed.
+- Kalten informoval Vajru o podozrení, že niektorí členovia Šedých rúk môžu pracovať pre Uriasa. Ide o podozrenie družiny, nie potvrdenú skutočnosť. Vajra uviedla, že Del zmizol a od útoku na vežu sa správal čudne; pátranie po ňom pokračuje. Výsluch Illiny sa zatiaľ neuskutočnil a družina sa v tejto chvíli nezaoberala Beatry.
+- Vajra dala družine na výber medzi výpravou do Hádu, kde mala pomôcť zachrániť moc Čierneho prúta, a zásahom proti Agralakovmu komplotu. Družina si zvolila výpravu do Hádu. Pred odchodom si má oddýchnuť a Vajra jej má zabezpečiť čo najviac potrebného vybavenia; lektvary od Dravena a otrušík však nebudú k dispozícii.
+- Pri odchode začali strážne golemy vo výsluchovej miestnosti ignorovať Vajrine príkazy a zaútočili na družinu aj na ňu. Dvere sa na jej príkaz neotvorili. Gorim usúdil, že golemy chránilo antimagické pole, ktoré neutralizovalo účinok Kaltenovej magickej zbrane; podľa jeho odhadu ich možno zraníť iba adamantiom. Družina kryla Vajru, kým sa jej nepodarilo otvoriť cestu von, a unikla z miestnosti. Vajra bola otrasená. Podľa Gorimovho záveru Čierny prút stratil takmer všetku svoju moc a nedokáže ovládať staré Khelbenove konštrukty.
+
+  <sub>Zdroj: [Sedenie 019 – Grilovanie u Vajry](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)</sub>
