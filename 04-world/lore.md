@@ -168,7 +168,7 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Stav:** Pozorovanie družiny; Gorimova identifikácia nie je nezávisle potvrdená
 - **Popis:** V jednej z väzenských ciel v neznámej veži v Háde družina cez pozorovací senzor zazrela nechutnú mäsovitú bytosť s množstvom očí. Bytosť si zjavne všimla, že ju družina pozoruje. Gorim ju podľa svojich znalostí označil za bytosť obývajúcu priestor medzi hviezdami. Jej presná totožnosť, schopnosti ani prípadná súvislosť s deformovanými humanoidmi z domu sklárskeho majstra nie sú známe.
 - **Súvisiace záznamy:** [Neznáma veža v Háde](locations.md#neznáma-veža-v-háde); [Výprava do Hádu](../06-campaign/active-threads.md#9-výprava-do-hádu-a-záchrana-moci-čierneho-prúta)
-- **Zdroje:** [023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
+- **Zdroje:** [023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
 
 ### Tasha/Iggwylv, Demonomicon a démonova schránka
 
