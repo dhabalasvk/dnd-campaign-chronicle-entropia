@@ -131,7 +131,7 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
 ## 7. Pátranie v stokách pod domom sklárskeho majstra
 
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina stratila pôvodnú stopu utečencov v hlbokom toku splaškov. V čistejších častiach stôk našla oltár a stretla Krakena, ktorý jej poradil, aby „išla za vodou“. Pri pokuse nájsť cestu von ju napadli chuulovia; výsledok boja nie je známy.
+- **Posledný známy stav:** Družina sa po úniku pred chuulmi a zmutovanými humanoidmi rozhodla pokračovať podľa toku vody, aby sa dostala na povrch. V ďalších tuneloch narazila na hustnúce dusivé spóry, ktoré sa vyhýbajú ohňu. Tristan začul pred družinou kroky na drevenom povrchu a družina sa k ich zdroju potajme približuje.
 - **Potvrdené udalosti a poznatky:**
   - Vstup do stôk sa nachádza za ilúziou záchoda v dome sklárskeho majstra. K vstupu viedli krvavé šmuhy a niekto tadiaľ odtiahol omráčených služobníkov.
   - Stoky tvoria labyrint. Družina v nich stratila orientáciu a Kalten začal zakresľovať mapu.
@@ -141,13 +141,16 @@ Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../04-world/factions.md
   - Po vyslovení nápisu sa objavil Kraken. Ten tvrdil, že v podzemí pôsobia „šediváci“ a zlodeji a že príchod ďalších osôb vyvolal konflikt. Podľa jeho slov osoby, ktoré družina sledovala, do tejto časti stôk nikdy neprišli.
   - Kraken družine poradil, aby „išla za vodou“. Jeho tvrdenia o dianí v podzemí a totožnosti zúčastnených skupín neboli nezávisle overené.
   - Dvojica zmutovaných humanoidov s črtami rýb a morských živočíchov sa objavila v tuneli, no ilúziu steny neodhalila a odišla.
-  - Pri mostíku napadlo družinu niekoľko chuulov. Sedenie sa skončilo počas útoku.
-- **Tvrdenia a domnienky:** Krakenove informácie o „šedivákoch“, zlodejoch a konflikte pochádzajú výhradne od neho. Nie je známe, či sú presné ani či majú sledované osoby s týmto dianím nejakú spojitosť.
-- **Možné stopy / ďalšie kroky:** Dostať sa z bezprostredného nebezpečenstva a pokračovať v orientácii v stokách. Krakenova rada „ísť za vodou“ môže byť stopou, jej význam však nie je známy.
-- **Otvorené otázky:** Čo sa stalo so sledovanými osobami a kam pokračovať? Čo znamená Krakenova rada? Čo sa nachádza v hlbších častiach stôk? Aký je pôvod oltára a jeho predmetov? Aký bude výsledok boja s chuulmi?
+  - Pri mostíku napadli družinu štyria chuulovia. Družina sa z boja dostala, ale počas neho sa z vody začali vynárať ďalší zmutovaní humanoidi. Družina niekoľkých z nich zabila a potom ustúpila; ich rastúci počet ju prinútil utiecť.
+  - Družina sa rozhodla sledovať tok vody, aby sa dostala na povrch a mohla preskúmať miesta vyznačené na mape nájdenej v dome sklárskeho majstra.
+  - V tuneloch sa objavili dusivé spóry podobné tým, ktoré družina pozorovala v dome sklárskeho majstra. Spóry sa usadili v Gorimovej rane a začali ju rozožierať. Ocot pôsobil lepšie než voda; Kalten ranu napokon vyliečil.
+  - Spóry postupne obmedzovali dohľad, no Tristan zistil, že sa vyhýbajú ohňu z lampáša a pochodne. Družina odolala ich účinkom.
+  - Tristan začul kroky na drevenom povrchu. Zdroj zvuku ani prípadná loďka či bárka neboli potvrdené. Družina sa rozhodla priblížiť k neznámemu zdroju zvuku potajme.
+- **Tvrdenia a domnienky:** Spóry v stokách sa podobali tým z domu sklárskeho majstra, no ich totožnosť ani spoločný pôvod nie sú potvrdené. Možnosť, že sa v blízkosti nachádza loďka alebo bárka, je iba domnienkou družiny.
+- **Možné stopy / ďalšie kroky:** Potajme sa priblížiť k zdroju krokov a zistiť, čo sa nachádza pred družinou. Pokračovať v hľadaní cesty na povrch podľa toku vody.
+- **Otvorené otázky:** Kto alebo čo vydáva kroky? Nachádza sa v blízkosti loďka či bárka? Kam vedie tok vody? Aký je pôvod spór a prečo sa vyhýbajú ohňu? Čo sa nachádza v ďalších častiach stôk?
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](../04-world/locations.md#stoky-pod-hlbinou); [Beatry](../03-characters/minor/npc-004-beatry.md); [Dellov otec](../03-characters/important/npc-027-dellov-otec.md); [Kraken](../03-characters/minor/npc-028-kraken.md); [Strieborný roh](../04-world/items.md#strieborný-roh); [Iounský kameň](../04-world/items.md#iounský-kameň)
-- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
-
+- **Zdroje:** [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)
 ## Uzavreté línie
 
 ### Únik z domu Dellových rodičov
