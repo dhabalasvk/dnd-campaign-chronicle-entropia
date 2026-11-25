@@ -13,16 +13,16 @@ Dostupné zápisy neobjasňujú úplné rozdelenie právomocí medzi mestskou sp
 
 ## Obyvatelia a spoločenské pomery
 
-Gorim si všimol, že obyvatelia rôznych rás sa spoločne považujú predovšetkým za Hlbiňanov, nie za príslušníkov jednotlivých rás.
+Obyvatelia rôznych rás sa podľa Gorimovho pozorovania spoločne považujú predovšetkým za Hlbiňanov, nie za príslušníkov jednotlivých rás.
 
-Podľa jeho pozorovania obyvatelia bežne nenosia zbrane a bezpečnosť zabezpečuje slabo ozbrojená mestská hliadka.
+Obyvatelia podľa Gorimovho pozorovania bežne nenosia zbrane a bezpečnosť zabezpečuje slabo ozbrojená mestská hliadka.
 
 ## Bezpečnosť a obrana mesta
 
 - V meste sa nachádza sedem vysokých sôch sahuagínov.
 - Jedna zo sôch je vysoká sto stôp a podľa informácií zaznamenaných Gorimom sa môže v prípade ohrozenia mesta ožiť a chrániť ho.
 - Podľa týchto informácií sochy vytvoril Khelben Arunsun.
-- Mesto strážia aj jazdci na grifoch, ktorých Gorim videl počas prehliadky.
+- Mesto strážia aj jazdci na grifoch.
 
 Informácie o schopnosti sôch ožiť a o ich pôvode sú zaznamenané ako informácie, ktoré mal Gorim k dispozícii; samostatné overenie v zápisoch nie je.
 
@@ -30,11 +30,9 @@ Informácie o schopnosti sôch ožiť a o ich pôvode sú zaznamenané ako infor
 
 Podľa Gorimovho zápisu je mágia v meste zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Presné znenie pravidiel ani názov príslušného cechu zatiaľ nie sú známe.
 
-Gorim získal povolenie na používanie mágie prostredníctvom Bedlivého rádu strážcov a magikov. Dostupné zápisy neobjasňujú úplný administratívny postup ani všeobecné podmienky vydávania povolení.
-
 ## Štvrte a významné miesta
 
-Gorim pri spoznávaní mesta zaznamenal veľkú arénu, chrámy ľudských bohov, široké a rušné bulváre a jazdcov na grifoch.
+Medzi charakteristické prvky mesta patria veľká aréna, chrámy ľudských bohov a široké, rušné bulváre.
 
 ### Inštitúcie a významné budovy
 
@@ -49,7 +47,7 @@ Gorim pri spoznávaní mesta zaznamenal veľkú arénu, chrámy ľudských bohov
 ### Hostince a spoločenské miesta
 
 - **Zlomený drevec:** Hostinec.
-- **Zívajúci portál:** Známa krčma, v ktorej sa schádza veľké množstvo dobrodruhov. V strede lokálu sa nachádza otvor vedúci do Podhoria. Podľa Gorimovho zápisu ju už dvesto rokov prevádzkuje Durnan.
+- **Zívajúci portál:** Známa krčma, v ktorej sa schádza veľké množstvo dobrodruhov. V strede lokálu sa nachádza otvor vedúci do Podhoria. Podľa Gorimovho zápisu ju Durnan prevádzkuje už dvesto rokov.
 - **U červenookej sovy:** Hostinec.
 - **Gunárova taverna:** Podnik neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu je určený služobníctvu zo štvrte plnej zbohatlíkov.
 - **Veľký opilec:** Hostinec.
@@ -60,6 +58,15 @@ Gorim pri spoznávaní mesta zaznamenal veľkú arénu, chrámy ľudských bohov
 - **Hlbinská hora:** Vyvýšené miesto v meste.
 - **Morská štvrť:** Štvrť spomenutá Astris Všetečnou v súvislosti s jej tvrdením o tajuplných zmiznutiach ľudí. Toto tvrdenie nie je potvrdené.
 - **Tajuplné tajomstvá:** Obchod, ktorý sa podľa sprostredkovaných informácií magicky presúva a skrýva pred bežnými zrakmi. [Podrobnosti v registri miest](locations.md#tajuplné-tajomstvá).
+
+## Zdroje
+
+- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 
 ## Súvisiace záznamy
 
