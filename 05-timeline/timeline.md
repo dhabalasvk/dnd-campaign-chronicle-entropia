@@ -226,3 +226,23 @@ Chronologický prehľad dôležitých udalostí vo svete Entropie. Udalosti sú 
 - Pri odchode začali strážne golemy vo výsluchovej miestnosti ignorovať Vajrine príkazy a zaútočili na družinu aj na ňu. Dvere sa na jej príkaz neotvorili. Gorim usúdil, že golemy chránilo antimagické pole, ktoré neutralizovalo účinok Kaltenovej magickej zbrane; podľa jeho odhadu ich možno zraniť iba adamantiom. Družina kryla Vajru, kým sa jej nepodarilo otvoriť cestu von, a unikla z miestnosti. Vajra bola otrasená. Podľa Gorimovho záveru Čierny prút stratil takmer všetku svoju moc a nedokáže ovládať staré Khelbenove konštrukty.
 
   <sub>Zdroj: [Sedenie 019 – Grilovanie u Vajry](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)</sub>
+
+
+- Vajra sa s družinou dohodla na príprave výpravy do Hádu. Kalten jej odovzdal zoznam potrebných lektvarov, Gorim požiadal o magický štít a prilbu na porozumenie jazykom a Tristan o vyzdvihnutie opasku od Bronwyn. Po vysvetlení, že družina odíde až na druhý deň na obed, Vajra súhlasila, že vybavenie zabezpečí.
+- Vajra družine oznámila, že Beatry si vzali ľudia pracujúci pre jedného zo zahalených lordov. Gorimovo podozrenie padlo na Corylusa Thana, Beatryinho predchádzajúceho zamestnávateľa; totožnosť týchto ľudí ani spojenie s Thanom nie sú potvrdené.
+- Družina prenocovala v celách adeptov priamo v Čiernoprútovej veži. Gorim identifikoval predmety nájdené v tuneloch – iounský kameň, koženú zbroj a masívny luk; zápis neuvádza výsledky identifikácie iounského kameňa. Za použiteľný pre družinu považoval iba nemagický luk. Gorim sa so Zaryxom dohodol, že sa za zlaťák stane jeho familiárom. Kalten mal vážny rozhovor so svojím mečom.
+
+  <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
+
+## Eleint 25th, 1499 DR
+
+- Ráno družina našla pripravené a zaplatené vybavenie, no Vajra nebola prítomná. Uriam jej neprítomnosť vysvetlil tým, že bola predvolaná k Laeral Striebrorukej; zároveň družinu upozornil, aby sa nezdržiavala, pretože si môžu poslať aj po ňu. Dell naďalej chýbal.
+- Uriam družine oznámil, že Šedé ruky v noci úspešne zaútočili na Illithidovo hniezdo a zajali Agralaka. Podľa jeho informácií kládol malý odpor a bol eskortovaný do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Družina mala obavy, že zajatie môže byť lesť, keďže podľa predchádzajúcich informácií Agralak dokáže ovplyvňovať mysle. Ide o správu sprostredkovanú Uriamom; družina sa útoku ani zajatia nezúčastnila.
+- Družina použila Kubickú bránu a Gorim otvoril portál do Hádu, ktorý mal viesť priamo k Iggwilv. Portál pôsobil rozstrapkane a nestabilne a zjavne sa udržiaval s veľkou námahou. Gorim podľa svojich znalostí arkány usúdil, že je bezpečný, a družina ním prešla.
+- Družina sa ocitla v cele v úplnej tme, tichu a chlade. Po rozsvietení Kaltenovho svätého symbolu zistila, že miestnosť je chránená zónou permanentného ticha a silovou bariérou podobnou kúzlu *Silová stena*. Druhý východ tvorilo zamrežované okno z adamantia a lintiru. Za bariérou sa nachádzali farebné tlačidlá usporiadané do obrazca šípky. Kubickú bránu sa podarilo nájsť v kúte miestnosti.
+- Tristanova sovička preskúmala priestor za mrežami a zistila, že cela sa nachádza v skalnom brale, na ktorom stojí veľká kamenná veža. Družina nedokázala rozbiť mreže ani bariéru; zóna ticha obmedzovala možnosti použitia mágie.
+- Svetlo z cely prilákalo strážneho Dretcha, ktorý cez priezor v bariére žiadal od družiny zbrane. Keď mu ich odmietla vydať, aktivoval tlačidlo, ktoré spôsobilo, že celu zachvátili plamene. Zaryx sa v ohni stratil. Dretch následne strčil hlavu do priezoru a družina ho premohla; zostal v bezvedomí.
+- Kalten rozbil časť steny a odkryl bielu krištáľovú tyč. Po jej roztrieštení v kúte cely pominula zóna ticha. Pokus stlačiť bledomodré tlačidlo pomocou mágovej ruky vyvolal elektrický šok z podlahy. Gorim sa potom pomocou *Mlžného kroku* premiestnil za bariéru, preskúmal tlačidlá a našiel nenápadné tlačidlo splývajúce so stenou za hrotom šípky. Po jeho stlačení sa bariéra rozplynula.
+- Na konci sedenia bola cela otvorená, Dretch zostával omráčený a z chodby pred družinou bolo počuť démonov, ktorí sa navzájom urážali. Družina sa ešte len rozhodovala, ako pokračovať, a zvažovala, či sa jej podarí privolať späť Zaryxa.
+
+  <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
