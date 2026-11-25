@@ -23,6 +23,7 @@ Do not read the whole repository or all of `00-project/`. Load only what the rou
 - Do not read registers end to end. Use `grep` and the index files (`04-world/INDEX.md`, `06-campaign/INDEX.md`; regenerate with `python scripts/build_indexes.py`), then read only the needed block (world files) or the needed thread files (`06-campaign/threads/thread-NNN-*.md`). Never open all thread files.
 - Do not check links, IDs, dates or source immutability by reading files. Run `python scripts/validate.py`.
 - Compare a source session with its corrected copy using `python scripts/session_diff.py NNN`, not by reading both files.
+- If you cannot run the scripts in `scripts/`, do not simulate their output and do not edit `INDEX.md` files by hand. State this in the PR description; CI runs `validate.py`, `session_diff.py` and regenerates the indexes on every pull request.
 
 ## Task routing
 

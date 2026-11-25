@@ -50,6 +50,7 @@ Do not read the whole repository; use the INDEX files and `grep`.
 2. Run `python scripts/session_diff.py NNN` and confirm the corrected copy differs from the source only by approved language corrections and has identical dates.
 3. Still check by judgement what scripts cannot: every new or changed fact has a source, thread statuses follow the rules, only relevant files changed. Inspect the final diff.
 4. Open the PR to `main` with a summary and the checklist from `git-workflow.md`. Do not merge; wait for the user's explicit merge approval.
+5. If scripts cannot be run, rely on the CI report and say so.
 
 ## Report
 
