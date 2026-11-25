@@ -118,7 +118,6 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 - **Stav:** Tvrdenie sprostredkované Uriamom
 - **Popis:** Jeden z predkov Alathene, Vanrak, podľa Uriama zavrhol Selune a obrátil sa na Shar. Vybudoval si armádu žoldnierov. Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu. Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu; pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune. Útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť. Útoky napokon prestali, no Vanrakov osud zostal neznámy. Uriam uviedol, že sa to stalo približne pred 300 rokmi. Podľa Uriamovho rozprávania má rod aj ďalšie zvláštnosti: majetok dedí vždy niekto žijúci mimo mesta a rodina dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude. Tieto informácie nie sú nezávisle potvrdené.
-- **Súvisiace záznamy:** [Rod Alathene Mesačného svitu](../03-characters/major/npc-XXX-alathene-mesacneho-svitu.md) (profil zatiaľ nie je vytvorený)
 - **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Náboženstvá a božstvá
