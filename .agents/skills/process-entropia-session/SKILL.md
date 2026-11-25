@@ -85,7 +85,7 @@ Check:
 - existing NPC identities and stable IDs; do not merge uncertain identities;
 - NPC categories and attitude toward the party, with evidence and explicit/inferred distinction;
 - locations, factions, significant items, lore, and party information;
-- one-heading-per-in-world-day timeline structure;
+- one-file-per-in-world-day timeline structure, with the main timeline file acting only as an index;
 - active-thread statuses: `Aktívna` only when the party is confirmed to pursue it, `Otvorená` when unresolved without confirmed current activity, and `Uzavretá` when resolved;
 - relevant NPC personal timelines;
 - contradictions, duplicate facts, missing evidence, and stale links.
@@ -130,7 +130,7 @@ Before opening a PR:
 - Check every new or changed structured fact has an original source-session reference.
 - Check relative Markdown links and cross-references resolve.
 - Check NPC IDs, category folders, and the NPC register remain synchronized.
-- Check timeline date headings are not duplicated.
+- Check there is exactly one date document per in-world day, that the index links to every date document, and that date-document relative links resolve.
 - Check active-thread statuses and closed-thread history follow the project rules.
 - Confirm only files relevant to the approved session changes were modified.
 - Inspect the final diff; do not rely solely on a successful command exit code.
