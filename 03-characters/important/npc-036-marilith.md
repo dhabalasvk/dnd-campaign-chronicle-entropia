@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Aštarot (identitu tvrdila sama; nie je nezávisle potvrdená)
 - **Prvý známy výskyt:** Sedenie 026
-- **Posledný známy stav:** Po tom, čo ju družina prepustila, sama napadla Tristana pri pokuse družiny uniknúť. Gorim usúdil, že priviedla démonické posily; Simulacrum Tashy však prikázalo démonom, aby družinu nechali na pokoji a odišli, a oni poslúchli. Ďalší osud Aštarot nie je známy.
+- **Posledný známy stav:** Po tom, čo ju družina prepustila, sama napadla Tristana pri pokuse družiny uniknúť. Gorim usúdil, že priviedla démonické posily; Simulacrum Tashy však prikázalo démonom, aby družinu nechali na pokoji a odišli, a oni poslúchli. Ďalší osud Marilith nie je známy.
 
 ## Opis
 
