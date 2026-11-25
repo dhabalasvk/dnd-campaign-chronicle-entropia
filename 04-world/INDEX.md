@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 162 riadkov, 23 záznamov
 - `factions.md` - 133 riadkov, 13 záznamov
-- `items.md` - 151 riadkov, 16 záznamov
+- `items.md` - 160 riadkov, 17 záznamov
 - `lore.md` - 221 riadkov, 8 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
@@ -28,8 +28,9 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Hlbinská hora | locations.md | 100-105 | Potvrdené |
 | Hlbinská výprava | factions.md | 5-15 | Potvrdené |
 | Hlbinský palác | locations.md | 73-79 | Potvrdené |
-| Iounský kameň | items.md | 141-151 | Odnesený družinou; presný druh a ďalšie… |
+| Iounský kameň | items.md | 141-149 | Odnesený družinou; presný druh a ďalšie… |
 | Jantárový chrám | locations.md | 12-18 | Potvrdené miesto; aktuálny stav podľa E… |
+| Kniha posilovania | items.md | 150-160 | Tristan si ju vzal so súhlasom Simulacr… |
 | Kolbište triumfu | locations.md | 106-112 | Potvrdené |
 | Kubická brána | items.md | 59-67 | Vajra ju poskytla družine na cestu za I… |
 | Kult uctievačov Krakena | factions.md | 125-133 | Existencia kultu uvedená v zápise; člen… |
