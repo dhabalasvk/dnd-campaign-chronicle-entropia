@@ -45,6 +45,7 @@ Conflicts and contradictions: never resolve silently. Preserve both versions wit
 - Corrected copies preserve every in-world and Gregorian date exactly as in the source, including parenthetical ones such as `(23.9.1499)`. Never convert, standardize, add, remove or infer a date. Compare dates directly in both files (`session_diff.py` lists date differences). Do not call a date missing just because the other file uses a different form; when unsure, quote both excerpts.
 - Structured world records and the timeline use the Forgotten Realms calendar format for in-world dates where the project has established it. Never calculate or invent a missing in-world date. Real-world session dates stay in filenames and source references.
 - `python scripts/validate.py` verifies source immutability against `00-project/source-manifest.sha256`. Update the manifest (`--write-manifest`) only when the user has approved adding or renaming source files.
+- One-time exception (DD.MM.2026, approved by the user): the line endings of files in 01-source-sessions/ were normalized from CRLF to LF. The text content was not changed. The manifest stores hashes of content with normalized line endings, so this change does not affect it.
 
 ## R5. Text correction policy
 
