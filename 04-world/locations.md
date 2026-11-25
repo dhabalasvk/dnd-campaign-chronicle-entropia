@@ -156,6 +156,6 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Hádes
 
 - **Stav:** Miesto, do ktorého družina vstúpila; presná poloha neznáma
-- **Popis:** Rovina, do ktorej Gorim otvoril portál pomocou Kubickej brány s úmyslom dostať družinu priamo k Iggwilv. Portál bol rozstrapkaný a nestály, no Gorim ho podľa svojich znalostí arkány považoval za bezpečný. Po prechode sa družina ocitla v cele v kamennej veži stojacej na skalnom brale. Presná poloha veže ani jej totožnosť nie sú známe.
+- **Popis:** Miesto označené v zápise ako Hádes, do ktorého Gorim otvoril portál pomocou Kubickej brány s úmyslom dostať družinu priamo k Iggwilv. Portál bol rozstrapkaný a nestály, no Gorim ho podľa svojich znalostí arkány považoval za bezpečný. Po prechode sa družina ocitla v cele v kamennej veži stojacej na skalnom brale. Presná poloha veže ani jej totožnosť nie sú známe.
 - **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Výprava do Hádu](../06-campaign/active-threads.md#9-výprava-do-hádu-a-záchrana-moci-čierneho-prúta)
 - **Zdroje:** [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
