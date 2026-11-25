@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Adimus (takto je meno uvedené v texte sedenia); Solar
 - **Prvý známy výskyt:** Sedenie 024
-- **Posledný známy stav:** Družina ho oslobodila z cely v neznámej veži v Háde. Odmietol pridať sa k družine a uviedol, že chce vežu zrovnať so zemou. Po tom, čo Kalten pri pokuse o liečenie vycítil skazenosť a varoval družinu, družina jeho liečenie odmietla a zdvorilo sa s ním rozlúčila. Jeho ďalší pohyb ani poloha nie sú známe.
+- **Posledný známy stav:** Zahynul na vrchole neznámej veže v Háde. Družina vystúpila na vrchol po jeho stopách a videla, ako ho na konci síl zabili dvaja ohavní strážcovia Iggwilv.
 
 ## Opis
 
@@ -36,14 +36,15 @@ Kalten sa s ním pokúšal nadviazať komunikáciu cez dvere cely a zisťoval, �
 
 ## Časová os
 
-- **Eleint 25th, 1499 DR:** Družina ho objavila v cele, oslobodila ho a dozvedela sa jeho tvrdenia o službe Kelemvorovi a emisárstve za Maskou. Odmietol pridať sa k družine a uviedol, že chce zničiť vežu. Po nejednoznačnom pokuse o liečenie, pri ktorom Kalten vycítil skazenosť, družina liečenie odmietla a rozlúčila sa s ním. Jeho ďalší osud nie je známy. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
+- **Eleint 25th, 1499 DR:** Družina ho objavila v cele, oslobodila ho a dozvedela sa jeho tvrdenia o službe Kelemvorovi a emisárstve za Maskou. Odmietol pridať sa k družine a uviedol, že chce zničiť vežu. Po nejednoznačnom pokuse o liečenie, pri ktorom Kalten vycítil skazenosť, družina liečenie odmietla a rozlúčila sa s ním. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
+- **Eleint 25th, 1499 DR:** Družina vystúpila na vrchol veže po jeho stopách a videla, ako ho na konci síl zabili dvaja ohavní strážcovia Iggwilv. [Sedenie 025](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)
 
 ## Otvorené otázky
 
 - Je jeho tvrdenie o službe Kelemvorovi a emisárstve za Maskou pravdivé?
 - Prečo chce zrovnať vežu so zemou?
 - Čo Kalten vnímal ako skazenosť a čo to znamená?
-- Kde sa Adimus po rozlúčení s družinou nachádza?
+- Čo viedlo Adimusa k výstupu na vrchol veže a aký bol jeho zámer?
 
 ## Zdroje
 
