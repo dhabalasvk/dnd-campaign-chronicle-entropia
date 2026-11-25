@@ -162,6 +162,14 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Tvory prázdnoty](factions.md#tvory-prázdnoty); [Aktívne dejové línie](../06-campaign/active-threads.md)
 - **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
 
+
+### Mäsovitá bytosť z väzenskej cely
+
+- **Stav:** Pozorovanie družiny; Gorimova identifikácia nie je nezávisle potvrdená
+- **Popis:** V jednej z väzenských ciel v neznámej veži v Háde družina cez pozorovací senzor zazrela nechutnú mäsovitú bytosť s množstvom očí. Bytosť si zjavne všimla, že ju družina pozoruje. Gorim ju podľa svojich znalostí označil za bytosť obývajúcu priestor medzi hviezdami. Jej presná totožnosť, schopnosti ani prípadná súvislosť s deformovanými humanoidmi z domu sklárskeho majstra nie sú známe.
+- **Súvisiace záznamy:** [Neznáma veža v Háde](locations.md#neznáma-veža-v-háde); [Výprava do Hádu](../06-campaign/active-threads.md#9-výprava-do-hádu-a-záchrana-moci-čierneho-prúta)
+- **Zdroje:** [023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tej_sfere_existencie.md)
+
 ### Tasha/Iggwylv, Demonomicon a démonova schránka
 
 - **Stav:** Informácie sprostredkované Elminsterom; spojenie rukopisov podporené Tristanovým pozorovaním
