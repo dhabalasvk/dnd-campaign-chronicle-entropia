@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 010
-- **Posledný známy stav:** Po nájdení družinou v Tajuplných tajomstvách; ďalší osud nie je v zápise uvedený.
+- **Posledný známy stav:** V sedení 020 sa s Gorimom dohodol, že sa za zlaťák stane jeho familiárom. Počas požiaru v cele v Háde sa stratil; družina na konci sedenia zvažovala, či ho bude možné privolať späť. Nie je známe, či zahynul alebo kam sa dostal.
 
 ## Opis
 
@@ -16,15 +16,15 @@ Quasit a jeden z neporiadnych služobníkov Kasvina Čiernorukého v obchode Taj
 - Podľa vlastných slov nič nevidel a takmer nič nepočul. Nevedel uviesť počet útočníkov ani opísať ich oblečenie.
 - Počul, že útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
 - Družinu zaviedol k železnej Balorovej lebke, ktorú útočníci hľadali.
-- Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. Gorim z toho usúdil, že existencia obchodu mohla byť viazaná na Kasvinov život; ide o Gorimovu domnienku.
+- Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. Gorim z toho usúdil, že existencia obchodu mohla byť viazaná na Kasvinov život; ide o Gorimovu domnienku.\n- Gorim sa s ním v sedení 020 dohodol, že sa za zlaťák stane jeho familiárom. Družina očakávala, že Zaryx bude užitočným prekladateľom pri komunikácii s démonmi.
 
 ## Interakcie s družinou
 
-Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informácie o Kasvinovi a útočníkoch a zaviedol ju k Balorovej lebke.
+Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informácie o Kasvinovi a útočníkoch a zaviedol ju k Balorovej lebke. Gorim sa s ním neskôr dohodol, že sa za zlaťák stane jeho familiárom. Počas požiaru v cele v Háde sa Zaryx stratil; nie je známe, či ho bude možné privolať späť.
 
 ## Vzťahy a väzby
 
-- **Kasvin Čiernoruký:** Jeden z jeho služobníkov v obchode Tajuplné tajomstvá.
+- **Kasvin Čiernoruký:** Jeden z jeho služobníkov v obchode Tajuplné tajomstvá.\n- **Gorim:** Dohodol sa s ním, že sa za zlaťák stane jeho familiárom.
 
 ## Postoj k družine
 
@@ -37,4 +37,4 @@ Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informá
 
 ## Zdroje
 
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [${src}](../../01-source-sessions/${src})
