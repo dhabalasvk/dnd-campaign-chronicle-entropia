@@ -147,4 +147,4 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
 - **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
-Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/conventions.md#záznamy-predmetov).
+Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).

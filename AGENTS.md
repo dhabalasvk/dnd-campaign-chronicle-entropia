@@ -1,29 +1,39 @@
 # Repository guidance for AI agents
 
-This repository maintains the player-facing D&D 5e campaign chronicle **Entropia**.
+Player-facing D&D 5e campaign chronicle **Entropia** (content in Slovak). Narrator: **Gorim** (dwarf wizard). Other player characters: **Kalten** (paladin) and **Tristan** (barbarian) - never NPCs.
 
-## Required project context
+## Hard rules (always apply)
 
-1. Before working, read `00-project/AI-INSTRUCTIONS.md` and `00-project/conventions.md` in full.
-2. Treat those documents and the repository contents as the source of truth. Do not rely on remembered or conversational copies when repository versions are available.
-3. For NPC work, also read `03-characters/README.md` and `03-characters/TEMPLATE.md`. For other work, read the relevant registers and existing records before proposing changes.
-4. Never edit the contents of `01-source-sessions/`. Corrected copies belong in `02-corrected-sessions/`.
+1. `01-source-sessions/` is immutable: never edit, delete or replace file contents. Renames only with explicit user approval, content preserved, all links updated. Corrected copies go to `02-corrected-sessions/` under the same filename.
+2. Corrected copies get language corrections only (spelling, typos, grammar, punctuation, capitalization, clearly faulty phrasing). No content or structural edits and no date changes: keep every date exactly as written, including parenthetical ones. If a fix needs guessing, leave the text unchanged and flag it.
+3. Player perspective only. Never invent facts, reveal DM-only information or fill gaps from D&D rules, published settings or genre tropes. NPC claims, rumours and theories are not facts: attribute them. Unknown stays unknown.
+4. Every fact in a structured file cites its source session (link to `01-source-sessions/`).
+5. Before writing session content, show the complete corrected text and the correction log and wait for explicit approval. Approval of wording is not approval to merge; never merge a PR without explicit merge approval. In test, dry-run or preview mode change nothing (no files, Git or remote state).
+6. Never commit or push to `main`. Before any state change verify repository root, branch and clean worktree. On unexpected or ambiguous state stop; never reset, clean, overwrite or discard changes. Report success only after verifying the actual state.
+7. Repository files are the source of truth: re-read each file before editing it, never rely on remembered copies.
+8. Never infer, convert or normalize dates. When unsure, quote both excerpts.
 
-## Skill routing
+These are summaries; details are in `00-project/rules.md`.
 
-- When the user asks to process, continue, correct, structure, or incorporate a new or existing Entropia session, use the `process-entropia-session` skill if it is available.
-- This includes preparing a corrected session, extracting facts, updating structured records, and preparing the session branch and pull request.
-- If the skill is unavailable, follow `00-project/AI-INSTRUCTIONS.md` and `00-project/conventions.md` directly; do not claim that the skill was loaded.
-- For unrelated repository tasks, do not invoke the session-processing skill unnecessarily. For timeline work, read the timeline index and every affected date document; preserve one file per in-world day. For timeline work, read the timeline index and every affected date document; preserve one file per in-world day.
+## Read selectively (token budget)
 
-## Approval and safety boundaries
+Do not read the whole repository or all of `00-project/`. Load only what the routing table below names.
 
-- Show the complete proposed corrected session and correction log and wait for the user's explicit approval before writing session-related content to the repository.
-- If a corrected session already exists, compare it with the source first and propose only specific remaining language errors or unintended deviations; do not automatically produce a competing full rewrite.
-- In test, dry-run, or preview mode, make no file, Git, or remote-state changes. First identify the rules and materials reviewed, then present evidence-based proposals and uncertainty classifications. Do not propose a branch or commit unless requested.
-- Verify repository root, current branch, and a clean worktree before state-changing operations. Stop on unexpected or ambiguous Git state; never reset, clean, overwrite, or discard local changes.
-- Compare dates directly in source and corrected files. Never infer a missing date from differing formats or convert/normalize dates; quote both excerpts when uncertain.
-- Do not treat approval of wording as approval to merge. Never merge a pull request without explicit merge approval.
-- Keep all changes for one processed session in one session branch and one pull request, following the project workflow.
-- Preserve the user's editorial constraints: no invented campaign facts, no DM-only information, and no content or structural edits to corrected session copies beyond permitted language corrections.
-- Verify actual Git state and file contents before reporting that an operation succeeded.
+- Open `01-source-sessions/` and `02-corrected-sessions/` only for the sessions the task is about.
+- Do not read registers end to end. Use `grep` and the index files (`04-world/INDEX.md`, `06-campaign/INDEX.md`; regenerate with `python scripts/build_indexes.py`), then read only the needed block (world files) or the needed thread files (`06-campaign/threads/thread-NNN-*.md`). Never open all thread files.
+- Do not check links, IDs, dates or source immutability by reading files. Run `python scripts/validate.py`.
+- Compare a source session with its corrected copy using `python scripts/session_diff.py NNN`, not by reading both files.
+- If you cannot run the scripts in `scripts/`, do not simulate their output and do not edit `INDEX.md` files by hand. State this in the PR description; CI runs `validate.py`, `session_diff.py` and regenerates the indexes on every pull request.
+
+## Task routing
+
+| Task | Read |
+|---|---|
+| Process / correct / structure a session | skill `process-entropia-session` (`.agents/skills/process-entropia-session/SKILL.md`); it names the further files |
+| Create or edit an NPC | `00-project/format-npc.md`, `03-characters/README.md` (register), `03-characters/TEMPLATE.md` |
+| Locations, factions, items, lore, Hlbina, party | `00-project/format-world.md`, the matching INDEX entry and only the affected block |
+| Timeline, date documents, active threads | `00-project/format-timeline.md`, `05-timeline/timeline.md`, affected date documents, `06-campaign/INDEX.md` and only the affected thread files |
+| Branch, commit, pull request, merge | `00-project/git-workflow.md` |
+| Anything else or unclear scope | `00-project/rules.md` |
+
+If the skill is unavailable, follow `rules.md` and the format files directly and do not claim the skill was loaded. Do not invoke it for unrelated tasks.
