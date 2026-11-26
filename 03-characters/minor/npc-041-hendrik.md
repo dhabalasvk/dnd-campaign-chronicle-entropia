@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 032
-- **Posledný známy stav:** Vodca skupiny dobrodruhov z Baldurovej brány, ktorá uviazla v Háde a zdržiava sa v hostinci Brechajúci démon.
+- **Posledný známy stav:** Vodca skupiny dobrodruhov z Baldurovej brány, ktorá uviazla v Háde a zdržiava sa v hostinci Brechajúci démon; po udalostiach sedenia 033 jeho skupina prisľúbila podporu družine v prípadnom konflikte v hostinci.
 
 ## Opis
 
@@ -24,15 +24,16 @@ Všetky informácie o predchádzajúcich udalostiach a cieľoch skupiny sú Hend
 
 ## Interakcie s družinou
 
-V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspešnej výprave za vajcom tvora pochádzajúceho z Nidhoggovej línie. Družina uvažovala, že by skupine mohla pomôcť dostať sa domov, a zároveň pripustila, že by mohla potrebovať každú dostupnú pomoc.
+V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspešnej výprave za vajcom tvora pochádzajúceho z Nidhoggovej línie. Družina uvažovala, že by skupine mohla pomôcť dostať sa domov, a zároveň pripustila, že by mohla potrebovať každú dostupnú pomoc. V sedení 033 ho Gorim pristihol pri rozhovore s drowkou. Hendrik priznal, že zvažoval, či sa v očakávanom konflikte nepridať na druhú stranu. Po tom, čo mu družina ukázala poškodenú Kubickú bránu a vysvetlila, prečo ho nemôže poslať domov, jeho skupina prisľúbila podporu Svetlonošom.
 
 ## Postoj k družine
 
-**Neznámy** – rozhovor nepreukazuje jeho skutočný postoj k družine.
+**Spojenecký v tejto situácii** – napriek pôvodným pochybnostiam jeho skupina po vysvetlení situácie prisľúbila podporu družine v prípadnom konflikte v hostinci. Nejde o dôkaz dlhodobého spojenectva.
 
 ## Časová os
 
 - **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavil ako vodca skupiny dobrodruhov z Baldurovej brány uviaznutej v Háde. Opísal jej neúspešnú výpravu a túžbu dostať sa domov. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+- **Eleint 27th, 1499 DR:** Gorim ho pristihol pri rozhovore s drowkou. Hendrik priznal, že zvažoval podporu druhej strany v očakávanom konflikte. Po prezretí poškodenej Kubickej brány jeho skupina prisľúbila podporu družine. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 
 ## Otvorené otázky
 
@@ -46,3 +47,4 @@ V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspe�
 ## Zdroje
 
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)

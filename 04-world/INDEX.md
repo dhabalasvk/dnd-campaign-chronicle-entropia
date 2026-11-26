@@ -35,7 +35,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kniha démonického žalárnika | items.md | 159-169 | Vybuchla Gorimovi pod rukami; stav príp… |
 | Kniha posilovania | items.md | 150-158 | Tristan si ju vzal so súhlasom Simulacr… |
 | Kolbište triumfu | locations.md | 106-112 | Potvrdené |
-| Kubická brána | items.md | 59-67 | Vajra ju poskytla družine na cestu za I… |
+| Kubická brána | items.md | 59-67 | Po otvorení portálu do Hádu ju Gorim na… |
 | Kult uctievačov Krakena | factions.md | 125-133 | Existencia kultu uvedená v zápise; člen… |
 | Kvety z Myth Eithné | items.md | 5-13 | Gorim si ich odniesol; ďalší stav nezná… |
 | Lebka Balora | items.md | 50-58 | Podľa Uriamových slov sa nachádzala v Č… |
