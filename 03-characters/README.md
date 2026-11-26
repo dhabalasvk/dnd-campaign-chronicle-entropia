@@ -55,8 +55,10 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-037 | Simulacrum Tashy | important | Sedenie 026 | [Profil](./important/npc-037-simulacrum-tashy.md) |
 | npc-038 | Svend Halfdanson | minor | Sedenie 030 | [Profil](./minor/npc-038-svend-halfdanson.md) |
 | npc-039 | Krásavec Tok | minor | Sedenie 031 | [Profil](./minor/npc-039-krasavec-tok.md) |
-| npc-040 | Auslag | important | Sedenie 031 (spomenutá); Sedenie 032 (stretnutie) | [Profil](./important/npc-040-auslag.md) |
+| npc-040 | Aslaug | important | Sedenie 031 (spomenutá); Sedenie 032 (stretnutie) | [Profil](./important/npc-040-auslag.md) |
 | npc-041 | Hendrik | minor | Sedenie 032 | [Profil](./minor/npc-041-hendrik.md) |
+| npc-042 | Haruman | important | Sedenie 033 | [Profil](./important/npc-042-haruman.md) |
+| npc-043 | Ruago Alendar | important | Sedenie 033 | [Profil](./important/npc-043-ruago-alendar.md) |
 
 ## Pravidlá registra
 
