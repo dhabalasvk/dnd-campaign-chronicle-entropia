@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 031
-- **Posledný známy stav:** Hostinský v Brechajúcom démonovi v Háde. Ďalší vývoj jeho interakcie s družinou zatiaľ nie je zaznamenaný.
+- **Posledný známy stav:** Hostinský v Brechajúcom démonovi v Háde. Družina sa od neho dozvedela niekoľko informácií o hostinci a jeho hosťoch; večerné predstavenie, ktoré pripravuje, sa ešte neuskutočnilo.
 
 ## Opis
 
@@ -13,29 +13,41 @@
 ## Známe informácie
 
 - Je hostinským v podniku Brechajúci démon v Háde.
-- Družine priniesol jedlo a nápoje.
-- V sedení 031 sa družina rozhodla pozvať ho k stolu, aby sa ho povypytovala na hostinec a jeho hostí. Výsledok rozhovoru zatiaľ nie je zaznamenaný.
+- Tvrdí, že pochádza zo Stratenej nevinnosti, enklávy smrteľníkov v tejto ríši.
+- Podľa vlastných slov hostinec založil, aby vytvoril miesto priateľské ku všetkým a stretával nových zaujímavých návštevníkov.
+- Uviedol, že nemŕtvych sluhov získal výmenou za nešpecifikovanú službu.
+- Tvrdí, že hostinec má nedefinované obranné prostriedky a je bezpečný; podľa neho tu dochádza len k minimu incidentov.
+- Nevysvetlil, odkiaľ získal prostriedky na výstavbu a prevádzku hostinca, v ktorom hostia neplatia.
+- Identifikoval symbol na kočiari a Goristrovom rohu ako symbol Zariel, pani Avernu.
+- Uviedol, že skupina démonov prišla v deň rozhovoru, ich voz ťahalo šesť nočných môr a ich vodca sa nachádza v pivnici hostinca.
+- Počas rozhovoru odišiel kvôli údajnej nevyhnutnej povinnosti spojenej s večerným predstavením.
+- Gorim ho neskôr našiel pri stodole: bol červený v tvári, zadýchaný, zamykal ju a na zástere mal schnúcu krv. Tok tvrdil, že to súvisí s predstavením. Pôvod krvi ani jeho činnosť v stodole nie sú známe.
 
 ## Interakcie s družinou
 
-V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju jedlom a nápojmi. Družina si ho následne zavolala k stolu na rozhovor.
+V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju jedlom a nápojmi. Družina si ho následne zavolala k stolu na rozhovor. V sedení 032 odpovedal na otázky o svojom pôvode, hostinci a jeho hosťoch. Neskôr ho Gorim našiel pri stodole; Tok vysvetlil svoju činnosť prípravou večerného predstavenia.
 
 ## Postoj k družine
 
-**Neutrálny** – zatiaľ je doložená iba bežná obsluha hostí. O jeho skutočnom postoji k družine nemáme ďalšie informácie.
+**Neznámy** – Tok pôsobí priateľsky a pohostinne, no jeho skutočný postoj a úmysly nie sú známe.
 
 ## Časová os
 
 - **Eleint 27th, 1499 DR:** Družina sa s ním stretla v hostinci Brechajúci démon. Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. [Sedenie 031](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
+- **Eleint 27th, 1499 DR:** Rozprával družine o svojom pôvode a hostinci, identifikoval symbol Zariel a opísal skupinu démonov ubytovanú v hostinci. Neskôr ho Gorim našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 
 ## Otvorené otázky
 
 - Aký je jeho pôvod a skutočná povaha?
 - Je vlastníkom hostinca, alebo ho iba prevádzkuje?
+- Odkiaľ získal prostriedky na vybudovanie a prevádzku hostinca?
+- Aké sú obranné prostriedky hostinca a ako fungujú?
+- Čo sa stalo v stodole a odkiaľ pochádzala krv na jeho zástere?
+- Čo pripravuje na večernom predstavení?
 - Kto sú jeho hostia a aké vzťahy s nimi má?
-- Čo vie o Brechajúcom démonovi a jeho okolí?
 - Aký je jeho skutočný postoj k družine?
 
 ## Zdroje
 
 - [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
+- [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
