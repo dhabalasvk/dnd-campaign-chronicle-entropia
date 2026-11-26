@@ -53,6 +53,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-035 | Ssazaram | minor | Sedenie 025 | [Profil](./minor/npc-035-ssazaram.md) |
 | npc-036 | Marilith (tvrdí, že je Aštarot) | important | Sedenie 026 | [Profil](./important/npc-036-marilith.md) |
 | npc-037 | Simulacrum Tashy | important | Sedenie 026 | [Profil](./important/npc-037-simulacrum-tashy.md) |
+| npc-038 | Svend Halfdanson | minor | Sedenie 030 | [Profil](./minor/npc-038-svend-halfdanson.md) |
 
 ## Pravidlá registra
 
