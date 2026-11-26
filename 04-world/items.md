@@ -168,12 +168,22 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 
 ## Strieborný prsteň z vraku Spelljammeru
 
-- **Stav:** Nájdený v jednej z truhlíc vo vraku; nie je potvrdené, že ho družina odniesla
+- **Stav:** Družina ho našla vo vraku Spelljammeru a Gorim ho identifikoval ako legendárny prsteň neviditeľnosti; ďalší držiteľ alebo umiestnenie nie sú potvrdené
 - **Držiteľ / umiestnenie:** Neznáme
-- **Známe účinky alebo vlastnosti:** Malý strieborný prsteň. Gorim usúdil, že je zrejme magický, no jeho vlastnosti ani účinky neboli preskúmané.
-- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. Nikto si ho zatiaľ nenasadil.
+- **Známe účinky alebo vlastnosti:** Malý strieborný prsteň. Gorim ho identifikoval ako mimoriadne mocný legendárny prsteň neviditeľnosti. Jeho konkrétne účinky ani prípadné použitie družinou nie sú v zápise opísané.
+- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. V sedení 037 ho Gorim identifikoval. Nie je potvrdené, že si ho niekto nasadil alebo odniesol.
 - **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](lore.md#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md)
+- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
+
+ 
+## Dráp Revenancera
+
+- **Stav:** Nájdený družinou; Gorim odniesol truhlicu, v ktorej sa nachádzal
+- **Držiteľ / umiestnenie:** Gorim (posledný známy držiteľ truhlice s Drápom)
+- **Známe účinky alebo vlastnosti:** Schránka, v ktorej bol Dráp uložený, bola vyložená runami s Antimagickým poľom, ktoré nedokázalo úplne zastaviť jeho moc. Kaltenovi a najmä Tristanovi pri pohľade na Dráp prišlo fyzicky zle. Gorim usúdil, že predchádzajúce závraty a bolesti hlavy spôsoboval Dráp; ide o jeho záver.
+- **Pôvod a história:** Družina ho našla v poslednej truhlici v pokladnici vraku Spelljammeru. Truhlica bola otvorená kľúčikom nájdeným v Beholderovom tele. Po prezretí Drápu ju Gorim opätovne zavrel a odniesol so sebou.
+- **Súvisiace záznamy:** [Strieborný prsteň z vraku Spelljammeru](#strieborný-prsteň-z-vraku-spelljammeru); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md); [Urias, Balorova lebka a možné oslabenie obrany Hlbiny](../06-campaign/threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md)
+- **Zdroje:** [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
 
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
 
