@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 025
-- **Posledný známy stav:** Po odhalení svojej identity v hostinci Brechajúci démon sa pridal k družine pod dohľadom. V sedení 034 sa zapojil do udalostí v hostinci a dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula; jeho ďalší stav po udalostiach na streche nie je známy.
+- **Posledný známy stav:** V sedení 040 sa objavil pri príchode družiny k hostincu Brechajúci démon a požadoval Dráp Revenancera výmenou za prepustenie Svenda, ktorého podľa vlastných slov uväznil kúzlom. Ďalší vývoj ultimáta ani jeho súčasný stav nie sú známe.
 
 ## Opis
 
@@ -18,6 +18,7 @@ Lich väznený v jednej z ciel neznámej veže v Háde. Pri stretnutí s družin
 - Družina uvažovala, že by mohol pomôcť s prekladmi z démončiny. Zvažovala aj možnú dohodu týkajúcu sa Drápu Revenancera; k dohode však nedošlo a podľa Gorimovho dojmu Ssazaram o Drápe zrejme nič nevie.
 - Predstavil sa ako Ssazaram.
 - V sedení 034 sa zapojil do konfliktu v hostinci Brechajúci démon a dezintegroval jednu z Loup Garou. Podľa potvrdenia používateľa bola táto bytosť definitívne mŕtva.
+- V sedení 040 pri príchode družiny k hostincu požadoval Dráp Revenancera. Tvrdil, že Svenda uväznil kúzlom a prepustí ho iba výmenou za Dráp; inak mu pripraví nekonečné muky.
 - Tvrdil, že vytvoril Larlocha ako člena svojej armády lichov. Podľa jeho rozprávania sa Larloch po porážke armády oslobodil, prišiel za Maskom, aby od neho získal časť jeho vedomostí a moci, a následne ho zradil. Ssazaram uviedol, že za trest skončil v žalári.
 - Ponúkol sa, že sa pridá k družine na ceste k Iggwilv.
 - Družina jeho ponuku odmietla, pretože sa obávala, že by ju mohol pred Iggwilv zradiť.
@@ -26,7 +27,7 @@ Jeho rozprávanie o Larlochovi, Maskovi a vlastnom uväznení je výlučne jeho 
 
 ## Interakcie s družinou
 
-Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu. Ssazaram sa s družinou rozprával a ponúkol jej spoluprácu; družina ponuku odmietla a nechala ho opustiť vežu samostatne. V sedení 031 družina zistila, že ju následne sledoval, zavraždil Sorikina a prevzal jeho identitu. Po odhalení súhlasila, že sa k nej pridá pod dohľadom, pričom sa zaviazal nechať Svenda na pokoji. V sedení 034 sa zapojil do konfliktu v hostinci a dezintegroval jednu z Loup Garou.
+Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu. Ssazaram sa s družinou rozprával a ponúkol jej spoluprácu; družina ponuku odmietla a nechala ho opustiť vežu samostatne. V sedení 031 družina zistila, že ju následne sledoval, zavraždil Sorikina a prevzal jeho identitu. Po odhalení súhlasila, že sa k nej pridá pod dohľadom, pričom sa zaviazal nechať Svenda na pokoji. V sedení 034 sa zapojil do konfliktu v hostinci a dezintegroval jednu z Loup Garou. V sedení 040 družine oznámil, že uväznil Svenda, a požadoval Dráp Revenancera výmenou za jeho prepustenie.
 
 ## Vzťahy a väzby
 
@@ -38,13 +39,14 @@ Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a
 
 ## Postoj k družine
 
-**Neznámy** — Ssazaram tvrdil, že ho družina zaujala, no predtým ju tajne sledoval a zavraždil Sorikina. Družina ho prijala pod dohľadom, jeho skutočné úmysly však zostávajú neznáme.
+**Nepriateľský** — V sedení 040 držal Svenda ako rukojemníka a hrozil mu nekonečnými mukami, ak mu družina neodovzdá Dráp Revenancera. [Sedenie 040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md).
 
 ## Časová os
 
 - **Eleint 27th, 1499 DR:** Sledoval družinu do osady v Háde, zavraždil Sorikina a prevzal jeho identitu. Družina ho odhalila v hostinci Brechajúci démon a súhlasila, že sa k nej pridá pod dohľadom, pod podmienkou, že nechá Svenda na pokoji. [Sedenie 031](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - **Eleint 25th, 1499 DR:** Družina ho oslobodila z cely v neznámej veži v Háde. Ssazaram porozprával svoj príbeh o Larlochovi a Maskovi a ponúkol sa, že sa pridá k družine na ceste k Iggwilv. Družina ponuku odmietla a nechala ho opustiť vežu samostatne. [Sedenie 025](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)
 - **Eleint 27th, 1499 DR:** Počas konfliktu v hostinci Brechajúci démon dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula. [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- **Eleint 28th, 1499 DR:** Pri príchode družiny k hostincu Brechajúci démon požadoval Dráp Revenancera výmenou za prepustenie Svenda, ktorého podľa vlastných slov uväznil kúzlom. [Sedenie 040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 
 ## Otvorené otázky
 
@@ -56,7 +58,9 @@ Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a
 - Vie niečo o Drápe Revenancera?
 - Prečo chcel sprevádzať družinu na ceste k Iggwilv?
 - Aký bol jeho ďalší postup po udalostiach v hostinci Brechajúci démon?
+- Kde a akým spôsobom drží Svenda a čo sa stane, ak družina jeho požiadavku nesplní?
 
 ## Zdroje
 
 - [025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [040-20.01.2022-Ssazaramove_ultimatum.md](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
