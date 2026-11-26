@@ -17,6 +17,7 @@ Chronologický index udalostí vo svete Entropie. Časová os je rozdelená do s
 - [Eleint 24th, 1499 DR – dom sklárskeho majstra a stoky](dates/1499-eleint-24.md)
 - [Eleint 25th, 1499 DR](dates/1499-eleint-25.md)
 - [Eleint 26th, 1499 DR](dates/1499-eleint-26.md)
+- [Eleint 27th, 1499 DR](dates/1499-eleint-27.md)
 
 ## Pravidlá
 
