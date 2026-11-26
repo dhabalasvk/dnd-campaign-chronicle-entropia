@@ -38,6 +38,8 @@ V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspe�
 - **Eleint 27th, 1499 DR:** Hendrikovi muži spolu s Aslaug zahnali zvyšok Ruagovej skupiny na ústup. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 27th, 1499 DR:** Hendrikovi muži pokračovali v boji proti zvyškom Ruagovej skupiny na streche hostinca Brechajúci démon. O Hendrikovej osobnej účasti ani ďalšom osude jeho skupiny po odlete lode zápis nič neuvádza. [Sedenie 035](../../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
+- **Eleint 28th, 1499 DR:** Družina sa dozvedela, že Hendrik je mŕtvy; z pôvodnej šestice bojovníkov zahynuli traja. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+
 ## Otvorené otázky
 
 - Kto sú ostatní členovia jeho skupiny a koľkí z nich prežili?
