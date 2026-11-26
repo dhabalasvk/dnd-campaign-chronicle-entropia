@@ -6,8 +6,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 168 riadkov, 24 záznamov
 - `factions.md` - 133 riadkov, 13 záznamov
-- `items.md` - 188 riadkov, 20 záznamov
-- `lore.md` - 236 riadkov, 8 záznamov
+- `items.md` - 198 riadkov, 21 záznamov
+- `lore.md` - 243 riadkov, 8 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -19,9 +19,10 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Existencia potvrdená; ďalšie podrobnost… |
 | Cech sklárov | factions.md | 114-124 | Existencia potvrdená; rozsah činnosti a… |
 | Demonomicon | items.md | 113-122 | Originál si prezrel Elminster; ďalšie u… |
+| Dráp Revenancera | items.md | 179-189 | Nájdený družinou; Gorim odniesol truhli… |
 | Dýka s esenciou Xanaria | items.md | 104-112 | Osud dýky neznámy |
 | Flakónik s esenciou Xanaria | items.md | 86-94 | Rozbitý |
-| Goristrov roh s neznámymi symbolmi | items.md | 180-188 | Odnesený družinou; ďalší stav neznámy |
+| Goristrov roh s neznámymi symbolmi | items.md | 190-198 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 113-119 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
 | Helm of Brilliance | items.md | 23-31 | Posledný známy držiteľ Tristan; aktuáln… |
@@ -44,7 +45,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Informácia potvrdená používateľom |
 | Neobvyklé javy | lore.md | 108-116 | Pozorované javy potvrdené; pôvod a pova… |
-| Nepriateľské entity a hrozby | lore.md | 152-216 | Gorimova identifikácia tvorov; ich pres… |
+| Nepriateľské entity a hrozby | lore.md | 152-223 | Gorimova identifikácia tvorov; ich pres… |
 | Neznáma veža v Háde | locations.md | 148-154 | Miesto navštívené družinou; presná polo… |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Spomenutá; informácia o absolventovi je… |
 | Náboženstvá a božstvá | lore.md | 132-151 | Tvrdenie Koritha Iskena |
@@ -60,11 +61,11 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 107-113 |  |
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
 | Stoky pod Hlbinou | locations.md | 155-161 | Vstup a viacero podzemných priestorov p… |
-| Strieborný prsteň z vraku Spelljammeru | items.md | 169-179 | Nájdený v jednej z truhlíc vo vraku; ni… |
+| Strieborný prsteň z vraku Spelljammeru | items.md | 169-178 | Družina ho našla vo vraku Spelljammeru … |
 | Strieborný roh | items.md | 132-140 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 95-103 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
-| Súvisiace záznamy | lore.md | 217-223 |  |
+| Súvisiace záznamy | lore.md | 224-230 |  |
 | Tajuplné tajomstvá | locations.md | 126-132 | Existencia a miesto nájdenia potvrdené;… |
 | Tvory prázdnoty | factions.md | 26-36 | Existencia a stretnutia potvrdené; pôvo… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
@@ -72,7 +73,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Veľký opilec | locations.md | 133-139 | Potvrdené |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
-| Zdroje | lore.md | 224-236 |  |
+| Zdroje | lore.md | 231-243 |  |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 41-49 | Darovaný družine; ďalší stav neznámy |
 | Zvitok kúzla Vyčerpanie | items.md | 32-40 | Darovaný družine; ďalší stav neznámy |
