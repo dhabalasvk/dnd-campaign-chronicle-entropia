@@ -165,6 +165,16 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Súvisiace záznamy:** [Dejová línia – Výprava do Hádu a záchrana moci Čierneho prúta](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
 
+
+## Strieborný prsteň z vraku Spelljammeru
+
+- **Stav:** Nájdený v jednej z truhlíc vo vraku; nie je potvrdené, že ho družina odniesla
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Malý strieborný prsteň. Gorim usúdil, že je zrejme magický, no jeho vlastnosti ani účinky neboli preskúmané.
+- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. Nikto si ho zatiaľ nenasadil.
+- **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](lore.md#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md)
+
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
 
 ## Goristrov roh s neznámymi symbolmi

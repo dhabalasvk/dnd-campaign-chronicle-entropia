@@ -206,6 +206,14 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Popis:** Nad hostincom Brechajúci démon sa nachádzala približne sto stôp dlhá lietajúca loď označovaná ako Spelljammer, ktorú riadili Illithidi. Z lode visel na strechu hostinca povrazový rebrík. Kronikársky záznam uvádza, že Illithidi zotročili Ruaga Alendara a jeho skupinu a ovládali ich prostredníctvom obojkov. Jeden vlkodlak a ďalší členovia tejto skupiny sa pokúšali dostať na loď. Drevené trosky nájdené družinou deň predtým v ľadovej pustine pochádzali z tejto lode. V sedení 035 sa Svetlonoši dostali na palubu a zničili obrovský mozog, ktorý Gorim považoval za pravdepodobné centrum nervovej sústavy plavidla. Po jeho zničení loď stratila kontrolu, narazila do stromov a havarovala. Presné miesto dopadu ani ďalší osud lode, jej posádky a Svetlonošov nie sú známe.
 - **Súvisiace záznamy:** [Brechajúci démon](locations.md#brechajúci-démon); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
+
+### Linnormy v močiaroch Hádu
+
+- **Stav:** Pozorovanie dvoch tvorov potvrdené zápisom družiny; ich presná totožnosť a vzájomný vzťah neznáme
+- **Popis:** Po havárii Spelljammeru v močarine družina cez Sovičku pozorovala obrovského hadovitého jaštera s dvoma hlavami, ktorého zápis označuje ako linnorma. Gorimov opis ho charakterizuje ako prastarého a nebezpečného, rozmermi porovnateľného s najmocnejšími drakmi. Tvor po krátkom čase od vraku odišiel. Neskôr sa k lodi priblížil druhý linnorm, podstatne menší a mladší, ktorý vošiel dovnútra vraku. Nie je známe, či sú tieto tvory príbuzné, ani prečo druhý zamieril k lodi.
+- **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)
