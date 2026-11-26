@@ -58,12 +58,12 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 
 ## Kubická brána
 
-- **Stav:** Vajra ju poskytla družine na cestu za Iggwilv; družina ju použila na otvorenie portálu do Hádu a po prechode ju Gorim našiel v cele
+- **Stav:** Po otvorení portálu do Hádu ju Gorim našiel v cele; v sedení 033 zistil, že je poškodená. Ďalší stav neznámy
 - **Držiteľ / umiestnenie:** Družina (posledný známy držiteľ; konkrétny držiteľ neurčený)
 - **Známe účinky alebo vlastnosti:** Magický predmet umožňujúci cestovanie do iných rovín existencie.
-- **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Vajra neskôr súhlasila, že poskytne družine Kubickú bránu na cestu za Iggwilv. Eleint 25th, 1499 DR Gorim ju použil na otvorenie portálu do Hádu; po prechode ju našiel v kúte cely.
+- **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Vajra neskôr súhlasila, že poskytne družine Kubickú bránu na cestu za Iggwilv. Eleint 25th, 1499 DR Gorim ju použil na otvorenie portálu do Hádu; po prechode ju našiel v kúte cely. Eleint 27th, 1499 DR zistil, že je teplá a poškodená, pravdepodobne následkom netradične vysokého odporu pri otváraní brány medzi sférami. Podľa Gorimovho odhadu je šanca 50 na 50, že neprežije najbližšie otvorenie; prípadné ďalšie vytvorenie brány bude mať podľa jeho odhadu likvidačné následky s pravdepodobnosťou 3 ku 1.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md)
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 
 ## Čierny prút
 
