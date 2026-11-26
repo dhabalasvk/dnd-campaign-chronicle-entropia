@@ -178,12 +178,12 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
  
 ## Dráp Revenancera
 
-- **Stav:** Nájdený družinou; v sedení 038 družina nechala truhlicu s Drápom za sebou pri odchode z Leomundovej chatky. Ďalší osud truhlice nie je známy.
-- **Držiteľ / umiestnenie:** Neznáme. Gorim bol posledným známym držiteľom truhlice, ktorú následne družina nechala za sebou; presné miesto nie je potvrdené.
+- **Stav:** Nájdený družinou; po tom, čo družina v sedení 038 nechala truhlicu za sebou pri odchode z Leomundovej chatky, ju Gorim v sedení 039 vyzdvihol a vrátil sa s ňou do lietajúceho kočiara.
+- **Držiteľ / umiestnenie:** Družina (Gorim ho naposledy vyzdvihol); ďalšie umiestnenie po odlete kočiara nie je známe.
 - **Známe účinky alebo vlastnosti:** Schránka, v ktorej bol Dráp uložený, bola vyložená runami s Antimagickým poľom, ktoré nedokázalo úplne zastaviť jeho moc. Kaltenovi a najmä Tristanovi pri pohľade na Dráp prišlo fyzicky zle. Gorim usúdil, že predchádzajúce závraty a bolesti hlavy spôsoboval Dráp; ide o jeho záver.
-- **Pôvod a história:** Družina ho našla v poslednej truhlici v pokladnici vraku Spelljammeru. Truhlica bola otvorená kľúčikom nájdeným v Beholderovom tele. Po prezretí Drápu ju Gorim opätovne zavrel a odniesol so sebou. V sedení 038 ju družina nechala za sebou pri odchode z Leomundovej chatky; nie je známe, či ju niekto našiel alebo či zostala na pôvodnom mieste.
+- **Pôvod a história:** Družina ho našla v poslednej truhlici v pokladnici vraku Spelljammeru. Truhlica bola otvorená kľúčikom nájdeným v Beholderovom tele. Po prezretí Drápu ju Gorim opätovne zavrel a odniesol so sebou. V sedení 038 ju družina nechala za sebou pri odchode z Leomundovej chatky. V sedení 039 sa Gorim vrátil do chatky, truhlicu vyzdvihol a opätovne nastúpil do kočiara.
 - **Súvisiace záznamy:** [Strieborný prsteň z vraku Spelljammeru](#strieborný-prsteň-z-vraku-spelljammeru); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md); [Urias, Balorova lebka a možné oslabenie obrany Hlbiny](../06-campaign/threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md)
-- **Zdroje:** [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
+- **Zdroje:** [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md); [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
 
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
 
