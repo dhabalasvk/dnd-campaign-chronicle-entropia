@@ -8,7 +8,7 @@ Línií: 10 (aktívnych 3, otvorených 6, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 032 | 5.4 KiB | Družina stále nemá potvrdené informácie o aktuálnej polohe Uriasa ani o jeho osude. Simulacrum Tashy ponúklo … |
+| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 032 | 5.5 KiB | Družina stále nemá potvrdené informácie o aktuálnej polohe Uriasa ani o jeho osude. Simulacrum Tashy ponúklo … |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Aktívna | 011 | 2.0 KiB | Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že h… |
 | [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 032 | 22.6 KiB | Družina dorazila do hostinca Brechajúci démon. Po boji s Narzugonom a jeho sprievodom odhalila, že Ssazaram S… |
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 030 | 3.2 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
