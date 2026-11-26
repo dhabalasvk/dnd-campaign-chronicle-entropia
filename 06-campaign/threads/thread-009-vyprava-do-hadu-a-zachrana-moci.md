@@ -2,7 +2,7 @@
 
 - **ID:** thread-009
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa po stretnutí so Simulacrom Tashy vydala cez zasnežený horský terén smerom k hostincu U Chechtajúceho démona, kde sa má podľa jeho pokynov do dvoch dní stretnúť s vyslancami kultu. Po zostupe do nižšej nadmorskej výšky sa podľa Gorima zdalo, že pegas by mohol družinu prenášať po jednom; táto schopnosť nebola overená.
+- **Posledný známy stav:** Družina pokračuje cez zasneženú krajinu Hádu smerom k hostincu U Chechtajúceho démona, kde sa má podľa pokynov Simulacra Tashy stretnúť s vyslancami kultu v dvojdňovej lehote. Sorikin bol počas pochodu s družinou. Po ôsmich hodinách putovania sa družina utáborila v Leomundovej chatke; podľa Gorimovho pozorovania sa Sorikinovo telo nezvyčajne rýchlo zotavovalo a zmenil podobu. Pegas pomáhal prekonávať najneschodnejšie úseky.
 
 - **Potvrdené udalosti a poznatky:**
   - Vajra uviedla, že Čierny prút stráca svoju moc a družina má v Háde pomôcť túto moc zachrániť.
@@ -19,7 +19,7 @@
   - Sorikin v sedení 022 tvrdil, že prišiel do veže zabiť Tashu, ktorá ho očarovala a prinútila vydať jej svojich druhov, a že ho následne odmietol Torm. V sedení 024 však počas Zóny pravdy priznal, že svoju identitu elfa a Tormovho paladina aj celý tento príbeh vymyslel. Namiesto toho uviedol, že bol inkubom v Tashiných službách niekoľko rokov, no po prejavení milosrdenstva ho ostatní démoni začali mučiť. Tvrdil, že mu Tasha nedovolila zomrieť. Jeho výpoveď o vlastnej minulosti a Tashinom konaní je stále jeho tvrdením, hoci ju podal počas Zóny pravdy.
   - Sorikin sprostredkoval informáciu, ktorú zachytil od démonov: pod kobkami má byť ďalšie podlažie ukryté za sochou, kde sú väznené nebezpečné bytosti. Družina sa rozhodla toto podlažie preskúmať.
   - Počas odpočinku Tristan porazil dvoch ďalších Dretchov, ktorí prišli skontrolovať neprítomnosť ostatných. Neskôr družina našla sochu Demogorgona; jej otočením odhalila kamennú bránu s ochrannými runami. Tristan získal kľúče od žalárnika a priniesol aj bližšie neurčenú knihu. Brána na konci sedenia ešte nebola otvorená.
-  - Družina odomkla skryté dvere a narazila na chodbu zabezpečenú viacerými pascami. Kniha získaná od žalárnika obsahovala nejasné zápisky o stávke týkajúcej sa kráľovnej s podpisom Aštarota a samostatnú poznámku „Stoj a poslúchaj, katastrofa je tu.“ Význam zápiskov nie je známy.
+  - Družina odomkla skryté dvere a narazila na chodbu zabezpečenú viacerými pascami. Kniha získaná od žalárnika obsahovala nejasné zápisky o stávke týkajúcej sa kráľovnej s podpisom Aštarota a samostatnú poznámku „Stoj a poslúchaj, katastrofa je tu.“ Význam zápiskov nie je známy. V sedení 028 Gorim uviedol, že si spomenul na ochrannú mágiu, ktorú na knihe predtým našiel, a kniha mu vybuchla pod rukami.
   - Po aktivovaní viacerých pascí družina využila vodného elementála na ich spustenie a následne prešla chodbou. Pri vodnej priekope odhalila ilúziou zamaskované kamenné dvere; pasca spôsobila výbuch a zamrznutie vody, pričom mráz zasiahol družinu.
   - Za dverami našla riadiacu miestnosť s ovládacím panelom, kryštálom a pákou. Panel je súčasťou konštrukcie golema. Kryštál zobrazuje pohľady z pozorovacích senzorov a páka prepína medzi nimi.
   - Družina pomocou panelu zistila, že tri väzenské cely sú obsadené: v prvej je Solar so spálenými krídlami, v druhej kostra licha a v tretej mäsovitá bytosť s množstvom očí. Gorim poslednú bytosť podľa svojich znalostí označil za tvora obývajúceho priestor medzi hviezdami.
