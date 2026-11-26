@@ -149,6 +149,13 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil Sieň spravodlivosti, chrám Tyra, ktorý Gorim prirovnal k miestnej verzii Lamiusa. Uriamovo rozprávanie o Vanrakovi spája jeho príbeh so Selune a Shar. Podrobnosti o Vanrakovi a rode Alathene sú uvedené vyššie v časti [Vanrak a rod Alathene Mesačného svitu](#vanrak-a-rod-alathene-mesačného-svitu).
 
+### Kiaransalee
+
+- **Stav:** Potvrdené; Gorimove znalosti o božstve a jeho kulte; totožnosť bytosti, ktorá sa objavila po Ruagovej premene, nie je potvrdená
+- **Popis:** Gorim v sedení 041 identifikoval tetovanie na Ruagovej hrudi ako znak Kiaransalee, menšej temnej bohyne s titulom Revenancer. Podľa jeho znalostí je jej kult malý, tajný a fanatický. Väčšinu jej služobníkov tvoria nemŕtvi, ktorých dokáže ovládať; jej vyznávači každoročne oživujú čo najviac mŕtvych, aby sa mohli pomstiť tým, ktorí ich pripravili o život. Počas rozhovoru s družinou Ruagovo telo roztrhala bytosť, ktorá sa z neho vydrala von, a na jeho mieste sa objavil krvavý levitujúci kostlivec zahalený v krvavej hmle. Gorim usúdil, že ide o vtelenie samotnej Kiaransalee; táto identifikácia je jeho domnienkou a nie je potvrdená. Nie je známe, či má objavená bytosť s Kiaransalee skutočné spojenie.
+- **Súvisiace záznamy:** [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Dráp Revenancera](items.md#dráp-revenancera); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [041](../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+
 ## Nepriateľské entity a hrozby
 
 ### Tvory prázdnoty
