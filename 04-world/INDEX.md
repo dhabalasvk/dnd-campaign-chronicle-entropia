@@ -4,9 +4,9 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 162 riadkov, 23 záznamov
+- `locations.md` - 168 riadkov, 24 záznamov
 - `factions.md` - 133 riadkov, 13 záznamov
-- `items.md` - 169 riadkov, 18 záznamov
+- `items.md` - 178 riadkov, 19 záznamov
 - `lore.md` - 221 riadkov, 8 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
@@ -14,12 +14,14 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 |---|---|---|---|
 | Bedlivý rád strážcov a magikov | factions.md | 47-57 | Existencia potvrdená; niektoré informác… |
 | Bezpečnosť a obrana mesta | hlbina.md | 20-28 |  |
+| Brechajúci démon | locations.md | 162-168 | Hostinec navštívený družinou; jeho vlas… |
 | Brána dvoch bratov | locations.md | 19-24 | Potvrdené |
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Existencia potvrdená; ďalšie podrobnost… |
 | Cech sklárov | factions.md | 114-124 | Existencia potvrdená; rozsah činnosti a… |
 | Demonomicon | items.md | 113-122 | Originál si prezrel Elminster; ďalšie u… |
 | Dýka s esenciou Xanaria | items.md | 104-112 | Osud dýky neznámy |
 | Flakónik s esenciou Xanaria | items.md | 86-94 | Rozbitý |
+| Goristrov roh s neznámymi symbolmi | items.md | 170-178 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 113-119 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
 | Helm of Brilliance | items.md | 23-31 | Posledný známy držiteľ Tristan; aktuáln… |
@@ -57,7 +59,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Služobníci prázdnoty | factions.md | 37-46 | Existencia a stretnutia potvrdené; ich … |
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 107-113 |  |
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
-| Stoky pod Hlbinou | locations.md | 155-162 | Vstup a viacero podzemných priestorov p… |
+| Stoky pod Hlbinou | locations.md | 155-161 | Vstup a viacero podzemných priestorov p… |
 | Strieborný roh | items.md | 132-140 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 95-103 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
