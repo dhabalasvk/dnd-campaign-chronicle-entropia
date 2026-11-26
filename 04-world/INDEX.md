@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 168 riadkov, 24 záznamov
 - `factions.md` - 133 riadkov, 13 záznamov
 - `items.md` - 178 riadkov, 19 záznamov
-- `lore.md` - 229 riadkov, 8 záznamov
+- `lore.md` - 228 riadkov, 8 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -44,7 +44,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Informácia potvrdená používateľom |
 | Neobvyklé javy | lore.md | 108-116 | Pozorované javy potvrdené; pôvod a pova… |
-| Nepriateľské entity a hrozby | lore.md | 152-209 | Gorimova identifikácia tvorov; ich pres… |
+| Nepriateľské entity a hrozby | lore.md | 152-208 | Gorimova identifikácia tvorov; ich pres… |
 | Neznáma veža v Háde | locations.md | 148-154 | Miesto navštívené družinou; presná polo… |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Spomenutá; informácia o absolventovi je… |
 | Náboženstvá a božstvá | lore.md | 132-151 | Tvrdenie Koritha Iskena |
@@ -63,7 +63,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 132-140 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 95-103 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
-| Súvisiace záznamy | lore.md | 210-216 |  |
+| Súvisiace záznamy | lore.md | 209-215 |  |
 | Tajuplné tajomstvá | locations.md | 126-132 | Existencia a miesto nájdenia potvrdené;… |
 | Tvory prázdnoty | factions.md | 26-36 | Existencia a stretnutia potvrdené; pôvo… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
@@ -71,7 +71,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Veľký opilec | locations.md | 133-139 | Potvrdené |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
-| Zdroje | lore.md | 217-229 |  |
+| Zdroje | lore.md | 216-228 |  |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 41-49 | Darovaný družine; ďalší stav neznámy |
 | Zvitok kúzla Vyčerpanie | items.md | 32-40 | Darovaný družine; ďalší stav neznámy |

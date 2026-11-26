@@ -202,11 +202,10 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 ### Spelljammer nad hostincom Brechajúci démon
 
-- **Stav:** Pozorovanie lode a Illithidov potvrdené kronikárskym záznamom
-- **Popis:** Nad hostincom Brechajúci démon sa nachádzala približne sto stôp dlhá lietajúca loď označovaná ako Spelljammer, ktorú riadili Illithidi. Z lode visel na strechu hostinca povrazový rebrík. Kronikársky záznam uvádza, že Illithidi zotročili Ruaga Alendara a jeho skupinu a ovládali ich prostredníctvom obojkov. Jeden vlkodlak a ďalší členovia tejto skupiny sa pokúšali dostať na loď. Drevené trosky nájdené družinou deň predtým v ľadovej pustine pochádzali z tejto lode. Záznam neuvádza ďalší osud plavidla ani jeho posádky.
+- **Stav:** Pozorovanie lode a Illithidov potvrdené kronikárskym záznamom; následná havária potvrdená sedením 035
+- **Popis:** Nad hostincom Brechajúci démon sa nachádzala približne sto stôp dlhá lietajúca loď označovaná ako Spelljammer, ktorú riadili Illithidi. Z lode visel na strechu hostinca povrazový rebrík. Kronikársky záznam uvádza, že Illithidi zotročili Ruaga Alendara a jeho skupinu a ovládali ich prostredníctvom obojkov. Jeden vlkodlak a ďalší členovia tejto skupiny sa pokúšali dostať na loď. Drevené trosky nájdené družinou deň predtým v ľadovej pustine pochádzali z tejto lode. V sedení 035 sa Svetlonoši dostali na palubu a zničili obrovský mozog, ktorý Gorim považoval za pravdepodobné centrum nervovej sústavy plavidla. Po jeho zničení loď stratila kontrolu, narazila do stromov a havarovala. Presné miesto dopadu ani ďalší osud lode, jej posádky a Svetlonošov nie sú známe.
 - **Súvisiace záznamy:** [Brechajúci démon](locations.md#brechajúci-démon); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
-
+- **Zdroje:** [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)
