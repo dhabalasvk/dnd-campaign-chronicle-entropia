@@ -210,9 +210,16 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 ### Linnormy v močiaroch Hádu
 
 - **Stav:** Pozorovanie dvoch tvorov potvrdené zápisom družiny; ich presná totožnosť a vzájomný vzťah neznáme
-- **Popis:** Po havárii Spelljammeru v močarine družina cez Sovičku pozorovala obrovského hadovitého jaštera s dvoma hlavami, ktorého zápis označuje ako linnorma. Gorimov opis ho charakterizuje ako prastarého a nebezpečného, rozmermi porovnateľného s najmocnejšími drakmi. Tvor po krátkom čase od vraku odišiel. Neskôr sa k lodi priblížil druhý linnorm, podstatne menší a mladší, ktorý vošiel dovnútra vraku. Nie je známe, či sú tieto tvory príbuzné, ani prečo druhý zamieril k lodi.
+- **Popis:** Po havárii Spelljammeru v močarine družina cez Sovičku pozorovala obrovského hadovitého jaštera s dvoma hlavami, ktorého zápis označuje ako linnorma. Gorimov opis ho charakterizuje ako prastarého a nebezpečného, rozmermi porovnateľného s najmocnejšími drakmi. Tvor po krátkom čase od vraku odišiel. Neskôr sa k lodi priblížil druhý linnorm, podstatne menší a mladší, ktorý vošiel dovnútra vraku. V sedení 037 družina pozorovala ďalšie linnormy, ktoré sa priblížili k vraku. Gorim v tom istom zápise uviedol, že linnormy sú potomkami Nidhogga; ide o informáciu zaznamenanú v jeho rozprávaní, nie o nezávisle overený poznatok. Vzájomné vzťahy pozorovaných tvorov nie sú známe.
 - **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md)
+- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
+
+### Yggdrasil a Nidhogg
+
+- **Stav:** Yggdrasil identifikovaný Gorimom podľa pozorovanej siluety; ďalšie uvedené vlastnosti sú informácie z jeho zápisu
+- **Popis:** Po opustení vraku Spelljammeru družina na horizonte pozorovala siluetu gigantického stromu, ktorú Gorim identifikoval ako legendárny Yggdrasil. V zápise uviedol, že jeho korene neustále požiera had Nidhogg a že linnormy sú jeho potomstvo. Strom sa podľa Gorimovho opisu vyznačuje vlastnou gravitáciou a v jeho korunách sa údajne nachádzajú portály do všetkých svetov. Družina pozorovala iba siluetu stromu; portály ani Nidhogga priamo nevidela. Informácie o Nidhoggovi, pôvode linnormov a portáloch sú zaznamenané ako poznatky uvedené v Gorimovom zápise, nie ako nezávisle overené skutočnosti.
+- **Súvisiace záznamy:** [Linnormy v močiaroch Hádu](#linnormy-v-mo%C4%8Diaroch-h%C3%A1du); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
 
 ## Súvisiace záznamy
 
