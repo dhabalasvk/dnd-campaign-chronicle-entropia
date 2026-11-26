@@ -156,4 +156,13 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Súvisiace záznamy:** [Tristan – prehľad družiny](../03-characters/party.md); [Simulacrum Tashy](../03-characters/important/npc-037-simulacrum-tashy.md)
 - **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
 
+## Kniha démonického žalárnika
+
+- **Stav:** Vybuchla Gorimovi pod rukami; stav prípadných zvyškov neznámy
+- **Držiteľ / umiestnenie:** Po výbuchu neznáme
+- **Známe účinky alebo vlastnosti:** Gorim na knihe predtým našiel ochrannú mágiu. Obsahovala nejasné zápisky o stávke týkajúcej sa kráľovnej s podpisom Aštarota a poznámku „Stoj a poslúchaj, katastrofa je tu.“ Význam zápiskov nie je známy.
+- **Pôvod a história:** Tristan získal knihu od žalárnika zabitého v mučiarni. Gorim neskôr uviedol, že si spomenul na ochrannú mágiu, ktorú na nej predtým našiel, no nenapadlo mu ju odčarovať; kniha mu vybuchla pod rukami.
+- **Súvisiace záznamy:** [Dejová línia – Výprava do Hádu a záchrana moci Čierneho prúta](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
+
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
