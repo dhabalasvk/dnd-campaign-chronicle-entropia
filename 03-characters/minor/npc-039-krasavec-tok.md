@@ -38,6 +38,8 @@ V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju j
 - **Eleint 27th, 1499 DR:** Rozprával družine o svojom pôvode a hostinci, identifikoval symbol Zariel a opísal skupinu démonov ubytovanú v hostinci. Neskôr ho Gorim našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - **Eleint 27th, 1499 DR:** Predviedol príbeh o Tashinom živote. Rozprávanie malo na poslucháčov taký silný účinok, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú známe. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 
+- **Eleint 28th, 1499 DR:** Oznámil družine, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+
 ## Otvorené otázky
 
 - Aký je jeho pôvod a skutočná povaha?
