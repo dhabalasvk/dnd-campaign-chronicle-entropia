@@ -110,20 +110,19 @@ Po merge: ak je PR chybný, vráť ho príkazom `git revert -m 1 <merge-commit>`
 
 Odškrtni po zapracovaní.
 
-- [ ] `AGENTS.md`, sekcia "Read selectively": pridať vetu
+- [x] `AGENTS.md`, sekcia "Read selectively": pridať vetu
 
   ```text
   - If you cannot run the scripts in `scripts/`, do not simulate their output and do not edit `INDEX.md` files by hand. State this in the PR description; CI runs `validate.py`, `session_diff.py` and regenerates the indexes on every pull request.
   ```
 
-- [ ] `SKILL.md`, Phase A, bod 4: pridať ôsmu časť
+- [x] `SKILL.md`, Phase A, bod 4: pridať ôsmu časť
 
   ```text
   8. process report: files read; threads opened; each unaffected thread with a one-line reason; files for which "no change" is claimed (must have been read or covered by an INDEX entry); whether the scripts could be run.
   ```
 
-- [ ] `SKILL.md`, Phase C: pridať vetu `If scripts cannot be run, rely on the CI report and say so.`
-- [ ] `rules.md` R5: doplniť "Do not split or merge sentences; do not change verbs or word forms beyond a clear grammatical fix." (ak ju chceš explicitne)
-- [ ] `rules.md` R3: doplniť "A character's own conclusion ("it turned out", "it seemed") is not a confirmed fact; keep the wording that shows whose conclusion it is."
-- [ ] `rules.md` R4: poznámka o jednorazovej výnimke z normalizácie koncov riadkov (ak ešte nie je).
-- [ ] Zapnutá ochrana vetvy `main` (zákaz priameho pushu, PR povinný). Over v nastaveniach GitHubu.
+- [x] `SKILL.md`, Phase C: pridať vetu `If scripts cannot be run, rely on the CI report and say so.`
+- [x] `rules.md` R3: doplniť "A character's own conclusion ("it turned out", "it seemed") is not a confirmed fact; keep the wording that shows whose conclusion it is."
+- [x] `rules.md` R4: poznámka o jednorazovej výnimke z normalizácie koncov riadkov (ak ešte nie je).
+- [x] Zapnutá ochrana vetvy `main` (zákaz priameho pushu, PR povinný). Over v nastaveniach GitHubu.

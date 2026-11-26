@@ -22,6 +22,7 @@ Applies to all work in this repository. The hard rules are summarized in `AGENTS
 - Do not fill gaps with D&D rules, published settings, Forgotten Realms lore, genre tropes or outside sources. Do not add generic setting information unless it is explicit in the notes.
 - Absence of information is not a fact: leave it unknown. Never turn missing information into a negative fact.
 - Distinguish what happened from what a character believes, suspects, remembers or was told. Attribute NPC statements to the speaker unless the notes independently establish them.
+- A character's own conclusion ("it turned out", "it seemed") is not a confirmed fact; keep the wording that shows whose conclusion it is.
 
 Evidence labels (use them consistently in structured records):
 
