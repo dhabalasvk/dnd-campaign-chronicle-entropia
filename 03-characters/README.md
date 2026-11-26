@@ -60,6 +60,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-042 | Haruman | important | Sedenie 033 | [Profil](./important/npc-042-haruman.md) |
 | npc-043 | Ruago Alendar | important | Sedenie 033 | [Profil](./important/npc-043-ruago-alendar.md) |
 | npc-044 | Zariel | important | Sedenie 032 (spomenutá) | [Profil](./important/npc-044-zariel.md) |
+| npc-045 | Krvavé vtelenie Kiaransalee | important | Sedenie 041 | [Profil](./important/npc-045-krvave-vtelenie-kiaransalee.md) |
 
 ## Pravidlá registra
 
