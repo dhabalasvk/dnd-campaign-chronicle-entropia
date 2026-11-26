@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 033
-- **Posledný známy stav:** Vodca výpravy z Avernu; po rozhovore s družinou odišiel z hostinca Brechajúci démon so svojimi ľuďmi a označil družinu za svojich nepriateľov.
+- **Posledný známy stav:** Vodca výpravy z Avernu; po udalostiach sedenia 038 sa nachádzal pri vraku Spelljammeru. Podľa pozorovania Tristanovej sovičky odišiel s časťou svojej výpravy preskúmať havarovanú loď. Jeho ďalší osud nie je známy.
 
 ## Opis
 
@@ -16,10 +16,11 @@ Mohutná postava zakutá v plátovej zbroji. V sedení 033 sa predstavil ako vod
 - Keď sa dozvedel, že družina Narzugona zabila, vyhlásil ju za svojho nepriateľa.
 - Tvrdil, že v hostinci je družina pred ním v bezpečí, ale po odchode môže očakávať problémy.
 - Poprel, že jeho výpravu pri ceste do hostinca napadli stvorenia prázdnoty. Ide o jeho tvrdenie; družina ho nezávisle neoverila.
+- V sedení 038 ho Tristanova sovička spozorovala pri lietajúcom kočiari spolu s Erinyeou a abishaiom. Neskôr podľa toho istého pozorovania odišiel s časťou svojich ľudí preskúmať havarovaný Spelljammer.
 
 ## Interakcie s družinou
 
-V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom, čo mu Gorim otvorene povedal o zabití Narzugona, Haruman vyhlásil družinu za svojich nepriateľov a varoval ju pred problémami po odchode z hostinca.
+V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom, čo mu Gorim otvorene povedal o zabití Narzugona, Haruman vyhlásil družinu za svojich nepriateľov a varoval ju pred problémami po odchode z hostinca. V sedení 038 ho Tristanova sovička spozorovala pri kočiari; neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Spelljammer.
 
 ## Vzťahy a väzby
 
@@ -32,6 +33,7 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 ## Časová os
 
 - **Eleint 27th, 1499 DR:** Družina sa s ním stretla v pivnici hostinca Brechajúci démon. Po priznaní zabitia Narzugona vyhlásil družinu za svojho nepriateľa a odišiel so svojimi ľuďmi. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- **Eleint 27th, 1499 DR:** Tristanova sovička ho spozorovala pri lietajúcom kočiari. Neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Spelljammer. [Sedenie 038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 
 ## Otvorené otázky
 
@@ -43,3 +45,4 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 ## Zdroje
 
 - [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
