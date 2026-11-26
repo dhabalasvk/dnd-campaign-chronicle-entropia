@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 175 riadkov, 25 záznamov
 - `factions.md` - 153 riadkov, 15 záznamov
 - `items.md` - 197 riadkov, 21 záznamov
-- `lore.md` - 243 riadkov, 8 záznamov
+- `lore.md` - 250 riadkov, 8 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -19,7 +19,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Potvrdené; existencia; ďalšie podrobnos… |
 | Cech sklárov | factions.md | 114-124 | Potvrdené; existencia; rozsah činnosti … |
 | Demonomicon | items.md | 115-124 | Originál si prezrel Elminster; ďalšie u… |
-| Dráp Revenancera | items.md | 181-188 | Nájdený družinou; po tom, čo družina v … |
+| Dráp Revenancera | items.md | 181-188 | Nájdený družinou; v sedení 041 ho Gorim… |
 | Dýka s esenciou Xanaria | items.md | 106-114 | Osud dýky neznámy |
 | Flakónik s esenciou Xanaria | items.md | 88-96 | Rozbitý |
 | Goristrov roh s neznámymi symbolmi | items.md | 189-197 | Odnesený družinou; ďalší stav neznámy |
@@ -45,10 +45,10 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
 | Neobvyklé javy | lore.md | 108-116 | Potvrdené; pozorované javy; pôvod a pov… |
-| Nepriateľské entity a hrozby | lore.md | 152-223 | Domnienka; Gorimova identifikácia tvoro… |
+| Nepriateľské entity a hrozby | lore.md | 159-230 | Domnienka; Gorimova identifikácia tvoro… |
 | Neznáma veža v Háde | locations.md | 148-154 | Potvrdené; miesto navštívené družinou; … |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Tvrdenie; spomenutá; informácia o absol… |
-| Náboženstvá a božstvá | lore.md | 132-151 | Tvrdenie Koritha Iskena |
+| Náboženstvá a božstvá | lore.md | 132-158 | Tvrdenie Koritha Iskena |
 | Obyvatelia a spoločenské pomery | hlbina.md | 14-19 |  |
 | Oceľový prsteň | items.md | 125-133 | Nájdený družinou; ďalší osud neznámy |
 | Organizácia, ktorá vyslala Uriama | factions.md | 16-25 | Potvrdené; existencia; názov a identita… |
@@ -67,7 +67,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 134-142 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 97-105 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
-| Súvisiace záznamy | lore.md | 224-230 |  |
+| Súvisiace záznamy | lore.md | 231-237 |  |
 | Tajuplné tajomstvá | locations.md | 126-132 | Potvrdené; existencia a miesto nájdenia… |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
@@ -76,7 +76,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Výprava z Avernu | factions.md | 134-143 | Potvrdené; existencia a stretnutia; pôv… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
-| Zdroje | lore.md | 231-243 |  |
+| Zdroje | lore.md | 238-250 |  |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 43-51 | Darovaný družine; ďalší stav neznámy |
 | Zvitok kúzla Vyčerpanie | items.md | 34-42 | Darovaný družine; ďalší stav neznámy |

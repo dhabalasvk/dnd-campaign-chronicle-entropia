@@ -22,6 +22,7 @@
 - Uviedol, že skupina démonov prišla v deň rozhovoru, ich voz ťahalo šesť nočných môr a ich vodca sa nachádza v pivnici hostinca.
 - Počas rozhovoru odišiel kvôli údajnej nevyhnutnej povinnosti spojenej s večerným predstavením. V sedení 033 predviedol príbeh o Tashinom živote. Rozprávanie na poslucháčov zapôsobilo natoľko, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú potvrdené.
 - Gorim ho neskôr našiel pri stodole: bol červený v tvári, zadýchaný, zamykal ju a na zástere mal schnúcu krv. Tok tvrdil, že to súvisí s predstavením. Pôvod krvi ani jeho činnosť v stodole nie sú známe.
+- V sedení 041 oznámil družine, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika.
 
 ## Interakcie s družinou
 
@@ -36,6 +37,8 @@ V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju j
 - **Eleint 27th, 1499 DR:** Družina sa s ním stretla v hostinci Brechajúci démon. Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. [Sedenie 031](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - **Eleint 27th, 1499 DR:** Rozprával družine o svojom pôvode a hostinci, identifikoval symbol Zariel a opísal skupinu démonov ubytovanú v hostinci. Neskôr ho Gorim našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - **Eleint 27th, 1499 DR:** Predviedol príbeh o Tashinom živote. Rozprávanie malo na poslucháčov taký silný účinok, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú známe. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+
+- **Eleint 28th, 1499 DR:** Oznámil družine, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
 
 ## Otvorené otázky
 
@@ -53,3 +56,4 @@ V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju j
 - [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)

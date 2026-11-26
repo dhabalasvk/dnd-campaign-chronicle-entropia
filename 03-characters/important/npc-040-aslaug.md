@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 031 (spomenutá ako osamelá búrková obryňa); osobné stretnutie v sedení 032
-- **Posledný známy stav:** Búrková obryňa, ktorá v hostinci Brechajúci démon podporila Hendrikových mužov v boji proti Ruagovej skupine a pomohla ju zahnať na ústup. Jej ďalší stav nie je známy.
+- **Posledný známy stav:** V hostinci Brechajúci démon požadovala Dráp Revenancera pre seba a svoj ľud. Pokúsila sa zničiť Ssazarama, no družina ju zadržala, aby sa mohla poradiť. Jej ďalší postup nie je známy.
 
 ## Opis
 
@@ -19,6 +19,7 @@ Búrková obryňa, ktorú družina stretla v hostinci Brechajúci démon v Háde
 - Družina jej prisľúbila, že sa pokúsi pomôcť, ale najprv sa musí poradiť. V sedení 033 jej potvrdila, že sa jej pokúsi pomôcť, pretože v hostinci chce získať niečo, po čom by Tasha mohla prahnúť. Aslaug žiadala ako protihodnotu iba sprostredkovanie stretnutia s Tashou; nebola nadšená požiadavkou, aby družinu podporila v prípadnom konflikte v hostinci, no napokon súhlasila.
 - Družina sa následne dohodla, že po získaní Drápu Revenancera ho skúsi ponúknuť skutočnej Tashe; obri by mali pomôcť sprostredkovať kontakt.
 - V sedení 034 sa zapojila do boja na streche hostinca Brechajúci démon. Spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup.
+- V sedení 041 požadovala Dráp pre seba a svoj ľud. Pozdvihla obojručný meč s úmyslom zničiť Ssazarama, no družina ju zadržala, aby sa mohla poradiť.
 
 ## Interakcie s družinou
 
@@ -40,6 +41,8 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - **Eleint 27th, 1499 DR:** Bojovala na streche hostinca Brechajúci démon a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 27th, 1499 DR:** Počas pokračujúceho boja na streche hostinca sa Aslaug snažila vytvoriť otvor v streche a pokračovala v boji proti zvyškom Ruagovej skupiny. Jej ďalší osud po odlete lietajúcej lode nie je známy. [Sedenie 035](../../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
+- **Eleint 28th, 1499 DR:** Požadovala Dráp Revenancera pre seba a svoj ľud. Keď pozdvihla meč proti Ssazaramovi, družina ju zadržala, aby sa mohla poradiť. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+
 ## Otvorené otázky
 
 - Kde sa nachádza jej klan a aký je jeho rozsah?
@@ -56,3 +59,4 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)

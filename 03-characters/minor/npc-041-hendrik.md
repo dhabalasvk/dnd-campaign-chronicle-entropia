@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 032
-- **Posledný známy stav:** Vodca skupiny dobrodruhov z Baldurovej brány, ktorá uviazla v Háde a zdržiava sa v hostinci Brechajúci démon. V sedení 034 jeho muži spolu s Aslaug zahnali zvyšok Ruagovej skupiny na ústup; ďalší osud Hendrika a jeho mužov nie je známy.
+- **Posledný známy stav:** Zomrel pred udalosťami sedenia 041. Tok oznámil, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika.
 
 ## Opis
 
@@ -19,6 +19,7 @@ Gorim ho opísal ako zlomeného a chorého muža. Je vodcom družiny dobrodruhov
 - Jeho skupina blúdila Hádom niekoľko mesiacov a v hostinci Brechajúci démon sa zdržiava približne mesiac.
 - Podľa Hendrika sú členovia skupiny ochotní urobiť čokoľvek, aby sa dostali domov.
 - Ostatní členovia skupiny sa v čase stretnutia zdržiavali na izbách hostinca.
+- Hendrik je mŕtvy. V sedení 041 Tok oznámil, že z pôvodnej šestice bojovníkov sú traja mŕtvi vrátane Hendrika.
 
 Všetky informácie o predchádzajúcich udalostiach a cieľoch skupiny sú Hendrikovou výpoveďou; družina ich nezávisle neoverila.
 
@@ -37,6 +38,8 @@ V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspe�
 - **Eleint 27th, 1499 DR:** Hendrikovi muži spolu s Aslaug zahnali zvyšok Ruagovej skupiny na ústup. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 27th, 1499 DR:** Hendrikovi muži pokračovali v boji proti zvyškom Ruagovej skupiny na streche hostinca Brechajúci démon. O Hendrikovej osobnej účasti ani ďalšom osude jeho skupiny po odlete lode zápis nič neuvádza. [Sedenie 035](../../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
+- **Eleint 28th, 1499 DR:** Družina sa dozvedela, že Hendrik je mŕtvy; z pôvodnej šestice bojovníkov zahynuli traja. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+
 ## Otvorené otázky
 
 - Kto sú ostatní členovia jeho skupiny a koľkí z nich prežili?
@@ -45,10 +48,11 @@ V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspe�
 - Aký tvor je potomkom Nidhogga a kde sa nachádza jeho vajce?
 - Čo sa stalo s výpravou a jej pôvodným cieľom?
 - Dokáže družina pomôcť skupine dostať sa z Hádu?
-- Aký bol ďalší osud Hendrika a jeho mužov po boji v hostinci?
+- Ktorí ďalší dvaja členovia pôvodnej šestice zahynuli a aký je stav zvyšných troch?
 
 ## Zdroje
 
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
