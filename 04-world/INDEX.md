@@ -19,7 +19,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Existencia potvrdená; ďalšie podrobnost… |
 | Cech sklárov | factions.md | 114-124 | Existencia potvrdená; rozsah činnosti a… |
 | Demonomicon | items.md | 113-122 | Originál si prezrel Elminster; ďalšie u… |
-| Dráp Revenancera | items.md | 179-189 | Nájdený družinou; Gorim odniesol truhli… |
+| Dráp Revenancera | items.md | 179-189 | Nájdený družinou; v sedení 038 družina … |
 | Dýka s esenciou Xanaria | items.md | 104-112 | Osud dýky neznámy |
 | Flakónik s esenciou Xanaria | items.md | 86-94 | Rozbitý |
 | Goristrov roh s neznámymi symbolmi | items.md | 190-198 | Odnesený družinou; ďalší stav neznámy |
