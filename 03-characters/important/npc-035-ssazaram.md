@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 025
-- **Posledný známy stav:** Po udalostiach sedenia 041 leží v hostinci Brechajúci démon v bezvedomí. Družina ho premohla, aby mohla uskutočniť plán s Drápom Revenancera a Kubickou bránou; plán zatiaľ nebol vykonaný.
+- **Posledný známy stav:** Po udalostiach sedenia 042 má v Hlbine rozdrvenú lebku a zničené telo. Nie je známe, či sa dokáže časom zregenerovať pri svojej filaktérii.
 
 ## Opis
 
@@ -28,7 +28,7 @@ Jeho rozprávanie o Larlochovi, Maskovi a vlastnom uväznení je výlučne jeho 
 
 ## Interakcie s družinou
 
-Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu. Ssazaram sa s družinou rozprával a ponúkol jej spoluprácu; družina ponuku odmietla a nechala ho opustiť vežu samostatne. V sedení 031 družina zistila, že ju následne sledoval, zavraždil Sorikina a prevzal jeho identitu. Po odhalení súhlasila, že sa k nej pridá pod dohľadom, pričom sa zaviazal nechať Svenda na pokoji. V sedení 034 sa zapojil do konfliktu v hostinci a dezintegroval jednu z Loup Garou. V sedení 040 družine oznámil, že uväznil Svenda, a požadoval Dráp Revenancera výmenou za jeho prepustenie.
+Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu. Ssazaram sa s družinou rozprával a ponúkol jej spoluprácu; družina ponuku odmietla a nechala ho opustiť vežu samostatne. V sedení 031 družina zistila, že ju následne sledoval, zavraždil Sorikina a prevzal jeho identitu. Po odhalení súhlasila, že sa k nej pridá pod dohľadom, pričom sa zaviazal nechať Svenda na pokoji. V sedení 034 sa zapojil do konfliktu v hostinci a dezintegroval jednu z Loup Garou. V sedení 040 družine oznámil, že uväznil Svenda, a požadoval Dráp Revenancera výmenou za jeho prepustenie. V sedení 042 družina uskutočnila plán s Kubickou bránou, preniesla Ssazarama do Hlbiny a Gorim mu rozdrvil lebku.
 
 ## Vzťahy a väzby
 
@@ -49,6 +49,7 @@ Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a
 - **Eleint 27th, 1499 DR:** Počas konfliktu v hostinci Brechajúci démon dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 28th, 1499 DR:** Pri príchode družiny k hostincu Brechajúci démon požadoval Dráp Revenancera výmenou za prepustenie Svenda, ktorého podľa vlastných slov uväznil kúzlom. [Sedenie 040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 - **Eleint 28th, 1499 DR:** Zaparkoval kočiar v stajni hostinca, postaral sa o nočné mory, priznal agresívny zásah do Ruagovej mysle a po zásahu družiny upadol do bezvedomia. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+- **Eleint 28th, 1499 DR:** Družina ho preniesla cez Kubickú bránu do Hlbiny. Gorim mu pred Čiernoprútovou vežou rozdrvil lebku; telo je zničené, možnosť neskoršej regenerácie pri filaktérii zostáva neznáma. [Sedenie 042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
 
 ## Otvorené otázky
 
@@ -59,10 +60,9 @@ Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a
 - Dokáže družine pomôcť s prekladmi z démončiny?
 - Vie niečo o Drápe Revenancera?
 - Prečo chcel sprevádzať družinu na ceste k Iggwilv?
-- Aký bol jeho ďalší postup po udalostiach v hostinci Brechajúci démon?
-- Kde a akým spôsobom drží Svenda a čo sa stane, ak družina jeho požiadavku nesplní?
+- Dokáže sa Ssazaram časom zregenerovať pri svojej filaktérii?
 
 ## Zdroje
 
 - [025](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
-- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
