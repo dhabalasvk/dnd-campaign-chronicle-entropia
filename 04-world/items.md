@@ -171,7 +171,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových ko
 
 - **Stav:** Odnesený družinou; ďalší stav neznámy
 - **Držiteľ / umiestnenie:** Kalten (posledný známy držiteľ)
-- **Známe účinky alebo vlastnosti:** Nemagický roh s vyrytými neznámymi symbolmi. Gorim ho identifikoval rituálom Určenia; predmet podľa výsledku pochádza z Goristra.
-- **Pôvod a história:** Družina ho našla pri tele Narzugona po boji v Háde. Kalten si ho ponechal. Rovnaké symboly družina neskôr spozorovala na kočiari v areáli hostinca Brechajúci démon; ich význam ani súvislosť nie sú známe.
+- **Známe účinky alebo vlastnosti:** Nemagický roh s vyrytými symbolmi. Gorim ho identifikoval rituálom Určenia; predmet podľa výsledku pochádza z Goristra. Tok v sedení 032 identifikoval rovnaké symboly na kočiari ako symbol Zariel, pani Avernu. Táto identifikácia je Tokovým tvrdením a nebola nezávisle overená.
+- **Pôvod a história:** Družina ho našla pri tele Narzugona po boji v Háde. Kalten si ho ponechal. Rovnaké symboly družina neskôr spozorovala na kočiari v areáli hostinca Brechajúci démon; Tok ich označil za symbol Zariel.
 - **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md); [Brechajúci démon](locations.md#brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
