@@ -151,10 +151,10 @@ Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil S
 
 ### Kiaransalee
 
-- **Stav:** Potvrdené; Gorimove znalosti o božstve a jeho kulte; totožnosť bytosti, ktorá sa objavila po Ruagovej premene, nie je potvrdená
-- **Popis:** Gorim v sedení 041 identifikoval tetovanie na Ruagovej hrudi ako znak Kiaransalee, menšej temnej bohyne s titulom Revenancer. Podľa jeho znalostí je jej kult malý, tajný a fanatický. Väčšinu jej služobníkov tvoria nemŕtvi, ktorých dokáže ovládať; jej vyznávači každoročne oživujú čo najviac mŕtvych, aby sa mohli pomstiť tým, ktorí ich pripravili o život. Počas rozhovoru s družinou Ruagovo telo roztrhala bytosť, ktorá sa z neho vydrala von, a na jeho mieste sa objavil krvavý levitujúci kostlivec zahalený v krvavej hmle. Gorim usúdil, že ide o vtelenie samotnej Kiaransalee; táto identifikácia je jeho domnienkou a nie je potvrdená. Nie je známe, či má objavená bytosť s Kiaransalee skutočné spojenie.
-- **Súvisiace záznamy:** [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Dráp Revenancera](items.md#dráp-revenancera); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [041](../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+- **Stav:** Potvrdené; Gorimove znalosti o božstve a jej kulte, ako aj výskyt jej vtelenia
+- **Popis:** Gorim v sedení 041 identifikoval tetovanie na Ruagovej hrudi ako znak Kiaransalee, menšej temnej bohyne s titulom Revenancer. Podľa jeho znalostí je jej kult malý, tajný a fanatický. Väčšinu jej služobníkov tvoria nemŕtvi, ktorých dokáže ovládať; jej vyznávači každoročne oživujú čo najviac mŕtvych, aby sa mohli pomstiť tým, ktorí ich pripravili o život. Počas rozhovoru s družinou Ruagovo telo roztrhala bytosť, ktorá sa z neho vydrala von, a na jeho mieste sa objavilo krvavé vtelenie Kiaransalee. Nešlo o samotnú bohyňu, ale o jej vtelenie. V sedení 042 sa ukázalo, že ho obklopovala krvavá hmla spôsobujúca nekrotické zranenia a že dokázalo vyhlásiť Krvavú žatvu, ktorá prinútila okolité bytosti útočiť na prvú bytosť v dosahu. Vírivý vzduch ho napokon roztrhal na kusy; pôvod tohto javu nie je známy.
+- **Súvisiace záznamy:** [Krvavé vtelenie Kiaransalee](../03-characters/important/npc-045-krvave-vtelenie-kiaransalee.md); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Dráp Revenancera](items.md#dráp-revenancera); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [041](../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
 
 ## Nepriateľské entity a hrozby
 
