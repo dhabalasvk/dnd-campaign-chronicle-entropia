@@ -1,0 +1,51 @@
+# Auslag
+
+- **ID:** npc-040
+- **Kategória:** important
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 031 (spomenutá ako osamelá búrková obryňa); osobné stretnutie v sedení 032
+- **Posledný známy stav:** Búrková obryňa na cestách, hľadá pomoc pre svoj klan v súvislosti s problémom, ktorý podľa nej spôsobuje Tasha.
+
+## Opis
+
+Búrková obryňa, ktorú družina stretla v hostinci Brechajúci démon v Háde.
+
+## Známe informácie
+
+- V sedení 032 uviedla, že je na cestách a hľadá niekoho, kto by pomohol jej klanu s problémom, ktorý majú s Tashou.
+- Podľa jej slov sa z Tashinej citadely začali hrnúť hordy nízkych démonov, ktoré útočia na územia a posvätné miesta jej klanu.
+- Tvrdila, že sa jej klan pokúšal s Tashou skontaktovať a dohodnúť, pretože nemá pocit, že by Tasha útočila zámerne. Podľa Auslag však Tasha na ich prosby a ponuky nereagovala.
+- Hľadá niečo alebo niekoho, kto by Tashu dostal k rokovaciemu stolu.
+- Družina jej prisľúbila, že sa pokúsi pomôcť, ale najprv sa musí poradiť.
+- Družina sa následne dohodla, že po získaní Drápu Revenancera ho skúsi ponúknuť skutočnej Tashe; obri by mali pomôcť sprostredkovať kontakt.
+
+## Interakcie s družinou
+
+V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc, a neskôr sa dohodla na možnom sprostredkovaní kontaktu so skutočnou Tashou po získaní Drápu Revenancera.
+
+## Vzťahy a väzby
+
+- **Tasha/Iggwilv:** Auslag hľadá spôsob, ako ju dostať k rokovaciemu stolu. Informácie o útokoch démonov a Tashinom nereagovaní sú Auslaginou výpoveďou.
+- **Klan obrov:** Auslag tvrdí, že démoni útočia na ich územia a posvätné miesta; podrobnosti o klane nie sú známe.
+
+## Postoj k družine
+
+**Naklonený** – prijala prísľub pomoci a je ochotná s družinou rokovať. Ide o predbežné hodnotenie podľa doterajšej interakcie.
+
+## Časová os
+
+- **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavila a vysvetlila problém svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+
+## Otvorené otázky
+
+- Kde sa nachádza jej klan a aký je jeho rozsah?
+- Ktoré územia a posvätné miesta sú napádané?
+- Odkiaľ presne prichádzajú nízki démoni a kto ich vedie?
+- Vie Tasha o útokoch a sú skutočne nezámerné?
+- Aké spojenie má Auslag s ostatnými obrami, ktorých družina pozná?
+- Dokáže Auslag sprostredkovať stretnutie so skutočnou Tashou?
+
+## Zdroje
+
+- [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
+- [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)

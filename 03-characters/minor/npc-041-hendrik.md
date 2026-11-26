@@ -1,0 +1,48 @@
+# Hendrik
+
+- **ID:** npc-041
+- **Kategória:** minor
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 032
+- **Posledný známy stav:** Vodca skupiny dobrodruhov z Baldurovej brány, ktorá uviazla v Háde a zdržiava sa v hostinci Brechajúci démon.
+
+## Opis
+
+Gorim ho opísal ako zlomeného a chorého muža. Je vodcom družiny dobrodruhov z Baldurovej brány.
+
+## Známe informácie
+
+- Podľa Hendrika mala jeho skupina pôvodne osem členov.
+- Ich cieľom bolo získať vajce tvora, ktorý je potomkom Nidhogga, požierača koreňov Yggdrasilu.
+- Na ceste ich prepadli Yugolothi, ktorí zajali mága, ktorý skupinu dostal do Hádu.
+- Skupina sa neúspešne pokúsila mága oslobodiť a prišla aj o stopára.
+- Jeho skupina blúdila Hádom niekoľko mesiacov a v hostinci Brechajúci démon sa zdržiava približne mesiac.
+- Podľa Hendrika sú členovia skupiny ochotní urobiť čokoľvek, aby sa dostali domov.
+- Ostatní členovia skupiny sa v čase stretnutia zdržiavali na izbách hostinca.
+
+Všetky informácie o predchádzajúcich udalostiach a cieľoch skupiny sú Hendrikovou výpoveďou; družina ich nezávisle neoverila.
+
+## Interakcie s družinou
+
+V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspešnej výprave za vajcom tvora pochádzajúceho z Nidhoggovej línie. Družina uvažovala, že by skupine mohla pomôcť dostať sa domov, a zároveň pripustila, že by mohla potrebovať každú dostupnú pomoc.
+
+## Postoj k družine
+
+**Neznámy** – rozhovor nepreukazuje jeho skutočný postoj k družine.
+
+## Časová os
+
+- **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavil ako vodca skupiny dobrodruhov z Baldurovej brány uviaznutej v Háde. Opísal jej neúspešnú výpravu a túžbu dostať sa domov. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+
+## Otvorené otázky
+
+- Kto sú ostatní členovia jeho skupiny a koľkí z nich prežili?
+- Kde a za akých okolností Yugolothi zajali mága?
+- Kto bol stratený stopár a čo sa s ním stalo?
+- Aký tvor je potomkom Nidhogga a kde sa nachádza jeho vajce?
+- Čo sa stalo s výpravou a jej pôvodným cieľom?
+- Dokáže družina pomôcť skupine dostať sa z Hádu?
+
+## Zdroje
+
+- [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
