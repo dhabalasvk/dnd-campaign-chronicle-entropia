@@ -14,7 +14,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 |---|---|---|---|
 | Bedlivý rád strážcov a magikov | factions.md | 47-57 | Existencia potvrdená; niektoré informác… |
 | Bezpečnosť a obrana mesta | hlbina.md | 20-28 |  |
-| Brechajúci démon | locations.md | 162-168 | Hostinec navštívený družinou; jeho vlas… |
+| Brechajúci démon | locations.md | 162-168 | Hostinec navštívený družinou; vlastník … |
 | Brána dvoch bratov | locations.md | 19-24 | Potvrdené |
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Existencia potvrdená; ďalšie podrobnost… |
 | Cech sklárov | factions.md | 114-124 | Existencia potvrdená; rozsah činnosti a… |
