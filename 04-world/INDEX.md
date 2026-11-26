@@ -19,7 +19,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Potvrdené; existencia; ďalšie podrobnos… |
 | Cech sklárov | factions.md | 114-124 | Potvrdené; existencia; rozsah činnosti … |
 | Demonomicon | items.md | 115-124 | Originál si prezrel Elminster; ďalšie u… |
-| Dráp Revenancera | items.md | 181-188 | Nájdený družinou; v sedení 041 ho Gorim… |
+| Dráp Revenancera | items.md | 181-188 | Družina ho má v držbe. Ochranná truhlic… |
 | Dýka s esenciou Xanaria | items.md | 106-114 | Osud dýky neznámy |
 | Flakónik s esenciou Xanaria | items.md | 88-96 | Rozbitý |
 | Goristrov roh s neznámymi symbolmi | items.md | 189-197 | Odnesený družinou; ďalší stav neznámy |
@@ -36,7 +36,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kniha démonického žalárnika | items.md | 161-170 | Vybuchla Gorimovi pod rukami; stav príp… |
 | Kniha posilovania | items.md | 152-160 | Tristan si ju vzal so súhlasom Simulacr… |
 | Kolbište triumfu | locations.md | 106-112 | Potvrdené |
-| Kubická brána | items.md | 61-69 | Po otvorení portálu do Hádu ju Gorim na… |
+| Kubická brána | items.md | 61-69 | Družina ju má v držbe; po otvorení port… |
 | Kult uctievačov Krakena | factions.md | 125-133 | Tvrdenie; existencia kultu uvedená v zá… |
 | Kvety z Myth Eithné | items.md | 7-15 | Gorim si ich odniesol; ďalší stav nezná… |
 | Lebka Balora | items.md | 52-60 | Podľa Uriamových slov sa nachádzala v Č… |
