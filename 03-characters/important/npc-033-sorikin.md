@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 022
-- **Posledný známy stav:** Simulacrum Tashy ho poskytlo družine ako pomoc pri orientácii počas cesty cez zasnežený horský terén. Zápis neuvádza, či sa k družine skutočne pripojil a sprevádzal ju.
+- **Posledný známy stav:** Počas pochodu cez zasneženú krajinu v Háde bol so skupinou družiny. Jeho telo sa podľa Gorima nezvyčajne rýchlo zotavovalo; narástli mu krídla a prijal podobu statného muža v najlepších rokoch. Tristan mu poskytol staré šaty.
 
 ## Opis
 
@@ -19,7 +19,7 @@ Démon – inkubus. Pred družinou sa vydával za elfa a Tormovho paladina. Jeho
 - Podľa Sorikinovho vysvetlenia Tasha nemá záujem o démonov, ale vypustenie väznených entít a chaos, ktorý by nasledoval, by mohli vzbudiť jej záujem o družinu.
 - Po rokoch väznenia ho družina našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia; Sorikin následne opäť získal chuť žiť.
 - Ponúkol družine pomoc svojou znalosťou démonického jazyka a informáciami, ktoré zachytil počas rokov väznenia.
-- Simulacrum Tashy ho v sedení 027 poskytlo družine ako pomoc pri orientácii počas cesty cez zasnežený horský terén. Nie je potvrdené, že sa k nej skutočne pripojil.
+- Simulacrum Tashy ho v sedení 027 poskytlo družine ako pomoc pri orientácii počas cesty cez zasnežený horský terén. V sedení 028 bol Sorikin počas pochodu s družinou. Gorim pozoroval, že sa jeho zmučené telo fyzicky aj mentálne nezvyčajne rýchlo zotavuje, narástli mu krídla a prijal podobu statného muža v najlepších rokoch. Gorim zároveň zaznamenal jeho rastúce sebavedomie a vyjadril z neho nedobrý pocit.
 - Upozornil, že žalárnik zabitý v mučiarni mal kľúče. Družina ich následne získala spolu s bližšie neurčenou knihou z jeho tela.
 - Počas prieskumu chodby pod skrytými dverami odporúčal družine vypustiť väzňov z ciel. V sedení 024 zopakoval túto radu a vysvetlil svoj motív; družina sa rozhodla oslobodiť ešte mäsovitú bytosť, nie však licha.
 
@@ -27,7 +27,7 @@ Sorikinove tvrdenia o rokoch služby Tashe, mučení a jej konaní sú jeho vlas
 
 ## Interakcie s družinou
 
-Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. V sedení 024 ho dovliekla do riadiacej miestnosti a podrobila Zóne pravdy; Sorikin priznal, že je inkubus a že jeho predchádzajúci príbeh bol vymyslený. Družina ho napriek tomu vzala na milosť. V sedení 025 ho Tristan niesol na ramenách počas úteku pred mäsovitou bytosťou. V sedení 027 ho Simulacrum Tashy poskytlo družine ako pomoc pri orientácii; nie je známe, či sa k nej skutočne pripojil.
+Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Kalten mu udelil rozhrešenie a vyliečil niektoré zranenia. Sorikin následne ponúkol družine pomoc a informácie. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti. Pri prieskume chodby v sedení 023 ho družina nechala na zemi pred pascami. V sedení 024 ho dovliekla do riadiacej miestnosti a podrobila Zóne pravdy; Sorikin priznal, že je inkubus a že jeho predchádzajúci príbeh bol vymyslený. Družina ho napriek tomu vzala na milosť. V sedení 025 ho Tristan niesol na ramenách počas úteku pred mäsovitou bytosťou. V sedení 027 ho Simulacrum Tashy poskytlo družine ako pomoc pri orientácii. V sedení 028 bol Sorikin počas pochodu s družinou; po tom, čo mu narástli krídla, prijal podobu statného muža v najlepších rokoch a Tristan mu venoval staré šaty.
 
 ## Vzťahy a väzby
 
@@ -47,7 +47,8 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 - **Eleint 25th, 1499 DR:** Počas Zóny pravdy Sorikin priznal, že je inkubus a že svoju predchádzajúcu identitu elfa a Tormovho paladina aj príbeh o Tashinom očarení vymyslel. Uviedol, že družinu si vybral ako nástroj pomsty a odporúčal vypustiť väzňov. Družina ho vzala na milosť. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
 - **Eleint 25th, 1499 DR:** Po oslobodení mäsovitej bytosti ho Tristan niesol na ramenách počas úteku z väzenskej časti veže. [Sedenie 025](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)
 
-- **Eleint 25th, 1499 DR:** Simulacrum Tashy poskytlo Sorikina družine ako pomoc pri orientácii počas cesty cez zasnežený horský terén. Nie je potvrdené, že sa k družine skutočne pripojil. [Sedenie 027](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+- **Eleint 25th, 1499 DR:** Simulacrum Tashy poskytlo Sorikina družine ako pomoc pri orientácii počas cesty cez zasnežený horský terén. [Sedenie 027](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+- **Eleint 26th, 1499 DR:** Počas pochodu bol Sorikin s družinou. Jeho telo sa podľa Gorima nezvyčajne rýchlo zotavovalo, narástli mu krídla a prijal podobu statného muža v najlepších rokoch. Tristan mu poskytol staré šaty. [Sedenie 028](../../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
 
 ## Otvorené otázky
 
@@ -61,4 +62,4 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 
 - [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
 - [023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
-- [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+- [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
