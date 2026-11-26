@@ -41,4 +41,4 @@ Družina prijala jeho pozvanie na večeru. Počas rozhovoru Tristan poukázal na
 
 ## Zdroje
 
-- [013-22.04.2021-Prekvapenie_pri_veceri.md](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+- [013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)

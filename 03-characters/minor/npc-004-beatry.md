@@ -47,6 +47,6 @@ Bojovala po boku družiny pri obrane Čiernoprútovej veže. Po nájdení Dela z
 
 ## Zdroje
 
-- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [014](../../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)

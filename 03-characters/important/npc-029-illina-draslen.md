@@ -46,4 +46,4 @@ Družina sa s Illinou stretla v jaskyni v stokách. Počas boja použila nekroti
 
 ## Zdroje
 
-- [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)

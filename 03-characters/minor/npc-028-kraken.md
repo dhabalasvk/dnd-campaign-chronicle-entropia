@@ -39,4 +39,4 @@ Družina vyvolala Krakenovo zjavenie vyslovením nápisu z oltára v jazyku Prim
 
 ## Zdroje
 
-- [015-13.05.2021-Cau_tady_Kraken.md](../../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+- [015](../../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)

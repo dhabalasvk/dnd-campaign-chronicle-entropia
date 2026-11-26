@@ -49,4 +49,4 @@ Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho pre
 
 ## Zdroje
 
-- [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)

@@ -27,6 +27,7 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 ## Vzťahy a väzby
 
 - **Narzugon:** Haruman ho označil za svojho spoľahlivého služobníka. Narzugon bol družinou zabitý v predchádzajúcom stretnutí.
+- **Zariel a Výprava z Avernu:** Podľa Kaltenovho sprostredkovania ho Zariel poverila získaním Drápu Revenancera (sedenie 040). Pozri [Zariel](npc-044-zariel.md) a [Výprava z Avernu](../../04-world/factions.md#výprava-z-avernu).
 
 ## Postoj k družine
 
@@ -49,7 +50,7 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 
 ## Zdroje
 
-- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
+- [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
-- [040-20.01.2022-Ssazaramove_ultimatum.md](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)

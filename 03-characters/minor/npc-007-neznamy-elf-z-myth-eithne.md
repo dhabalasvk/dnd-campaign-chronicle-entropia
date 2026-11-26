@@ -43,4 +43,4 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 ## Zdroje
 
-- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- [002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)

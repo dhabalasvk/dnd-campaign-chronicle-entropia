@@ -26,7 +26,7 @@ V sedení 033 sa s družinou stretol počas Tokovho predstavenia v pivnici hosti
 
 ## Vzťahy a väzby
 
-- **Skupina z Podtemna:** Vystupoval ako jej vodca; členmi skupiny boli podľa pozorovania družiny drowka, duergar, gith, flind a dvojčatá. Presná totožnosť a vzťahy jednotlivých členov nie sú známe.
+- **Skupina z Podtemna** ([záznam frakcie](../../04-world/factions.md#skupina-z-podtemna)): Vystupoval ako jej vodca; členmi skupiny boli podľa pozorovania družiny drowka, duergar, gith, flind a dvojčatá. Presná totožnosť a vzťahy jednotlivých členov nie sú známe.
 
 ## Postoj k družine
 
@@ -35,7 +35,7 @@ V sedení 033 sa s družinou stretol počas Tokovho predstavenia v pivnici hosti
 ## Časová os
 
 - **Eleint 27th, 1499 DR:** Rokoval s družinou o výmene Drápu Revenancera za knihu. Po odmietnutí obchodu prikázal svojim spoločníkom zaútočiť. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- **Eleint 27th, 1499 DR:** Počas boja proti družine sa pokúsil uniknúť a napokon zmizol. Nie je známe, či sa teleportoval sám alebo ho teleportoval niekto iný. Kronikársky záznam uvádza, že Ruago a jeho ľudia boli zotročení Illithidmi a ovládaní obojkami. [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- **Eleint 27th, 1499 DR:** Počas boja proti družine sa pokúsil uniknúť a napokon zmizol. Nie je známe, či sa teleportoval sám alebo ho teleportoval niekto iný. Kronikársky záznam uvádza, že Ruago a jeho ľudia boli zotročení Illithidmi a ovládaní obojkami. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 
 ## Otvorené otázky
 
@@ -47,5 +47,5 @@ V sedení 033 sa s družinou stretol počas Tokovho predstavenia v pivnici hosti
 
 ## Zdroje
 
-- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)

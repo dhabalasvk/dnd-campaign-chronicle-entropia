@@ -48,4 +48,4 @@ Marilith bojovala proti družine spolu s Hydrolothom. Po jeho smrti a po tom, č
 
 ## Zdroje
 
-- [026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md](../../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md); [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+- [026](../../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md); [027](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)

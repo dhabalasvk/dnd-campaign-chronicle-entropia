@@ -38,4 +38,4 @@ Jeho telo družina našla po príchode do Čiernoprútovej veže. V zápise nie 
 
 ## Zdroje
 
-- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)

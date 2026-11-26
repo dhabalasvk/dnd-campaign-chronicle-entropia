@@ -7,161 +7,168 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Stav:** Potvrdené
 - **Popis:** Miesto, v ktorom sa družina rozlúčila s Vranom pred jeho odchodom do Jantárového chrámu. V Halagare družina predtým porazila Uriasa, ktorý však unikol.
 - **Súvisiace záznamy:** [Vran](../03-characters/important/npc-001-vran.md); [Urias](../03-characters/major/npc-011-urias.md)
-- **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); používateľovo upresnenie z 24. 11. 2026
 
 ## Jantárový chrám
 
 - **Stav:** Potvrdené miesto; aktuálny stav podľa Elminsterovho tvrdenia
 - **Popis:** Miesto, do ktorého sa Vran rozhodol vydať po svojich, aby sledoval entitu, o ktorej hovoril. Eleint 23rd, 1499 DR Elminster družine oznámil, že na mieste chrámu sa nachádza veľká čierna sféra. Jej pôvod ani význam nie sú známe.
 - **Súvisiace záznamy:** [Vran](../03-characters/important/npc-001-vran.md); [Elminster](../03-characters/major/npc-014-elminster.md)
-- **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Brána dvoch bratov
 
 - **Stav:** Potvrdené
 - **Popis:** Cieľ, ku ktorému sa družina pôvodne chcela teleportovať z Halagaru. Teleportácia ju však zaviedla na iné, neznáme miesto.
-- **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Tábor hlbinskej výpravy
 
 - **Stav:** Potvrdené
 - **Popis:** Tábor výpravy, do ktorého sa družina pôvodne plánovala dostať cez Bránu dvoch bratov. V čase zápisu bol bez vedenia.
 - **Súvisiace záznamy:** [Hlbinská výprava](factions.md#hlbinská-výprava)
-- **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- **Zdroje:** [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 
 ## Hlbina
 
 - **Stav:** Potvrdené
 - **Popis:** Mesto, do ktorého družina dorazila z Myth Eithné. Spoločenské pomery, správa, obrana, pravidlá a významné inštitúcie sú sústredené v samostatnom zázname [Hlbina](hlbina.md).
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Zlomený drevec
 
 - **Stav:** Potvrdené
 - **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala Eleint 19th, 1499 DR.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
-- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Sieň spravodlivosti
 
 - **Stav:** Potvrdené
 - **Popis:** Chrám Tyra v Hlbine. Kalten ho navštívil Eleint 19th, 1499 DR, aby hľadal rozhrešenie za svoje činy a preveril Thalazarovu povahu.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
-- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Myth Eithné
 
 - **Stav:** Potvrdené miesto; charakteristika mesta čiastočne sprostredkovaná Korithom
 - **Popis:** Miesto, ktoré Korith Isken označil ako Myth Eithné. Podľa jeho slov ide o legendárne elfské mesto, kam chodia odpočívať duše elfských hrdinov. Družina sa k nemu dostala po neúspešnej teleportácii. Mesto bolo obklopené živým plotom a zlatou bránou s ochrannou bariérou.
 - **Súvisiace záznamy:** [Korith Isken](../03-characters/important/npc-005-korith-isken.md); [Kragan](../03-characters/minor/npc-006-kragan.md)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Myth Drannor
 
 - **Stav:** Potvrdené ako miesto Gorimovej spomienky
 - **Popis:** Miesto, ktorého kvety Gorim spoznal na čistine pri Myth Eithné. Gorim uvádza, že Myth Drannor bol počas jeho väznenia viackrát obsadený silami zla.
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Čiernoprútova veža
 
 - **Stav:** Potvrdené
 - **Popis:** Veža v Hlbine, ktorej majsterkou je Vajra Safahr. Družina sa objavila v magickom kruhu na jej nádvorí. V zápise je opísaná ako stavba s dvoma poschodiami a nádvorím obohnaným hradbou. Na prvom poschodí sa nachádzali cely učeníkov a na druhom laboratórium. Súčasťou veže sú aj priestory nachádzajúce sa mimo bežnej reality; nachádza sa v nich žalár s výsluchovou miestnosťou a strážnymi golemami. V žalári je aj cela, v ktorej bol kedysi väznený Urias.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Liam](../03-characters/minor/npc-008-liam.md); [Del](../03-characters/important/npc-009-del.md)
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
+- **Zdroje:** [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [019](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 ## Hlbinský palác
 
 - **Stav:** Potvrdené
 - **Popis:** Centrum miestnej byrokracie v Hlbine. Družina tu Eleint 20th, 1499 DR absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Hlbina](hlbina.md)
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Zdroje:** [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Zdroj znalostí
 
 - **Stav:** Potvrdené
 - **Popis:** Chrám Oghmy, boha vedomostí. Gorim ho navštívil s Elminsterom Eleint 20th, 1499 DR pri pátraní po informáciách o nepriateľovi.
 - **Súvisiace záznamy:** [Elminster](../03-characters/major/npc-014-elminster.md)
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Zdroje:** [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Zívajúci portál
 
 - **Stav:** Potvrdené
 - **Popis:** Známa krčma v Hlbine, v ktorej sa schádza veľké množstvo dobrodruhov. V strede lokálu sa nachádza otvor, cez ktorý sa dá vstúpiť do Podhoria. Jej majiteľom je Durnan, ktorý podľa Gorimovho zápisu prevádzkuje podnik už dvesto rokov.
 - **Súvisiace záznamy:** [Durnan](../03-characters/minor/npc-018-durnan.md)
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## U červenookej sovy
 
 - **Stav:** Potvrdené
 - **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala v noci z Eleint 20th na Eleint 21st, 1499 DR.
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Hlbinská hora
 
 - **Stav:** Potvrdené
 - **Popis:** Vyvýšené miesto v Hlbine, na ktoré zlodejíček zaviedol družinu počas Dňa blyštivých mečov. Odtiaľ mala dobrý výhľad na slávnostné atrakcie.
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Kolbište triumfu
 
 - **Stav:** Potvrdené
 - **Popis:** Aréna v Hlbine, kde sa počas Dňa blyštivých mečov konala hlavná slávnosť. Laeral Striebroruká tu predniesla príhovor a predstavila Methrammara Aerasumea. Družinu pozvala do lóže medzi významných predstaviteľov mesta.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Methrammar Aerasumeus](../03-characters/important/npc-020-methrammar-aerasumeus.md)
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ## Gunárova taverna
 
 - **Stav:** Potvrdené
 - **Popis:** Taverna v Hlbine, neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu ide o podnik určený služobníctvu zo štvrte plnej zbohatlíkov. Družina sa tu ubytovala v noci z Eleint 21st na Eleint 22nd, 1499 DR.
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
-- **Zdroje:** [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- **Zdroje:** [008](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 
 ## Seldarinský chrám
 
 - **Stav:** Potvrdené
 - **Popis:** Chrám v Hlbine, ktorý Kalten a Tristan navštívili počas pátrania po Tajuplných tajomstvách. Pri soche elfa, ktorý družinu vyprevádzal z Myth Eithné, sa dozvedeli, že ide o Corellona Larethiana.
-- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+- **Zdroje:** [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 
 ## Tajuplné tajomstvá
 
-- **Stav:** Existencia a miesto nájdenia potvrdené; aktuálny stav a osud majiteľa neznáme
+- **Stav:** Potvrdené; existencia a miesto nájdenia; aktuálny stav a osud majiteľa neznáme
 - **Popis:** Obchod v Hlbine, ktorý sa podľa skorších informácií magicky presúva a je skrytý pred bežnými zrakmi. Družina ho našla Eleint 23rd, 1499 DR podľa magickej stopy. Vnútri boli prázdne vitríny s neznámymi runami, krv a šípky z aktivovanej pasce. V sklade našla družina stopy po prehľadávaní a telo zavraždeného a predtým mučeného gnóma, ktorého Zaryx označil za Kasvina Čiernorukého, majiteľa obchodu. Družinu následne napadli Neviditeľní stopári a z tela gnóma sa vynoril démon. Zápis neobjasňuje, kto obchod prepadol ani čo sa stalo s jeho majiteľom.
 - **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md); [Zaryx](../03-characters/minor/npc-022-zaryx.md)
-- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Veľký opilec
 
 - **Stav:** Potvrdené
 - **Popis:** Hostinec v Hlbine, v ktorom družina Eleint 23rd, 1499 DR rozoberala výsledok prekladu slov „koleno“, „prach“, „lízať“ a „entropia“ pri medovine a pive.
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ## Morská štvrť
 
-- **Stav:** Existencia štvrte spomenutá; tvrdenia o zmiznutiach neoverené
+- **Stav:** Potvrdené; existencia štvrte spomenutá; tvrdenia o zmiznutiach neoverené
 - **Popis:** Štvrť Hlbiny, v ktorej podľa Astris Všetečnej dochádza k tajuplným zmiznutiam ľudí. Ide o jej tvrdenie, ktoré zápis nijako nepotvrdzuje.
 - **Súvisiace záznamy:** [Astris Všetečná](../03-characters/minor/npc-024-astris-vsetecna.md); [Hlbina](hlbina.md)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 
 ## Neznáma veža v Háde
 
-- **Stav:** Miesto navštívené družinou; presná poloha, názov a vlastník neznáme
+- **Stav:** Potvrdené; miesto navštívené družinou; presná poloha, názov a vlastník neznáme
 - **Popis:** Veľká kamenná veža stojaca na skalnom brale v Háde. Družina sa po prechode portálom z Kubickej brány ocitla v cele s permanentnou zónou ticha a silovou bariérou. V ďalších priestoroch našla chodby, mučiareň a miestnosť s veľkou sochou Demogorgona. Po otočení sochy sa objavila kamenná brána s jemnými runami, ktoré Gorim identifikoval ako ochranné kúzlo brániace tomu, aby sa niečo dostalo spoza brány von. Za ňou družina odomkla skryté dvere a preskúmala chodbu s viacerými magickými a mechanickými pascami vrátane silových oštepov, kúzla *Symbol*, otrávených šípok, mechanizmu znehybňujúceho postavy a pasce pri vodnej priekope. Pri priekope odhalila ilúziou zamaskované kamenné dvere vedúce do riadiacej miestnosti. V nej sa nachádza ovládací panel s tlačidlami, pákou a levitujúcim kryštálom; panel je súčasťou konštrukcie golema. Kryštál zobrazuje pohľady z pozorovacích senzorov. Družina zistila, že ľavé tlačidlá vypínajú pasce na chodbe a pravé súvisia s ochranami väzenských ciel. Aktivácia veľkého červeného tlačidla prebudila golema zapusteného do steny; družina ho dokázala deaktivovať opätovným stlačením tohto tlačidla. V troch celách sa pôvodne nachádzali Solar so spálenými krídlami, kostra licha a mäsovitá bytosť s množstvom očí. Družina oslobodila Solara aj licha Ssazarama. Ssazaram jej ponúkol spoluprácu, no družina ho odmietla a nechala ho opustiť vežu samostatne. Po vypustení mäsovitej bytosti ju družina zadržala kúzlom *Silová stena* a následne sledovala jej stopu cez štyri podzemné podlažia. Na prízemí bola bytosť spolu so svojimi slizovitými sprievodcami porazená. Družina potom vystúpila na vrchol veže, kde videla smrť Solara Adimusa rukou dvoch ohavných strážcov Iggwilv. Po porážke strážcov družina preskúmala ďalšie priestory veže. Našla v nich obelisk vyrastajúci z pentagramu a za závesom ženu sústredenú na vyvolávacom kruhu. Ssazaram ju identifikoval ako staré Simulacrum Tashy, nie ako skutočnú Iggwilv. Družina neskôr narazila na Hydrolotha a Marilith, ktorých porazila; Marilith sa vzdala a po vypočutí ju družina prepustila. Marilith tvrdila, že skutočná Tasha je už pol storočia preč a veži vládne jej klon. Podľa jej ďalšieho tvrdenia je táto veža iba bývalým žalárom Masku a Tasha sa môže nachádzať v jeho starom sídle, ktoré je magicky skryté. Tieto tvrdenia nie sú nezávisle potvrdené. Nie je potvrdené, že Tasha vežu vlastní alebo sa v nej nachádza.
-- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Sorikin](../03-characters/important/npc-033-sorikin.md); [Ssazaram](../03-characters/minor/npc-035-ssazaram.md); [Marilith](../03-characters/important/npc-036-marilith.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021-22.07.2021-Cez_demonov_za_zachranou_elfa.md](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md](../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md](../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Sorikin](../03-characters/important/npc-033-sorikin.md); [Ssazaram](../03-characters/important/npc-035-ssazaram.md); [Marilith](../03-characters/important/npc-036-marilith.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [022](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [023](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [024](../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [025](../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [026](../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)
 
 ## Stoky pod Hlbinou
 
-- **Stav:** Vstup a viacero podzemných priestorov potvrdené; rozsah a ďalšie časti neznáme
+- **Stav:** Potvrdené; vstup a viacero podzemných priestorov; rozsah a ďalšie časti neznáme
 - **Popis:** Rozsiahla spleť podzemných kanálov a tunelov pod mestom. Niektoré úseky sú špinavé a zapáchajúce, iné majú čistejšiu vodu a pôsobia zdravšie. Tunely tvoria labyrint, v ktorom sa dá ľahko stratiť orientácia. V niektorých častiach sú na strope drobné svetielka pripomínajúce hviezdy. Známy priestor zahŕňa hlboký tok splaškov, približne 70 stôp širokú dieru v kanáli, kamenný mostík a vyhladený kameň pripomínajúci oltár. Oltár obsahuje skrytú komôrku, ktorá sa otvorí po zaliatí kameňa vodou a dotyku vyrytého nápisu. Prístup do stôk z domu sklárskeho majstra je ukrytý ilúziou záchoda. V podzemí sa nachádzajú aj jaskynné priestory, zamrežované jamy používané na väznenie ľudí a drevené povrchy či konštrukcie pri vodných kanáloch. V jednej oblasti sa nachádza nazelenalo svietiaca voda, z ktorej podľa Gorimovho pozorovania stúpajú spóry. V jaskyniach sa nachádzali aj bedne so zbraňami a zvyšky bieleho prášku, pravdepodobne otrušíku. Družina našla pristavenú loďku, no ďalšie pokračovanie kanála ani jeho vyústenie do mora nie sú potvrdené. K vstupu z domu sklárskeho majstra viedli krvavé šmuhy.
 - **Súvisiace záznamy:** [Aktívne dejové línie – Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md); [Strieborný roh](items.md#strieborný-roh); [Iounský kameň](items.md#iounský-kameň)
-- **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); ${srcLink}
+- **Zdroje:** [014](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); ${srcLink}
 
 ## Brechajúci démon
 
-- **Stav:** Hostinec navštívený družinou; vlastník a širšie pomery neznáme
+- **Stav:** Potvrdené; hostinec navštívený družinou; vlastník a širšie pomery neznáme
 - **Popis:** Hostinec v Háde obohnaný palisádou, ku ktorému vedie veľká brána. V areáli sa nachádzali nemŕtvi sluhovia, ktorí odpratávali sneh, a masívny kočiar na šesťzáprah. Vstup do hlavnej sály viedol do prekvapivo príjemného prostredia s veľkým ohniskom. Hostinský Krásavec Tok tvrdí, že pochádza zo Stratenej nevinnosti a hostinec založil ako miesto priateľské ku všetkým. Podľa jeho slov tu hostia neplatia, nemŕtvych sluhov získal výmenou za bližšie neurčenú službu a hostinec má nedefinované obranné prostriedky. Tok identifikoval symbol na kočiari ako symbol Zariel. V hostinci sa nachádzala skupina démonov s duchom, ich vodca bol podľa Toka v pivnici a voz ťahalo šesť nočných môr. V pivnici sa družina stretla aj s Harumanom, vodcom výpravy z Avernu, a s Ruagom Alendarom, vodcom skupiny z Podtemna, ktorý rokoval o výmene Drápu Revenancera za knihu. Po predstavení Tok rozprával príbeh o Tashinom živote; následne sa odohral súboj dvoch vlkov a rokovanie s Ruagom sa skončilo tým, že prikázal svojim spoločníkom zaútočiť. V sedení 034 sa v hostinci odohral boj medzi Svetlonošmi a Ruagovou skupinou. Kalten zabil démonického kerbera; Ssazaram dezintegroval jednu z Loup Garou, ktorá definitívne zahynula, a druhá unikla. Ruago počas boja zmizol a jeho ďalší osud nie je známy. Hendrikovi muži spolu s búrkovou obryňou Aslaug zahnali zvyšok Ruagovej skupiny na ústup. Nad hostincom sa nachádzala približne sto stôp dlhá lietajúca loď Spelljammer riadená Illithidmi. Kronikársky záznam uvádza, že Illithidi zotročili Ruaga a jeho ľudí a ovládali ich prostredníctvom obojkov. Z lode visel na strechu povrazový rebrík, po ktorom sa pokúšal dostať hore jeden vlkodlak a ďalší členovia skupiny. V nasledujúcom boji Svetlonoši prenikli na palubu a zničili obrovský mozog, ktorý Gorim považoval za pravdepodobné centrum nervovej sústavy plavidla. Loď následne stratila kontrolu, narazila do stromov a havarovala. Jej presné miesto dopadu ani osud posádky a Svetlonošov po náraze nie sú známe. Drevené trosky nájdené družinou deň predtým v ľadovej pustine pochádzali z tejto lode. Družina sa predtým rozprávala aj s búrkovou obryňou Aslaug a Hendrikom, vodcom skupiny dobrodruhov z Baldurovej brány. Zaznamenala tiež skupinu pozostávajúcu z drowky, duergara, githa a flinda. Vývesný štít zobrazoval démona. Tok pripravoval večerné predstavenie; jeho povaha ani okolnosti krvi na Tokovej zástere nie sú známe.
 - **Súvisiace záznamy:** [Krásavec Tok](../03-characters/minor/npc-039-krasavec-tok.md); [Aslaug](../03-characters/important/npc-040-aslaug.md); [Hendrik](../03-characters/minor/npc-041-hendrik.md); [Haruman](../03-characters/important/npc-042-haruman.md); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
+- **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [033](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [034](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
+
+## Stratená nevinnosť
+
+- **Stav:** Tvrdenie; existencia a poloha neznáme, uvádza ju len Tok
+- **Popis:** Podľa Krásavca Toka ide o enklávu smrteľníkov v ríši Hádu, z ktorej pochádza. Žiadne ďalšie podrobnosti zápisy neuvádzajú; družina miesto nenavštívila.
+- **Súvisiace záznamy:** [Krásavec Tok](../03-characters/minor/npc-039-krasavec-tok.md); [Brechajúci démon](#brechajúci-démon)
+- **Zdroje:** [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)

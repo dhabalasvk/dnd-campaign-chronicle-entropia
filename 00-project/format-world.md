@@ -7,7 +7,7 @@ General rules: `rules.md`. Files: `04-world/locations.md`, `hlbina.md`, `faction
 ```markdown
 ## Názov
 
-- **Stav:** Potvrdené / Tvrdenie / Domnienka / Neznáme / Rozpor
+- **Stav:** Potvrdené / Tvrdenie / Domnienka / Neznáme / Rozpor / Potvrdené používateľom (voliteľne `; krátka poznámka`)
 - **Popis:** Only what the source supports.
 - **Súvisiace záznamy:** links to related project records, if any.
 - **Zdroje:** links to the original session files.
@@ -25,7 +25,7 @@ Adapt the relative path to the location of the referencing file. Source links po
 
 Only significant objects; the register is not a full inventory of the party's personal equipment. Use these fields where available:
 
-- **Stav:** last known state (in the party's possession, with a named character/NPC, handed over, destroyed, lost, unknown)
+- **Stav:** last known state (in the party's possession, with a named character/NPC, handed over, destroyed, lost, unknown). Free text: for items this field is the physical state, not an evidence label; evidence is shown by attribution in the other fields
 - **Držiteľ / umiestnenie:** last known holder or place; if the source does not say, write neznáme
 - **Známe účinky alebo vlastnosti:** only properties directly documented or explicitly attributed to a specific source
 - **Pôvod a história:** known origin, discovery, handover and significant changes

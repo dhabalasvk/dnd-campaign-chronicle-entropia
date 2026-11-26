@@ -47,6 +47,6 @@ Kalten ho prebral z bezvedomia. Uriam a Beatry pri ňom zostali, zatiaľ čo ost
 
 ## Zdroje
 
-- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)

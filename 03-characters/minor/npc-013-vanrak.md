@@ -48,4 +48,4 @@ Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
 
 ## Zdroje
 
-- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)

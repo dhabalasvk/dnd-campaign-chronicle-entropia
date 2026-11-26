@@ -35,4 +35,4 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 ## Zdroje
 
-- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)

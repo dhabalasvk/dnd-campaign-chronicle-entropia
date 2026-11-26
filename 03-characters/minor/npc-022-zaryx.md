@@ -40,4 +40,4 @@ Tristan ho vytiahol z hromady odpadu. Zaryx následne družine poskytol informá
 
 ## Zdroje
 
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021-22.07.2021-Cez_demonov_za_zachranou_elfa.md](../../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)
+- [010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021](../../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)

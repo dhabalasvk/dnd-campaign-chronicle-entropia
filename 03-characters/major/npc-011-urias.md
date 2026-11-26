@@ -8,7 +8,7 @@
 
 ## Opis
 
-Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný vzťah potvrdil používateľ pri spracovaní sedenia 004.
+Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný vzťah potvrdil používateľ (upresnenie používateľa 24. 11. 2026) pri spracovaní sedenia 004.
 
 ## Známe informácie
 
@@ -29,7 +29,7 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 ## Vzťahy a väzby
 
 - **Uriam:** Jeho syn.
-- **Tasha/Iggwylv:** Podľa Elminstera mali v minulosti kontakty; okolnosti ich rozchodu nie sú známe.
+- **Tasha/Iggwilv:** Podľa Elminstera mali v minulosti kontakty; okolnosti ich rozchodu nie sú známe.
 - **Neznámy muž:** Družina usúdila, že ho Urias priamo ovládal; potvrdenie chýba.
 - **Sarizar:** Meno, pod ktorým mal podľa výpovedí útočníkov vystupovať muž zamaskovaný za mladého elfa, ktorý ich najal. Jeho totožnosť s Uriasom nie je nezávisle potvrdená.
 
@@ -39,7 +39,7 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 
 ## Časová os
 
-- **Dátum neznámy:** Družina ho porazila v Halagare, no unikol. Udalosť a jeho vzťah k Uriamovi potvrdil používateľ; dostupné zápisy neuvádzajú presný dátum ani podrobnosti.
+- **Dátum neznámy:** Družina ho porazila v Halagare, no unikol. Udalosť a jeho vzťah k Uriamovi potvrdil používateľ (upresnenie používateľa 24. 11. 2026); dostupné zápisy neuvádzajú presný dátum ani podrobnosti.
 - **Eleint 19th, 1499 DR:** Gorim sa zmienil, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - **Eleint 23rd, 1499 DR:** Gorim vyslovil podozrenie, že Urias stojí za udalosťami v Tajuplných tajomstvách. Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; toto tvrdenie však pochádza od postavy, ktorú Gorim považuje za nedôveryhodnú. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 - **Eleint 23rd, 1499 DR:** Družina usúdila, že Urias prostredníctvom ovládaného muža nadviazal kontakt a snažil sa ju získať na svoju stranu. Muž jej dal dva dni na rozmyslenie. Uriasova priama účasť zostáva záverom družiny, nie nezávisle potvrdenou skutočnosťou. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
@@ -57,8 +57,8 @@ Mocný a zlý čarodejník. Je otcom Uriama. Tieto informácie a ich vzájomný 
 
 ## Zdroje
 
-- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
-- [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
+- [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 - Používateľovo upresnenie z 24. 11. 2026 (identita Uriasa, jeho vzťah k Uriamovi a výsledok stretnutia v Halagare).

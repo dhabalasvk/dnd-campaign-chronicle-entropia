@@ -64,6 +64,6 @@ Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla 
 
 ## Zdroje
 
-- [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
-- [023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
-- [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md); [030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
+- [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)
+- [023](../../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
+- [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [027](../../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028](../../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md); [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)

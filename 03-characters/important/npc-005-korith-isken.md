@@ -41,4 +41,4 @@ Najprv družinu vypočúval a preveroval jej úmysly. Po tom, čo družina poraz
 
 ## Zdroje
 
-- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- [002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)

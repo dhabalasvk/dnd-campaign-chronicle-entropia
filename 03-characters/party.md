@@ -9,6 +9,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Úloha v kronike:** Rozprávač. Zápisy sú prevažne vedené v prvej osobe z jeho pohľadu.
 - **Pôvod:** V Halagare bol približne tisíc rokov väznený pomocou kúzla *Uväznenie* (*Imprisonment*); družina ho vyslobodila pred udalosťami podrobne zachytenými v kronike.
 - **Známe väzby:** Ulkoria Kameňodreň je podľa zistenia počas rozhovoru jeho vzdialenou príbuznou; jej predkovia podľa Gorimovho zápisu siahajú až do Halagaru.
+- **Klan:** Podľa sedenia 027 Gorim po odchode z veže v Háde myslel na svoj mŕtvy klan; zápis neuvádza podrobnosti.
+- **Démonická podoba:** V sedení 034 sa Gorim premenil na démonickú bytosť, ktorú zápis nazýva „Marilith“, a v tejto podobe bojoval; v sedení 035 bol ešte v démonickej podobe a využil jej vrodenú schopnosť teleportácie. Zápisy neuvádzajú, ako sa premenil ani ako dlho podoba trvá, ani to, či ide o druh tvora alebo o podobu NPC Marilith (npc-036).
 - **Poznámka k perspektíve:** Vety v prvej osobe sa vzťahujú na Gorimove činy, pozorovania, myšlienky a názory. Jeho domnienky sa nesmú zamieňať za potvrdené fakty.
 
 ## Kalten
@@ -18,6 +20,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Božstvo:** Je paladinom Lamiusa, boha z panteónu Asterionu. Lamius na Faerûne neexistuje.
 - **Známe väzby a udalosti:** Navštívil Sieň spravodlivosti v Hlbine, chrám Tyra, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril Thalazarovu povahu. V jeho obojručnom meči je podľa zápisov usídlený duch; jeho identita a okolnosti nie sú v tomto prehľade rozvádzané.
 - **Známe vybavenie:** Kubickú bránu odovzdal Vajre Safahr ako kráľovský dar. Neskôr sa do jeho obojručného meča presunula esencia Xanaria; pozri [register predmetov](../04-world/items.md).
+- **Pegas:** V sedeniach 027 a 028 Kalten privolal pegasa (v 028 označeného ako nebeský). V 027 sa zviera v riedkom vzduchu nedokázalo udržať vo vzduchu, v 028 družinu na chrbte prenášalo.
+- **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
 
 ## Tristan
 
@@ -25,6 +29,9 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Pôvod:** Spolu s Kaltenom prišiel na Faerûn zo sveta Asterion.
 - **Známe väzby a udalosti:** Počas pátrania v Tajuplných tajomstvách našiel stránku, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*. V boji používal prilbu *Helm of Brilliance*.
 - **Známe vybavenie:** *Helm of Brilliance*; jeho kopija dočasne hostila esenciu Xanaria pred jej presunom do Kaltenovho meča. Pozri [register predmetov](../04-world/items.md).
+- **Sovička:** Tristan používa sovičku na prieskum a pozerá sa jej očami (sedenia 005, 017, 020, 038).
+- **Spojenie s prírodou:** V sedení 031 splietol rituál Spojenie s prírodou, aby našiel budovy v okolí a správny smer.
+- **Kniha posilovania:** V sedení 027 si vypýtal od Simulacra Tashy povolenie vziať si knihu posilovania; pozri [register predmetov](../04-world/items.md#kniha-posilovania).
 
 ## Spoločné informácie
 
@@ -34,10 +41,19 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 
 ## Zdroje
 
-- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
-- [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [008](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
+- [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [027](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+- [028](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
+- [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
+- [034](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
+- [038](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
+- [040](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.

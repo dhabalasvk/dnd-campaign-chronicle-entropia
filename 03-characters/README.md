@@ -50,7 +50,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-032 | Billeas | minor | Sedenie 018 | [Profil](./minor/npc-032-billeas.md) |
 | npc-033 | Sorikin | important | Sedenie 022 | [Profil](./important/npc-033-sorikin.md) |
 | npc-034 | Solar Admus | important | Sedenie 024 | [Profil](./important/npc-034-solar-admus.md) |
-| npc-035 | Ssazaram | minor | Sedenie 025 | [Profil](./minor/npc-035-ssazaram.md) |
+| npc-035 | Ssazaram | important | Sedenie 025 | [Profil](./important/npc-035-ssazaram.md) |
 | npc-036 | Marilith (tvrdí, že je Aštarot) | important | Sedenie 026 | [Profil](./important/npc-036-marilith.md) |
 | npc-037 | Simulacrum Tashy | important | Sedenie 026 | [Profil](./important/npc-037-simulacrum-tashy.md) |
 | npc-038 | Svend Halfdanson | minor | Sedenie 030 | [Profil](./minor/npc-038-svend-halfdanson.md) |
@@ -59,6 +59,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-041 | Hendrik | minor | Sedenie 032 | [Profil](./minor/npc-041-hendrik.md) |
 | npc-042 | Haruman | important | Sedenie 033 | [Profil](./important/npc-042-haruman.md) |
 | npc-043 | Ruago Alendar | important | Sedenie 033 | [Profil](./important/npc-043-ruago-alendar.md) |
+| npc-044 | Zariel | important | Sedenie 032 (spomenutá) | [Profil](./important/npc-044-zariel.md) |
 
 ## Pravidlá registra
 

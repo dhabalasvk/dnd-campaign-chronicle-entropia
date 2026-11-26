@@ -13,7 +13,7 @@
 ## Známe informácie
 
 - Je hostinským v podniku Brechajúci démon v Háde.
-- Tvrdí, že pochádza zo Stratenej nevinnosti, enklávy smrteľníkov v tejto ríši.
+- Tvrdí, že pochádza zo Stratenej nevinnosti, enklávy smrteľníkov v tejto ríši (pozri [Stratená nevinnosť](../../04-world/locations.md#stratená-nevinnosť)).
 - Podľa vlastných slov hostinec založil, aby vytvoril miesto priateľské ku všetkým a stretával nových zaujímavých návštevníkov.
 - Uviedol, že nemŕtvych sluhov získal výmenou za nešpecifikovanú službu.
 - Tvrdí, že hostinec má nedefinované obranné prostriedky a je bezpečný; podľa neho tu dochádza len k minimu incidentov.
@@ -52,4 +52,4 @@ V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju j
 
 - [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
-- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
