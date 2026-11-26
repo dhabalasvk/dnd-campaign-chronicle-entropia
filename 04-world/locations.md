@@ -163,5 +163,5 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 - **Stav:** Hostinec navštívený družinou; jeho vlastník a širšie pomery neznáme
 - **Popis:** Hostinec v Háde obohnaný palisádou, ku ktorému vedie veľká brána. V areáli sa nachádzali nemŕtvi sluhovia, ktorí odpratávali sneh, a masívny kočiar na šesťzáprah. Vstup do hlavnej sály viedol do prekvapivo príjemného prostredia s veľkým ohniskom. Družina tu stretla hostinského Krásavca Toka a zaznamenala skupinu démonov s duchom, osamelú búrkovú obryňu a ďalších hostí. Vývesný štít zobrazoval démona.
-- **Súvisiace záznamy:** [Krásavec Tok](../03-characters/important/npc-039-krasavec-tok.md); [Erinyea](../03-characters/minor/npc-040-erinyea.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Súvisiace záznamy:** [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
