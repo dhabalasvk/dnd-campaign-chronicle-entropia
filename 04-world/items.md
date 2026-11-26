@@ -166,3 +166,12 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
 
 Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
+
+## Goristrov roh s neznámymi symbolmi
+
+- **Stav:** Odnesený družinou; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Kalten (posledný známy držiteľ)
+- **Známe účinky alebo vlastnosti:** Nemagický roh s vyrytými neznámymi symbolmi. Gorim ho identifikoval rituálom Určenia; predmet podľa výsledku pochádza z Goristra.
+- **Pôvod a história:** Družina ho našla pri tele Narzugona po boji v Háde. Kalten si ho ponechal. Rovnaké symboly družina neskôr spozorovala na kočiari v areáli hostinca Brechajúci démon; ich význam ani súvislosť nie sú známe.
+- **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md); [Brechajúci démon](locations.md#brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)

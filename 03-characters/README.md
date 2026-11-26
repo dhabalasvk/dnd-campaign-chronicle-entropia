@@ -54,6 +54,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-036 | Marilith (tvrdí, že je Aštarot) | important | Sedenie 026 | [Profil](./important/npc-036-marilith.md) |
 | npc-037 | Simulacrum Tashy | important | Sedenie 026 | [Profil](./important/npc-037-simulacrum-tashy.md) |
 | npc-038 | Svend Halfdanson | minor | Sedenie 030 | [Profil](./minor/npc-038-svend-halfdanson.md) |
+| npc-039 | Krásavec Tok | minor | Sedenie 031 | [Profil](./minor/npc-039-krasavec-tok.md) |
 
 ## Pravidlá registra
 

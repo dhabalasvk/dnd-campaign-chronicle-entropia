@@ -159,3 +159,9 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Súvisiace záznamy:** [Aktívne dejové línie – Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md); [Strieborný roh](items.md#strieborný-roh); [Iounský kameň](items.md#iounský-kameň)
 - **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); ${srcLink}
 
+## Brechajúci démon
+
+- **Stav:** Hostinec navštívený družinou; jeho vlastník a širšie pomery neznáme
+- **Popis:** Hostinec v Háde obohnaný palisádou, ku ktorému vedie veľká brána. V areáli sa nachádzali nemŕtvi sluhovia, ktorí odpratávali sneh, a masívny kočiar na šesťzáprah. Vstup do hlavnej sály viedol do prekvapivo príjemného prostredia s veľkým ohniskom. Družina tu stretla hostinského Krásavca Toka a zaznamenala skupinu démonov s duchom, osamelú búrkovú obryňu a ďalších hostí. Vývesný štít zobrazoval démona.
+- **Súvisiace záznamy:** [Krásavec Tok](../03-characters/minor/npc-039-krasavec-tok.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)

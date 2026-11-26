@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 025
-- **Posledný známy stav:** Družina ho oslobodila z cely v neznámej veži v Háde. Ponúkol sa, že sa k nej pridá na ceste k Iggwilv, no družina jeho ponuku odmietla pre obavu, že by ju mohol zradiť. Nechala ho opustiť vežu samostatne. Jeho ďalší osud nie je známy.
+- **Posledný známy stav:** Po tom, čo družinu sledoval do osady v Háde, zavraždil Sorikina a prevzal jeho identitu. Družina ho odhalila v hostinci Brechajúci démon a súhlasila, že sa k nej pridá pod dohľadom a pod podmienkou, že nechá Svenda na pokoji.
 
 ## Opis
 
@@ -12,6 +12,10 @@ Lich väznený v jednej z ciel neznámej veže v Háde. Pri stretnutí s družin
 
 ## Známe informácie
 
+- V sedení 031 sa priznal, že družinu sledoval, počas boja v osade v Háde zavraždil Sorikina a prevzal jeho identitu. Vystupoval preto ako Sorikin vrátane podoby pripomínajúcej licha, ktorú družina videla v sedení 030.
+- Ako dôvod svojho konania uviedol, že mu družina pripadá zaujímavá. Ide o jeho vlastné vysvetlenie; jeho skutočné motívy nie sú známe.
+- Po odhalení družina súhlasila, že sa k nej pridá a zostane pod jej dohľadom. Podmienkou bolo, že nechá Svenda na pokoji.
+- Družina uvažovala, že by mohol pomôcť s prekladmi z démončiny. Zvažovala aj možnú dohodu týkajúcu sa Drápu Revenancera; k dohode však nedošlo a podľa Gorimovho dojmu Ssazaram o Drápe zrejme nič nevie.
 - Predstavil sa ako Ssazaram.
 - Tvrdil, že vytvoril Larlocha ako člena svojej armády lichov. Podľa jeho rozprávania sa Larloch po porážke armády oslobodil, prišiel za Maskom, aby od neho získal časť jeho vedomostí a moci, a následne ho zradil. Ssazaram uviedol, že za trest skončil v žalári.
 - Ponúkol sa, že sa pridá k družine na ceste k Iggwilv.
@@ -21,29 +25,35 @@ Jeho rozprávanie o Larlochovi, Maskovi a vlastnom uväznení je výlučne jeho 
 
 ## Interakcie s družinou
 
-Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu. Ssazaram sa s družinou rozprával, ponúkol jej spoluprácu a po odmietnutí odišiel z veže samostatne.
+Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu. Ssazaram sa s družinou rozprával a ponúkol jej spoluprácu; družina ponuku odmietla a nechala ho opustiť vežu samostatne. V sedení 031 družina zistila, že ju následne sledoval, zavraždil Sorikina a prevzal jeho identitu. Po odhalení súhlasila, že sa k nej pridá pod dohľadom, pričom sa zaviazal nechať Svenda na pokoji.
 
 ## Vzťahy a väzby
 
 - **Larloch:** Ssazaram tvrdil, že Larlocha vytvoril ako člena svojej armády lichov. Toto tvrdenie nie je potvrdené.
 - **Maska:** Podľa Ssazaramovho rozprávania Larloch prišiel za Maskom, aby získal časť jeho vedomostí a moci, a následne ho zradil.
-- **Iggwilv:** Ssazaram sa ponúkol, že sa pridá k družine na ceste k Iggwilv. Družina sa obávala, že by ju pred ňou mohol zradiť.
+- **Iggwilv:** Ssazaram sa pôvodne ponúkol, že sa pridá k družine na ceste k Iggwilv. Družina sa obávala, že by ju pred ňou mohol zradiť.
+- **Sorikin:** Ssazaram uviedol, že Sorikina zavraždil a prevzal jeho identitu. Okolnosti a presný čas vraždy nie sú známe.
+- **Svend Halfdanson:** Družina podmienila Ssazaramovo prijatie tým, že Svenda nechá na pokoji.
 
 ## Postoj k družine
 
-**Neznámy** — Ssazaram sa správal zdvorilo a ponúkol spoluprácu, no družina jeho úmyslom nedôverovala. Jeho skutočný postoj k družine nie je známy.
+**Neznámy** — Ssazaram tvrdil, že ho družina zaujala, no predtým ju tajne sledoval a zavraždil Sorikina. Družina ho prijala pod dohľadom, jeho skutočné úmysly však zostávajú neznáme.
 
 ## Časová os
 
+- **Eleint 27th, 1499 DR:** Sledoval družinu do osady v Háde, zavraždil Sorikina a prevzal jeho identitu. Družina ho odhalila v hostinci Brechajúci démon a súhlasila, že sa k nej pridá pod dohľadom, pod podmienkou, že nechá Svenda na pokoji. [Sedenie 031](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - **Eleint 25th, 1499 DR:** Družina ho oslobodila z cely v neznámej veži v Háde. Ssazaram porozprával svoj príbeh o Larlochovi a Maskovi a ponúkol sa, že sa pridá k družine na ceste k Iggwilv. Družina ponuku odmietla a nechala ho opustiť vežu samostatne. [Sedenie 025](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)
 
 ## Otvorené otázky
 
 - Je Ssazaramovo rozprávanie o Larlochovi a Maskovi pravdivé?
 - Aký bol skutočný dôvod jeho uväznenia?
-- Kam sa po opustení veže vydal a čo sa s ním stalo?
+- Prečo družinu sledoval a aké sú jeho skutočné motívy?
+- Kedy a za akých okolností zavraždil Sorikina?
+- Dokáže družine pomôcť s prekladmi z démončiny?
+- Vie niečo o Drápe Revenancera?
 - Prečo chcel sprevádzať družinu na ceste k Iggwilv?
 
 ## Zdroje
 
-- [025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)
+- [025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md](../../01-source-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
