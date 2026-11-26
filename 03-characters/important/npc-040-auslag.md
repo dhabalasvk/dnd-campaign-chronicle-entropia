@@ -1,4 +1,4 @@
-# Auslag
+# Aslaug
 
 - **ID:** npc-040
 - **Kategória:** important
@@ -14,19 +14,19 @@ Búrková obryňa, ktorú družina stretla v hostinci Brechajúci démon v Háde
 
 - V sedení 032 uviedla, že je na cestách a hľadá niekoho, kto by pomohol jej klanu s problémom, ktorý majú s Tashou.
 - Podľa jej slov sa z Tashinej citadely začali hrnúť hordy nízkych démonov, ktoré útočia na územia a posvätné miesta jej klanu.
-- Tvrdila, že sa jej klan pokúšal s Tashou skontaktovať a dohodnúť, pretože nemá pocit, že by Tasha útočila zámerne. Podľa Auslag však Tasha na ich prosby a ponuky nereagovala.
+- Tvrdila, že sa jej klan pokúšal s Tashou skontaktovať a dohodnúť, pretože nemá pocit, že by Tasha útočila zámerne. Podľa Aslaug však Tasha na ich prosby a ponuky nereagovala.
 - Hľadá niečo alebo niekoho, kto by Tashu dostal k rokovaciemu stolu.
-- Družina jej prisľúbila, že sa pokúsi pomôcť, ale najprv sa musí poradiť.
+- Družina jej prisľúbila, že sa pokúsi pomôcť, ale najprv sa musí poradiť. V sedení 033 jej potvrdila, že sa jej pokúsi pomôcť, pretože v hostinci chce získať niečo, po čom by Tasha mohla prahnúť. Aslaug žiadala ako protihodnotu iba sprostredkovanie stretnutia s Tashou; nebola nadšená požiadavkou, aby družinu podporila v prípadnom konflikte v hostinci, no napokon súhlasila.
 - Družina sa následne dohodla, že po získaní Drápu Revenancera ho skúsi ponúknuť skutočnej Tashe; obri by mali pomôcť sprostredkovať kontakt.
 
 ## Interakcie s družinou
 
-V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc, a neskôr sa dohodla na možnom sprostredkovaní kontaktu so skutočnou Tashou po získaní Drápu Revenancera.
+V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V sedení 033 jej družina potvrdila, že sa jej pokúsi pomôcť, a požiadala ju o sprostredkovanie stretnutia s Tashou. Aslaug napokon súhlasila aj s podporou družiny v prípadnom konflikte v hostinci.
 
 ## Vzťahy a väzby
 
-- **Tasha/Iggwilv:** Auslag hľadá spôsob, ako ju dostať k rokovaciemu stolu. Informácie o útokoch démonov a Tashinom nereagovaní sú Auslaginou výpoveďou.
-- **Klan obrov:** Auslag tvrdí, že démoni útočia na ich územia a posvätné miesta; podrobnosti o klane nie sú známe.
+- **Tasha/Iggwilv:** Aslaug hľadá spôsob, ako ju dostať k rokovaciemu stolu. Informácie o útokoch démonov a Tashinom nereagovaní sú Aslauginou výpoveďou.
+- **Klan obrov:** Aslaug tvrdí, že démoni útočia na ich územia a posvätné miesta; podrobnosti o klane nie sú známe.
 
 ## Postoj k družine
 
@@ -35,6 +35,7 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. Dru�
 ## Časová os
 
 - **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavila a vysvetlila problém svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+- **Eleint 27th, 1499 DR:** Družina jej potvrdila, že sa jej pokúsi pomôcť, a požiadala ju o sprostredkovanie stretnutia s Tashou. Aslaug napokon súhlasila aj s podporou družiny v prípadnom konflikte v hostinci. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 
 ## Otvorené otázky
 
@@ -42,10 +43,11 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. Dru�
 - Ktoré územia a posvätné miesta sú napádané?
 - Odkiaľ presne prichádzajú nízki démoni a kto ich vedie?
 - Vie Tasha o útokoch a sú skutočne nezámerné?
-- Aké spojenie má Auslag s ostatnými obrami, ktorých družina pozná?
-- Dokáže Auslag sprostredkovať stretnutie so skutočnou Tashou?
+- Aké spojenie má Aslaug s ostatnými obrami, ktorých družina pozná?
+- Dokáže Aslaug sprostredkovať stretnutie so skutočnou Tashou?
 
 ## Zdroje
 
 - [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
