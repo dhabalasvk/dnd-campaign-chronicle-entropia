@@ -41,6 +41,8 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - **Eleint 27th, 1499 DR:** Bojovala na streche hostinca Brechajúci démon a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 27th, 1499 DR:** Počas pokračujúceho boja na streche hostinca sa Aslaug snažila vytvoriť otvor v streche a pokračovala v boji proti zvyškom Ruagovej skupiny. Jej ďalší osud po odlete lietajúcej lode nie je známy. [Sedenie 035](../../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
+- **Eleint 28th, 1499 DR:** Požadovala Dráp Revenancera pre seba a svoj ľud. Keď pozdvihla meč proti Ssazaramovi, družina ju zadržala, aby sa mohla poradiť. [Sedenie 041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)
+
 ## Otvorené otázky
 
 - Kde sa nachádza jej klan a aký je jeho rozsah?
