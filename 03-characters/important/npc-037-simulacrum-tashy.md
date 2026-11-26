@@ -26,7 +26,7 @@ Družina sa so Simulacrom stretla v sedení 027. Po zoznamovaní jej ponúklo po
 
 ## Vzťahy a väzby
 
-- **Tasha/Iggwilw:** Simulacrum je podľa Ssazaramovej identifikácie jej starou kópiou. Gorim mal podozrenie, že sa cezň prihovára samotná Tasha, ale nemá na to dôkaz.
+- **Tasha/Iggwilv:** Simulacrum je podľa Ssazaramovej identifikácie jej starou kópiou. Gorim mal podozrenie, že sa cezň prihovára samotná Tasha, ale nemá na to dôkaz.
 - **Sorikin:** Simulacrum ho poskytlo družine ako pomoc pri orientácii; nie je známe, či sa k nej skutočne pripojil.
 
 ## Postoj k družine

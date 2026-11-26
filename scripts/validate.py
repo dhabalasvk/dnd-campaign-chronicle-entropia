@@ -3,7 +3,8 @@
 
 Usage:
     python scripts/validate.py                    # run all checks
-    python scripts/validate.py --write-manifest   # (re)create the source manifest
+    python scripts/validate.py --manifest-diff    # which source files differ from the manifest (writes nothing)
+    python scripts/validate.py --write-manifest   # (re)create the source manifest after YOUR approved edits
     python scripts/validate.py --git-base main    # also diff 01-source-sessions against a Git ref
 
 Exit code 1 if any ERROR was found, otherwise 0. WARNINGs never fail the run.
@@ -96,31 +97,55 @@ def check_sessions():
             warn("gaps in source session numbering: %s" % ", ".join("%03d" % g for g in gaps))
 
 
-def check_manifest(write: bool):
+def _load_manifest():
+    saved = {}
+    if MANIFEST.exists():
+        for line in read(MANIFEST).splitlines():
+            if line.strip():
+                h, _, n = line.partition("  ")
+                saved[n.strip()] = h.strip()
+    return saved
+
+
+def manifest_diff():
+    """Return (changed, added, removed) source file names compared with the saved manifest."""
     files = sorted(SRC.glob("*.md")) if SRC.exists() else []
     current = {p.name: sha256_normalized(p) for p in files}
+    saved = _load_manifest()
+    changed = sorted(n for n in saved if n in current and current[n] != saved[n])
+    added = sorted(n for n in current if n not in saved)
+    removed = sorted(n for n in saved if n not in current)
+    return current, saved, changed, added, removed
+
+
+def check_manifest(write: bool):
+    current, saved, changed, added, removed = manifest_diff()
     if write:
+        if saved:
+            print("Compared with the old manifest: %d changed, %d new, %d removed, %d unchanged."
+                  % (len(changed), len(added), len(removed), len(current) - len(changed) - len(added)))
+            for tag, names in (("changed", changed), ("new", added), ("removed", removed)):
+                for n in names:
+                    print("  %-8s %s" % (tag, n))
         MANIFEST.write_text("".join("%s  %s\n" % (h, n) for n, h in sorted(current.items())),
                             encoding="utf-8", newline="\n")
         print("Manifest written: %s (%d files)" % (rel(MANIFEST), len(current)))
+        print("Commit it together with the source changes, in a PR that you review yourself. "
+              "Agents never update the manifest.")
         return
     if not MANIFEST.exists():
         warn("source manifest missing - run `python scripts/validate.py --write-manifest` on a trusted "
              "state of main and commit it; until then source immutability cannot be verified")
         return
-    saved = {}
-    for line in read(MANIFEST).splitlines():
-        if line.strip():
-            h, _, n = line.partition("  ")
-            saved[n.strip()] = h.strip()
-    for n, h in saved.items():
-        if n not in current:
-            err("source file missing or renamed: %s" % n)
-        elif current[n] != h:
-            err("SOURCE FILE CONTENT CHANGED: 01-source-sessions/%s" % n)
-    for n in current:
-        if n not in saved:
-            warn("source file not in manifest (new or renamed; update the manifest only after user approval): %s" % n)
+    for n in removed:
+        err("source file missing or renamed: %s" % n)
+    for n in changed:
+        err("SOURCE FILE CONTENT CHANGED: 01-source-sessions/%s" % n)
+    for n in added:
+        warn("source file not in manifest (new or renamed; update the manifest only after user approval): %s" % n)
+    if len(changed) >= 5:
+        warn("%d source files differ from the manifest. If you edited them on purpose, review `git diff --stat "
+             "-- 01-source-sessions` and then run `python scripts/validate.py --write-manifest`." % len(changed))
 
 
 def _git(*args):
@@ -347,9 +372,19 @@ def check_line_endings():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--write-manifest", action="store_true")
+    ap.add_argument("--write-manifest", action="store_true",
+                    help="store the hashes of the current 01-source-sessions (after YOUR approved edits)")
+    ap.add_argument("--manifest-diff", action="store_true",
+                    help="only list which source files differ from the manifest; writes nothing")
     ap.add_argument("--git-base", metavar="REF")
     a = ap.parse_args()
+    if a.manifest_diff:
+        _cur, saved, changed, added, removed = manifest_diff()
+        print("changed: %d, new: %d, removed: %d" % (len(changed), len(added), len(removed)))
+        for tag, names in (("changed", changed), ("new", added), ("removed", removed)):
+            for n in names:
+                print("  %-8s %s" % (tag, n))
+        return 1 if (changed or removed) else 0
     if a.write_manifest:
         check_manifest(True)
         return 0

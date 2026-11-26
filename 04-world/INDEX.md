@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 168 riadkov, 24 záznamov
 - `factions.md` - 133 riadkov, 13 záznamov
-- `items.md` - 198 riadkov, 21 záznamov
+- `items.md` - 197 riadkov, 21 záznamov
 - `lore.md` - 243 riadkov, 8 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
@@ -18,28 +18,28 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Brána dvoch bratov | locations.md | 19-24 | Potvrdené |
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Existencia potvrdená; ďalšie podrobnost… |
 | Cech sklárov | factions.md | 114-124 | Existencia potvrdená; rozsah činnosti a… |
-| Demonomicon | items.md | 113-122 | Originál si prezrel Elminster; ďalšie u… |
-| Dráp Revenancera | items.md | 179-189 | Nájdený družinou; po tom, čo družina v … |
-| Dýka s esenciou Xanaria | items.md | 104-112 | Osud dýky neznámy |
-| Flakónik s esenciou Xanaria | items.md | 86-94 | Rozbitý |
-| Goristrov roh s neznámymi symbolmi | items.md | 190-198 | Odnesený družinou; ďalší stav neznámy |
+| Demonomicon | items.md | 115-124 | Originál si prezrel Elminster; ďalšie u… |
+| Dráp Revenancera | items.md | 181-188 | Nájdený družinou; po tom, čo družina v … |
+| Dýka s esenciou Xanaria | items.md | 106-114 | Osud dýky neznámy |
+| Flakónik s esenciou Xanaria | items.md | 88-96 | Rozbitý |
+| Goristrov roh s neznámymi symbolmi | items.md | 189-197 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 113-119 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
-| Helm of Brilliance | items.md | 23-31 | Posledný známy držiteľ Tristan; aktuáln… |
+| Helm of Brilliance | items.md | 25-33 | Posledný známy držiteľ Tristan; aktuáln… |
 | História a významné udalosti | lore.md | 117-131 | Historické udalosti podľa rozprávania V… |
 | Hlbina | locations.md | 32-38 | Potvrdené |
 | Hlbinská hora | locations.md | 100-105 | Potvrdené |
 | Hlbinská výprava | factions.md | 5-15 | Potvrdené |
 | Hlbinský palác | locations.md | 73-79 | Potvrdené |
-| Iounský kameň | items.md | 141-149 | Odnesený družinou; presný druh a ďalšie… |
+| Iounský kameň | items.md | 143-151 | Odnesený družinou; presný druh a ďalšie… |
 | Jantárový chrám | locations.md | 12-18 | Potvrdené miesto; aktuálny stav podľa E… |
-| Kniha démonického žalárnika | items.md | 159-168 | Vybuchla Gorimovi pod rukami; stav príp… |
-| Kniha posilovania | items.md | 150-158 | Tristan si ju vzal so súhlasom Simulacr… |
+| Kniha démonického žalárnika | items.md | 161-170 | Vybuchla Gorimovi pod rukami; stav príp… |
+| Kniha posilovania | items.md | 152-160 | Tristan si ju vzal so súhlasom Simulacr… |
 | Kolbište triumfu | locations.md | 106-112 | Potvrdené |
-| Kubická brána | items.md | 59-67 | Po otvorení portálu do Hádu ju Gorim na… |
+| Kubická brána | items.md | 61-69 | Po otvorení portálu do Hádu ju Gorim na… |
 | Kult uctievačov Krakena | factions.md | 125-133 | Existencia kultu uvedená v zápise; člen… |
-| Kvety z Myth Eithné | items.md | 5-13 | Gorim si ich odniesol; ďalší stav nezná… |
-| Lebka Balora | items.md | 50-58 | Podľa Uriamových slov sa nachádzala v Č… |
+| Kvety z Myth Eithné | items.md | 7-15 | Gorim si ich odniesol; ďalší stav nezná… |
+| Lebka Balora | items.md | 52-60 | Podľa Uriamových slov sa nachádzala v Č… |
 | Morská štvrť | locations.md | 140-147 | Existencia štvrte spomenutá; tvrdenia o… |
 | Myth Drannor | locations.md | 60-65 | Potvrdené ako miesto Gorimovej spomienky |
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
@@ -50,9 +50,9 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Spomenutá; informácia o absolventovi je… |
 | Náboženstvá a božstvá | lore.md | 132-151 | Tvrdenie Koritha Iskena |
 | Obyvatelia a spoločenské pomery | hlbina.md | 14-19 |  |
-| Oceľový prsteň | items.md | 123-131 | Nájdený družinou; ďalší osud neznámy |
+| Oceľový prsteň | items.md | 125-133 | Nájdený družinou; ďalší osud neznámy |
 | Organizácia, ktorá vyslala Uriama | factions.md | 16-25 | Existencia potvrdená; názov a identita … |
-| Palica Khelbena Arunsuna | items.md | 14-22 | Naposledy ju držala Vajra Safahr |
+| Palica Khelbena Arunsuna | items.md | 16-24 | Naposledy ju držala Vajra Safahr |
 | Pravidlá používania mágie | hlbina.md | 29-32 |  |
 | Roviny existencie a kozmológia | lore.md | 7-28 | Informácia potvrdená používateľom |
 | Seldarinský chrám | locations.md | 120-125 | Potvrdené |
@@ -61,9 +61,9 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 107-113 |  |
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
 | Stoky pod Hlbinou | locations.md | 155-161 | Vstup a viacero podzemných priestorov p… |
-| Strieborný prsteň z vraku Spelljammeru | items.md | 169-178 | Družina ho našla vo vraku Spelljammeru … |
-| Strieborný roh | items.md | 132-140 | Odnesený družinou; ďalšie vlastnosti a … |
-| Stránka z Manuálu golemov | items.md | 95-103 | V držbe družiny podľa Gorimovho zápisu |
+| Strieborný prsteň z vraku Spelljammeru | items.md | 171-180 | Družina ho našla vo vraku Spelljammeru … |
+| Strieborný roh | items.md | 134-142 | Odnesený družinou; ďalšie vlastnosti a … |
+| Stránka z Manuálu golemov | items.md | 97-105 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
 | Súvisiace záznamy | lore.md | 224-230 |  |
 | Tajuplné tajomstvá | locations.md | 126-132 | Existencia a miesto nájdenia potvrdené;… |
@@ -75,13 +75,13 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Zdroje | hlbina.md | 62-70 |  |
 | Zdroje | lore.md | 231-243 |  |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
-| Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 41-49 | Darovaný družine; ďalší stav neznámy |
-| Zvitok kúzla Vyčerpanie | items.md | 32-40 | Darovaný družine; ďalší stav neznámy |
+| Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 43-51 | Darovaný družine; ďalší stav neznámy |
+| Zvitok kúzla Vyčerpanie | items.md | 34-42 | Darovaný družine; ďalší stav neznámy |
 | Zívajúci portál | locations.md | 87-93 | Potvrdené |
 | Čierne prúty – nositelia úradu | factions.md | 97-106 | Existencia úradu a jeho bývalých nosite… |
 | Čiernoprútova veža | locations.md | 66-72 | Potvrdené |
-| Čierny prút | items.md | 68-76 | Vajra Safahr ho nosí; podľa jej zistení… |
+| Čierny prút | items.md | 70-78 | Vajra Safahr ho nosí; podľa jej zistení… |
 | Šedá sila | factions.md | 87-96 | Existencia a postavenie potvrdené Gorim… |
 | Šedé ruky | factions.md | 77-86 | Existencia a základné postavenie potvrd… |
 | Štvrte a významné miesta | hlbina.md | 33-61 |  |
-| Železná Balorova lebka | items.md | 77-85 | Družina ju odniesla do Čiernoprútovej v… |
+| Železná Balorova lebka | items.md | 79-87 | Družina ju odniesla do Čiernoprútovej v… |

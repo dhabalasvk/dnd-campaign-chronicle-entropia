@@ -63,7 +63,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 ## Pravidlá registra
 
 - Kategóriu určuj podľa významu postavy v doteraz spracovaných zápisoch: opakovaný výskyt, vplyv na hlavné udalosti a dejové línie, dôležité väzby a dlhodobý význam. Neodvodzuj ju iba od moci, titulu alebo jednorazovej výraznej scény. Kategóriu pravidelne prehodnocuj; ID zostáva stabilné.
-- Pri každej NPC udržiavaj sekciu **Postoj k družine** podľa škály v projektových konvenciách. Postoj sa týka postoja NPC voči družine, nie názoru družiny na NPC.
+- Pri každej NPC udržiavaj sekciu **Postoj k družine** podľa škály v [pravidlách pre NPC záznamy](../00-project/format-npc.md#postoj-k-družine). Postoj sa týka postoja NPC voči družine, nie názoru družiny na NPC.
 
 - Každá NPC má vlastný Markdown súbor a jedinečné, stabilné ID vo formáte `npc-001`.
 - ID sa nikdy neprideľuje druhej postave ani nemení.

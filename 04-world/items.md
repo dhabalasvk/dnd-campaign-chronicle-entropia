@@ -2,6 +2,8 @@
 
 Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo stav družiny. Nie je to úplný inventár osobnej výbavy. Pri každom predmete sa podľa dostupných informácií uvádza jeho posledný známy držiteľ alebo umiestnenie; ak to zápisy neurčujú, zostáva údaj neznámy.
 
+Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte záznamov sveta](../00-project/format-world.md#items-itemsmd).
+
 ## Kvety z Myth Eithné
 
 - **Stav:** Gorim si ich odniesol; ďalší stav neznámy
@@ -181,12 +183,9 @@ Register zachytáva predmety, ktoré majú význam pre udalosti, záhady alebo s
 - **Stav:** Nájdený družinou; po tom, čo družina v sedení 038 nechala truhlicu za sebou pri odchode z Leomundovej chatky, ju Gorim v sedení 039 vyzdvihol a vrátil sa s ňou do lietajúceho kočiara.
 - **Držiteľ / umiestnenie:** Družina (Gorim ho naposledy vyzdvihol); ďalšie umiestnenie po odlete kočiara nie je známe.
 - **Známe účinky alebo vlastnosti:** Schránka, v ktorej bol Dráp uložený, bola vyložená runami s Antimagickým poľom, ktoré nedokázalo úplne zastaviť jeho moc. Kaltenovi a najmä Tristanovi pri pohľade na Dráp prišlo fyzicky zle. Gorim usúdil, že predchádzajúce závraty a bolesti hlavy spôsoboval Dráp; ide o jeho záver.
-- **Pôvod a história:** Družina ho našla v poslednej truhlici v pokladnici vraku Spelljammeru. Truhlica bola otvorená kľúčikom nájdeným v Beholderovom tele. Po prezretí Drápu ju Gorim opätovne zavrel a odniesol so sebou. V sedení 038 ju družina nechala za sebou pri odchode z Leomundovej chatky. V sedení 039 sa Gorim vrátil do chatky, truhlicu vyzdvihol a opätovne nastúpil do kočiara.
+- **Pôvod a história:** Družina ho našla v poslednej truhlici v pokladnici vraku Spelljammeru. Truhlica bola otvorená kľúčikom nájdeným v Beholderovom tele. Po prezretí Drápu ju Gorim opätovne zavrel a odniesol so sebou. V sedení 038 ju družina nechala za sebou pri odchode z Leomundovej chatky. V sedení 039 sa Gorim vrátil do chatky, truhlicu vyzdvihol a opätovne nastúpil do kočiara. Zmienky o ňom pred nájdením: v sedení 027 Simulacrum Tashy podľa Gorimovho zápisu tvrdilo, že vyslanci neznámeho kultu chcú vymeniť „Pazúr Revenancera“ za kópiu *Demonomiconu* a že artefakt dokáže na požiadanie vytvárať revenantov poslušných svojmu pánovi. Zápis výslovne neuvádza, či ide o ten istý predmet ako neskôr nazývaný Dráp; sedenie 030 hovorí o odovzdaní Drápu Revenancera Tashinmu Simulacru, čo zodpovedá dohode zo 027 (ide o interpretáciu). V sedení 032 sa družina dohodla, že ak Dráp získa, ponúkne ho skutočnej Tashe. V sedení 040 podľa Kaltenovho sprostredkovania mal Haruman získať Dráp pre Zariel, ktorá ho plánovala vymeniť u Tashy, no zlyhal; Zariel ponúkla družine výmenou za Dráp légiu diablov a Ssazaram požadoval Dráp výmenou za prepustenie Svenda.
 - **Súvisiace záznamy:** [Strieborný prsteň z vraku Spelljammeru](#strieborný-prsteň-z-vraku-spelljammeru); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md); [Urias, Balorova lebka a možné oslabenie obrany Hlbiny](../06-campaign/threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md)
-- **Zdroje:** [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md); [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
-
-Formát a pravidlá nových záznamov predmetov sú uvedené v [projektových konvenciách](../00-project/format-world.md#items-itemsmd).
-
+- **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md](../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md); [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md); [040-20.01.2022-Ssazaramove_ultimatum.md](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 ## Goristrov roh s neznámymi symbolmi
 
 - **Stav:** Odnesený družinou; ďalší stav neznámy
