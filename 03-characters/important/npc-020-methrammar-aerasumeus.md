@@ -37,5 +37,5 @@ Synovec Laeral Striebrorukej, muž s mnohými titulmi a podľa Gorimovho zápisu
 
 ## Zdroje
 
-- [007-18.02.2021-Den_blystivych_mecov.md](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
-- [008-26.02.2021-Methrammar_a_Ulkoria.md](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)

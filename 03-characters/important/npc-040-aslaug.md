@@ -37,7 +37,7 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 
 - **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavila a vysvetlila problém svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - **Eleint 27th, 1499 DR:** Družina jej potvrdila, že sa jej pokúsi pomôcť, a požiadala ju o sprostredkovanie stretnutia s Tashou. Aslaug napokon súhlasila aj s podporou družiny v prípadnom konflikte v hostinci. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- **Eleint 27th, 1499 DR:** Bojovala na streche hostinca Brechajúci démon a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- **Eleint 27th, 1499 DR:** Bojovala na streche hostinca Brechajúci démon a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 27th, 1499 DR:** Počas pokračujúceho boja na streche hostinca sa Aslaug snažila vytvoriť otvor v streche a pokračovala v boji proti zvyškom Ruagovej skupiny. Jej ďalší osud po odlete lietajúcej lode nie je známy. [Sedenie 035](../../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
 ## Otvorené otázky
@@ -54,5 +54,5 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 
 - [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
-- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)

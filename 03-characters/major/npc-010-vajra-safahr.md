@@ -72,8 +72,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Zdroje
 
-- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-- [007-18.02.2021-Den_blystivych_mecov.md](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
-- [019-30.06.2021-Grilovanie_u_Vajry.md](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)

@@ -45,4 +45,4 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 
 ## Zdroje
 
-- [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)

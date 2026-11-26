@@ -44,4 +44,4 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 
 ## Zdroje
 
-- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)

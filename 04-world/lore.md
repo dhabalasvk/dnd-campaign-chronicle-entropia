@@ -8,94 +8,94 @@ Pri každej položke sa zachováva pôvod informácie: pozorovanie, tvrdenie kon
 
 ### Pôvod Kaltena a Tristana
 
-- **Stav:** Informácia potvrdená používateľom
+- **Stav:** Potvrdené používateľom (24. 11. 2026)
 - **Popis:** Kalten a Tristan prišli na Faerûn z iného sveta, ktorý sa volá **Asterion**. V Asterione existuje odlišný panteón bohov. Kalten je paladinom **Lamiusa**, boha z tohto panteónu; Lamius na Faerûne neexistuje. Preto Gorim v sedení 005 prirovnal Tyrův chrám v Hlbine k „tunajšej verzii jeho Lamiusa“.
 - **Súvisiace záznamy:** [Družina](../03-characters/party.md)
-- **Zdroje:** Používateľovo upresnenie z 24. 11. 2026; [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Zdroje:** Používateľovo upresnenie z 24. 11. 2026; [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ### Barovia
 
-- **Stav:** Potvrdená ako miesto predchádzajúcich udalostí družiny
+- **Stav:** Potvrdené; miesto predchádzajúcich udalostí družiny
 - **Popis:** Kalten a Tristan spolu s Gorimom družine rozprávali o temných entitách väznených v Barovii. Dostupné záznamy v tejto časti kroniky neposkytujú úplný opis Barovie ani väznených entít.
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Zdroje:** [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ### Hád
 
-- **Stav:** Informácia sprostredkovaná Elminsterom; vstup družiny do Hádu zaznamenaný
+- **Stav:** Tvrdenie; informácia sprostredkovaná Elminsterom; vstup družiny do Hádu zaznamenaný
 - **Popis:** Podľa Elminsterových informácií by sa Tasha/Iggwilv mala zdržiavať v Háde, kde sa venuje démonológii. Eleint 25th, 1499 DR družina otvorila portál, ktorý mal viesť priamo k nej. Po prechode sa však ocitla v cele v neznámej kamennej veži na skalnom brale. Družina neskôr preskúmala časť veže, našla mučiareň a za otočnou sochou Demogorgona odhalila kamennú bránu s ochrannými runami. Sorikin, elf zachránený družinou, tvrdil, že kedysi prišiel do tejto veže s cieľom zabiť Tashu; jeho svedectvo nepotvrdzuje, že Tasha vežu vlastní alebo sa v nej nachádza. Presná poloha veže ani miesto pobytu Iggwilv nie sú potvrdené. Sorikin uviedol, že obyvatelia prírodnej sféry v tejto krajine vydržia len niekoľko mesiacov, kým ich nezlomí, a aj to iba tí najodolnejší; ide o jeho tvrdenie, nie o nezávisle potvrdenú vlastnosť Hádu.
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021-22.07.2021-Cez_demonov_za_zachranou_elfa.md](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
+- **Zdroje:** [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [021](../01-source-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [022](../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [028](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
 
 ## Mágia a magické javy
 
 ### Gorimovo väznenie v Halagare
 
-- **Stav:** Informácia potvrdená používateľom
+- **Stav:** Potvrdené používateľom (24. 11. 2026)
 - **Popis:** Gorim bol približne tisíc rokov väznený v Halagare pomocou kúzla *Uväznenie* (*Imprisonment*). Družina ho vyslobodila pred udalosťami zachytenými v ďalších zápisoch kampane. Starší zdrojový zápis zachytáva jeho vyslobodenie, nie však dĺžku ani presný spôsob väznenia.
 - **Súvisiace záznamy:** [Halagar](locations.md#halagar); [Družina](../03-characters/party.md)
-- **Zdroje:** Používateľovo upresnenie z 24. 11. 2026; [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- **Zdroje:** Používateľovo upresnenie z 24. 11. 2026; [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 
 ### Ochrana Myth Eithné
 
 - **Stav:** Potvrdené pozorovanie
 - **Popis:** Zlatá brána Myth Eithné bola osadená v živom plote. Družina narazila na ochrannú bariéru, ktorá zabránila Tristánovej sove aj Gorimovmu Trebbeho oku preniknúť na druhú stranu.
 - **Súvisiace záznamy:** [Myth Eithné](locations.md#myth-eithné)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ### Zhmotňovanie túžob v Myth Eithné
 
 - **Stav:** Tvrdenie / Gorimovo pozorovanie
 - **Popis:** Gorim uvádza, že sa na tomto mieste zhmotňujú veci, po ktorých človek túži. Ako príklad spomína Kraganovu túžbu po alkohole.
 - **Súvisiace záznamy:** [Kragan](../03-characters/minor/npc-006-kragan.md); [Myth Eithné](locations.md#myth-eithné)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ### Baelnorn
 
 - **Stav:** Domnienka
 - **Popis:** Po stretnutí s nemŕtvym strážcom pri bráne Gorim usúdil, že ide o baelnorna – elfského ochrancu posvätných miest. Zápis neuvádza nezávislé potvrdenie tejto identifikácie.
 - **Súvisiace záznamy:** [Korith Isken](../03-characters/important/npc-005-korith-isken.md); [Myth Eithné](locations.md#myth-eithné)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ### Nepravidelnosti pri teleportácii
 
 - **Stav:** Potvrdené udalosti; príčina neznáma
 - **Popis:** Pri teleportácii z Halagaru sa družina ocitla v neznámom medzipriestore a následne na neznámom mieste. Gorim sa domnieval, že tvory prázdnoty mohli družinu zachytiť počas prenosu, no spôsob, akým by to dosiahli, nepoznal. Pri neskoršom prenose z Myth Eithné do Hlbiny družina opäť na niekoľko sekúnd uviazla v ničote.
 - **Súvisiace záznamy:** [Tvory prázdnoty](factions.md#tvory-prázdnoty); [Aktívne dejové línie](../06-campaign/active-threads.md)
-- **Zdroje:** [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Zdroje:** [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ### Požehnanie „blessing of wound closure“
 
 - **Stav:** Potvrdené
 - **Popis:** Neznámy honosne odetý elf z Myth Eithné udelil družine požehnanie označené v zápise ako „blessing of wound closure“. Jeho presné mechanické účinky nie sú v týchto sedeniach opísané.
 - **Súvisiace záznamy:** [Neznámy elf z Myth Eithné](../03-characters/minor/npc-007-neznamy-elf-z-myth-eithne.md)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ### Samoopravujúca sa hradba Čiernoprútovej veže
 
 - **Stav:** Potvrdené pozorovanie
 - **Popis:** Po boji si Tristan všimol poškodenie na hradbe komplexu. Niečo prerazilo stenu zvnútra von, no múr sa pred očami družiny postupne automaticky opravoval.
 - **Súvisiace záznamy:** [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Zdroje:** [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ### Neznáma podstata diabla pri útoku na vežu
 
 - **Stav:** Domnienka
 - **Popis:** Po smrti sa diabol s kožatými krídlami rozpadol. Gorim usúdil, že to možno nebol skutočný diabol, ale niečo, čo iba prijalo jeho podobu. Táto interpretácia nie je potvrdená.
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Zdroje:** [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ### Vajrine magické schopnosti
 
 - **Stav:** Domnienka
 - **Popis:** Gorim z jej zásahu vyvodzoval možnú špecializáciu na evokáciu alebo vrodenú schopnosť čarovať. Uvažoval aj o tom, či nie je čarodejkou namiesto kúzelníčky. Ide výhradne o Gorimove dohady.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md)
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Zdroje:** [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ### Nebezpečenstvo teleportačných kúziel
 
 - **Stav:** Tvrdenie pripísané Vajre Safahr
 - **Popis:** Vajra družine oznámila, že tvory prázdnoty sa podľa jej poznatkov vrhajú na každého, kto použije teleportačné kúzlo. Gorim na základe rozhovoru usúdil, že jeho pôvodná teória o cielenej prenasledovateľskej činnosti voči družine zrejme nebola správna. Nie je známe, či sa rovnaké nebezpečenstvo týka aj kúziel ako Mlžný krok alebo Dimenzionálna brána.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tvory prázdnoty](factions.md#tvory-prázdnoty)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Zdroje:** [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ### Pravidlá používania mágie v Hlbine
 
@@ -109,25 +109,25 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 ### Dusivé spóry v podzemí
 
-- **Stav:** Pozorované javy potvrdené; pôvod a povaha spór neznáme
+- **Stav:** Potvrdené; pozorované javy; pôvod a povaha spór neznáme
 - **Popis:** V dome sklárskeho majstra sa nachádzala agresívna pleseň, pri ktorej dotyku sa uvoľňovali oblaky dusivých spór. V stokách družina narazila na spóry, ktoré sa podobali tým z domu. Usádzali sa v Gorimovej rane a začali ju rozožierať. Ocot z alchymistického džbánu pôsobil lepšie než čistá voda, no ranu napokon vyliečil Kalten. Spóry sa postupne hromadili vo vzduchu a obmedzovali dohľad. Tristan pozoroval, že sa vyhýbajú ohňu z lampáša a pochodne. Nie je potvrdené, či ide o ten istý druh spór alebo či majú spoločný pôvod. V sedení 017 Gorim zistil, že spóry v danej oblasti stúpajú zo zelenej vody.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016-27.05.2021-Od_Chuulov_az_k_sporam.md](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); ${srcLink}
+- **Zdroje:** [015](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); ${srcLink}
 
 ## História a významné udalosti
 
 ### Povstanie proti vládcom Hlbiny
 
-- **Stav:** Historické udalosti podľa rozprávania Vajry Safahr
+- **Stav:** Tvrdenie; historické udalosti podľa rozprávania Vajry Safahr
 - **Popis:** Podľa Vajry sa v čase, keď bol Samark Čiernym prútom, pokúsil rebelantský mág zvrhnúť vládu lordov a odovzdať moc mágom. Samark počas konfliktu zahynul a Vajra padla do zajatia. Po vyslobodení sa Vajra pomstila vodcovi povstania pomocou kúzla „spektrálni vlci čierneho lovu“, ktoré ho zabilo a ukončilo rebéliu. Tieto podrobnosti pochádzajú z Vajrinho rozprávania a nie sú zatiaľ nezávisle overené.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Samark](../03-characters/minor/npc-017-samark.md)
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
 ### Vanrak a rod Alathene Mesačného svitu
 
 - **Stav:** Tvrdenie sprostredkované Uriamom
 - **Popis:** Jeden z predkov Alathene, Vanrak, podľa Uriama zavrhol Selune a obrátil sa na Shar. Vybudoval si armádu žoldnierov. Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu. Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu; pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune. Útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť. Útoky napokon prestali, no Vanrakov osud zostal neznámy. Uriam uviedol, že sa to stalo približne pred 300 rokmi. Podľa Uriamovho rozprávania má rod aj ďalšie zvláštnosti: majetok dedí vždy niekto žijúci mimo mesta a rodina dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude. Tieto informácie nie sú nezávisle potvrdené.
-- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 ## Náboženstvá a božstvá
 
@@ -136,14 +136,14 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 - **Stav:** Tvrdenie Koritha Iskena
 - **Popis:** Korith Isken predstavil Myth Eithné ako legendárne elfské mesto, kam chodia odpočívať duše elfských hrdinov.
 - **Súvisiace záznamy:** [Myth Eithné](locations.md#myth-eithné); [Korith Isken](../03-characters/important/npc-005-korith-isken.md)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ### Corellon Larethian
 
-- **Stav:** Informácia získaná pri návšteve Seldarinského chrámu
+- **Stav:** Tvrdenie; informácia získaná pri návšteve Seldarinského chrámu
 - **Popis:** Kalten a Tristan sa pri soche elfa v Seldarinskom chráme dozvedeli, že ide o Corellona Larethiana, najvyššieho elfského boha.
 - **Súvisiace záznamy:** [Seldarinský chrám](locations.md#seldarinský-chrám)
-- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+- **Zdroje:** [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 
 ### Lamius, Tyr, Selune a Shar
 
@@ -157,36 +157,36 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 ### Deformovaní humanoidi z prázdnoty
 
-- **Stav:** Gorimova identifikácia tvorov; ich presná totožnosť a súvislosti neznáme
+- **Stav:** Domnienka; Gorimova identifikácia tvorov; ich presná totožnosť a súvislosti neznáme
 - **Popis:** V knižnici domu sklárskeho majstra družina narazila na zdeformovaných humanoidov, z ktorých dvaja mali obludné rozmery. Gorim ich identifikoval ako tvory žijúce v prázdnote medzi hviezdami, ktoré boli pritiahnuté do prírodnej sféry a ukotvené v ľuďoch. Podľa jeho poznatkov ich ukotvenie po niekoľkých hodinách zmenilo na monštrá. Zápis nepotvrdzuje, či ide o tú istú skupinu alebo druh ako už známe tvory prázdnoty.
 - **Súvisiace záznamy:** [Tvory prázdnoty](factions.md#tvory-prázdnoty); [Aktívne dejové línie](../06-campaign/active-threads.md)
-- **Zdroje:** [014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
+- **Zdroje:** [014](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
 
 
 ### Mäsovitá bytosť z väzenskej cely
 
-- **Stav:** Pozorovanie družiny; Gorimova identifikácia nie je nezávisle potvrdená
+- **Stav:** Potvrdené; pozorovanie družiny; Gorimova identifikácia nie je nezávisle potvrdená
 - **Popis:** V jednej z väzenských ciel v neznámej veži v Háde družina cez pozorovací senzor zazrela nechutnú mäsovitú bytosť s množstvom očí. Bytosť si zjavne všimla, že ju družina pozoruje. Gorim ju podľa svojich znalostí označil za bytosť obývajúcu priestor medzi hviezdami. Po oslobodení prenasledovala družinu chodbami veže; Gorim ju na chvíľu zadržal kúzlom *Silová stena*. Družina neskôr sledovala jej stopu cez štyri podzemné podlažia. Na prízemí bola bytosť spolu so slizovitými sprievodcami porazená. Jej presná totožnosť, schopnosti ani prípadná súvislosť s deformovanými humanoidmi z domu sklárskeho majstra nie sú známe.
 - **Súvisiace záznamy:** [Neznáma veža v Háde](locations.md#neznáma-veža-v-háde); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
+- **Zdroje:** [023](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
 
-### Tasha/Iggwylv, Demonomicon a démonova schránka
+### Tasha/Iggwilv, Demonomicon a démonova schránka
 
-- **Stav:** Informácie sprostredkované Elminsterom; spojenie rukopisov podporené Tristanovým pozorovaním
-- **Popis:** Pri porovnaní textu na schránke, v ktorej bol predtým väznený démon, s originálnym *Demonomiconom* Tristan usúdil, že oba texty písala rovnaká ruka. Elminster s tým súhlasil a podľa svojich informácií označil Natashu aka Tashu aka Iggwylv za autorku knihy a osobu, ktorá démona spútala. Podľa Elminstera Tasha nikdy neprebývala na Faerûne a v súčasnosti by sa mala zdržiavať v Háde, kde sa venuje démonológii. V minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nie sú známe.
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Stav:** Tvrdenie; informácie sprostredkované Elminsterom; spojenie rukopisov podporené Tristanovým pozorovaním
+- **Popis:** Pri porovnaní textu na schránke, v ktorej bol predtým väznený démon, s originálnym *Demonomiconom* Tristan usúdil, že oba texty písala rovnaká ruka. Elminster s tým súhlasil a podľa svojich informácií označil Natashu aka Tashu aka Iggwilv za autorku knihy a osobu, ktorá démona spútala. Podľa Elminstera Tasha nikdy neprebývala na Faerûne a v súčasnosti by sa mala zdržiavať v Háde, kde sa venuje démonológii. V minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nie sú známe.
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Urias](../03-characters/major/npc-011-urias.md); [Elminster](../03-characters/major/npc-014-elminster.md); [Aktívne dejové línie](../06-campaign/active-threads.md)
+- **Zdroje:** [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ### Neznámy démon v tele Kasvina
 
-- **Stav:** Stretnutie a porážka potvrdené; pôvod a identita neznáme
+- **Stav:** Potvrdené; stretnutie a porážka; pôvod a identita neznáme
 - **Popis:** Počas útoku v Tajuplných tajomstvách sa z tela zavraždeného gnóma vynoril démon, ktorého družina porazila. Predtým bol podľa následného zistenia družiny spútaný v schránke. Jeho meno ani ďalší pôvod nie sú v zápisoch uvedené.
 - **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md); [Demonomicon](items.md#demonomicon)
-- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Zdroje:** [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 ### Premeny väzňov a zelená voda
 
-- **Stav:** Pozorovanie družiny a tvrdenia oslobodených väzňov; príčina neznáma
+- **Stav:** Tvrdenie; pozorovanie družiny a tvrdenia oslobodených väzňov; príčina neznáma
 - **Popis:** V podzemí sa nachádza nazelenalo svietiaca voda, z ktorej podľa Gorimovho pozorovania stúpajú spóry. Oslobodení väzni tvrdili, že ľudia odvedení k tejto vode sa vracajú premenení a s červeným prísvitom v očiach. Podľa ich slov pri vode sídli niekto, kto premeny spôsobuje. Gorim pomocou Trebbeho oka zazrel v oblasti pri vode prastarého bledého Illithida s ťažkou knihou a usúdil, že by mohol byť za premeny zodpovedný. Totožnosť Illithida ani jeho zodpovednosť však nie sú potvrdené. V tej istej oblasti videl tri modré slaady pri mŕtvolách tvorov podobných elfom, ktoré označil za Shadar-kai, ďalšie bytosti známe z domu sklárskeho majstra a obrovského pavúka s veľkými potomkami. V priľahlej jaskyni družina našla dvoch mŕtvych myconidov a zvýšenú koncentráciu spór. Ich smrť pripísal Gorim plesni podľa ich stavu.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
 - **Zdroje:** [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
@@ -194,32 +194,32 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 ### Agralak a jemu podobní Illithidi
 
-- **Stav:** Tvrdenia sprostredkované Lorinthom; nezávisle nepotvrdené
+- **Stav:** Tvrdenie; sprostredkované Lorinthom; nezávisle nepotvrdené
 - **Popis:** Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý vládne veľkou mocou nad mysľou. Podľa jeho slov existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú so svetom nebezpečné plány. Lorinth tieto informácie získal od tajomného neznámeho, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina sa s Agralakom nestretla a tieto informácie zatiaľ nemá ako nezávisle overiť. Nie je potvrdené ani to, že Agralak je totožný s prastarým bledým Illithidom, ktorého Gorim zazrel cez Trebbeho oko.
 - **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Lorinthov tajomný zadávateľ a Agralak](../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)
-- **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Zdroje:** [018](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
 
 ### Spelljammer nad hostincom Brechajúci démon
 
-- **Stav:** Pozorovanie lode a Illithidov potvrdené kronikárskym záznamom; následná havária potvrdená sedením 035
+- **Stav:** Potvrdené; pozorovanie lode a Illithidov podľa kronikárskeho záznamu; následná havária podľa sedenia 035
 - **Popis:** Nad hostincom Brechajúci démon sa nachádzala približne sto stôp dlhá lietajúca loď označovaná ako Spelljammer, ktorú riadili Illithidi. Z lode visel na strechu hostinca povrazový rebrík. Kronikársky záznam uvádza, že Illithidi zotročili Ruaga Alendara a jeho skupinu a ovládali ich prostredníctvom obojkov. Jeden vlkodlak a ďalší členovia tejto skupiny sa pokúšali dostať na loď. Drevené trosky nájdené družinou deň predtým v ľadovej pustine pochádzali z tejto lode. V sedení 035 sa Svetlonoši dostali na palubu a zničili obrovský mozog, ktorý Gorim považoval za pravdepodobné centrum nervovej sústavy plavidla. Po jeho zničení loď stratila kontrolu, narazila do stromov a havarovala. Presné miesto dopadu ani ďalší osud lode, jej posádky a Svetlonošov nie sú známe.
 - **Súvisiace záznamy:** [Brechajúci démon](locations.md#brechajúci-démon); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
+- **Zdroje:** [034](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
 ### Linnormy v močiaroch Hádu
 
-- **Stav:** Pozorovanie dvoch tvorov potvrdené zápisom družiny; ich presná totožnosť a vzájomný vzťah neznáme
+- **Stav:** Potvrdené; pozorovanie dvoch tvorov podľa zápisu družiny; ich presná totožnosť a vzájomný vzťah neznáme
 - **Popis:** Po havárii Spelljammeru v močarine družina cez Sovičku pozorovala obrovského hadovitého jaštera s dvoma hlavami, ktorého zápis označuje ako linnorma. Gorimov opis ho charakterizuje ako prastarého a nebezpečného, rozmermi porovnateľného s najmocnejšími drakmi. Tvor po krátkom čase od vraku odišiel. Neskôr sa k lodi priblížil druhý linnorm, podstatne menší a mladší, ktorý vošiel dovnútra vraku. V sedení 037 družina pozorovala ďalšie linnormy, ktoré sa priblížili k vraku. Gorim v tom istom zápise uviedol, že linnormy sú potomkami Nidhogga; ide o informáciu zaznamenanú v jeho rozprávaní, nie o nezávisle overený poznatok. Vzájomné vzťahy pozorovaných tvorov nie sú známe.
 - **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
+- **Zdroje:** [036](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
 
 ### Yggdrasil a Nidhogg
 
-- **Stav:** Yggdrasil identifikovaný Gorimom podľa pozorovanej siluety; ďalšie uvedené vlastnosti sú informácie z jeho zápisu
+- **Stav:** Domnienka; Yggdrasil identifikovaný Gorimom podľa pozorovanej siluety; ďalšie uvedené vlastnosti sú informácie z jeho zápisu
 - **Popis:** Po opustení vraku Spelljammeru družina na horizonte pozorovala siluetu gigantického stromu, ktorú Gorim identifikoval ako legendárny Yggdrasil. V zápise uviedol, že jeho korene neustále požiera had Nidhogg a že linnormy sú jeho potomstvo. Strom sa podľa Gorimovho opisu vyznačuje vlastnou gravitáciou a v jeho korunách sa údajne nachádzajú portály do všetkých svetov. Družina pozorovala iba siluetu stromu; portály ani Nidhogga priamo nevidela. Informácie o Nidhoggovi, pôvode linnormov a portáloch sú zaznamenané ako poznatky uvedené v Gorimovom zápise, nie ako nezávisle overené skutočnosti.
 - **Súvisiace záznamy:** [Linnormy v močiaroch Hádu](#linnormy-v-mo%C4%8Diaroch-h%C3%A1du); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
+- **Zdroje:** [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
 
 ## Súvisiace záznamy
 
@@ -230,13 +230,13 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 ## Zdroje
 
-- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
-- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
-- [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-- [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
-- [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+- [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)

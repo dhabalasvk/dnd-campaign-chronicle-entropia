@@ -39,4 +39,4 @@ Po rozbití flakónika prehovoril k družine. Poskytol informácie o Kasvinovom 
 
 ## Zdroje
 
-- [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- [010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)

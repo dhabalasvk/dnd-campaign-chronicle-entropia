@@ -48,4 +48,4 @@ Kalten sa s ním pokúšal nadviazať komunikáciu cez dvere cely a zisťoval, �
 
 ## Zdroje
 
-- [024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
+- [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)

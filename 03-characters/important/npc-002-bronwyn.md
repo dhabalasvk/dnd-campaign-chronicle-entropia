@@ -39,6 +39,6 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 
 ## Zdroje
 
-- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-- [008-26.02.2021-Methrammar_a_Ulkoria.md](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)

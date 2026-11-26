@@ -47,4 +47,4 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 
 ## Zdroje
 
-- [030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040-20.01.2022-Ssazaramove_ultimatum.md](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)

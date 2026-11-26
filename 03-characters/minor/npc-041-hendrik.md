@@ -34,7 +34,7 @@ V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspe�
 
 - **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavil ako vodca skupiny dobrodruhov z Baldurovej brány uviaznutej v Háde. Opísal jej neúspešnú výpravu a túžbu dostať sa domov. [Sedenie 032](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - **Eleint 27th, 1499 DR:** Gorim ho pristihol pri rozhovore s drowkou. Hendrik priznal, že zvažoval podporu druhej strany v očakávanom konflikte. Po prezretí poškodenej Kubickej brány jeho skupina prisľúbila podporu družine. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- **Eleint 27th, 1499 DR:** Hendrikovi muži spolu s Aslaug zahnali zvyšok Ruagovej skupiny na ústup. [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- **Eleint 27th, 1499 DR:** Hendrikovi muži spolu s Aslaug zahnali zvyšok Ruagovej skupiny na ústup. [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - **Eleint 27th, 1499 DR:** Hendrikovi muži pokračovali v boji proti zvyškom Ruagovej skupiny na streche hostinca Brechajúci démon. O Hendrikovej osobnej účasti ani ďalšom osude jeho skupiny po odlete lode zápis nič neuvádza. [Sedenie 035](../../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
 ## Otvorené otázky
@@ -50,5 +50,5 @@ V sedení 032 sa rozprával s družinou o svojom uviaznutí v Háde a o neúspe�
 ## Zdroje
 
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
-- [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
-- [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+- [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)

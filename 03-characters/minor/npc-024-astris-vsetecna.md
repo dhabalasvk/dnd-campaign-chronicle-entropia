@@ -44,5 +44,5 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 
 ## Zdroje
 
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
-- [012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)

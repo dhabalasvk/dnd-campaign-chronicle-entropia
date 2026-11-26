@@ -61,12 +61,12 @@ Medzi charakteristické prvky mesta patria veľká aréna, chrámy ľudských bo
 
 ## Zdroje
 
-- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
-- [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-- [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
-- [008-26.02.2021-Methrammar_a_Ulkoria.md](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
-- [009-11.03.2021-Tajuplne_tajomstva.md](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+- [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- [008](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 
 ## Súvisiace záznamy
 

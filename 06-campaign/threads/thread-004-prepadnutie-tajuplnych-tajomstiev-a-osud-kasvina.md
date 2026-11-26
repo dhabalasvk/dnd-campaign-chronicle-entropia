@@ -18,4 +18,4 @@
   - Čo znamená Xanariova zmienka o „niečom väčšom“?
   - Čo sa stalo s ostatnými predmetmi z obchodu?
 - **Súvisiace záznamy:** [Kasvin Čiernoruký](../../03-characters/important/npc-021-kasvin-ciernoruky.md); [Zaryx](../../03-characters/minor/npc-022-zaryx.md); [Xanarius](../../03-characters/important/npc-023-xanarius.md); [Tajuplné tajomstvá](../../04-world/locations.md#tajuplné-tajomstvá); [Register predmetov](../../04-world/items.md)
-- **Zdroje:** [009-11.03.2021-Tajuplne_tajomstva.md](../../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [009](../../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)

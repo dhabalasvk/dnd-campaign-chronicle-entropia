@@ -345,6 +345,74 @@ def check_threads():
                 warn("06-campaign/INDEX.md is stale: %s not listed - run `python scripts/build_indexes.py`" % p.name)
 
 
+def _strip_link_noise(text: str) -> str:
+    """Remove fenced code, link targets and link texts that are file names, so only prose is checked."""
+    t = mask_fences(text)
+    t = re.sub(r"\]\((?:[^()\s\n]|\([^()\n]*\))+\)", "](…)", t)
+    return re.sub(r"\[[^\]\n]*\.md\]", "[…]", t)
+
+
+def check_glossary():
+    gl = ROOT / "00-project" / "glossary.md"
+    if not gl.exists():
+        return
+    banned = {}
+    for line in read(gl).splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if line.startswith("|") and len(cells) >= 2 and cells[0] not in ("Kanonický tvar", "---", ""):
+            if set(cells[0]) <= set("-: "):
+                continue
+            for v in re.split(r"\s*,\s*", cells[1]):
+                if v:
+                    banned[v] = cells[0]
+    if not banned:
+        return
+    for p in md_files(exclude_top=("00-project", "01-source-sessions", "02-corrected-sessions", "scripts")):
+        if p.name == "INDEX.md":
+            continue
+        text = _strip_link_noise(read(p))
+        for no, line in enumerate(text.split("\n"), 1):
+            for v, canon in banned.items():
+                if re.search(r"(?<!\w)%s(?!\w)" % re.escape(v), line):
+                    warn("%s:%d uses '%s'; canonical form is '%s' (00-project/glossary.md)" % (rel(p), no, v, canon))
+
+
+WORLD_LABELS = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnienka", "Neznáme", "Rozpor")
+
+
+def check_world_labels():
+    """Entries in locations/factions/lore must start their **Stav:** with an evidence label (items.md is exempt)."""
+    for f, lvl in (("locations", "## "), ("factions", "## "), ("lore", "### ")):
+        p = ROOT / "04-world" / ("%s.md" % f)
+        if not p.exists():
+            continue
+        text = mask_fences(read(p))
+        for b in re.split(r"(?m)^(?=#{2,3}\s)", text):
+            if not b.startswith(lvl):
+                continue
+            title = b.split("\n", 1)[0][len(lvl):].strip()
+            m = re.search(r"\*\*Stav:\*\*\s*([^\n]+)", b)
+            if not m:
+                continue  # pointer/cross-reference entries have no evidence label
+            if not any(m.group(1).strip().startswith(l) for l in WORLD_LABELS):
+                warn("04-world/%s.md: entry '%s' - Stav does not start with an evidence label (%s)"
+                     % (f, title, " / ".join(WORLD_LABELS)))
+
+
+DATE_RE = re.compile(r"\d{1,2}\.\s?\d{1,2}\.\s?\d{4}")
+USER_STMT = re.compile(r"(potvrd\w+|upresn\w+|doplnil|poskytol|výslovne potvrdil)\s+(?:to\s+)?používateľ\w*|používateľ\w*\s+(?:upresn\w+|potvrd\w+|doplni\w+|poskytol)|potvrden\w+\s+používateľ\w*|potvrdenia používateľa|používateľov\w+\s+upresnen\w+", re.I)
+
+
+def check_user_statements():
+    """Statements 'confirmed by the user' need a date (rules.md R3). Generic rule texts are skipped."""
+    for p in md_files(exclude_top=("00-project", "01-source-sessions", "02-corrected-sessions", "scripts")):
+        if p.name in ("INDEX.md", "party.md"):
+            continue
+        for no, line in enumerate(mask_fences(read(p)).split("\n"), 1):
+            if USER_STMT.search(line) and not DATE_RE.search(line) and "sub>" not in line:
+                warn("%s:%d statement from the user without a date (add 'DD. MM. YYYY'; see rules.md R3)" % (rel(p), no))
+
+
 def check_line_endings():
     """Warn about CRLF in what Git stores (index), not in the Windows working tree.
 
@@ -398,6 +466,9 @@ def main():
     check_timeline()
     check_world_sources()
     check_threads()
+    check_glossary()
+    check_world_labels()
+    check_user_statements()
     check_line_endings()
     for m in warnings:
         print("WARNING  " + m)

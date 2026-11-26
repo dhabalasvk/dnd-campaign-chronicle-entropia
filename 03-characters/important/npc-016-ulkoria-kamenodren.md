@@ -43,5 +43,5 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 
 ## Zdroje
 
-- [006-10.02.2021-Mnohe_stretnutia.md](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
-- [008-26.02.2021-Methrammar_a_Ulkoria.md](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)

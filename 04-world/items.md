@@ -11,7 +11,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Kvety, ktoré Gorim spoznal z Myth Drannoru. Odtrhol si ich na pamiatku a ako potenciálny kotevný predmet pre teleportáciu.
 - **Pôvod a história:** Čistina pri Myth Eithné; Gorim ich predtým videl rásť v Myth Drannore.
 - **Súvisiace záznamy:** [Myth Eithné](locations.md#myth-eithné); [Myth Drannor](locations.md#myth-drannor)
-- **Zdroje:** [002-03.01.2021-Myth_Eithne.md](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
 ## Palica Khelbena Arunsuna
 
@@ -20,7 +20,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Gorim ju označil ako palicu Khelbena Arunsuna.
 - **Pôvod a história:** Gorim uvádza Khelbena Arunsuna ako zakladateľa Čiernoprútovej veže. Ďalšie okolnosti nie sú známe.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- **Zdroje:** [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 
 ## Helm of Brilliance
 
@@ -29,7 +29,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Prilba mu umožňuje zosielať kúzla. Počas boja v podzemí Čiernoprútovej veže ju použil na zoslanie steny ohňa.
 - **Pôvod a história:** V dostupných zápisoch neuvedené.
 - **Súvisiace záznamy:** [Tristan – prehľad družiny](../03-characters/party.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); používateľovo upresnenie z 24. 11. 2026
 
 ## Zvitok kúzla Vyčerpanie
 
@@ -38,7 +38,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Zvitok s kúzlom, ktoré Gorim označil za nekromantické. Názov je v zápise „Vyčerpanie“; presná identifikácia ani ďalšie vlastnosti nie sú rozvedené.
 - **Pôvod a história:** Darovala ho Alathene Mesačný svit po tom, čo družina pomohla ubrániť jej vilu.
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
-- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Zvitok kúzla Abi-dalzimovo strašlivé sucho
 
@@ -47,7 +47,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Zvitok s kúzlom, ktoré Gorim označil za nekromantické.
 - **Pôvod a história:** Darovala ho Alathene Mesačný svit po tom, čo družina pomohla ubrániť jej vilu.
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
-- **Zdroje:** [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 ## Lebka Balora
 
@@ -56,7 +56,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Gorim poznamenal, že získanie lebky Balora je mimoriadne náročné, pretože Balor po smrti exploduje.
 - **Pôvod a história:** Gorim dodal, že je „od toho Uriasa“. Presný význam tejto poznámky nie je vysvetlený.
 - **Súvisiace záznamy:** [Urias](../03-characters/major/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- **Zdroje:** [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 
 ## Kubická brána
 
@@ -64,8 +64,8 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Držiteľ / umiestnenie:** Družina (posledný známy držiteľ; konkrétny držiteľ neurčený)
 - **Známe účinky alebo vlastnosti:** Magický predmet umožňujúci cestovanie do iných rovín existencie.
 - **Pôvod a história:** Kalten ho Eleint 20th, 1499 DR odovzdal Vajre ako kráľovský dar. Jeho ďalší pôvod a vlastnosti nie sú uvedené. Vajra neskôr súhlasila, že poskytne družine Kubickú bránu na cestu za Iggwilv. Eleint 25th, 1499 DR Gorim ju použil na otvorenie portálu do Hádu; po prechode ju našiel v kúte cely. Eleint 27th, 1499 DR zistil, že je teplá a poškodená, pravdepodobne následkom netradične vysokého odporu pri otváraní brány medzi sférami. Podľa Gorimovho odhadu je šanca 50 na 50, že neprežije najbližšie otvorenie; prípadné ďalšie vytvorenie brány bude mať podľa jeho odhadu likvidačné následky s pravdepodobnosťou 3 ku 1.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md)
-- **Zdroje:** [006-10.02.2021-Mnohe_stretnutia.md](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [013-22.04.2021-Prekvapenie_pri_veceri.md](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md)
+- **Zdroje:** [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [013](../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [033](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 
 ## Čierny prút
 
@@ -74,7 +74,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny. Podľa udalostí v Čiernoprútovej veži jej oslabenie môže ovplyvňovať aj schopnosť ovládať staré Khelbenove konštrukty.
 - **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Po útoku strážnych golemov vo výsluchovej miestnosti Gorim usúdil, že Čierny prút stratil takmer všetku svoju moc. Príčina slabnutia ani spôsob nápravy zatiaľ nie sú známe.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
-- **Zdroje:** [007-18.02.2021-Den_blystivych_mecov.md](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [019-30.06.2021-Grilovanie_u_Vajry.md](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [019](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 ## Železná Balorova lebka
 
@@ -83,7 +83,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Podľa Vajrinho preskúmania slúžila na uchovávanie duší bývalých Čiernych prútov. Podľa jej zistení tým Čierny prút postupne strácal svoju moc. V lebke sa ampulka nenachádzala.
 - **Pôvod a história:** Družina ju našla v skladisku Tajuplných tajomstiev. Zaryx upozornil, že ju útočníci hľadali. Družina našla dôkazy, že ampulka bola vybratá len nedávno. Gorim spája pôvod lebky s Uriasom, ale presný vzťah nie je potvrdený.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Urias](../03-characters/major/npc-011-urias.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Flakónik s esenciou Xanaria
 
@@ -92,7 +92,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Obsahoval esenciu, ktorá sa predstavila ako Xanarius *volačo-volačo* Veľký.
 - **Pôvod a história:** Nájdený v hromade predmetov v skladisku Tajuplných tajomstiev. Podľa Xanariovho tvrdenia ho Kasvin predtým vyextrahoval z dýky pomocou zariadenia, ktoré vyrobil.
 - **Súvisiace záznamy:** [Xanarius](../03-characters/important/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md)
-- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Stránka z Manuálu golemov
 
@@ -101,7 +101,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Stránka popísaná záhadným písmom, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*.
 - **Pôvod a história:** Tristan ju našiel pod posteľou v Kasvinovej pracovni a spálni.
 - **Súvisiace záznamy:** [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md)
-- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Dýka s esenciou Xanaria
 
@@ -110,16 +110,16 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Podľa Xanariovho tvrdenia v nej bola usídlená jeho esencia.
 - **Pôvod a história:** Kasvin mal podľa Xanaria pomocou vlastného zariadenia esenciu z dýky vyextrahovať.
 - **Súvisiace záznamy:** [Xanarius](../03-characters/important/npc-023-xanarius.md); [Kasvin Čiernoruký](../03-characters/important/npc-021-kasvin-ciernoruky.md)
-- **Zdroje:** [010-25.03.2021-Este_Tajuplnejsie_tajomstva.md](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Demonomicon
 
 - **Stav:** Originál si prezrel Elminster; ďalšie umiestnenie neznáme
 - **Držiteľ / umiestnenie:** Naposledy u Elminstera
 - **Známe účinky alebo vlastnosti:** Tristan si všimol, že text v knihe a text na schránke, v ktorej bol predtým väznený démon, písala rovnaká ruka.
-- **Pôvod a história:** Podľa Elminsterových informácií je autorkou knihy Natasha aka Tasha aka Iggwylv, ktorá podľa neho démona aj spútala.
-- **Súvisiace záznamy:** [Tasha/Iggwylv](../03-characters/major/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
-- **Zdroje:** [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Pôvod a história:** Podľa Elminsterových informácií je autorkou knihy Natasha aka Tasha aka Iggwilv, ktorá podľa neho démona aj spútala.
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Elminster](../03-characters/major/npc-014-elminster.md)
+- **Zdroje:** [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 
 ## Oceľový prsteň
@@ -129,7 +129,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Prostý oceľový prsteň ženskej veľkosti. Detekcia mágie neodhalila žiadne magické vlastnosti.
 - **Pôvod a história:** Nájdený Tristanom v miestnosti s čmáranicami v dome sklárskeho majstra. Jeho pôvod ani majiteľka nie sú známe.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Zdroje:** [015](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Strieborný roh
 
@@ -138,7 +138,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Strieborný roh nájdený v skrytej komôrke oltára v stokách. Jeho účel ani prípadné účinky nie sú známe.
 - **Pôvod a história:** Komôrka sa otvorila po zaliatí kameňa vodou a dotyku vyrytého nápisu. Družina roh odniesla.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
+- **Zdroje:** [015](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md)
 
 ## Iounský kameň
 
@@ -147,7 +147,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Predmet označený v zápise ako iounský kameň. Gorim ho v sedení 020 identifikoval, no zápis neuvádza výsledok identifikácie. Jeho presný druh, účinky ani prípadné magické vlastnosti preto zostávajú v kronike neznáme.
 - **Pôvod a história:** Nájdený spolu so strieborným rohom v skrytej komôrke oltára v stokách. Družina ho odniesla.
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou)
-- **Zdroje:** [015-13.05.2021-Cau_tady_Kraken.md](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020-05.07.2021-Kubickou_kockou_do_basy.md](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Zdroje:** [015](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
 ## Kniha posilovania
 
@@ -156,7 +156,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** V zápise je opísaná ako kniha posilovania, respektíve manuál na posilňovanie. Konkrétne účinky ani spôsob použitia nie sú uvedené.
 - **Pôvod a história:** Družina ju našla v zanedbaných priestoroch veže v Háde. Tristan si pri odchode vypýtal povolenie vziať si ju a Simulacrum Tashy mu ho udelilo.
 - **Súvisiace záznamy:** [Tristan – prehľad družiny](../03-characters/party.md); [Simulacrum Tashy](../03-characters/important/npc-037-simulacrum-tashy.md)
-- **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
+- **Zdroje:** [027](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
 
 ## Kniha démonického žalárnika
 
@@ -165,7 +165,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Gorim na knihe predtým našiel ochrannú mágiu. Obsahovala nejasné zápisky o stávke týkajúcej sa kráľovnej s podpisom Aštarota a poznámku „Stoj a poslúchaj, katastrofa je tu.“ Význam zápiskov nie je známy.
 - **Pôvod a história:** Tristan získal knihu od žalárnika zabitého v mučiarni. Gorim neskôr uviedol, že si spomenul na ochrannú mágiu, ktorú na nej predtým našiel, no nenapadlo mu ju odčarovať; kniha mu vybuchla pod rukami.
 - **Súvisiace záznamy:** [Dejová línia – Výprava do Hádu a záchrana moci Čierneho prúta](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
+- **Zdroje:** [027](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [028](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
 
 
 ## Strieborný prsteň z vraku Spelljammeru
@@ -175,7 +175,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Malý strieborný prsteň. Gorim ho identifikoval ako mimoriadne mocný legendárny prsteň neviditeľnosti. Jeho konkrétne účinky ani prípadné použitie družinou nie sú v zápise opísané.
 - **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. V sedení 037 ho Gorim identifikoval. Nie je potvrdené, že si ho niekto nasadil alebo odniesol.
 - **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](lore.md#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [036-09.12.2021-V_zovreti_Linnorma.md](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
+- **Zdroje:** [036](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
 
  
 ## Dráp Revenancera
@@ -185,7 +185,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Známe účinky alebo vlastnosti:** Schránka, v ktorej bol Dráp uložený, bola vyložená runami s Antimagickým poľom, ktoré nedokázalo úplne zastaviť jeho moc. Kaltenovi a najmä Tristanovi pri pohľade na Dráp prišlo fyzicky zle. Gorim usúdil, že predchádzajúce závraty a bolesti hlavy spôsoboval Dráp; ide o jeho záver.
 - **Pôvod a história:** Družina ho našla v poslednej truhlici v pokladnici vraku Spelljammeru. Truhlica bola otvorená kľúčikom nájdeným v Beholderovom tele. Po prezretí Drápu ju Gorim opätovne zavrel a odniesol so sebou. V sedení 038 ju družina nechala za sebou pri odchode z Leomundovej chatky. V sedení 039 sa Gorim vrátil do chatky, truhlicu vyzdvihol a opätovne nastúpil do kočiara. Zmienky o ňom pred nájdením: v sedení 027 Simulacrum Tashy podľa Gorimovho zápisu tvrdilo, že vyslanci neznámeho kultu chcú vymeniť „Pazúr Revenancera“ za kópiu *Demonomiconu* a že artefakt dokáže na požiadanie vytvárať revenantov poslušných svojmu pánovi. Zápis výslovne neuvádza, či ide o ten istý predmet ako neskôr nazývaný Dráp; sedenie 030 hovorí o odovzdaní Drápu Revenancera Tashinmu Simulacru, čo zodpovedá dohode zo 027 (ide o interpretáciu). V sedení 032 sa družina dohodla, že ak Dráp získa, ponúkne ho skutočnej Tashe. V sedení 040 podľa Kaltenovho sprostredkovania mal Haruman získať Dráp pre Zariel, ktorá ho plánovala vymeniť u Tashy, no zlyhal; Zariel ponúkla družine výmenou za Dráp légiu diablov a Ssazaram požadoval Dráp výmenou za prepustenie Svenda.
 - **Súvisiace záznamy:** [Strieborný prsteň z vraku Spelljammeru](#strieborný-prsteň-z-vraku-spelljammeru); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md); [Urias, Balorova lebka a možné oslabenie obrany Hlbiny](../06-campaign/threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md)
-- **Zdroje:** [027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md](../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [037-19.12.2021-Na_uteku_z_Illithidskej_lode.md](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md); [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md); [040-20.01.2022-Ssazaramove_ultimatum.md](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- **Zdroje:** [027](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md); [030](../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [038](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md); [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md); [040](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 ## Goristrov roh s neznámymi symbolmi
 
 - **Stav:** Odnesený družinou; ďalší stav neznámy

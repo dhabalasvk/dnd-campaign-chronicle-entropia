@@ -16,7 +16,7 @@ Dostupné zápisy neposkytujú fyzický opis.
 - Traja zo štyroch mágov, ktorí zahynuli na nádvorí Čiernoprútovej veže, boli podľa zápisu Uriamovi neznámi; štvrtého, učňa Liama, poznal.
 - V boji pri veži použil ohnivú guľu.
 - Počas noci v Myth Eithné rozprával Gorimovi o zmenách vo svete, ku ktorým došlo počas Gorimovho väznenia.
-- Je synom Uriasa, mocného zlého čarodejníka, ktorého družina porazila v Halagare, hoci unikol. Tento vzťah a udalosť potvrdil používateľ; v dostupných starších zápisoch nie sú podrobnejšie opísané.
+- Je synom Uriasa, mocného zlého čarodejníka, ktorého družina porazila v Halagare, hoci unikol. Tento vzťah a udalosť potvrdil používateľ (upresnenie používateľa 24. 11. 2026); v dostupných starších zápisoch nie sú podrobnejšie opísané.
 - Uriam o spojení svojho otca Uriasa s Iggwilv nemal žiadne konkrétne informácie, hoci ho táto možnosť neprekvapila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 - Podľa Uriamovho rozprávania bol Vanrak predkom Alathene Mesačného svitu. Uriam opísal jeho uctievanie Shar, vojenskú moc, ústup do Podhoria a opakované útoky na Hlbinu. Tieto historické informácie sú v kronike zachytené ako Uriamovo podanie.
 
@@ -56,10 +56,10 @@ Dostupné zápisy neposkytujú fyzický opis.
 
 ## Zdroje
 
-- [001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
-- [002-03.01.2021-Myth_Eithne.md](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
-- [003-09.01.2021-Ciernoprutova_veza_pod_utokom.md](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-- [004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
-- [005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
-- [011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [002](../../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
+- [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
+- [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - Používateľovo upresnenie z 24. 11. 2026 (Uriamov vzťah k Uriasovi).

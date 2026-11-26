@@ -34,4 +34,4 @@ Eleint 24th, 1499 DR sa uňho družina informovala o magickom vybavení a lektva
 
 ## Zdroje
 
-- [013-22.04.2021-Prekvapenie_pri_veceri.md](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+- [013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
