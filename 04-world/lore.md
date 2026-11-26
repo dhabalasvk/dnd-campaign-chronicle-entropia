@@ -199,6 +199,14 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md); [Lorinth](../03-characters/important/npc-030-lorinth.md); [Lorinthov tajomný zadávateľ a Agralak](../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)
 - **Zdroje:** [018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 
+
+### Spelljammer nad hostincom Brechajúci démon
+
+- **Stav:** Pozorovanie lode a Illithidov potvrdené kronikárskym záznamom
+- **Popis:** Nad hostincom Brechajúci démon sa nachádzala približne sto stôp dlhá lietajúca loď označovaná ako Spelljammer, ktorú riadili Illithidi. Z lode visel na strechu hostinca povrazový rebrík. Kronikársky záznam uvádza, že Illithidi zotročili Ruaga Alendara a jeho skupinu a ovládali ich prostredníctvom obojkov. Jeden vlkodlak a ďalší členovia tejto skupiny sa pokúšali dostať na loď. Drevené trosky nájdené družinou deň predtým v ľadovej pustine pochádzali z tejto lode. Záznam neuvádza ďalší osud plavidla ani jeho posádky.
+- **Súvisiace záznamy:** [Brechajúci démon](locations.md#brechajúci-démon); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)
