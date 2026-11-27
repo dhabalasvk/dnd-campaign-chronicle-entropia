@@ -92,7 +92,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Červené šatky | factions.md | 164-173 | Potvrdené; existencia frakcie |
 | Čierne prúty – nositelia úradu | factions.md | 97-106 | Potvrdené; existencia úradu a jeho býva… |
 | Čiernoprútova veža | locations.md | 66-72 | Potvrdené |
-| Čierny prút | items.md | 69-77 | Posledný známy držiteľ Victoro Cassalan… |
+| Čierny prút | items.md | 69-77 | Vrátený Vajre Safahr po skončení boja v… |
 | Šedá sila | factions.md | 87-96 | Potvrdené; existencia a postavenie podľ… |
 | Šedé plášte | factions.md | 154-163 | Potvrdené; existencia frakcie a jej ozb… |
 | Šedé ruky | factions.md | 77-86 | Potvrdené; existencia a základné postav… |
