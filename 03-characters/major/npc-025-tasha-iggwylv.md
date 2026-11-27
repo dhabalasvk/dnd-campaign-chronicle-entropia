@@ -60,7 +60,7 @@ Počas audiencie družina odovzdala Iggwilv Dráp Revenancera, ktorý prijala ve
 
 ## Otvorené otázky
 
-- Kde sa Tasha v skutočnosti nachádza a či je Marilithina stopa k starému sídlu Masku pravdivá?
+- Aký je vzťah Iggwilv k starému sídlu Masku a je Marilithina stopa k nemu pravdivá?
 - Aké je postavenie Simulacra v Tashiných plánoch a prečo sa nachádza vo veži?
 - Aké sú jej ciele a aké podmienky by si stanovila za pomoc?
 - Aký bol jej vzťah s Uriasom a prečo sa skončil?
