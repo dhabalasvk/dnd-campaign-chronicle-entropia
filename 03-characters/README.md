@@ -67,6 +67,8 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-049 | Neznáma elfská kňažka | important | Sedenie 045 | [Profil](./important/npc-049-nezname-elfske-knazstvo.md) |
 | npc-050 | Patrina Velikovna | important | Sedenie 048 (identifikovaná v sedení 049) | [Profil](./important/npc-050-patrina-velikovna.md) |
 | npc-051 | Corylus Thann | important | Sedenie 020 (spomenutý) | [Profil](./important/npc-051-corylus-thann.md) |
+| npc-052 | Victoro Cassalanter | minor | Sedenie 051 (spomenutý) | [Profil](./minor/npc-052-victoro-cassalanter.md) |
+| npc-053 | Amalia | minor | Sedenie 051 (spomenutá) | [Profil](./minor/npc-053-amalia.md) |
 
 ## Pravidlá registra
 
