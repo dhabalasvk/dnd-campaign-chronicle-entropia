@@ -24,11 +24,11 @@
 - Gorim ho neskôr našiel pri stodole: bol červený v tvári, zadýchaný, zamykal ju a na zástere mal schnúcu krv. Tok tvrdil, že to súvisí s predstavením. Pôvod krvi ani jeho činnosť v stodole nie sú známe.
 - V sedení 041 oznámil družine, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika.
 - V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a nariekal nad tým, kde zoženie ďalších takých dobrých pracantov. Nasledujúce slnečné ráno považoval za zlé znamenie, pretože dva slnečné dni po sebe ešte nezažil.
-- V sedení 042 sa jeho nemŕtvi služobníci zapojili do boja pod vplyvom Drápu Revenancera.
+- V sedení 042 sa jeho nemŕtvi služobníci zapojili do boja pod vplyvom Drápu Revenancera. Tok sa ich pokúšal zastaviť, no nedokázal ich ovládanie prerušiť. Neskôr mal Dráp chvíľu hypnoticky priťahovať aj jeho pozornosť.
 
 ## Interakcie s družinou
 
-V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju jedlom a nápojmi. Družina si ho následne zavolala k stolu na rozhovor. V sedení 032 odpovedal na otázky o svojom pôvode, hostinci a jeho hosťoch. Neskôr ho Gorim našiel pri stodole; Tok vysvetlil svoju činnosť prípravou večerného predstavenia. V sedení 033 predviedol príbeh o Tashinom živote, po ktorom poslucháči stratili pojem o čase. V sedení 042 sa jeho nemŕtvi služobníci zapojili do boja pod vplyvom Drápu Revenancera; Tok sa ich pokúšal zastaviť. V sedení 043 usporiadal tryznu za padlých sluhov. V sedení 043 usporiadal tryznu za padlých sluhov a nasledujúce slnečné ráno považoval za zlé znamenie.
+V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju jedlom a nápojmi. Družina si ho následne zavolala k stolu na rozhovor. V sedení 032 odpovedal na otázky o svojom pôvode, hostinci a jeho hosťoch. Neskôr ho Gorim našiel pri stodole; Tok vysvetlil svoju činnosť prípravou večerného predstavenia. V sedení 033 predviedol príbeh o Tashinom živote, po ktorom poslucháči stratili pojem o čase. V sedení 042 sa jeho nemŕtvi služobníci zapojili do boja pod vplyvom Drápu Revenancera; Tok sa ich pokúšal zastaviť. V sedení 043 usporiadal tryznu za padlých sluhov. V sedení 043 usporiadal tryznu za padlých sluhov. V sedení 043 usporiadal tryznu za padlých sluhov a nasledujúce slnečné ráno považoval za zlé znamenie.
 
 ## Postoj k družine
 
