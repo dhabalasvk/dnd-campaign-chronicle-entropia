@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 011
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: opätovne sa stretla s družinou pri Seldarinskom chráme. Pri presune do bezpečnejšej uličky ju sprevádzali dvaja spoločníci; skupinu napadli neznámi útočníci. Výsledok boja ani jej ďalší osud nie sú známe.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: opätovne sa stretla s družinou pri Seldarinskom chráme. Pri presune do menej frekventovaných uličiek ju sprevádzali dvaja spoločníci; skupinu napadli neznámi útočníci. Výsledok boja ani jej ďalší osud nie sú známe.
 
 ## Opis
 
@@ -21,7 +21,7 @@ Elfka a novinárka, ktorá chce písať o družine do novín.
 
 ## Interakcie s družinou
 
-Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu. V sedení 012 sa s Astris dohodla na dočasnom pozastavení publikovania informácií o prípade Uriasa a na vzájomnej spolupráci pri získavaní a odovzdávaní informácií. V sedení 049 sa s ňou družina opäť stretla pri Seldarinskom chráme; Astris sa pokúsila pripojiť k jej povozu, no skupinu cestou napadli neznámi útočníci.
+Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu. V sedení 012 sa s Astris dohodla na dočasnom pozastavení publikovania informácií o prípade Uriasa a na vzájomnej spolupráci pri získavaní a odovzdávaní informácií. V sedení 049 sa s ňou družina opäť stretla pri Seldarinskom chráme; Astris sa dohodla, že nastúpi do povozu družiny, no skupinu cestou napadli neznámi útočníci.
 
 ## Vzťahy a väzby
 
@@ -35,7 +35,7 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 
 - **Eleint 23rd, 1499 DR:** Sledovala Gorima a Tristana do hostinca a predstavila sa ako novinárka. Podozrievala družinu z účasti na teleportačnej kríze a zmiznutiach v Morskej štvrti. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - **Eleint 23rd, 1499 DR:** Dohodla sa s družinou, že nebude publikovať informácie o prípade Uriasa, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a sľúbila priebežne ju informovať; Astris ponúkla pomoc so získavaním informácií. Správy jej majú nechávať v Seldarinskom chráme. Neskôr sa stratila z dohľadu. [Sedenie 012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
-- **Marpenoth 2nd, 1499 DR:** Opätovne sa stretla s družinou pri Seldarinskom chráme. Dohodla sa, že nastúpi do ich povozu na bezpečnom mieste. Počas presunu došlo k prepadu; ďalší priebeh a jej osud nie sú známe. [Sedenie 049](../../01-source-sessions/${source})
+- **Marpenoth 2nd, 1499 DR:** Opätovne sa stretla s družinou pri Seldarinskom chráme. Dohodla sa, že nastúpi do ich povozu na bezpečnom mieste. Počas presunu došlo k prepadu; ďalší priebeh a jej osud nie sú známe. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Otvorené otázky
 
@@ -48,4 +48,4 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 
 - [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - [012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
-- [049](../../01-source-sessions/${source})
+- [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
