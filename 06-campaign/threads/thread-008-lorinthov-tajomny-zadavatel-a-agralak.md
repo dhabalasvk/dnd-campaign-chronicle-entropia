@@ -8,6 +8,7 @@
   - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
   - Lorinth mal na rukách tetovanie so symbolom bohyne Shar, rovnaké ako muž, ktorého družina predtým stretla a ktorý sa pokúsil preniesť portálom.
 - **Tvrdenia a domnienky:**
+  - V sedení 047 Tasha uviedla, že Entropia bola uväznená so štyrmi pobočníkmi. Gorim uvažoval, že Agralak by mohol byť jedným z nich. Ide o Gorimovu domnienku založenú na Tashinom rozprávaní; Agralakova totožnosť a prípadné spojenie s Entropiou nie sú potvrdené. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
   - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
   - Podľa Lorintha existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú nebezpečné plány so svetom.
   - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
@@ -17,4 +18,4 @@
 - **Možné stopy / ďalšie kroky:** Po návrate z Hádu zistiť, či Lorinth sprostredkoval stretnutie; získať ďalšie informácie o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
 - **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim?
 - **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Agralak](../../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
-- **Zdroje:** [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Zdroje:** [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
