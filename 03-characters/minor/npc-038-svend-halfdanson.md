@@ -46,6 +46,7 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 - **Eleint 29th, 1499 DR:** Po havárii kočiara ho Mualio niesol na chrbte cez snehovú búrku smerom k Tashinej pevnosti. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
 - **Eleint 29th, 1499 DR:** Pokračoval s družinou cez snehovú víchricu; Aslaug ho niesla na ramenách až k Tashinej citadele. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Z ktorej vzdialenejšej osady Svend a jeho rodina pochádzajú?
