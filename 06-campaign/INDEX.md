@@ -4,17 +4,17 @@
 
 Každá línia je samostatný súbor v `06-campaign/threads/`. Najprv čítaj tento index, potom len súbory línií, ktorých sa úloha týka. Pregeneruj: `python scripts/build_indexes.py`.
 
-Línií: 10 (aktívnych 2, otvorených 7, uzavretých 1).
+Línií: 10 (aktívnych 3, otvorených 6, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 046 | 9.9 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
-| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 046 | 43.0 KiB | Družina sa v sedení 046 stretla so skutočnou Iggwilv a odovzdala jej Dráp Revenancera. Iggwilv odhalila Urias… |
-| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 046 | 4.5 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
+| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 047 | 10.6 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
+| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 047 | 5.3 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
+| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 047 | 44.4 KiB | Družina sa v sedení 046 stretla so skutočnou Iggwilv a odovzdala jej Dráp Revenancera. V sedení 047 Tasha dov… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 010 | 1.8 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Otvorená | 012 | 2.2 KiB | Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že h… |
 | [thread-006](threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md) | Astris Všetečná a zmiznutia v Morskej štvrti | Otvorená | 012 | 1.1 KiB | Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleport… |
 | [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Pátranie v stokách pod domom sklárskeho majstra | Otvorená | 020 | 9.9 KiB | Družina sa spolu s pätnástimi oslobodenými väzňami dostala na povrch a následne ju zadržali Šedé ruky. Po vyp… |
-| [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinthov tajomný zadávateľ a Agralak | Otvorená | 020 | 3.4 KiB | Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom nez… |
+| [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinthov tajomný zadávateľ a Agralak | Otvorená | 047 | 3.9 KiB | Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom nez… |
 | [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 0.7 KiB | Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina… |
 | [thread-011](threads/thread-011-unik-z-domu-dellovych-rodicov.md) | Únik z domu Dellových rodičov | Uzavretá | 014 | 0.9 KiB | Družina získala späť svoje vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Únik z bezprostredné… |

@@ -6,8 +6,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 182 riadkov, 26 záznamov
 - `factions.md` - 153 riadkov, 15 záznamov
-- `items.md` - 197 riadkov, 21 záznamov
-- `lore.md` - 250 riadkov, 8 záznamov
+- `items.md` - 216 riadkov, 23 záznamov
+- `lore.md` - 257 riadkov, 9 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -21,8 +21,9 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Demonomicon | items.md | 115-124 | Originál si prezrel Elminster; ďalšie u… |
 | Dráp Revenancera | items.md | 181-188 | V sedení 046 ho družina odovzdala Iggwi… |
 | Dýka s esenciou Xanaria | items.md | 106-114 | Osud dýky neznámy |
+| Entropia, jej väzenie a Vojna krvi | lore.md | 159-165 | Tvrdenie; kozmologické informácie pochá… |
 | Flakónik s esenciou Xanaria | items.md | 88-96 | Rozbitý |
-| Goristrov roh s neznámymi symbolmi | items.md | 189-197 | Odnesený družinou; ďalší stav neznámy |
+| Goristrov roh s neznámymi symbolmi | items.md | 189-198 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 113-119 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
 | Helm of Brilliance | items.md | 25-33 | Posledný známy držiteľ Tristan; aktuáln… |
@@ -33,6 +34,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Hlbinský palác | locations.md | 73-79 | Potvrdené |
 | Iounský kameň | items.md | 143-151 | Odnesený družinou; presný druh a ďalšie… |
 | Jantárový chrám | locations.md | 12-18 | Potvrdené miesto; aktuálny stav podľa E… |
+| Kaltenov meč – Asperius | items.md | 208-216 | V držbe Kaltena |
 | Kniha démonického žalárnika | items.md | 161-170 | Vybuchla Gorimovi pod rukami; stav príp… |
 | Kniha posilovania | items.md | 152-160 | Tristan si ju vzal so súhlasom Simulacr… |
 | Kolbište triumfu | locations.md | 106-112 | Potvrdené |
@@ -40,12 +42,13 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kult uctievačov Krakena | factions.md | 125-133 | Tvrdenie; existencia kultu uvedená v zá… |
 | Kvety z Myth Eithné | items.md | 7-15 | Gorim si ich odniesol; ďalší stav nezná… |
 | Lebka Balora | items.md | 52-60 | Podľa Uriamových slov sa nachádzala v Č… |
+| Lintirová tyč s mocou Čierneho prúta | items.md | 199-207 | V držbe družiny; posledný známy držiteľ… |
 | Morská štvrť | locations.md | 140-147 | Potvrdené; existencia štvrte spomenutá;… |
 | Myth Drannor | locations.md | 60-65 | Potvrdené ako miesto Gorimovej spomienky |
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
 | Neobvyklé javy | lore.md | 108-116 | Potvrdené; pozorované javy; pôvod a pov… |
-| Nepriateľské entity a hrozby | lore.md | 159-230 | Domnienka; Gorimova identifikácia tvoro… |
+| Nepriateľské entity a hrozby | lore.md | 166-237 | Domnienka; Gorimova identifikácia tvoro… |
 | Neznáma veža v Háde | locations.md | 148-154 | Potvrdené; miesto navštívené družinou; … |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Tvrdenie; spomenutá; informácia o absol… |
 | Náboženstvá a božstvá | lore.md | 132-158 | Tvrdenie Koritha Iskena |
@@ -67,7 +70,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 134-142 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 97-105 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
-| Súvisiace záznamy | lore.md | 231-237 |  |
+| Súvisiace záznamy | lore.md | 238-244 |  |
 | Tajuplné tajomstvá | locations.md | 126-132 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 169-175 | Potvrdené; citadela navštívená družinou… |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
@@ -77,7 +80,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Výprava z Avernu | factions.md | 134-143 | Potvrdené; existencia a stretnutia; pôv… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
-| Zdroje | lore.md | 238-250 |  |
+| Zdroje | lore.md | 245-257 |  |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 43-51 | Darovaný družine; ďalší stav neznámy |
 | Zvitok kúzla Vyčerpanie | items.md | 34-42 | Darovaný družine; ďalší stav neznámy |
