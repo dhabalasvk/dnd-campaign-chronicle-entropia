@@ -12,7 +12,7 @@ Elfka. Podľa Gorimovho zápisu je starou známou Kaltena a Tristana z Barovie.
 
 ## Známe informácie
 
-- V sedení 048 velila oddielu Šedých plášťov, ktorý zaútočil na družinu. V sedení 049 ju zajatkyňa z predchádzajúceho stretnutia identifikovala ako Patrinu Velikovnu.
+- V sedení 048 velila oddielu Šedých plášťov, ktorý zaútočil na družinu. V sedení 049 družina počas vypočúvania zistila, že zajatkyňa z predchádzajúceho stretnutia je Patrina Velikovna.
 - Počas vypočúvania uviedla, že po zmiznutí Vajry Safahr prevzala velenie nad Šedými rukami a povinnosti Čierneho prúta.
 - Podľa jej výpovede odvolala Ulkoriu Kameňodreň. Dôvody neuviedla.
 - Gorim ju opísal ako nevyspytateľnú a sebeckú a vyslovil domnienku, že pravdepodobne slúži Entropii. Jej prípadná služba Entropii nie je potvrdená.
