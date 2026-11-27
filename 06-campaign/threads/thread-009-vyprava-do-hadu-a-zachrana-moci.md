@@ -2,7 +2,7 @@
 
 - **ID:** thread-009
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa v sedení 046 stretla so skutočnou Iggwilv a odovzdala jej Dráp Revenancera. V sedení 047 jej Tasha dovolila odovzdať Gorimovi lintirovú tyč s prenesenou mocou Čierneho prúta a dušami dávnych nositeľov. Gorim identifikoval tyč ako predmet s vlastnosťami Barly moci a plánuje duše vrátiť do Vajrinej palice. Tasha predstavila svoj výklad Entropie a odporučila vyhľadať uctievačov Shar a Selune v Hlbine; družina sa rozhodla pokúsiť sa získať ich pomoc. Obrom odmietla pomôcť a poskytla im najviac rok odkladu, čo Aslaug odmietla.
+- **Posledný známy stav:** Družina sa v sedení 046 stretla so skutočnou Iggwilv a odovzdala jej Dráp Revenancera. V sedení 047 Tasha dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta a dušami dávnych nositeľov. Gorim identifikoval tyč ako predmet s vlastnosťami Barly moci a plánuje duše vrátiť do Vajrinej palice. Tasha predstavila svoj výklad Entropie a odporučila vyhľadať uctievačov Shar a Selune v Hlbine; družina sa rozhodla pokúsiť sa získať ich pomoc. Obrom odmietla pomôcť a pripustila možnosť najviac ročného odkladu pred obnovením útokov; Aslaug túto možnosť odmietla.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 047 Iggwilv dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. Gorim ju identifikoval ako predmet s vlastnosťami Barly moci. Jej nositeľ môže trikrát medzi dvoma splnmi prinútiť uväznené duše odpovedať na otázku; spôsobuje im to nesmierne utrpenie. Gorim sa rozhodol schopnosť nepoužiť a plánuje duše po návrate do Hlbiny vrátiť do Vajrinej palice. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
