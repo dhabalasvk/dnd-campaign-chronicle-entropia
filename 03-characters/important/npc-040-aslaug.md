@@ -50,6 +50,7 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - **Eleint 29th, 1499 DR:** Počas úteku pred linnormami sa prichytila voza. Po havárii viedla družinu cez snehovú búrku podľa svojich inštinktov k svojim posvätným miestam. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
 - **Eleint 29th, 1499 DR:** Viedla družinu cez snehovú víchricu k Tashinej citadele, niesla Svenda na ramenách a spolu s Mualiom bojovala proti útočiacim linnormom. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Kde sa nachádza jej klan a aký je jeho rozsah?
