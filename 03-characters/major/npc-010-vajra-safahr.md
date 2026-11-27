@@ -4,13 +4,15 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať k rebríku; Vajra si uvedomila, že nemá pri sebe Čierny prút. Jej bezpečný odchod z vily ani ďalší osud zatiaľ nie sú potvrdené.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po skončení boja vo Vile Cassalanter jej Kalten odovzdal fyzický Čierny prút. Po jeho prevzatí sa jej viditeľne vrátila životná energia; narovnala sa a jej pohľad sa zaostril.
 
 ## Opis
 
 Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsuna. Gorim si všimol tmavú farbu jej pokožky. Ďalšie fyzické detaily v zápise nie sú uvedené.
 
 ## Známe informácie
+
+- Po návrate fyzického Čierneho prúta sa jej stav viditeľne zlepšil. Kalten jej ho odovzdal po skončení boja vo Vile Cassalanter. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
 - Zasiahla do boja na druhom poschodí Čiernoprútovej veže.
 - Spektrálnou spŕškou zničila Gorimovho mozgového parazita a ťažko zranila zostávajúcich protivníkov.
@@ -33,7 +35,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 
 ## Interakcie s družinou
 
-- **Marpenoth 2nd, 1499 DR:** Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá pri sebe Čierny prút, a chcela ho ísť hľadať. V čase ukončenia zápisu ešte nebola potvrdená jej evakuácia z vily. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- **Marpenoth 2nd, 1499 DR:** Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať; Vajra si uvedomila, že nemá Čierny prút. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- **Marpenoth 2nd, 1499 DR:** Po skončení boja jej Kalten odovzdal Čierny prút. Po jeho prevzatí sa jej stav viditeľne zlepšil. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
 - **Eleint 24th, 1499 DR:** Družina jej predstavila plán vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra bez problémov súhlasila, že na tento účel poskytne družine Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
@@ -80,6 +83,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 ## Zdroje
 
 - [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
 - [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)

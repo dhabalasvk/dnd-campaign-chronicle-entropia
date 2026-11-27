@@ -42,3 +42,6 @@ Zdroj: [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.20
 - V spálni družina našla Victora a Amaliu Cassalanterovcov. Victoro držal fyzický Čierny prút a odmietol ho vydať. Pokúsil sa uniknúť a privolával posily; Amalia zaútočila na Gorima kúzlom. Sedenie sa skončilo počas prebiehajúceho konfliktu. Bezpečné vyslobodenie Vajry ani získanie Čierneho prúta nie sú potvrdené.
 
 Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
+- Boj vo Vile Cassalanter pokračoval aj na nižších podlažiach. Počas konfliktu vypukol požiar, ktorý zničil knižnicu; družina ho uhasila pomocou Bezodnej karafy. Victoro a Amalia boli vyradení a ich služobníctvo sa vzdalo. Victoro prežil a zostal v moci družiny. [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
+- Kalten získal fyzický Čierny prút a odovzdal ho Vajre. Po jeho prevzatí sa jej stav viditeľne zlepšil. Družina plánovala vypočuť Victora a služobníctvo, aby objasnila okolnosti únosu a pozadie udalostí. [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
