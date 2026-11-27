@@ -51,7 +51,7 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 - **Eleint 29th, 1499 DR:** Pokračoval s družinou cez snehovú víchricu; Aslaug ho niesla na ramenách až k Tashinej citadele. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
 - **Marpenoth 1st, 1499 DR:** Zúčastnil sa spolu s družinou audiencie u Iggwilv. [Sedenie 046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
 - **Marpenoth 1st, 1499 DR:** Po rozhovore s Kaltenom vyjadril nedôveru voči Tashe a želanie stať sa dobrodruhom. Družina sa dohodla, že mu po úspešnom návrate pomôže s výcvikom. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
-- **Marpenoth 2nd, 1499 DR:** Družina ho zverila do dlhodobejšej opatery Bronwyn a odovzdala jej peniaze na jeho výchovu. [Sedenie 049](../../01-source-sessions/${source})
+- **Marpenoth 2nd, 1499 DR:** Družina ho zverila do dlhodobejšej opatery Bronwyn a odovzdala jej peniaze na jeho výchovu. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Otvorené otázky
 
@@ -62,4 +62,4 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 ## Zdroje
 
 - [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [049](../../01-source-sessions/${source})
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
