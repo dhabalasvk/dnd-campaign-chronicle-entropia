@@ -18,7 +18,8 @@ Chlapec vo veku približne dvanásť rokov. Ďalší opis nie je známy.
 - Svend sa podľa vlastných slov nemohol vrátiť domov, pretože by bol ďalším hladným krkom, o ktorý sa treba starať.
 - Svend považuje Tashu za legendu.
 - V sedení 040 Gorim uviedol, že Ssazaram Svenda uväznil kúzlom a požaduje Dráp Revenancera výmenou za jeho prepustenie.
-- V sedení 043 si vypočul Mualiovo ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov. Po havárii kočiara ho Mualio niesol na chrbte.\n- V sedení 042 družina splnila podmienku uväznenia odovzdaním Drápu Revenancera. Svend sa následne nachádzal pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý.
+- V sedení 043 si vypočul Mualiovo ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov. Po havárii kočiara ho Mualio niesol na chrbte.
+- V sedení 042 družina splnila podmienku uväznenia odovzdaním Drápu Revenancera. Svend sa následne nachádzal pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý.
 
 ## Interakcie s družinou
 
@@ -49,4 +50,5 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 
 ## Zdroje
 
-- [043](../../01-source-sessions/${source})- [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)- [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
