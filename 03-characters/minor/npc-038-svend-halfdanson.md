@@ -18,8 +18,8 @@ Chlapec vo veku približne dvanásť rokov. Ďalší opis nie je známy.
 - Svend sa podľa vlastných slov nemohol vrátiť domov, pretože by bol ďalším hladným krkom, o ktorý sa treba starať.
 - Svend považuje Tashu za legendu.
 - V sedení 040 Gorim uviedol, že Ssazaram Svenda uväznil kúzlom a požaduje Dráp Revenancera výmenou za jeho prepustenie.
-- V sedení 043 si vypočul Mualiovo ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov. Po havárii kočiara ho Mualio niesol na chrbte.
-- V sedení 042 družina splnila podmienku uväznenia odovzdaním Drápu Revenancera. Svend sa následne nachádzal pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý.
+- V sedení 042 družina splnila podmienku uväznenia odovzdaním Drápu Revenancera.
+- V sedení 043 si vypočul Mualiovo ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov. Po havárii kočiara ho Mualio niesol na chrbte. Svend sa následne nachádzal pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý.
 
 ## Interakcie s družinou
 
