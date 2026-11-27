@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutý); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: družina ho našla vo Vile Cassalanter s fyzickým Čiernym prútom. Pokúsil sa uniknúť a privolať posily; výsledok konfliktu ani jeho ďalší stav nie sú známe.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Počas boja vo Vile Cassalanter ho Tristan zrazil na zem a Kalten ho omráčil. Victoro prežil; na konci sedenia bol v bezvedomí a v moci družiny.
 
 ## Opis
 
@@ -13,6 +13,7 @@ Poloelf. Hlava rodu Cassalanterovcov a manžel Amalie.
 ## Známe informácie
 
 - Družina ho našla v spálni Vily Cassalanter spolu s Amaliou. Držal fyzický Čierny prút a odmietol ho vydať. Keď sa Gorim pokúsil prút získať, Victoro sa zneviditeľnil a pokúsil sa uniknúť; použil magický štít a kúzlo útočiace na Charizmu. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- Počas vyjednávania ponúkol Čierny prút výmenou za Amaliu a Vajru. Uviedol, že Vajru potrebuje na záchranu svojich detí, a dal najavo, že mu na deťoch záleží viac než na Amalii. Jeho vysvetlenie potreby Vajry nebolo nezávisle overené. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
 - Podľa Gorimovej spomienky sa spolu s Amaliou zúčastnil recepcie na Kolbišti triumfu. Na recepcii sa pohybovali vo vlastnej spoločnosti.
 - Gorim uviedol, že rod Cassalanterovcov patrí medzi staré a najbohatšie zakladateľské rody Hlbiny. Informáciu o ich nedávnom takmer krachu považoval za povesť; následné opätovné zbohatnutie bolo jeho pozorovaním a interpretáciou.
@@ -30,7 +31,8 @@ Poloelf. Hlava rodu Cassalanterovcov a manžel Amalie.
 
 ## Interakcie s družinou
 
-- **Marpenoth 2nd, 1499 DR:** Družina ho našla vo Vile Cassalanter s Čiernym prútom. Odmietol ho vydať a pokúsil sa uniknúť; konflikt zostal na konci sedenia nedokončený. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- **Marpenoth 2nd, 1499 DR:** Družina ho našla vo Vile Cassalanter s Čiernym prútom. Odmietol ho vydať a pokúsil sa uniknúť. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- **Marpenoth 2nd, 1499 DR:** Počas pokračujúceho boja sa pokúšal dostať k Amalii a uniknúť s ňou. Tristan ho zrazil na zem a Kalten ho omráčil; Victoro prežil a zostal v moci družiny. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
 ## Časová os
 
@@ -41,3 +43,4 @@ Poloelf. Hlava rodu Cassalanterovcov a manžel Amalie.
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
+- [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
