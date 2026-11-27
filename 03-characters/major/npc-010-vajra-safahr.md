@@ -66,8 +66,6 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Vajra je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Marpenoth 2nd, 1499 DR:** Družina našla miesto plánovaného stretnutia Zlodejského cechu s Vajrou po útoku; jej prítomnosť ani osud sa nepodarilo potvrdiť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
-- V sedení 050 družina dorazila na miesto, kde sa podľa Astris malo konať stretnutie Zlodejského cechu s Vajrou. Našla tam telá členov cechu a známky rozsiahleho magického boja. Stopy naznačovali, že niekoho odniesli; nie je potvrdené, že išlo o Vajru ani že sa na stretnutí nachádzala. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
-
 ## Otvorené otázky
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
