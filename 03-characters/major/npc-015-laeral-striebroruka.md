@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Po niekoľkohodinovom výsluchu Eleint 20th, 1499 DR vyzvala družinu, aby pokračovala v pátraní a sledovala Vajru Safahr a jej ďalšie kroky.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa informácií, ktoré Bronwyn poskytla družine, sa Laeral neobjavovala na verejnosti.
 
 ## Opis
 
@@ -36,6 +36,8 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 
 - **Eleint 20th, 1499 DR:** Prijala družinu na audiencii v Hlbinskom paláci, vypočúvala ju o vypustení tajomnej entity a jej minulosti a vyzvala ju pokračovať v pátraní. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
+- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Laeral sa vôbec neobjavuje na verejnosti. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+
 ## Otvorené otázky
 
 - Čo presne Laeral vie o vypustenej entite?
@@ -45,3 +47,4 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 ## Zdroje
 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)

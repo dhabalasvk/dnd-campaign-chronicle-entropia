@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Eleint 25th, 1499 DR podľa Uriamových informácií nebola v Čiernoprútovej veži, pretože ju Laeral Striebroruká predvolala na audienciu. Pred odpočinkom družine zabezpečila vybavenie na cestu do Hádu. Ďalší stav nie je v dostupných zápisoch uvedený.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa informácií, ktoré Bronwyn poskytla družine, nebolo známe, kde sa Vajra nachádza.
 
 ## Opis
 
@@ -63,6 +63,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Eleint 24th, 1499 DR:** Súhlasila, že družine poskytne Kubickú bránu na cestu za Iggwilv. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 - **Eleint 24th, 1499 DR:** Vypočula družinu v žalári veže, ponúkla jej výpravu do Hádu a po útoku strážnych golemov s ňou unikla z výsluchovej miestnosti. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
+- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Vajra je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+
 ## Otvorené otázky
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
@@ -77,3 +79,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 - [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)

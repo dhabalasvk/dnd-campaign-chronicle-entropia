@@ -28,7 +28,7 @@ Informácie o schopnosti sôch ožiť a o ich pôvode sú zaznamenané ako infor
 
 ## Pravidlá používania mágie
 
-Podľa Gorimovho zápisu je mágia v meste zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Presné znenie pravidiel ani názov príslušného cechu zatiaľ nie sú známe.
+Podľa Gorimovho zápisu je mágia v meste zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Každý mág, ktorý v Hlbine získa povolenie na čarovanie, musí podľa zákona podpísať zmluvu, ktorou sa zaväzuje chrániť mesto v prípade potreby. Presné znenie pravidiel ani názov príslušného cechu zatiaľ nie sú známe. [Sedenie 048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 
 ## Štvrte a významné miesta
 

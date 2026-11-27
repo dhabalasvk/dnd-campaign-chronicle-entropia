@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** Po teleportácii sa nachádzala s družinou na neznámom mieste; ďalší stav v týchto sedeniach nie je samostatne opísaný.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prijala družinu v Podivnej minulosti a poskytla jej informácie o aktuálnej situácii v Hlbine.
 
 ## Opis
 
@@ -22,6 +22,8 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 - **Eleint 20th, 1499 DR:** Kalten a Tristan ju navštívili, prevzali si odmenu za získanie trpasličieho rohu a pýtali sa na možnosti získania magických predmetov. Kalten hľadal prsteň uchovávania kúziel a Tristan trpasličí opasok. Bronwyn im povedala, že jej dobrou známou je Ulkoria Kameňodreň, šéfka Bedlivého rádu strážcov a magikov. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 22nd, 1499 DR:** Gorim, Kalten a Tristan ju navštívili a požiadali ju o odporúčanie pre Ulkoriu. Bronwyn im napísala zapečatený list, s ktorým sa družina následne vybrala do sídla Bedlivého rádu. [Sedenie 008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 - **Eleint 24th, 1499 DR:** Odporučila družine svojho priateľa, alchymistu Dravena, kvôli nákupu magického vybavenia a lektvarov. Súhlasila tiež, že za 5-percentný poplatok popredá šperky, ktoré družina nazhromaždila. Nie je potvrdené, že predaj už uskutočnila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+
+- **Marpenoth 2nd, 1499 DR:** Po návrate družiny z Hádu ju prijala v Podivnej minulosti a informovala ju o stannom práve, obvineniach voči družine, odmene za jej dolapenie, povinnostiach mágov s povolením na čarovanie, neprítomnosti hlbinských predstaviteľov a Agralakovi. Potvrdila tiež, že Červené šatky pôsobili v meste už pred krízou. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 
 ## Vzťahy a väzby
 
@@ -42,3 +44,4 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 - [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
