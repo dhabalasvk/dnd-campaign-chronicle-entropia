@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Eleint 23rd, 1499 DR skúmal pôvod textu na schránke, v ktorej bol predtým uväznený démon, a prisľúbil, že si o veci ešte niečo zistí. Družina sa s ním mala po niekoľkých hodinách opäť stretnúť.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa informácií, ktoré Bronwyn poskytla družine, bolo Elminsterovo miesto pobytu neznáme.
 
 ## Opis
 
@@ -41,6 +41,8 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - **Eleint 20th, 1499 DR:** Stretol sa s družinou u Vajry Safahr. Vypočul si informácie o entitách z Barovie a Gorimov prepis neznámeho jazyka. Neskôr sa s Gorimom vybral do Zdroja znalostí. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 23rd, 1499 DR:** Družine sprostredkoval informácie o teleportačnej kríze, čiernej sfére na mieste Jantárového chrámu a svojom neúspešnom pokuse spojiť sa s Mordenkainenom. Pri porovnaní textu na démonovej schránke s *Demonomiconom* súhlasil s Tristanovým záverom o rovnakom rukopise. Tashu/Iggwilv označil za autorku knihy a osobu, ktorá démona spútala; podporil zámer družiny vyhľadať ju. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
+- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminster je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+
 ## Otvorené otázky
 
 - Čo sa Elminsterovi podarilo zistiť o nepriateľovi?
@@ -52,3 +54,4 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
