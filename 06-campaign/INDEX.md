@@ -8,8 +8,8 @@ Línií: 10 (aktívnych 2, otvorených 7, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 042 | 9.0 KiB | Družina stále nemá potvrdené informácie o aktuálnej polohe Uriasa ani o jeho osude. Simulacrum Tashy ponúklo … |
-| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 042 | 38.2 KiB | Po udalostiach sedenia 042 je Ssazaramovo telo s rozdrvenou lebkou pred Čiernoprútovou vežou v Hlbine; nie je… |
+| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Aktívna | 043 | 8.0 KiB | Družina stále nemá potvrdené informácie o aktuálnej polohe Uriasa ani o jeho osude. Dráp Revenancera má opäť … |
+| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Aktívna | 043 | 39.4 KiB | Po udalostiach sedenia 042 je Ssazaramovo telo s rozdrvenou lebkou pred Čiernoprútovou vežou v Hlbine; nie je… |
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 039 | 4.0 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 010 | 1.8 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Otvorená | 012 | 2.2 KiB | Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že h… |
