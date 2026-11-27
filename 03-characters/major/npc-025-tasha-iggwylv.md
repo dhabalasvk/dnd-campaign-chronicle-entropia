@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný známy stav:** Družina v sedení 044 dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc, ktorý sa predstavil ako jej herold, uviedol, že Iggwilv je zaneprázdnená, a dohodol audienciu o sedem dní. Družina sa so skutočnou Tashou zatiaľ nestretla. Predchádzajúce tvrdenia Marilith o jej pobyte v starom sídle Masku zostávajú neoverené.
+- **Posledný známy stav:** Družina v sedení 044 dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. V sedení 045 preskúmala ďalšie priestory citadely a získala od Ľadopádu a neznámej elfkej kňažky tvrdenia o Tashinom konaní. Gorim usúdil, že Čiernonoc s Harumanom dohodli audienciu na nasledujúci deň, no termín nebol priamo potvrdený Tashou. Družina sa so skutočnou Tashou zatiaľ nestretla. Predchádzajúce tvrdenia Marilith o jej pobyte v starom sídle Masku zostávajú neoverené.
 
 ## Opis
 
@@ -22,6 +22,10 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 - Marilith, ktorú družina porazila a vypočula, tvrdila, že Tasha je už pol storočia preč a veži vládne jej klon, ktorý núti jej obyvateľov poslúchať ako otroci. Po odhalení, že sama je Aštarot, uviedla, že Tasha sa podľa nej môže nachádzať v starom sídle Masku a že navštívená veža bola iba jeho žalárom. Sídlo má byť magicky skryté. Tieto informácie sú Marilithinými tvrdeniami a neboli nezávisle potvrdené.
 
 - V sedení 044 Čiernonoc, ktorý sa predstavil ako herold Iggwilv, privítal družinu v Tashinej citadele v Háde. Uviedol, že jeho pani družinu pozorne sledovala už dlhý čas; ide o jeho tvrdenie. Zabezpečil družine ubytovanie a dohodol audienciu, no k stretnutiu so skutočnou Iggwilv zatiaľ nedošlo.
+- V sedení 045 sa družina pri prieskume citadely stretla s Ľadopádom, ktorý tvrdil, že ho Tasha vytvorila, ovládla pomocou duše démona a drží ho väčšinou v jaskyni, ktorá má byť hniezdom podobných drakov. Podľa neho sa Tasha pokúsila pretvoriť aj iných drakov, no žiadny z nich neprežil. Ide o Ľadopádove tvrdenia, ktoré neboli nezávisle overené.
+- Neznáma elfská kňažka, ktorá sa predstavila ako bývalá blízka spolupracovníčka Tashy, tvrdila, že Tasha prenikla do jej ríše v prestrojení za vysokého elfa, získala si dôveru jej rádu a bola rituálom premenená na Archfeya. Podľa kňažky Tasha následne vypálila kláštor a uväznila ju. Kňažka tiež tvrdila, že Tasha bola študentkou Baby Yagi a prekážalo jej, že zostala človekom. Jej výpoveď nie je nezávisle potvrdená.
+- Kniha *Mágia a kde ju hľadať*, ktorú Gorimovi zanechal pravdepodobne Čiernonoc, uvádza, že Tasha vlastní jednu z najlepších magických knižníc na svete a často spolupracovala s Mordenkainenom v prospech všeobecného blaha. Ide o obsah knihy, nie o nezávisle overené informácie.
+- V sedení 045 sa družina pokúsila urýchliť audienciu. Po rozhovore Čiernonoca s Harumanom Gorim usúdil, že sa dohodli na stretnutí s Tashou na nasledujúci deň; termín však nebol priamo potvrdený Tashou. Čiernonoc zmenil tón po tom, čo družina spomenula dary. Družina sa označila za vyslancov Mordenkainena; išlo o jej vlastné tvrdenie.
 
 ## Interakcie s družinou
 
@@ -46,6 +50,7 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 - **Eleint 25th, 1499 DR:** Ssazaram identifikoval ženu v neznámej veži ako staré Simulacrum Tashy. Marilith, ktorá tvrdila, že je Aštarot, uviedla, že skutočná Tasha je už pol storočia preč a môže sa nachádzať v starom sídle Masku; veža mala byť iba jeho žalárom. Sídlo má byť magicky skryté. Ide o tvrdenia Marilith, ktoré nie sú nezávisle potvrdené. [Sedenie 026](../../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)
 
 - **Eleint 29th, 1499 DR:** Družina dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc sa predstavil ako herold Iggwilv a dohodol audienciu o sedem dní; k stretnutiu so skutočnou Tashou zatiaľ nedošlo. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+- **Eleint 30th, 1499 DR:** Ľadopád a neznáma elfská kňažka poskytli družine svoje výpovede o Tashe. Gorim usúdil, že Čiernonoc s Harumanom dohodli audienciu na nasledujúci deň; jej uskutočnenie zatiaľ nie je potvrdené. [Sedenie 045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
 
 ## Otvorené otázky
 
