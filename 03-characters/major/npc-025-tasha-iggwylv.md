@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný známy stav:** Družina v neznámej veži v Háde našla ženu, ktorú Ssazaram identifikoval ako staré Simulacrum Tashy, nie ako skutočnú Iggwilv. Marilith, ktorá tvrdila, že je Aštarot, uviedla, že skutočná Tasha je už pol storočia preč a podľa nej sa môže nachádzať v starom sídle Masku. Ide o neoverené tvrdenia Marilith; družina sa so skutočnou Tashou zatiaľ nestretla.
+- **Posledný známy stav:** Družina v sedení 044 dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc, ktorý sa predstavil ako jej herold, uviedol, že Iggwilv je zaneprázdnená, a dohodol audienciu o sedem dní. Družina sa so skutočnou Tashou zatiaľ nestretla. Predchádzajúce tvrdenia Marilith o jej pobyte v starom sídle Masku zostávajú neoverené.
 
 ## Opis
 
@@ -20,6 +20,8 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 - Družina usúdila, že neznámy muž, ktorého považovala za ovládaného Uriasom, mohol byť do Tashy zamilovaný. Ide o dojem družiny z jeho správania, nie o potvrdenú informáciu o Tashinom vzťahu.
 - Ssazaram v sedení 026 rozpoznal ženu v jednej z miestností veže ako staré Simulacrum Tashy. Podľa jeho pozorovania malo biedny fyzický stav a správalo sa nezmyselne; skutočná Tasha to nebola.
 - Marilith, ktorú družina porazila a vypočula, tvrdila, že Tasha je už pol storočia preč a veži vládne jej klon, ktorý núti jej obyvateľov poslúchať ako otroci. Po odhalení, že sama je Aštarot, uviedla, že Tasha sa podľa nej môže nachádzať v starom sídle Masku a že navštívená veža bola iba jeho žalárom. Sídlo má byť magicky skryté. Tieto informácie sú Marilithinými tvrdeniami a neboli nezávisle potvrdené.
+
+- V sedení 044 Čiernonoc, ktorý sa predstavil ako herold Iggwilv, privítal družinu v Tashinej citadele v Háde. Uviedol, že jeho pani družinu pozorne sledovala už dlhý čas; ide o jeho tvrdenie. Zabezpečil družine ubytovanie a dohodol audienciu, no k stretnutiu so skutočnou Iggwilv zatiaľ nedošlo.
 
 ## Interakcie s družinou
 
@@ -43,6 +45,8 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 - **Eleint 25th, 1499 DR:** Sorikin počas Zóny pravdy priznal, že svoj skorší príbeh o pokuse zabiť Tashu a o jej očarení vymyslel. Uviedol, že bol inkubom v Tashiných službách niekoľko rokov a že mu Tasha podľa jeho slov nedovolila zomrieť. Jeho nové tvrdenia nie sú nezávisle potvrdené. [Sedenie 024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
 - **Eleint 25th, 1499 DR:** Ssazaram identifikoval ženu v neznámej veži ako staré Simulacrum Tashy. Marilith, ktorá tvrdila, že je Aštarot, uviedla, že skutočná Tasha je už pol storočia preč a môže sa nachádzať v starom sídle Masku; veža mala byť iba jeho žalárom. Sídlo má byť magicky skryté. Ide o tvrdenia Marilith, ktoré nie sú nezávisle potvrdené. [Sedenie 026](../../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)
 
+- **Eleint 29th, 1499 DR:** Družina dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc sa predstavil ako herold Iggwilv a dohodol audienciu o sedem dní; k stretnutiu so skutočnou Tashou zatiaľ nedošlo. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Kde sa Tasha v skutočnosti nachádza a či je Marilithina stopa k starému sídlu Masku pravdivá?
@@ -53,4 +57,4 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 
 ## Zdroje
 
-- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)

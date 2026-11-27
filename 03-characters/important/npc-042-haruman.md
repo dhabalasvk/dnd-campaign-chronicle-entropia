@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 033
-- **Posledný známy stav:** Vodca výpravy z Avernu; po udalostiach sedenia 038 sa nachádzal pri vraku Spelljammeru. Podľa pozorovania Tristanovej sovičky odišiel s časťou svojej výpravy preskúmať havarovanú loď. V sedení 039 Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla; Gorim usúdil, že Haruman prišiel o svojho pobočníka, ďalších členov výpravy a kočiar. V sedení 043 ho družina spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že Haruman našiel spôsob, ako ju získať na svoju stranu; či ju ovláda alebo s ňou uzavrel dohodu, nie je známe.
+- **Posledný známy stav:** Vodca výpravy z Avernu; po udalostiach sedenia 038 sa nachádzal pri vraku Spelljammeru. Podľa pozorovania Tristanovej sovičky odišiel s časťou svojej výpravy preskúmať havarovanú loď. V sedení 039 Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla; Gorim usúdil, že Haruman prišiel o svojho pobočníka, ďalších členov výpravy a kočiar. V sedení 043 ho družina spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že Haruman našiel spôsob, ako ju získať na svoju stranu; či ju ovláda alebo s ňou uzavrel dohodu, nie je známe. V sedení 044 ho družina našla ťažko zraneného a vyčerpaného medzi mŕtvymi linnormami. Po odhalení tváre Gorim usúdil, že ide o nemŕtveho; presný typ ani pôvod nie sú známe. Družina ho prijala do sprievodu, aby mohol predniesť svoju prosbu Iggwilv.
 
 ## Opis
 
@@ -21,9 +21,11 @@ Mohutná postava zakutá v plátovej zbroji. V sedení 033 sa predstavil ako vod
 - V sedení 040 Kalten uviedol, že Zariel poverila Harumana získaním Drápu Revenancera. Podľa Kaltenovho sprostredkovania Haruman zlyhal; okolnosti ani dôvod zlyhania nie sú známe.
 - V sedení 043 ho družina počas úteku pred linnormami spozorovala sedieť na hlave gigantickej matky linnormov. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu nie je známy.
 
+- V sedení 044 ho družina našla ťažko zraneného a vyčerpaného medzi mŕtvymi linnormami. Po zložení prilby Gorim pozoroval staršieho muža so žiariacimi očami a usúdil, že je zjavne nemŕtvy. Haruman sa ešte pokúsil rokovať o Drápe a odmene, no presné znenie jeho ponuky je nejednoznačné. Družina ho prijala do sprievodu, aby mohol predniesť Iggwilv svoju prosbu; jeho postoj k družine sa tým výslovne nezmenil.
+
 ## Interakcie s družinou
 
-V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom, čo mu Gorim otvorene povedal o zabití Narzugona, Haruman vyhlásil družinu za svojich nepriateľov a varoval ju pred problémami po odchode z hostinca. V sedení 038 ho Tristanova sovička spozorovala pri kočiari; neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Spelljammer. V sedení 039 Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla.
+V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom, čo mu Gorim otvorene povedal o zabití Narzugona, Haruman vyhlásil družinu za svojich nepriateľov a varoval ju pred problémami po odchode z hostinca. V sedení 038 ho Tristanova sovička spozorovala pri kočiari; neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Spelljammer. V sedení 039 Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla. V sedení 044 ho družina našla zraneného medzi mŕtvymi linnormami a prijala ho do sprievodu, aby mohol predniesť prosbu Iggwilv.
 
 ## Vzťahy a väzby
 
@@ -42,6 +44,8 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - **Eleint 27th, 1499 DR:** Podľa Kaltenovho sprostredkovania Zariel poverila Harumana získaním Drápu Revenancera, no Haruman zlyhal. Okolnosti ani dôvod zlyhania nie sú známe. [Sedenie 040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 - **Eleint 29th, 1499 DR:** Družina ho spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu zostáva neznámy. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
+- **Eleint 29th, 1499 DR:** Družina ho našla ťažko zraneného a vyčerpaného medzi mŕtvymi linnormami. Po krátkom rokovaní ho prijala do sprievodu, aby mohol predniesť Iggwilv svoju prosbu. Gorim usúdil, že je nemŕtvy; jeho presná povaha nie je známa. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Aké sú ciele Harumanovej výpravy v Háde?
@@ -55,5 +59,5 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
-- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
 - [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)

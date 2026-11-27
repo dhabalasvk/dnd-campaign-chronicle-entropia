@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 030
-- **Posledný známy stav:** Približne dvanásťročný chlapec, ktorého družina zachránila v osade v Háde. Po odovzdaní Drápu Revenancera Ssazaramovi sa podmienka jeho uväznenia splnila. Družina ho našla pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý. V sedení 043 cestoval s družinou k Tashinej pevnosti; po havárii kočiara ho Mualio niesol na chrbte cez snehovú búrku.
+- **Posledný známy stav:** Približne dvanásťročný chlapec, ktorého družina zachránila v osade v Háde. Po odovzdaní Drápu Revenancera Ssazaramovi sa podmienka jeho uväznenia splnila. Družina ho našla pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý. V sedení 043 cestoval s družinou k Tashinej pevnosti; po havárii kočiara ho Mualio niesol na chrbte cez snehovú búrku. V sedení 044 ho počas postupu cez víchricu niesla na ramenách Aslaug a spolu s družinou dorazil k Tashinej citadele.
 
 ## Opis
 
@@ -21,9 +21,11 @@ Chlapec vo veku približne dvanásť rokov. Ďalší opis nie je známy.
 - V sedení 042 družina splnila podmienku uväznenia odovzdaním Drápu Revenancera. Svend sa následne nachádzal pred hostincom Brechajúci démon; bol dezorientovaný a zmätený, ale inak zdravý.
 - V sedení 043 si vypočul Mualiovo ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov. Po havárii kočiara ho Mualio niesol na chrbte.
 
+- V sedení 044 pokračoval v ceste s družinou cez snehovú víchricu; Aslaug ho niesla na ramenách až k Tashinej citadele.
+
 ## Interakcie s družinou
 
-Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošetril rany a družina ho prijala. Svend sa ponúkol, že družinu bezpečne dovedie k hostincu Brechajúci démon. V sedení 031, keď sa v snehovej búrke nedokázal zorientovať, požiadal Tristana o pomoc. Počas rozhovoru o Tashinom Simulacre a Drápe Revenancera počúval s otvorenými ústami. Kaltenovo posledné rozhrešenie mŕtvym ho dojalo a na Kaltena sa pozeral s nábožnou úctou. V sedení 040 družina zistila, že ho Ssazaram uväznil a požaduje za jeho prepustenie Dráp Revenancera. V sedení 042 sa po splnení tejto podmienky Svend objavil pred hostincom; družina ho odviedla do tepla. V sedení 043 cestoval s družinou k Tashinej pevnosti a po havárii ho Mualio niesol na chrbte cez snehovú búrku.
+Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošetril rany a družina ho prijala. Svend sa ponúkol, že družinu bezpečne dovedie k hostincu Brechajúci démon. V sedení 031, keď sa v snehovej búrke nedokázal zorientovať, požiadal Tristana o pomoc. Počas rozhovoru o Tashinom Simulacre a Drápe Revenancera počúval s otvorenými ústami. Kaltenovo posledné rozhrešenie mŕtvym ho dojalo a na Kaltena sa pozeral s nábožnou úctou. V sedení 040 družina zistila, že ho Ssazaram uväznil a požaduje za jeho prepustenie Dráp Revenancera. V sedení 042 sa po splnení tejto podmienky Svend objavil pred hostincom; družina ho odviedla do tepla. V sedení 043 cestoval s družinou k Tashinej pevnosti a po havárii ho Mualio niesol na chrbte cez snehovú búrku. V sedení 044 ho cez víchricu niesla Aslaug na ramenách a spolu s družinou dorazil k Tashinej citadele.
 
 ## Vzťahy a väzby
 
@@ -43,6 +45,8 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 - **Eleint 28th, 1499 DR:** Mualio sa mu po vypočutí osudu jeho osady pokľaknutím ospravedlnil a ponúkol mu svoje služby. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 - **Eleint 29th, 1499 DR:** Po havárii kočiara ho Mualio niesol na chrbte cez snehovú búrku smerom k Tashinej pevnosti. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
+- **Eleint 29th, 1499 DR:** Pokračoval s družinou cez snehovú víchricu; Aslaug ho niesla na ramenách až k Tashinej citadele. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Z ktorej vzdialenejšej osady Svend a jeho rodina pochádzajú?
@@ -52,4 +56,4 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 ## Zdroje
 
 - [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)

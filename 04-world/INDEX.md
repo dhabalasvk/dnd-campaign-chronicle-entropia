@@ -4,7 +4,7 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 175 riadkov, 25 záznamov
+- `locations.md` - 182 riadkov, 26 záznamov
 - `factions.md` - 153 riadkov, 15 záznamov
 - `items.md` - 197 riadkov, 21 záznamov
 - `lore.md` - 250 riadkov, 8 záznamov
@@ -62,13 +62,14 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 107-113 |  |
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
 | Stoky pod Hlbinou | locations.md | 155-161 | Potvrdené; vstup a viacero podzemných p… |
-| Stratená nevinnosť | locations.md | 169-175 | Tvrdenie; existencia a poloha neznáme, … |
+| Stratená nevinnosť | locations.md | 176-182 | Tvrdenie; existencia a poloha neznáme, … |
 | Strieborný prsteň z vraku Spelljammeru | items.md | 171-180 | Družina ho našla vo vraku Spelljammeru … |
 | Strieborný roh | items.md | 134-142 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 97-105 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
 | Súvisiace záznamy | lore.md | 231-237 |  |
 | Tajuplné tajomstvá | locations.md | 126-132 | Potvrdené; existencia a miesto nájdenia… |
+| Tashina citadela v Háde | locations.md | 169-175 | Potvrdené; citadela navštívená družinou… |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
 | U červenookej sovy | locations.md | 94-99 | Potvrdené |
