@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný známy stav:** Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prijala Dráp Revenancera ako dar, vypočula si jej požiadavky a prisľúbila družine palicu, do ktorej bola prenesená moc Čierneho prúta, aj informácie o prázdnote. Obrom odmietla pomôcť, no pripustila možnosť vyjednať im rok pokoja.
+- **Posledný známy stav:** Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prijala Dráp Revenancera ako dar a v sedení 047 dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. Družine prisľúbila informácie o prázdnote. Obrom odmietla pomôcť, no pripustila možnosť vyjednať im rok pokoja; Aslaug následne oznámila, že obri majú najviac rok odkladu pred obnovením útokov.
 
 ## Opis
 
@@ -29,6 +29,9 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 - Kniha Agandaura Malého, ktorú Gorim čítal v sedení 046, pripisuje Tashe zámer ukončiť vojnu krvi a opisuje jej záujem o nižšie sféry a démonických princov. Autor zaznamenáva aj jej kritiku kláštorného učenia o vzniku ríš a frustráciu z nepochopenia. Ide o obsah knihy a autorove pozorovania, nie o nezávisle overené fakty o Tashiných motívoch.
 - Počas audiencie v sedení 046 prijala Dráp Revenancera ako dar. Družine prisľúbila palicu, do ktorej bola prenesená moc Čierneho prúta, a informácie o prázdnote. Obrom odmietla pomôcť proti démonom, no pripustila možnosť vyjednať im rok pokoja.
 - Iggwilv preskúmala Kaltenov meč a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
+- V sedení 047 Tasha rozprávala družine svoj výklad vzniku sveta a nižších sfér, pôvodu Entropie, jej uväznenia a začiatku Vojny krvi. Uviedla, že Entropia bola uväznená so štyrmi pobočníkmi; Gorim uvažoval, že jedným z nich by mohol byť Agralak. Tasha odporučila vyhľadať uctievačov Shar a Selune v Hlbine. Jej kozmologické vysvetlenie a informácie o Entropii sú jej tvrdeniami, nie nezávisle potvrdenými faktmi.
+- Tasha uviedla, že Haruman pred družinou hovoril o nej neúctivo. Podľa jej slov sa Zariel nechce zodpovedať Entropii, pretože si zvykla vládnuť a nie slúžiť. Ide o Tashinu sprostredkovanú výpoveď.
+- V sedení 047 dovolila Gorimovi odniesť Uriasovu lintirovú tyč s prenesenou mocou Čierneho prúta a uväznenými dušami. Gorim ju identifikoval ako predmet s vlastnosťami Barly moci; jej schopnosť nútiť duše odpovedať im spôsobuje utrpenie.
 
 ## Interakcie s družinou
 
@@ -36,7 +39,7 @@ Družina sa s ňou prvýkrát osobne stretla v sedení 046. Predtým sa ju pokú
 
 Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, ktorý mal viesť priamo k Iggwilv. Družina ním prešla, no ocitla sa v cele v neznámej kamennej veži. V sedení 022 zachránený Sorikin tvrdil, že kedysi prišiel do tejto veže s cieľom zabiť Tashu; v sedení 024 však priznal, že tento príbeh aj svoju identitu elfa vymyslel. Neskôr uviedol, že bol inkubom v Tashiných službách. Jeho výpoveď nepotvrdzuje, že sa Tasha vo veži nachádzala. Stretnutie so skutočnou Iggwilv sa zatiaľ neuskutočnilo. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [sedenie 022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [sedenie 026](../../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)
 
-Počas audiencie družina odovzdala Iggwilv Dráp Revenancera, ktorý prijala veľmi kladne. Po odhalení Uriasa ho odsúdila na večné utrpenie. Družine prisľúbila, že jej venuje palicu s prenesenou mocou Čierneho prúta a rozpovie, čo vie o prázdnote. Jej ďalší rozhovor s družinou sa na konci sedenia ešte neskončil.
+Počas audiencie družina odovzdala Iggwilv Dráp Revenancera, ktorý prijala veľmi kladne. Po odhalení Uriasa ho odsúdila na večné utrpenie. V sedení 047 pokračovala v rozhovore s družinou a vysvetlila jej svoj pohľad na Entropiu. Dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta a uväznenými dušami. Informácie o prázdnote jej zatiaľ neposkytla.
 
 ## Vzťahy a väzby
 
@@ -57,6 +60,7 @@ Počas audiencie družina odovzdala Iggwilv Dráp Revenancera, ktorý prijala ve
 - **Eleint 29th, 1499 DR:** Družina dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc sa predstavil ako herold Iggwilv a dohodol audienciu o sedem dní; k stretnutiu so skutočnou Tashou zatiaľ nedošlo. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
 - **Eleint 30th, 1499 DR:** Ľadopád a neznáma elfská kňažka poskytli družine svoje výpovede o Tashe. Gorim usúdil, že Čiernonoc s Harumanom dohodli audienciu na nasledujúci deň; jej uskutočnenie zatiaľ nie je potvrdené. [Sedenie 045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
 - **Marpenoth 1st, 1499 DR:** Družina sa stretla so skutočnou Iggwilv. Prijala Dráp Revenancera, odsúdila Uriasa na večné utrpenie a prisľúbila družine palicu s prenesenou mocou Čierneho prúta aj informácie o prázdnote. Obrom odmietla pomôcť, ale pripustila možnosť vyjednať im rok pokoja. [Sedenie 046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
+- **Marpenoth 1st, 1499 DR:** Tasha rozprávala družine o Entropii a jej väzení a odporučila vyhľadať uctievačov Shar a Selune v Hlbine. Dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 
 ## Otvorené otázky
 
@@ -68,4 +72,4 @@ Počas audiencie družina odovzdala Iggwilv Dráp Revenancera, ktorý prijala ve
 
 ## Zdroje
 
-- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
