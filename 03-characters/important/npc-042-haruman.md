@@ -45,6 +45,7 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - **Eleint 29th, 1499 DR:** Družina ho spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu zostáva neznámy. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
 - **Eleint 29th, 1499 DR:** Družina ho našla ťažko zraneného a vyčerpaného medzi mŕtvymi linnormami. Po krátkom rokovaní ho prijala do sprievodu, aby mohol predniesť Iggwilv svoju prosbu. Gorim usúdil, že je nemŕtvy; jeho presná povaha nie je známa. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Aké sú ciele Harumanovej výpravy v Háde?
