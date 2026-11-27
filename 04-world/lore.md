@@ -262,3 +262,11 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 - [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 - [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+
+## Rod Cassalanterovcov a historické väzby na rod Thannovcov
+
+- **Stav:** Tvrdenie a Gorimove spomienky; časť informácií je fáma alebo Gorimova interpretácia
+- **Popis:** Gorim si spomenul, že Cassalanterovci patria medzi staré zakladateľské a najbohatšie rody Hlbiny a že ich majetok a moc súviseli s finančnými službami. Podľa jeho spomienok bol Caladorn Cassalanter pred sto rokmi Otvoreným lordom a najlepším priateľom Danila Thanna, študenta Čiernoprútovej veže. Gorim uviedol, že rody Cassalanterovcov a Thannovcov mali v minulosti blízko. Povrávalo sa, že Cassalanterovci boli pred niekoľkými rokmi pred krachom a predávali svoje majetky; Gorim však usúdil, že sa následne opäť dostali k veľkému bohatstvu. Victoro Cassalanter a jeho manželka Amalia boli podľa Gorimovej spomienky na recepcii na Kolbišti triumfu, no pohybovali sa vo vlastnej spoločnosti a Gorim ich nevidel v spoločnosti Corylusa Thanna. Táto okolnosť sama osebe nedokazuje konflikt ani prerušenie vzťahov medzi rodmi. Spojenie sledovaného voza s Cassalanterovcami zostáva domnienkou; erb nebol jednoznačne identifikovaný.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/minor/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Corylus Thann](../03-characters/important/npc-051-corylus-thann.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
