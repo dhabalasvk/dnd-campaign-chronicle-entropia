@@ -57,4 +57,4 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 
 ## Zdroje
 
-- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
