@@ -179,3 +179,11 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Popis:** Podľa Krásavca Toka ide o enklávu smrteľníkov v ríši Hádu, z ktorej pochádza. Žiadne ďalšie podrobnosti zápisy neuvádzajú; družina miesto nenavštívila.
 - **Súvisiace záznamy:** [Krásavec Tok](../03-characters/minor/npc-039-krasavec-tok.md); [Brechajúci démon](#brechajúci-démon)
 - **Zdroje:** [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
+
+
+## Vila Cassalanter
+
+- **Stav:** Potvrdené; komplex budov a jeho vonkajšie usporiadanie pozorovala družina
+- **Popis:** Komplex honosných budov v Morskej štvrti, obohnaný múrom vysokým dvadsať stôp. Družina k nemu vystopovala voz, ktorý podľa jej predpokladu odviezol Vajru. Pri prieskume videla zatvorené okenice a dvere, elfské stráže na terase a jedno pootvorené okno na treťom poschodí smerom do dvora. V hlavnej vile Kalten pomocou kúzla lokalizoval Vajru; presná miestnosť ani jej stav nie sú známe.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/minor/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
