@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 031
-- **Posledný známy stav:** Hostinský v Brechajúcom démonovi v Háde. Jeho nemŕtvi služobníci sa v sedení 042 zapojili do boja pod vplyvom Drápu Revenancera; Tok sa ich pokúšal zastaviť. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
+- **Posledný známy stav:** Hostinský v Brechajúcom démonovi v Háde. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
 
 ## Opis
 
