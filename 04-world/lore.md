@@ -137,6 +137,15 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 - **Popis:** Jeden z predkov Alathene, Vanrak, podľa Uriama zavrhol Selune a obrátil sa na Shar. Vybudoval si armádu žoldnierov. Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do Podhoria, až do Shariného chrámu. Neskôr odtiaľ zaútočil so svojimi stúpencami na Hlbinu; pri jednom z útokov sa objavil na tieňovom drakovi a zničil chrám Selune. Útoky sa v nasledujúcich rokoch opakovali. Dobrodruhovia platení z mestskej kasy ho nedokázali v podzemí vypátrať a zabiť. Útoky napokon prestali, no Vanrakov osud zostal neznámy. Uriam uviedol, že sa to stalo približne pred 300 rokmi. Podľa Uriamovho rozprávania má rod aj ďalšie zvláštnosti: majetok dedí vždy niekto žijúci mimo mesta a rodina dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude. Tieto informácie nie sú nezávisle potvrdené.
 - **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
+
+
+## Rod Cassalanterovcov a historické väzby na rod Thannovcov
+
+- **Stav:** Tvrdenie a Gorimove spomienky; časť informácií je fáma alebo Gorimova interpretácia
+- **Popis:** Gorim si spomenul, že Cassalanterovci patria medzi staré zakladateľské a najbohatšie rody Hlbiny a že ich majetok a moc súviseli s finančnými službami. Podľa jeho spomienok bol Caladorn Cassalanter pred sto rokmi Otvoreným lordom a najlepším priateľom Danila Thanna, študenta Čiernoprútovej veže. Gorim uviedol, že rody Cassalanterovcov a Thannovcov mali v minulosti blízko. Povrávalo sa, že Cassalanterovci boli pred niekoľkými rokmi pred krachom a predávali svoje majetky; Gorim však usúdil, že sa následne opäť dostali k veľkému bohatstvu. Victoro Cassalanter a jeho manželka Amalia boli podľa Gorimovej spomienky na recepcii na Kolbišti triumfu, no pohybovali sa vo vlastnej spoločnosti a Gorim ich nevidel v spoločnosti Corylusa Thanna. Táto okolnosť sama osebe nedokazuje konflikt ani prerušenie vzťahov medzi rodmi. Spojenie sledovaného voza s Cassalanterovcami zostáva domnienkou; erb nebol jednoznačne identifikovaný.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/minor/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Corylus Thann](../03-characters/important/npc-051-corylus-thann.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
+
 ## Náboženstvá a božstvá
 
 ### Myth Eithné a elfskí hrdinovia

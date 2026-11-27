@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: jej poloha zostáva neznáma. Na mieste plánovaného stretnutia Zlodejského cechu s Vajrou družina našla telá členov cechu a známky rozsiahleho magického boja. Stopy naznačovali, že niekoho odniesli, ale totožnosť tejto osoby sa nepodarilo zistiť.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Kalten ju pomocou kúzla lokalizoval v hlavnej vile Vily Cassalanter; vycítil ju na jednom z poschodí a podľa jeho zistenia sa nehýbala. Družina ju priamo nevidela a jej presná miestnosť ani stav nie sú známe.
 
 ## Opis
 
@@ -65,6 +65,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Vajra je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Marpenoth 2nd, 1499 DR:** Družina našla miesto plánovaného stretnutia Zlodejského cechu s Vajrou po útoku; jej prítomnosť ani osud sa nepodarilo potvrdiť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- **Marpenoth 2nd, 1499 DR:** Kalten pomocou kúzla lokalizoval Vajru vo Vile Cassalanter. Vycítil ju z jedného z poschodí hlavnej vily; podľa jeho zistenia sa nehýbala. Družina ju priamo nevidela. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
 
 ## Otvorené otázky
 

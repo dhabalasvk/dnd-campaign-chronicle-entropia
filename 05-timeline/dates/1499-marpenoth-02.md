@@ -27,3 +27,12 @@ Zdroj: [Sedenie 049 – Astrisin špehovací vláčik](../../01-source-sessions/
 - Astris sa vydala varovať Zlodejský cech pred útokom a možným donášačom; Kalten ju požiadal, aby podľa možnosti varovala aj Bronwyn. Družina pokračovala v pátraní po Vajre.
 
 Zdroj: [Sedenie 050 – Znižovanie stavov v Zlodejskom cechu](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+
+
+- Družina pokračovala v sledovaní stôp osôb, ktoré podľa jej predpokladu odviezli Vajru. Stopy ju priviedli k širokému vozu s hrubými kolesami. Muž z poškodeného domu uviedol, že na voze videl erb a ťahali ho mocné čierne tátoše, ktoré nevyzerali ako ťažné kone. Voz nebol natretý žiadnou farbou; tvoril ho kov a drevo.
+- Gorim si spomenul na rod Cassalanterovcov a na jeho erb. Jeden z obchodníkov pripustil, že erb na voze by mohol patriť tomuto rodu. Družina pokračovala v sledovaní stôp cez Cestu draka a Hodvábnu triedu.
+- Ďalší obchodník potvrdil, že voz pravdepodobne smeroval k Vile Cassalanter v Morskej štvrti. Družina pri vile našla stopy zodpovedajúce sledovanému vozu.
+- Prieskum pomocou sovy odhalil zatvorené okenice a dvere, elfské stráže na terase a jedno pootvorené okno na treťom poschodí. Kalten následne kúzlom lokalizoval Vajru v hlavnej vile a vycítil ju na jednom z poschodí; podľa jeho zistenia sa nehýbala.
+- Prieskum pomocou Trebbeho oka neodhalil jednoduchú cestu dovnútra. Družina preto začala zvažovať priamy postup, ktorý by nemusel nevyhnutne znamenať útok. Sedenie sa končí bez rozhodnutia o konkrétnom postupe a bez pokusu o vstup do vily.
+
+Zdroj: [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
