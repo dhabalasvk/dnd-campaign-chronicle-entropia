@@ -43,7 +43,6 @@ Družinu privítal na moste pred citadelou a predstavil sa ako herold Iggwilv. P
 ## Otvorené otázky
 
 - Aké je jeho skutočné postavenie a aké právomoci má ako herold Iggwilv?
-- Prečo Iggwilv nemôže družinu prijať skôr a aký bude výsledok audiencie?
 - Sú jeho tvrdenia o tom, že Iggwilv družinu dlhodobo sledovala, pravdivé?
 
 ## Zdroje
