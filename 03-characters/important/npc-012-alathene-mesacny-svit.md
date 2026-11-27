@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** Po útoku davu na jej vilu ju družina osobne stretla. Poďakovala sa jej a darovala jej dva zvitky kúziel. Počas stretnutia zostala za závesom; jej ďalší stav nie je známy.
+- **Posledný známy stav:** Po útoku davu na jej vilu ju družina osobne stretla. V sedení 052 súhlasila, že poskytne dočasný úkryt družine a Vajre, ak sa ju podarí zachrániť. Výmenou požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí; družina súhlasila.
 
 ## Opis
 
@@ -19,6 +19,8 @@
 
 ## Interakcie s družinou
 
+- **Marpenoth 2nd, 1499 DR:** Družina ju navštívila vo Vile mesačný svit a požiadala o dočasný úkryt pre seba a Vajru, ak ju dokáže zachrániť. Alathene súhlasila, ale výmenou požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Družina s tým súhlasila. Alathene usúdila, že udalosti sú dielom Shar; družina jej vysvetlila, že situácia bude zrejme iná. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
 - Kalten sa pokúsil rozohnať dav pred jej vilou. Keď sa časť davu, povzbudzovaná niekoľkými štváčmi, vrhla na vilu, Gorim zasiahol silovou stenou. Družina sa presunula na zadný dvor a odrazila útočiacich mešťanov.
 - Po boji družina prijala pozvanie lokaja na stretnutie s Alathene. Poďakovala sa jej za pomoc a darovala jej dva zvitky kúziel: **Vyčerpanie** a **Abi-dalzimovo strašlivé sucho**. Gorim zaznamenal, že obe kúzla patria do nekromancie.
 - Počas stretnutia zostala za závesom a neposkytla družine informácie o tom, kto jej chcel ublížiť ani prečo.
@@ -30,7 +32,7 @@
 
 ## Postoj k družine
 
-**Naklonený** — Poďakovala družine za pomoc a darovala jej dva zvitky kúziel.
+**Spojenecký** — Súhlasila, že poskytne družine a prípadne aj Vajre dočasný úkryt, a podporu podmienila spoločným cieľom: preveriť osud jej predka Vanraka. Ide o postoj vyvodený z jej aktívnej spolupráce.
 
 ## Časová os
 
@@ -45,6 +47,8 @@
 - Aký je skutočný rozsah a povaha rodinnej histórie spojenej s Vanrakom?
 
 ## Zdroje
+
+- [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)

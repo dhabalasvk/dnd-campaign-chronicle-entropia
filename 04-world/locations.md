@@ -183,7 +183,14 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 ## Vila Cassalanter
 
-- **Stav:** Potvrdené; komplex budov a jeho vonkajšie usporiadanie pozorovala družina
-- **Popis:** Komplex honosných budov v Morskej štvrti, obohnaný múrom vysokým dvadsať stôp. Družina k nemu vystopovala voz, ktorý podľa jej predpokladu odviezol Vajru. Pri prieskume videla zatvorené okenice a dvere, elfské stráže na terase a jedno pootvorené okno na treťom poschodí smerom do dvora. V hlavnej vile Kalten pomocou kúzla lokalizoval Vajru; presná miestnosť ani jej stav nie sú známe.
-- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/minor/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
-- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
+- **Stav:** Potvrdené; komplex budov a jeho vnútorné priestory pozorovala družina
+- **Popis:** Komplex honosných budov v Morskej štvrti, obohnaný múrom vysokým dvadsať stôp. Družina k nemu vystopovala voz, ktorý podľa jej predpokladu odviezol Vajru. Pri prieskume videla elfské stráže na terase a jedno pootvorené okno na treťom poschodí smerom do dvora. Do vily prenikla cez toto okno. Na treťom poschodí sa nachádzala miestnosť s poklopom vedúcim do pracovne, odkiaľ viedli ďalšie dvere do honosnej spálne. Družina našla Vajru v zajatí; Victoro a Amalia Cassalanterovci sa nachádzali v ďalšej spálni. Na konci sedenia sa Victoro pokúšal uniknúť s Čiernym prútom a privolával posily. Výsledok konfliktu ani ďalší osud Vajry nie sú známe.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
+## Vila mesačný svit
+
+- **Stav:** Potvrdené
+- **Popis:** Sídlo Alathene v Hlbine. Družina ho navštívila cez zadný vchod a stretla sa s Alathene v audienčnej sieni za závesom. Vila bola v zlom stave; družina čakala v salóniku na prízemí.
+- **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md); [Osud Vanraka v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [052](../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
