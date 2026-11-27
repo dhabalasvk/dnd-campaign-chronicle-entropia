@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 011
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: opätovne sa stretla s družinou pri Seldarinskom chráme. Pri presune do menej frekventovaných uličiek ju sprevádzali dvaja spoločníci; skupinu napadli neznámi útočníci. Výsledok boja ani jej ďalší osud nie sú známe.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Po útoku sa vydala varovať Zlodejský cech a podľa možnosti aj Bronwyn; jej ďalší osud nie je známy.
 
 ## Opis
 
@@ -17,11 +17,11 @@ Elfka a novinárka, ktorá chce písať o družine do novín.
 - Podozrievala družinu zo zodpovednosti za teleportačnú krízu a za tajuplné zmiznutia ľudí v Morskej štvrti. Ide o jej podozrenie; zápis neuvádza, že by predložila dôkazy.
 - Po vypočutí očarovaného muža sa s družinou dohodla, že nebude o prípade Uriasa nič publikovať, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a priebežne ju informovať o postupe. Astris sa zaviazala pomáhať so získavaním informácií, keď bude vedieť.
 - Dohodli sa, že odkazy pre Astris bude družina nechávať v Seldarinskom chráme. Neskôr sa stratila z dohľadu.
-- V sedení 049 sa s družinou opäť stretla pri soche Corellona Larethiana na Seldarinskom námestí. Čakala tam s dvoma spoločníkmi; podľa jej slov neboli nepriateľskými agentmi. Dohodla sa, že bude sledovať povoz družiny a na bezpečnom mieste doň nastúpi. Počas presunu ich sledovali ďalšie osoby a napokon došlo k prepadu; výsledok boja ani jej ďalší osud nie sú známe.
+- V sedení 049 sa s družinou opäť stretla pri soche Corellona Larethiana na Seldarinskom námestí. Čakala tam s dvoma spoločníkmi; podľa jej slov neboli nepriateľskými agentmi. Dohodla sa, že bude sledovať povoz družiny a na bezpečnom mieste doň nastúpi. Počas presunu ich sledovali ďalšie osoby a napokon došlo k prepadu. V sedení 050 družina útočníkov porazila; obaja Astrisini spoločníci zahynuli a Astris prežila. Následne sa vydala varovať Zlodejský cech pred útokom a možným donášačom a podľa možnosti aj Bronwyn. Uviedla, že sa s družinou spojí ona alebo Zlodejský cech; ďalší kontakt zatiaľ nie je potvrdený.
 
 ## Interakcie s družinou
 
-Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu. V sedení 012 sa s Astris dohodla na dočasnom pozastavení publikovania informácií o prípade Uriasa a na vzájomnej spolupráci pri získavaní a odovzdávaní informácií. V sedení 049 sa s ňou družina opäť stretla pri Seldarinskom chráme; Astris sa dohodla, že nastúpi do povozu družiny, no skupinu cestou napadli neznámi útočníci.
+Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu. V sedení 012 sa s Astris dohodla na dočasnom pozastavení publikovania informácií o prípade Uriasa a na vzájomnej spolupráci pri získavaní a odovzdávaní informácií. V sedení 049 sa s ňou družina opäť stretla pri Seldarinskom chráme; Astris sa dohodla, že nastúpi do povozu družiny, no skupinu cestou napadli neznámi útočníci. V sedení 050 sa jej podarilo prežiť a po útoku sa vydala varovať Zlodejský cech.
 
 ## Vzťahy a väzby
 
@@ -29,15 +29,19 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 
 ## Postoj k družine
 
-**Neutrálny** — Predchádzajúce podozrenia a sledovanie vystriedala pragmatická dohoda o spolupráci. Nie je však doložené, že by sa stala skutočnou spojenkyňou.
+**Neutrálny** — Predchádzajúce podozrenia a sledovanie vystriedala pragmatická dohoda o spolupráci. Po prepade spolupracovala s družinou a pomohla jej varovaním Zlodejského cechu; nie je však doložené, že by sa stala jej trvalou spojenkyňou.
 
 ## Časová os
 
 - **Eleint 23rd, 1499 DR:** Sledovala Gorima a Tristana do hostinca a predstavila sa ako novinárka. Podozrievala družinu z účasti na teleportačnej kríze a zmiznutiach v Morskej štvrti. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - **Eleint 23rd, 1499 DR:** Dohodla sa s družinou, že nebude publikovať informácie o prípade Uriasa, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a sľúbila priebežne ju informovať; Astris ponúkla pomoc so získavaním informácií. Správy jej majú nechávať v Seldarinskom chráme. Neskôr sa stratila z dohľadu. [Sedenie 012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
-- **Marpenoth 2nd, 1499 DR:** Opätovne sa stretla s družinou pri Seldarinskom chráme. Dohodla sa, že nastúpi do ich povozu na bezpečnom mieste. Počas presunu došlo k prepadu; ďalší priebeh a jej osud nie sú známe. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- **Marpenoth 2nd, 1499 DR:** Opätovne sa stretla s družinou pri Seldarinskom chráme. Dohodla sa, že nastúpi do ich povozu na bezpečnom mieste. Počas presunu došlo k prepadu. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- **Marpenoth 2nd, 1499 DR:** Prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Vydala sa varovať Zlodejský cech a podľa možnosti aj Bronwyn. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
 ## Otvorené otázky
+
+- Kto boli jej dvaja spoločníci a kto ich zabil?
+- Podarilo sa jej varovať Zlodejský cech a Bronwyn? Nadviaže s družinou ďalší kontakt?
 
 - Pre ktoré noviny Astris píše?
 - Kto ju informoval o teleportačnej kríze a zmiznutiach v Morskej štvrti?
@@ -49,3 +53,4 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 - [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - [012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
