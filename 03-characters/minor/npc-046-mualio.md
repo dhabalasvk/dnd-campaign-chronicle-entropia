@@ -50,4 +50,4 @@ Gorim ho našiel nocovať v kočiari družiny. Mualio sa nechal odprevadiť do h
 
 ## Zdroje
 
-- [Sedenie 043 – S Linnormami za pätami](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
+- [Sedenie 043 – S Linnormami za pätami](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [Sedenie 044 – Tashin uvítací výbor](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
