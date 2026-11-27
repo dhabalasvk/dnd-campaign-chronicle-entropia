@@ -23,7 +23,8 @@
 - Počas rozhovoru odišiel kvôli údajnej nevyhnutnej povinnosti spojenej s večerným predstavením. V sedení 033 predviedol príbeh o Tashinom živote. Rozprávanie na poslucháčov zapôsobilo natoľko, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú potvrdené.
 - Gorim ho neskôr našiel pri stodole: bol červený v tvári, zadýchaný, zamykal ju a na zástere mal schnúcu krv. Tok tvrdil, že to súvisí s predstavením. Pôvod krvi ani jeho činnosť v stodole nie sú známe.
 - V sedení 041 oznámil družine, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika.
-- V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a nariekal nad tým, kde zoženie ďalších takých dobrých pracantov. Nasledujúce slnečné ráno považoval za zlé znamenie, pretože dva slnečné dni po sebe ešte nezažil.\n- V sedení 042 sa jeho nemŕtvi služobníci zapojili do boja pod vplyvom Drápu Revenancera. Tok sa ich pokúšal zastaviť, no nedokázal ich ovládanie prerušiť. Neskôr mal Dráp chvíľu hypnoticky priťahovať aj jeho pozornosť.
+- V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a nariekal nad tým, kde zoženie ďalších takých dobrých pracantov. Nasledujúce slnečné ráno považoval za zlé znamenie, pretože dva slnečné dni po sebe ešte nezažil.
+- V sedení 042 sa jeho nemŕtvi služobníci zapojili do boja pod vplyvom Drápu Revenancera. Tok sa ich pokúšal zastaviť, no nedokázal ich ovládanie prerušiť. Neskôr mal Dráp chvíľu hypnoticky priťahovať aj jeho pozornosť.
 
 ## Interakcie s družinou
 
@@ -60,3 +61,4 @@ V sedení 031 družinu privítal v hostinci Brechajúci démon a obslúžil ju j
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)- [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
