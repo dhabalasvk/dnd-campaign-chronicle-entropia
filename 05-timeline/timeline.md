@@ -20,6 +20,8 @@ Chronologický index udalostí vo svete Entropie. Časová os je rozdelená do s
 - [Eleint 27th, 1499 DR](dates/1499-eleint-27.md)
 - [Eleint 28th, 1499 DR – Ssazaramovo ultimátum a stretnutie s Mualiom](dates/1499-eleint-28.md)
 - [Eleint 29th, 1499 DR – prenasledovanie linnormami a havária kočiara](dates/1499-eleint-29.md)
+- [Eleint 30th, 1499 DR – prieskum Tashinej citadely](dates/1499-eleint-30.md)
+- [Sviatok žatvy, 1499 DR – mučiareň a knižnica v Tashinej citadele](dates/1499-highharvestide.md)
 
 ## Pravidlá
 
