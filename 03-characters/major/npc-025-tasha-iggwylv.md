@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný známy stav:** Družina v sedení 044 dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. V sedení 045 preskúmala ďalšie priestory citadely a získala od Ľadopádu a neznámej elfkej kňažky tvrdenia o Tashinom konaní. Gorim usúdil, že Čiernonoc s Harumanom dohodli audienciu na nasledujúci deň, no termín nebol priamo potvrdený Tashou. Družina sa so skutočnou Tashou zatiaľ nestretla. Predchádzajúce tvrdenia Marilith o jej pobyte v starom sídle Masku zostávajú neoverené.
+- **Posledný známy stav:** Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prijala Dráp Revenancera ako dar, vypočula si jej požiadavky a prisľúbila družine palicu, do ktorej bola prenesená moc Čierneho prúta, aj informácie o prázdnote. Obrom odmietla pomôcť, no pripustila možnosť vyjednať im rok pokoja.
 
 ## Opis
 
@@ -26,12 +26,17 @@ Podľa Elminsterových informácií autorka *Demonomiconu* a osoba, ktorá spút
 - Neznáma elfská kňažka, ktorá sa predstavila ako bývalá blízka spolupracovníčka Tashy, tvrdila, že Tasha prenikla do jej ríše v prestrojení za vysokého elfa, získala si dôveru jej rádu a bola rituálom premenená na Archfeya. Podľa kňažky Tasha následne vypálila kláštor a uväznila ju. Kňažka tiež tvrdila, že Tasha bola študentkou Baby Yagi a prekážalo jej, že zostala človekom. Jej výpoveď nie je nezávisle potvrdená.
 - Kniha *Mágia a kde ju hľadať*, ktorú Gorimovi zanechal pravdepodobne Čiernonoc, uvádza, že Tasha vlastní jednu z najlepších magických knižníc na svete a často spolupracovala s Mordenkainenom v prospech všeobecného blaha. Ide o obsah knihy, nie o nezávisle overené informácie.
 - V sedení 045 sa družina pokúsila urýchliť audienciu. Po rozhovore Čiernonoca s Harumanom Gorim usúdil, že sa dohodli na stretnutí s Tashou na nasledujúci deň; termín však nebol priamo potvrdený Tashou. Čiernonoc zmenil tón po tom, čo družina spomenula dary. Družina sa označila za vyslancov Mordenkainena; išlo o jej vlastné tvrdenie.
+- Kniha Agandaura Malého, ktorú Gorim čítal v sedení 046, pripisuje Tashe zámer ukončiť vojnu krvi a opisuje jej záujem o nižšie sféry a démonických princov. Autor zaznamenáva aj jej kritiku kláštorného učenia o vzniku ríš a frustráciu z nepochopenia. Ide o obsah knihy a autorove pozorovania, nie o nezávisle overené fakty o Tashiných motívoch.
+- Počas audiencie v sedení 046 prijala Dráp Revenancera ako dar. Družine prisľúbila palicu, do ktorej bola prenesená moc Čierneho prúta, a informácie o prázdnote. Obrom odmietla pomôcť proti démonom, no pripustila možnosť vyjednať im rok pokoja.
+- Iggwilv preskúmala Kaltenov meč a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
 
 ## Interakcie s družinou
 
-Družina sa s ňou zatiaľ nestretla. Elminster podporil jej vyhľadanie a pokus o dohodu. Eleint 24th, 1499 DR sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
+Družina sa s ňou prvýkrát osobne stretla v sedení 046. Predtým sa ju pokúšala vyhľadať a dostať sa k nej cez Kubickú bránu; predchádzajúce udalosti a neúspešné pokusy o stretnutie sú zachytené v časovej osi. Elminster podporil jej vyhľadanie a pokus o dohodu. Eleint 24th, 1499 DR sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, ktorý mal viesť priamo k Iggwilv. Družina ním prešla, no ocitla sa v cele v neznámej kamennej veži. V sedení 022 zachránený Sorikin tvrdil, že kedysi prišiel do tejto veže s cieľom zabiť Tashu; v sedení 024 však priznal, že tento príbeh aj svoju identitu elfa vymyslel. Neskôr uviedol, že bol inkubom v Tashiných službách. Jeho výpoveď nepotvrdzuje, že sa Tasha vo veži nachádzala. Stretnutie so skutočnou Iggwilv sa zatiaľ neuskutočnilo. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [sedenie 022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [sedenie 026](../../01-source-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)
+
+Počas audiencie družina odovzdala Iggwilv Dráp Revenancera, ktorý prijala veľmi kladne. Po odhalení Uriasa ho odsúdila na večné utrpenie. Družine prisľúbila, že jej venuje palicu s prenesenou mocou Čierneho prúta a rozpovie, čo vie o prázdnote. Jej ďalší rozhovor s družinou sa na konci sedenia ešte neskončil.
 
 ## Vzťahy a väzby
 
@@ -39,7 +44,7 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 
 ## Postoj k družine
 
-**Neznámy** — Družina sa s ňou zatiaľ nestretla; pozná ju iba z Elminsterovho rozprávania.
+**Naklonený** — Iggwilv prijala dar, ocenila priamy prístup družiny a ponúkla jej ďalšiu pomoc. Ide o Gorimovo hodnotenie jej postoja na základe priebehu audiencie, nie o výslovné vyjadrenie dlhodobého vzťahu.
 
 ## Časová os
 
@@ -51,10 +56,11 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 
 - **Eleint 29th, 1499 DR:** Družina dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc sa predstavil ako herold Iggwilv a dohodol audienciu o sedem dní; k stretnutiu so skutočnou Tashou zatiaľ nedošlo. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
 - **Eleint 30th, 1499 DR:** Ľadopád a neznáma elfská kňažka poskytli družine svoje výpovede o Tashe. Gorim usúdil, že Čiernonoc s Harumanom dohodli audienciu na nasledujúci deň; jej uskutočnenie zatiaľ nie je potvrdené. [Sedenie 045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
+- **Marpenoth 1st, 1499 DR:** Družina sa stretla so skutočnou Iggwilv. Prijala Dráp Revenancera, odsúdila Uriasa na večné utrpenie a prisľúbila družine palicu s prenesenou mocou Čierneho prúta aj informácie o prázdnote. Obrom odmietla pomôcť, ale pripustila možnosť vyjednať im rok pokoja. [Sedenie 046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
 
 ## Otvorené otázky
 
-- Kde sa Tasha v skutočnosti nachádza a či je Marilithina stopa k starému sídlu Masku pravdivá?
+- Aký je vzťah Iggwilv k starému sídlu Masku a je Marilithina stopa k nemu pravdivá?
 - Aké je postavenie Simulacra v Tashiných plánoch a prečo sa nachádza vo veži?
 - Aké sú jej ciele a aké podmienky by si stanovila za pomoc?
 - Aký bol jej vzťah s Uriasom a prečo sa skončil?
@@ -62,4 +68,4 @@ Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, kto
 
 ## Zdroje
 
-- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
+- [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [022](../../01-source-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [024](../../01-source-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)

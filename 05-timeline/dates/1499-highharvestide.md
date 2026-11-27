@@ -6,4 +6,8 @@
 - Gorim počas samostatného prieskumu našiel rozsiahlu knižnicu. Arcanaloth, ktorý v nej pôsobil ako knihovník, uviedol, že obsahuje 480214 zväzkov. Gorim vyhľadal knihy o mágii, Tashe, jej obľúbených knihách a samotnom hrade; knihy nebolo možné odniesť.
 - Počas odpočinku Gorim opätovne privolal Zaryxa. Keď sa dozvedel, že sa nachádza v Tashinej citadele, Zaryx sa výrazne vystrašil a Gorim ho odvolal. Dôvod jeho strachu nie je známy.
 
-Zdroj: [Sedenie 045 – Na potulkách tajomným hradom v Háde](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
+- Gorim čítal knihu o Tashinom hrade, podľa ktorej ho postavili obri pre Masku a hlavná veža mala byť chránená kúzlami, ktoré votrelcov navždy zmätú. Kniha uvádzala aj to, že vnútorné priestory veže sú väčšie než jej vonkajší vzhľad. Gorim považoval tieto informácie za zastarané.
+- Gorim čítal knihu Agandaura Malého, ktorá obsahovala autorove osobné postrehy o Tashe. Autor tvrdil, že sa začala venovať démonológii s cieľom ukončiť vojnu krvi, a opisoval jej záujem o nižšie sféry a démonických princov. Zaznamenal aj jej kritiku kláštorného učenia o vzniku ríš a frustráciu z nepochopenia. Ide o autorove tvrdenia a interpretácie, nie o nezávisle potvrdené Tashine motívy.
+- Večer Čiernonoc oznámil družine, že Iggwilv ju prijme nasledujúce dopoludnie po Harumanovi. Družina sa pripravila na audienciu a dohodla sa na témach rokovania: hľadanie Uriasa, obnova moci Čierneho prúta, hrozba prázdnoty a osud obrov. Ako dar plánovala odovzdať Dráp Revenancera.
+
+Zdroj: [Sedenie 045 – Na potulkách tajomným hradom v Háde](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [Sedenie 046 – Audiencia u Iggwilv](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)

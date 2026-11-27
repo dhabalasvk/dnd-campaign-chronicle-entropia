@@ -21,6 +21,7 @@ Mohutná postava zakutá v plátovej zbroji. V sedení 033 sa predstavil ako vod
 - V sedení 040 Kalten uviedol, že Zariel poverila Harumana získaním Drápu Revenancera. Podľa Kaltenovho sprostredkovania Haruman zlyhal; okolnosti ani dôvod zlyhania nie sú známe.
 - V sedení 043 ho družina počas úteku pred linnormami spozorovala sedieť na hlave gigantickej matky linnormov. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu nie je známy.
 - V sedení 045 ho družina ráno zastihla pri rozhovore s Čiernonocom. Gorim usúdil, že sa dohodli na termíne audiencie u Tashy na nasledujúci deň. Čiernonoc označil Harumana za vyslanca „inšpiratívnej osobnosti“, ktorej totožnosť nie je známa.
+- Čiernonoc v sedení 046 uviedol, že Haruman bol u Iggwilv približne hodinu pred družinou. Obsah ani výsledok ich audiencie nie sú známe.
 
 - V sedení 044 ho družina našla ťažko zraneného a vyčerpaného medzi mŕtvymi linnormami. Po zložení prilby Gorim pozoroval staršieho muža so žiariacimi očami a usúdil, že je zjavne nemŕtvy. Haruman sa ešte pokúsil rokovať o Drápe a odmene, no presné znenie jeho ponuky je nejednoznačné. Družina ho prijala do sprievodu, aby mohol predniesť Iggwilv svoju prosbu; jeho postoj k družine sa tým výslovne nezmenil.
 
@@ -47,6 +48,7 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 
 - **Eleint 29th, 1499 DR:** Družina ho našla ťažko zraneného a vyčerpaného medzi mŕtvymi linnormami. Po krátkom rokovaní ho prijala do sprievodu, aby mohol predniesť Iggwilv svoju prosbu. Gorim usúdil, že je nemŕtvy; jeho presná povaha nie je známa. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
 - **Sviatok žatvy, 1499 DR:** Družina ho ráno zastihla pri rozhovore s Čiernonocom. Gorim usúdil, že sa dohodli na audiencii u Tashy na nasledujúci deň. [Sedenie 045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
+- **Marpenoth 1st, 1499 DR:** Čiernonoc oznámil družine, že Haruman absolvoval audienciu u Iggwilv približne hodinu pred nimi. Obsah rozhovoru nie je známy. [Sedenie 046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
 
 ## Otvorené otázky
 
@@ -62,4 +64,4 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - [038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
 - [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
