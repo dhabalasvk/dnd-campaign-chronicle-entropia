@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Osamelý lovec
 - **Prvý známy výskyt:** Sedenie 043
-- **Posledný známy stav:** Cestuje s družinou smerom k Tashinej pevnosti; po havárii kočiara nesie Svenda na chrbte a pokračuje s ostatnými cez snehovú búrku.
+- **Posledný známy stav:** Cestuje s družinou smerom k Tashinej citadele. V sedení 044 spolu s Aslaug bojoval proti útočiacim linnormom; Svenda už niesla Aslaug.
 
 ## Opis
 
@@ -19,9 +19,11 @@ Goliáš, ktorý sa predstavil ako Mualio, Osamelý lovec. Má početné tetovan
 - Po tom, čo sa dozvedel o osude Svendovej osady, zarmútil sa, pokľakol pred Svendom, ospravedlnil sa a ponúkol mu svoje služby, aby odčinil hriechy svojich ľudí.
 - Totožnosť s legendárnym goliášskym hrdinom Mualiom nie je potvrdená; ide o domnienku družiny založenú na mene a tetovaniach.
 
+- V sedení 044 pokračoval s družinou cez snehovú víchricu a spolu s Aslaug bojoval proti útočiacim linnormom. Po boji družina pokračovala k Tashinej citadele.
+
 ## Interakcie s družinou
 
-Gorim ho našiel nocovať v kočiari družiny. Mualio sa nechal odprevadiť do hostinca a pri rozhovore vysvetlil svoj zámer pomôcť goliášskym klanom. Družina mu ponúkla, aby cestoval s ňou za Tashou. Po havárii kočiara niesol Svenda na chrbte a pokračoval s družinou cez snehovú búrku.
+Gorim ho našiel nocovať v kočiari družiny. Mualio sa nechal odprevadiť do hostinca a pri rozhovore vysvetlil svoj zámer pomôcť goliášskym klanom. Družina mu ponúkla, aby cestoval s ňou za Tashou. Po havárii kočiara niesol Svenda na chrbte a pokračoval s družinou cez snehovú búrku. V sedení 044 pokračoval v ceste a bojoval po boku Aslaug proti útočiacim linnormom.
 
 ## Vzťahy a väzby
 
@@ -37,6 +39,7 @@ Gorim ho našiel nocovať v kočiari družiny. Mualio sa nechal odprevadiť do h
 - **Eleint 28th, 1499 DR:** Predstavil sa družine ako Mualio, Osamelý lovec. Vysvetlil, že chce pomôcť goliášskym klanom v Háde a požiadať Tashu o ochranu. Po vypočutí Svendovho osudu sa mu ospravedlnil a ponúkol svoje služby. Družina ho pozvala na spoločnú cestu. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 - **Eleint 29th, 1499 DR:** Pomáhal Kaltenovi viesť koč počas úteku pred linnormami. Po havárii niesol Svenda na chrbte a pokračoval s družinou cez snehovú búrku smerom k Tashinej pevnosti. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
+- **Eleint 29th, 1499 DR:** Pokračoval s družinou cez snehovú víchricu a spolu s Aslaug bojoval proti útočiacim linnormom. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
 ## Otvorené otázky
 
 - Je skutočne legendárnym goliášskym hrdinom Mualiom?
