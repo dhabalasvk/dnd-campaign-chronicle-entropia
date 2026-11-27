@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa informácií, ktoré Bronwyn poskytla družine, bolo Elminsterovo miesto pobytu neznáme.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa výpovede Patriny Velikovny Elminstera už dlhšie nikto nevidel a predpokladá sa, že sa venuje problému na východe. Jeho skutočné miesto pobytu nie je známe.
 
 ## Opis
 
@@ -21,6 +21,7 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 - Podľa informácií, ktoré Elminster družine poskytol, autorkou knihy a osobou, ktorá démona spútala, bola Natasha aka Tasha aka Iggwilv. Podľa neho nikdy neprebývala na Faerûne a v súčasnosti sa má zdržiavať v Háde, kde sa venuje démonológii. V minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nie sú známe.
 - Elminster podporil návrh družiny vyhľadať Tashu a pokúsiť sa s ňou dohodnúť. Družina usúdila, že by sa s ňou mohla spojiť pomocou Kubickej brány z Halagaru.
 - Gorim si všimol jeho familiárny vzťah s Vajrou a špekuloval, či sú priatelia alebo milenci. Povaha ich vzťahu nie je potvrdená.
+- Patrina Velikovna počas vypočúvania v sedení 049 uviedla, že Elminstera už dlhšie nikto nevidel a má sa za to, že sa venuje problému na východe. Ide o sprostredkovanú informáciu; jeho miesto pobytu nie je potvrdené.
 
 ## Interakcie s družinou
 
@@ -41,7 +42,8 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - **Eleint 20th, 1499 DR:** Stretol sa s družinou u Vajry Safahr. Vypočul si informácie o entitách z Barovie a Gorimov prepis neznámeho jazyka. Neskôr sa s Gorimom vybral do Zdroja znalostí. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 23rd, 1499 DR:** Družine sprostredkoval informácie o teleportačnej kríze, čiernej sfére na mieste Jantárového chrámu a svojom neúspešnom pokuse spojiť sa s Mordenkainenom. Pri porovnaní textu na démonovej schránke s *Demonomiconom* súhlasil s Tristanovým záverom o rovnakom rukopise. Tashu/Iggwilv označil za autorku knihy a osobu, ktorá démona spútala; podporil zámer družiny vyhľadať ju. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
-- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminster je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminsterovo miesto pobytu nie je známe. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Otvorené otázky
 
@@ -55,3 +57,4 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)

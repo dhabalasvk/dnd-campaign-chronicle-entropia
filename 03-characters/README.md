@@ -65,6 +65,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-047 | Čiernonoc | minor | Sedenie 044 | [Profil](./minor/npc-047-ciernonoc.md) |
 | npc-048 | Ľadopád | important | Sedenie 044 (spozorovaný); Sedenie 045 (predstavil sa) | [Profil](./important/npc-048-ladopad.md) |
 | npc-049 | Neznáma elfská kňažka | important | Sedenie 045 | [Profil](./important/npc-049-nezname-elfske-knazstvo.md) |
+| npc-050 | Patrina Velikovna | important | Sedenie 048 (identifikovaná v sedení 049) | [Profil](./important/npc-050-patrina-velikovna.md) |
 
 ## Pravidlá registra
 

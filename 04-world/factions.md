@@ -48,12 +48,12 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 
 - **Stav:** Potvrdené; existencia; niektoré informácie sprostredkované postavami
 - **Účel:** Inštitúcia v Hlbine, v ktorej sa vybavuje povolenie na používanie mágie.
-- **Vedenie a členovia:** Jej šéfkou je podľa Bronwyn Ulkoria Kameňodreň.
+- **Vedenie a členovia:** Do Marpenoth 2nd, 1499 DR bola podľa Bronwyn šéfkou Ulkoria Kameňodreň. V sedení 049 Bronwyn uviedla, že rád má novú hlavu, ktorej totožnosť nepozná. Patrina Velikovna počas vypočúvania tvrdila, že Ulkoriu odvolala; nie je potvrdené, že Patrina je novou hlavou rádu.
 - **Vzťahy a väzby:** Gorim uviedol, že pri jeho predchádzajúcej návšteve konali podľa Vajriných nariadení. Ulkoria je podľa Bronwyn jej vedúcou.
 - **Vzťah k družine:** Gorim žiadal o povolenie na čarovanie; po stretnutí s Ulkoriou bolo jeho získanie formalitou.
 - **Známe udalosti:** Družina navštívila Ulkoriu v jej osobných komnatách Eleint 22nd, 1499 DR.
-- **Otvorené otázky:** Aké sú presné právomoci rádu a jeho vzťah k mestskej správe a Čiernoprútovej veži?
-- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [008](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
+- **Otvorené otázky:** Kto je novou hlavou rádu a aké sú presné právomoci rádu a jeho vzťah k mestskej správe a Čiernoprútovej veži?
+- **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [008](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Cech prekladateľov a tlmočníkov
 
@@ -78,11 +78,11 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 
 - **Stav:** Potvrdené; existencia a základné postavenie podľa Gorimovho zápisu
 - **Účel:** Bojovníci, ktorí podľa Gorimovho zápisu priamo podliehajú Vajre Safahr.
-- **Vedenie a členovia:** Vajra je ich nadriadenou podľa informácie zaznamenanej Gorimom. Ďalšie zloženie ani vnútorná štruktúra nie sú známe.
+- **Vedenie a členovia:** Vajra Safahr bola ich nadriadenou podľa informácií zaznamenaných Gorimom. Patrina Velikovna počas vypočúvania v sedení 049 tvrdila, že po zmiznutí Vajry prevzala velenie nad Šedými rukami. Jej tvrdenie nebolo nezávisle overené; ďalšie zloženie ani vnútorná štruktúra nie sú známe.
 - **Vzťahy a väzby:** Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou.
 - **Vzťah k družine:** Družina ich videla pri príchode do Čiernoprútovej veže. Pri Tajuplných tajomstvách si Gorim všimol podobnosť sivej látky s látkou na ich plášťoch; táto podobnosť sama osebe nespája útočníkov so Šedými rukami. V sedení 018 družinu zadržali pre mŕtvoly zanechané v dome sklárskeho majstra, odobrali jej zbrane a odviezli ju na vypočúvanie do Čiernoprútovej veže. Billeas, jeden z príslušníkov, sa pokúsil presvedčiť svojho nadriadeného, aby družinu neviezol za Vajrou. Gorim si všimol odtrhnutý kus Billeasovho plášťa a vyslovil domnienku o možnom spojení niektorých príslušníkov s Uriasom; toto spojenie nie je potvrdené. V sedení 020 Uriam informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo, zajali Agralaka a odviedli ho do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o Uriamovu správu; družina sa operácie nezúčastnila.
-- **Otvorené otázky:** Aké úlohy plnia, aká je ich početnosť a aký je presný vzťah ich velenia k Čiernoprútovej veži? Bol Billeasov odtrhnutý plášť akokoľvek spojený s Uriasom, alebo išlo o náhodnú okolnosť?
-- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [018](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- **Otvorené otázky:** Aké úlohy plnia, aká je ich početnosť a aký je presný vzťah ich velenia k Čiernoprútovej veži? Je Patrina skutočne ich novou veliteľkou? Bol Billeasov odtrhnutý plášť akokoľvek spojený s Uriasom, alebo išlo o náhodnú okolnosť?
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [018](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Šedá sila
 
@@ -98,11 +98,11 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 
 - **Stav:** Potvrdené; existencia úradu a jeho bývalých nositeľov; samostatná organizácia nie je doložená
 - **Účel:** Čierny prút je magická palica a odznak postavenia jej nositeľa, spojený s ovládaním pohyblivých sôch a obranou Hlbiny.
-- **Vedenie a členovia:** Vajra Safahr je súčasnou nositeľkou úradu; Samark bol jej predchodcom podľa Vajrinho rozprávania.
+- **Vedenie a členovia:** Vajra Safahr bola poslednou známou nositeľkou úradu; Samark bol jej predchodcom podľa Vajrinho rozprávania. Patrina Velikovna počas vypočúvania v sedení 049 tvrdila, že po zmiznutí Vajry prevzala povinnosti Čierneho prúta. Nie je potvrdené, že získala samotnú magickú palicu.
 - **Vzťahy a väzby:** Podľa Vajry sa duše bývalých Čiernych prútov uchovávali v železnej Balorovej lebke. Nejde o potvrdenie samostatnej frakcie s názvom Čierne prúty.
 - **Vzťah k družine:** Vajra požiadala družinu o diskrétne pátranie po príčine slabnutia Čierneho prúta.
-- **Otvorené otázky:** Aký je presný mechanizmus úradu a kto vybral ampulku z lebky?
-- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+- **Otvorené otázky:** Kto v súčasnosti vykonáva povinnosti úradu a či má prístup k samotnému Čiernemu prútu? Aký je presný mechanizmus úradu a kto vybral ampulku z lebky?
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie
 

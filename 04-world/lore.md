@@ -114,6 +114,14 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 - **Súvisiace záznamy:** [Stoky pod Hlbinou](locations.md#stoky-pod-hlbinou); [Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
 - **Zdroje:** [015](../01-source-sessions/015-13.05.2021-Cau_tady_Kraken.md); [016](../01-source-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); ${srcLink}
 
+
+### Postupujúca stena temnoty na východe
+
+- **Stav:** Potvrdené; Gorim pozoroval sivú clonu na východe a Bronwyn informovala o postupujúcej stene temnoty. Pôvod a povaha javu nie sú známe
+- **Popis:** Bronwyn v sedení 049 opísala temnotu prichádzajúcu z východu ako stenu siahajúcu od zeme až k oblohe. Podľa jej informácií sa k mestu približuje v priebehu dní a predsunuté oddiely aj časť grifej kavalérie vyslané na prieskum sa nevrátili; ich osud ani priebeh prieskumu nie sú známe. Gorim neskôr pozoroval sivú clonu na východe, ktorá tlmila slnečné svetlo aj napriek tomu, že slnko už bolo vysoko nad ňou, a v meste bolo chladnejšie, než by malo byť. Nie je známe, čo jav spôsobuje ani čo sa stalo s vyslanými oddielmi.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md); [Výprava do Hádu a záchrana moci Čierneho prúta](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+
 ## História a významné udalosti
 
 ### Povstanie proti vládcom Hlbiny
