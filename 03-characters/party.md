@@ -19,7 +19,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Povolanie:** Paladin
 - **Pôvod:** Spolu s Tristanom prišiel na Faerûn zo sveta Asterion.
 - **Božstvo:** Je paladinom Lamiusa, boha z panteónu Asterionu. Lamius na Faerûne neexistuje.
-- **Známe väzby a udalosti:** Navštívil Sieň spravodlivosti v Hlbine, chrám Tyra, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril Thalazarovu povahu. V jeho obojručnom meči je podľa zápisov usídlený duch; jeho identita a okolnosti nie sú v tomto prehľade rozvádzané.
+- **Známe väzby a udalosti:** Navštívil Sieň spravodlivosti v Hlbine, chrám Tyra, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril Thalazarovu povahu. V jeho obojručnom meči je podľa zápisov usídlený duch; jeho identita a okolnosti nie sú v tomto prehľade rozvádzané. Pri audiencii v sedení 046 Iggwilv uviedla, že meč má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
 - **Známe vybavenie:** Kubickú bránu odovzdal Vajre Safahr ako kráľovský dar. Neskôr sa do jeho obojručného meča presunula esencia Xanaria; pozri [register predmetov](../04-world/items.md).
 - **Pegas:** V sedeniach 027 a 028 Kalten privolal pegasa (v 028 označeného ako nebeský). V 027 sa zviera v riedkom vzduchu nedokázalo udržať vo vzduchu, v 028 družinu na chrbte prenášalo.
 - **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
@@ -57,4 +57,5 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 - [038](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [040](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.
