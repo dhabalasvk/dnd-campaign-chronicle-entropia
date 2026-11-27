@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 031 (spomenutá ako osamelá búrková obryňa); osobné stretnutie v sedení 032
-- **Posledný známy stav:** V sedení 044 viedla družinu cez snehovú víchricu k Tashinej citadele a niesla Svenda na ramenách. Spolu s Mualiom bojovala proti útočiacim linnormom. Po prekonaní víchrice dorazila s družinou k citadele; ďalší postup nie je známy.
+- **Posledný známy stav:** V sedení 047 sa dozvedela, že Tasha obrom neposkytne pomoc a poskytne im najviac rok odkladu pred obnovením útokov. Aslaug odmietla odísť bez svojich svätých miest, ktoré podľa zápisu nemožno preniesť, a rozhodla sa bojovať až do konca.
 
 ## Opis
 
@@ -24,10 +24,11 @@ Búrková obryňa, ktorú družina stretla v hostinci Brechajúci démon v Háde
 - V sedení 043 sa pripravovala na cestu k Tashi a prichytila sa voza, aby držala krok s kočiarom. Po havárii viedla družinu cez snehovú búrku podľa svojich inštinktov k svojim posvätným miestam.
 
 - V sedení 044 viedla družinu cez snehovú víchricu podľa volania svojich posvätných miest a niesla Svenda na ramenách. Spolu s Mualiom sa ubránila útočiacim linnormom; následne doviedla družinu až k Tashinej citadele.
+- V sedení 047 jej Kalten oznámil, že Tasha obrom nepomôže a poskytne im najviac rok odkladu. Aslaug odmietla presťahovanie, pretože bez svojich svätých miest by obri schradli a miesta nemožno preniesť. Rozhodla sa bojovať až do horkého konca.
 
 ## Interakcie s družinou
 
-V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V sedení 033 jej družina potvrdila, že sa jej pokúsi pomôcť, a požiadala ju o sprostredkovanie stretnutia s Tashou. Aslaug napokon súhlasila aj s podporou družiny v prípadnom konflikte v hostinci. V sedení 034 bojovala na streche hostinca a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. V sedení 042 pomáhala družine v boji; neskorší útok na Gorima vykonala pod vplyvom Krvavej žatvy. V sedení 043 cestovala s družinou k Tashinej pevnosti a viedla ju cez snehovú búrku. V sedení 044 pokračovala vo vedení družiny cez víchricu, niesla Svenda a bojovala proti útočiacim linnormom; napokon s družinou dorazila k citadele.
+V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V sedení 033 jej družina potvrdila, že sa jej pokúsi pomôcť, a požiadala ju o sprostredkovanie stretnutia s Tashou. Aslaug napokon súhlasila aj s podporou družiny v prípadnom konflikte v hostinci. V sedení 034 bojovala na streche hostinca a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. V sedení 042 pomáhala družine v boji; neskorší útok na Gorima vykonala pod vplyvom Krvavej žatvy. V sedení 043 cestovala s družinou k Tashinej pevnosti a viedla ju cez snehovú búrku. V sedení 044 pokračovala vo vedení družiny cez víchricu, niesla Svenda a bojovala proti útočiacim linnormom; napokon s družinou dorazila k citadele. V sedení 047 sa dozvedela o Tashinom rozhodnutí a zvolila si boj za svoj ľud namiesto odchodu.
 
 ## Vzťahy a väzby
 
@@ -50,6 +51,7 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - **Eleint 29th, 1499 DR:** Počas úteku pred linnormami sa prichytila voza. Po havárii viedla družinu cez snehovú búrku podľa svojich inštinktov k svojim posvätným miestam. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
 - **Eleint 29th, 1499 DR:** Viedla družinu cez snehovú víchricu k Tashinej citadele, niesla Svenda na ramenách a spolu s Mualiom bojovala proti útočiacim linnormom. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+- **Marpenoth 1st, 1499 DR:** Po oznámení, že Tasha obrom neposkytne pomoc a ponúka najviac rok odkladu, odmietla odchod a rozhodla sa bojovať až do konca. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 
 ## Otvorené otázky
 
@@ -68,4 +70,4 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
 - [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
