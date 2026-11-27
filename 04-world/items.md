@@ -169,12 +169,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Strieborný prsteň z vraku Spelljammeru
 
-- **Stav:** Družina ho našla vo vraku Spelljammeru a Gorim ho identifikoval ako legendárny prsteň neviditeľnosti; ďalší držiteľ alebo umiestnenie nie sú potvrdené
-- **Držiteľ / umiestnenie:** Neznáme
+- **Stav:** Družina ho našla vo vraku Spelljammeru a Gorim ho identifikoval ako legendárny prsteň neviditeľnosti; družina si ho v sedení 049 vzala späť od Svenda a Tristan sa s ním začal zlaďovať
+- **Držiteľ / umiestnenie:** Tristan (zlaďovanie sa začalo; jeho dokončenie nie je potvrdené)
 - **Známe účinky alebo vlastnosti:** Malý strieborný prsteň. Gorim ho identifikoval ako mimoriadne mocný legendárny prsteň neviditeľnosti. Jeho konkrétne účinky ani prípadné použitie družinou nie sú v zápise opísané.
-- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. V sedení 037 ho Gorim identifikoval. Nie je potvrdené, že si ho niekto nasadil alebo odniesol.
+- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. V sedení 037 ho Gorim identifikoval. Neskôr zostal u Svenda; v sedení 049 si ho družina vzala späť a Tristan sa s ním začal zlaďovať. Nie je potvrdené, že zlaďovanie dokončil.
 - **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](lore.md#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [036](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
+- **Zdroje:** [036](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
  
 ## Dráp Revenancera
