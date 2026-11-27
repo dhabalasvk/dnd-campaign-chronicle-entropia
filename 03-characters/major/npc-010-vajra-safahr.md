@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Kalten ju pomocou kúzla lokalizoval v hlavnej vile Vily Cassalanter; vycítil ju na jednom z poschodí a podľa jeho zistenia sa nehýbala. Družina ju priamo nevidela a jej presná miestnosť ani stav nie sú známe.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať k rebríku; Vajra si uvedomila, že nemá pri sebe Čierny prút. Jej bezpečný odchod z vily ani ďalší osud zatiaľ nie sú potvrdené.
 
 ## Opis
 
@@ -32,6 +32,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku, ktorú družina priniesla z obchodu Tajuplné tajomstvá. Zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov a že ich prítomnosť v nej spôsobovala postupnú stratu moci Čierneho prúta. Ampulka v lebke chýbala, ale družina našla dôkazy, že bola vybratá len nedávno. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 
 ## Interakcie s družinou
+
+- **Marpenoth 2nd, 1499 DR:** Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá pri sebe Čierny prút, a chcela ho ísť hľadať. V čase ukončenia zápisu ešte nebola potvrdená jej evakuácia z vily. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - **Eleint 24th, 1499 DR:** Družina jej predstavila plán vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra bez problémov súhlasila, že na tento účel poskytne družine Kubickú bránu. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
@@ -66,6 +68,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Vajra je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Marpenoth 2nd, 1499 DR:** Družina našla miesto plánovaného stretnutia Zlodejského cechu s Vajrou po útoku; jej prítomnosť ani osud sa nepodarilo potvrdiť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 - **Marpenoth 2nd, 1499 DR:** Kalten pomocou kúzla lokalizoval Vajru vo Vile Cassalanter. Vycítil ju z jedného z poschodí hlavnej vily; podľa jeho zistenia sa nehýbala. Družina ju priamo nevidela. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
+- **Marpenoth 2nd, 1499 DR:** Družina ju našla omámenú a pripútanú k stoličke. Tristan ju oslobodil z pút a začal ju odvádzať; Vajra si všimla, že nemá Čierny prút. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 ## Otvorené otázky
 
@@ -75,6 +78,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - Aké sú presné okolnosti povstania, smrti Samarka a Vajrinho zajatia?
 
 ## Zdroje
+
+- [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - [003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)

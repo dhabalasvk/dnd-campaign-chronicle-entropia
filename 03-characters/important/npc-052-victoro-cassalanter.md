@@ -1,0 +1,43 @@
+# Victoro Cassalanter
+
+- **ID:** npc-052
+- **Kategória:** important
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 051 (spomenutý); Sedenie 052 (stretnutie)
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: družina ho našla vo Vile Cassalanter s fyzickým Čiernym prútom. Pokúsil sa uniknúť a privolať posily; výsledok konfliktu ani jeho ďalší stav nie sú známe.
+
+## Opis
+
+Poloelf. Hlava rodu Cassalanterovcov a manžel Amalie.
+
+## Známe informácie
+
+- Družina ho našla v spálni Vily Cassalanter spolu s Amaliou. Držal fyzický Čierny prút a odmietol ho vydať. Keď sa Gorim pokúsil prút získať, Victoro sa zneviditeľnil a pokúsil sa uniknúť; použil magický štít a kúzlo útočiace na Charizmu. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
+- Podľa Gorimovej spomienky sa spolu s Amaliou zúčastnil recepcie na Kolbišti triumfu. Na recepcii sa pohybovali vo vlastnej spoločnosti.
+- Gorim uviedol, že rod Cassalanterovcov patrí medzi staré a najbohatšie zakladateľské rody Hlbiny. Informáciu o ich nedávnom takmer krachu považoval za povesť; následné opätovné zbohatnutie bolo jeho pozorovaním a interpretáciou.
+- Spojenie rodu Cassalanterovcov so sledovaným vozom je iba Gorimovou domnienkou; erb na voze nebol jednoznačne identifikovaný.
+
+## Vzťahy a väzby
+
+- **Amalia:** manželka.
+- **Caladorn Cassalanter:** podľa Gorimovej spomienky významná historická postava rodu, pred sto rokmi Otvorený lord a najlepší priateľ Danila Thanna, študenta Čiernoprútovej veže.
+- **Rod Thannovcov:** Gorim uviedol historickú blízkosť oboch rodov. V súčasnosti nepozoroval Victora a Amaliu v spoločnosti Corylusa Thanna; táto okolnosť sama osebe nedokazuje konflikt.
+
+## Postoj k družine
+
+**Nepriateľský** — Odmietol vydať Čierny prút, pokúsil sa uniknúť a privolával posily. Postoj je vyhodnotený podľa jeho konania voči družine.
+
+## Interakcie s družinou
+
+- **Marpenoth 2nd, 1499 DR:** Družina ho našla vo Vile Cassalanter s Čiernym prútom. Odmietol ho vydať a pokúsil sa uniknúť; konflikt zostal na konci sedenia nedokončený. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
+## Časová os
+
+- **Marpenoth 2nd, 1499 DR:** Družina ho našla vo Vile Cassalanter s Čiernym prútom; pokúsil sa uniknúť a privolať posily. Výsledok konfliktu nie je známy. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
+## Zdroje
+
+- [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+
+- [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)

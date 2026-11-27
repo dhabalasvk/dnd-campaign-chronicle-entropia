@@ -36,3 +36,9 @@ Zdroj: [Sedenie 050 – Znižovanie stavov v Zlodejskom cechu](../../01-source-s
 - Prieskum pomocou Trebbeho oka neodhalil jednoduchú cestu dovnútra. Družina preto začala zvažovať priamy postup, ktorý by nemusel nevyhnutne znamenať útok. Sedenie sa končí bez rozhodnutia o konkrétnom postupe a bez pokusu o vstup do vily.
 
 Zdroj: [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
+
+- Družina navštívila Alathene vo Vile mesačný svit a požiadala ju o dočasný úkryt pre seba a Vajru, ak sa ju podarí zachrániť. Alathene súhlasila výmenou za to, že družina preverí skutočný osud jej dávneho predka Vanraka v Podhorí. Družina s tým súhlasila.
+- Družina prenikla do Vily Cassalanter cez pootvorené okno na treťom poschodí. Našla Vajru omámenú a pripútanú k stoličke; Tristan ju oslobodil z pút a začal ju odvádzať. Vajra si uvedomila, že nemá pri sebe Čierny prút, a chcela ho ísť hľadať.
+- V spálni družina našla Victora a Amaliu Cassalanterovcov. Victoro držal fyzický Čierny prút a odmietol ho vydať. Pokúsil sa uniknúť a privolával posily; Amalia zaútočila na Gorima kúzlom. Sedenie sa skončilo počas prebiehajúceho konfliktu. Bezpečné vyslobodenie Vajry ani získanie Čierneho prúta nie sú potvrdené.
+
+Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
