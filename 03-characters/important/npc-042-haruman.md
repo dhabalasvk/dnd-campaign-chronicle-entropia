@@ -38,7 +38,7 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - **Eleint 27th, 1499 DR:** Družina sa s ním stretla v pivnici hostinca Brechajúci démon. Po priznaní zabitia Narzugona vyhlásil družinu za svojho nepriateľa a odišiel so svojimi ľuďmi. [Sedenie 033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - **Eleint 27th, 1499 DR:** Tristanova sovička ho spozorovala pri lietajúcom kočiari. Neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Spelljammer. [Sedenie 038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - **Eleint 27th, 1499 DR:** Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla. Gorim usúdil, že Haruman prišiel o svojho pobočníka, ďalších členov výpravy a kočiar; ďalší osud Harumana nie je známy. [Sedenie 039](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
-- **Eleint 29th, 1499 DR:** Družina ho spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu zostáva neznámy. [Sedenie 043](../../01-source-sessions/${source})\n- **Eleint 27th, 1499 DR:** Podľa Kaltenovho sprostredkovania Zariel poverila Harumana získaním Drápu Revenancera, no Haruman zlyhal. Okolnosti ani dôvod zlyhania nie sú známe. [Sedenie 040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- **Eleint 29th, 1499 DR:** Družina ho spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu zostáva neznámy. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
 ## Otvorené otázky
 
@@ -53,4 +53,4 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
-- [043](../../01-source-sessions/${source})\n- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
