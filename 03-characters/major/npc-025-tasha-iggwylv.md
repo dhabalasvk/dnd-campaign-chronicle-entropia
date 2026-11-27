@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Natasha; Tasha; Iggwilv
 - **Prvý známy výskyt:** Sedenie 011 (spomenutá)
-- **Posledný známy stav:** Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prijala Dráp Revenancera ako dar a v sedení 047 dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. Družine prisľúbila informácie o prázdnote. Obrom odmietla pomôcť, no pripustila možnosť vyjednať im rok pokoja; Aslaug následne oznámila, že obri majú najviac rok odkladu pred obnovením útokov.
+- **Posledný známy stav:** Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prijala Dráp Revenancera ako dar a v sedení 047 dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. Družine prisľúbila informácie o prázdnote. Obrom odmietla pomôcť, no pripustila možnosť vyjednať im rok pokoja; Aslaug následne oznámila, že Tasha im poskytne najviac rok odkladu pred obnovením útokov.
 
 ## Opis
 
