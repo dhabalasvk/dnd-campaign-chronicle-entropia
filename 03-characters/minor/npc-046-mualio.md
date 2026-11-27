@@ -40,6 +40,7 @@ Gorim ho našiel nocovať v kočiari družiny. Mualio sa nechal odprevadiť do h
 - **Eleint 29th, 1499 DR:** Pomáhal Kaltenovi viesť koč počas úteku pred linnormami. Po havárii niesol Svenda na chrbte a pokračoval s družinou cez snehovú búrku smerom k Tashinej pevnosti. [Sedenie 043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
 
 - **Eleint 29th, 1499 DR:** Pokračoval s družinou cez snehovú víchricu a spolu s Aslaug bojoval proti útočiacim linnormom. [Sedenie 044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Otvorené otázky
 
 - Je skutočne legendárnym goliášskym hrdinom Mualiom?
