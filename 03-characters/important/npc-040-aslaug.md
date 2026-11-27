@@ -20,8 +20,8 @@ Búrková obryňa, ktorú družina stretla v hostinci Brechajúci démon v Háde
 - Družina sa následne dohodla, že po získaní Drápu Revenancera ho skúsi ponúknuť skutočnej Tashe; obri by mali pomôcť sprostredkovať kontakt.
 - V sedení 034 sa zapojila do boja na streche hostinca Brechajúci démon. Spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup.
 - V sedení 041 požadovala Dráp pre seba a svoj ľud. Pozdvihla obojručný meč s úmyslom zničiť Ssazarama, no družina ju zadržala, aby sa mohla poradiť.
-- V sedení 042 sa zapojila do boja na strane družiny.
-- V sedení 043 sa pripravovala na cestu k Tashi a prichytila sa voza, aby držala krok s kočiarom. Po havárii viedla družinu cez snehovú búrku podľa svojich inštinktov k svojim posvätným miestam. Po vyhlásení Krvavej žatvy zaútočila na Gorima, no konala pod vplyvom tejto moci; jej konanie preto nedokladá zmenu postoja k družine.
+- V sedení 042 sa zapojila do boja na strane družiny. Po vyhlásení Krvavej žatvy zaútočila na Gorima, no konala pod vplyvom tejto moci; jej konanie preto nedokladá zmenu postoja k družine.
+- V sedení 043 sa pripravovala na cestu k Tashi a prichytila sa voza, aby držala krok s kočiarom. Po havárii viedla družinu cez snehovú búrku podľa svojich inštinktov k svojim posvätným miestam.
 
 ## Interakcie s družinou
 
