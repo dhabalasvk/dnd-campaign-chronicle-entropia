@@ -19,3 +19,11 @@ Zdroj: [Sedenie 048 – Vrelé uvítanie v Hlbine](../../01-source-sessions/048-
 - V jednej z uličiek došlo k prepadu Astris, jej spoločníkov a družiny. Útočili muži v kláštorných habitoch, zneviditeľnení útočníci na strechách a ďalšia zamaskovaná skupina, v ktorej bol minimálne jeden mág. Zápis sa končí na začiatku boja; jeho výsledok ani osud Astris a jej spoločníkov nie sú známe.
 
 Zdroj: [Sedenie 049 – Astrisin špehovací vláčik](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+
+- Počas presunu do zadných uličiek družinu napadli neznámi útočníci. V boji zahynuli obaja Astrisini spoločníci, nepriateľský mág bol zabitý a viacerí útočníci unikli. Družina odviedla omráčeného mnícha a Astris prežila.
+- Astris uviedla, že pripravovala stretnutie Zlodejského cechu s Vajrou. Podľa nej ide o dve z posledných nepodrobených organizácií v Hlbine a vodcom cechu má byť Xanathar. Družina sa cez stoky presunula na miesto stretnutia.
+- Na mieste družina našla dvanásť tiel členov Zlodejského cechu a známky rozsiahleho magického boja. Kalten rozoznal v krvavej kaluži odtlačok so znakom stráží domu Thann. Stopy naznačovali, že niekoho odniesli, no totožnosť tejto osoby ani Vajrina prítomnosť sa nepodarilo potvrdiť.
+- Zajatý mních uviedol, že pracuje pre Corylusa Thanna. Tvrdil, že Thann vlastní v meste mnoho nehnuteľností a môže byť aj v paláci. Družina ho po vypočutí opäť omráčila a ponechala v uličke.
+- Astris sa vydala varovať Zlodejský cech pred útokom a možným donášačom; Kalten ju požiadal, aby podľa možnosti varovala aj Bronwyn. Družina pokračovala v pátraní po Vajre.
+
+Zdroj: [Sedenie 050 – Znižovanie stavov v Zlodejskom cechu](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)

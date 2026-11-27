@@ -10,6 +10,7 @@
   - Bronwyn v sedení 048 informovala družinu, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Tvrdenia a domnienky:**
   - Patrina Velikovna počas vypočúvania uviedla, že o Agralakovi nič nevie. Ide o jej vyjadrenie, nie o dôkaz o Agralakovej nevine alebo neprítomnosti v meste. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+  - Astris v sedení 050 uviedla, že nemá informácie o Agralakovej účasti na komplotch v Hlbine a nič tomu podľa nej nenasvedčuje. Ide o jej stanovisko, nie o nezávislé potvrdenie Agralakovej neúčasti. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
   - V sedení 047 Tasha uviedla, že Entropia bola uväznená so štyrmi pobočníkmi. Gorim uvažoval, že Agralak by mohol byť jedným z nich. Ide o Gorimovu domnienku založenú na Tashinom rozprávaní; Agralakova totožnosť a prípadné spojenie s Entropiou nie sú potvrdené. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
   - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
   - Podľa Lorintha existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú nebezpečné plány so svetom.

@@ -5,7 +5,7 @@
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
 - `locations.md` - 182 riadkov, 26 záznamov
-- `factions.md` - 173 riadkov, 17 záznamov
+- `factions.md` - 184 riadkov, 18 záznamov
 - `items.md` - 215 riadkov, 23 záznamov
 - `lore.md` - 265 riadkov, 9 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
@@ -81,6 +81,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
 | Zdroje | lore.md | 253-265 |  |
+| Zlodejský cech | factions.md | 174-184 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 43-51 | Darovaný družine; ďalší stav neznámy |
 | Zvitok kúzla Vyčerpanie | items.md | 34-42 | Darovaný družine; ďalší stav neznámy |

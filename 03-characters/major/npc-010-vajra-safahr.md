@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa informácií, ktoré Bronwyn poskytla družine, nebolo známe, kde sa Vajra nachádza.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: jej poloha zostáva neznáma. Na mieste plánovaného stretnutia Zlodejského cechu s Vajrou družina našla telá členov cechu a známky rozsiahleho magického boja. Stopy naznačovali, že niekoho odniesli, ale totožnosť tejto osoby sa nepodarilo zistiť.
 
 ## Opis
 
@@ -64,6 +64,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Eleint 24th, 1499 DR:** Vypočula družinu v žalári veže, ponúkla jej výpravu do Hádu a po útoku strážnych golemov s ňou unikla z výsluchovej miestnosti. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Vajra je neznámo kde. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- **Marpenoth 2nd, 1499 DR:** Družina našla miesto plánovaného stretnutia Zlodejského cechu s Vajrou po útoku; jej prítomnosť ani osud sa nepodarilo potvrdiť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
 ## Otvorené otázky
 
@@ -80,3 +81,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 - [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
