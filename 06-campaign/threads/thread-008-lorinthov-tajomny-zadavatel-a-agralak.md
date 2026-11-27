@@ -2,11 +2,12 @@
 
 - **ID:** thread-008
 - **Stav:** Otvorená
-- **Posledný známy stav:** Družina sa stretla s Lorinthom, Shadar-kai, ktorý jej sprostredkoval informácie o Agralakovi a o tajomnom neznámom, ktorý ho poveril bojovať proti Agralakovi a jeho stúpencom. Družina požiadala Lorintha, aby jej s týmto neznámym vybavil stretnutie. Lorinth odmietol prezradiť jeho totožnosť, no družinu eskortoval k tajnému východu na povrch. V sedení 019 si družina zvolila výpravu do Hádu namiesto okamžitého zásahu proti Agralakovi. V sedení 020 Uriam oznámil, že Šedé ruky Agralaka zajali a odviedli do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Družina sa obáva, že zajatie môže byť lesť; ide o správu sprostredkovanú Uriamom, nie o udalosť, ktorej bola prítomná. Prípadné stretnutie so zadávateľom zatiaľ nie je potvrdené.
+- **Posledný známy stav:** Lorinthov zadávateľ zostáva neznámy. Družina sa v sedení 048 dozvedela od Bronwyn, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade. Gorim považuje Agralaka za zapleteného do aktuálnej krízy; jeho možné spojenie so štyrmi pobočníkmi Entropie zostáva Gorimovou domnienkou.
 - **Potvrdené udalosti a poznatky:**
   - Lorinth sa predstavil ako Shadar-kai. Uviedol, že spolu so svojimi druhmi pripravili v tuneloch pascu na slaadov, ktorá nevyšla podľa plánu.
   - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
   - Lorinth mal na rukách tetovanie so symbolom bohyne Shar, rovnaké ako muž, ktorého družina predtým stretla a ktorý sa pokúsil preniesť portálom.
+  - Bronwyn v sedení 048 informovala družinu, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Tvrdenia a domnienky:**
   - V sedení 047 Tasha uviedla, že Entropia bola uväznená so štyrmi pobočníkmi. Gorim uvažoval, že Agralak by mohol byť jedným z nich. Ide o Gorimovu domnienku založenú na Tashinom rozprávaní; Agralakova totožnosť a prípadné spojenie s Entropiou nie sú potvrdené. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
   - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
@@ -14,8 +15,9 @@
   - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
   - Podľa Lorintha sa zadávateľ pokúsil portálom preniesť svojho človeka k sebe; družina sa prenos pokúsila prekaziť a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
   - Gorim predtým pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov. Nie je potvrdené, že ide o Agralaka.
-  - Uriam v sedení 020 informoval družinu, že Šedé ruky zaútočili na Illithidovo hniezdo, zajali Agralaka a odviedli ho do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Družina sa obáva možnej lesti vzhľadom na Agralakovu údajnú schopnosť ovplyvňovať mysle.
-- **Možné stopy / ďalšie kroky:** Po návrate z Hádu zistiť, či Lorinth sprostredkoval stretnutie; získať ďalšie informácie o Agralakovi a jeho stúpencoch; overiť Lorinthove tvrdenia.
+  - Uriam v sedení 020 informoval družinu, že Šedé ruky zaútočili na Illithidovo hniezdo, zajali Agralaka a odviedli ho do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Bronwyn v sedení 048 potvrdila, že Agralak bol odvedený na vypočúvanie do väzenia; podrobnosti samotného zajatia a Illinino umiestnenie pochádzajú z Uriamovej správy.
+- **Možné stopy / ďalšie kroky:** Zistiť výsledok Agralakovho vypočúvania a rozhodnúť, či a ako voči nemu zasiahnuť; po návrate do Hlbiny sa pokúsiť nadviazať kontakt s Lorinthovým zadávateľom a preveriť ďalšie Lorinthove informácie.
 - **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim?
-- **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Agralak](../../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
+- **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Agralak](../../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 - **Zdroje:** [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
+- [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
