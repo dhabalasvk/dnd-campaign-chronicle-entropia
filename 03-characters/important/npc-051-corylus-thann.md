@@ -1,0 +1,50 @@
+# Corylus Thann
+
+- **ID:** npc-051
+- **Kategória:** important
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 020 (spomenutý)
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa Astris má byť novým lordom veliteľom stráží a gardy. Jeho skutočné postavenie a aktuálna poloha nie sú potvrdené.
+
+## Opis
+
+Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
+
+## Známe informácie
+
+- V sedení 020 družina vyslovila podozrenie, že Corylus Thann mohol byť predchádzajúcim zamestnávateľom Beatry. Spojenie nebolo potvrdené.
+- V sedení 050 si Gorim spomenul, že zajatého mnícha videl na recepcii po exhibícii na Kolbišti triumfu v spoločnosti Corylusa Thanna. Gorim z toho usúdil, že Thann má prsty v prepade; ide o jeho domnienku.
+- Astris v sedení 050 uviedla, že Thann by mal byť novým lordom veliteľom stráží a gardy a zaujať miesto, ktoré predtým zastával Elminster. Podľa jej úvahy by mohol stráže využiť na prevrat a zmocnenie sa mesta. Ide o jej tvrdenie a interpretáciu, nie o potvrdené skutočnosti.
+- Kalten si na mieste útoku na stretnutie Zlodejského cechu všimol v krvavej kaluži odtlačok zbrane, v ktorom rozoznal znak stráží domu Thann. Ide o indíciu; sama osebe nepotvrdzuje, kto útok nariadil ani kto sa na ňom podieľal.
+- Zajatý mních v sedení 050 uviedol, že pracuje pre Thanna. Tvrdil tiež, že Thann vlastní v meste mnoho nehnuteľností a môže byť aj v paláci. Ide o výpoveď zajatca, ktorú družina nezávisle neoverila.
+
+## Interakcie s družinou
+
+Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňom dozvedela prostredníctvom vlastnej spomienky, Astris a výpovede zajatého mnícha.
+
+## Vzťahy a väzby
+
+- **Zajatý mních:** Podľa vlastnej výpovede mních pracuje pre Thanna.
+- **Beatry:** Družina v sedení 020 vyslovila podozrenie, že Thann bol jej predchádzajúcim zamestnávateľom; spojenie nie je potvrdené.
+- **Elminster:** Podľa Astris má Thann zaujať jeho predchádzajúce miesto lorda veliteľa stráží a gardy. Toto tvrdenie nebolo nezávisle overené.
+
+## Postoj k družine
+
+**Neznámy** — Thann s družinou priamo neinteragoval. Gorimovo podozrenie na jeho účasť na prepade a výpoveď zajatého mnícha nepreukazujú jeho osobný postoj.
+
+## Časová os
+
+- **Marpenoth 2nd, 1499 DR:** Gorim si spomenul na stretnutie so zajatým mníchom na recepcii po exhibícii na Kolbišti triumfu, kde ho videl v Thannovej spoločnosti. Astris uviedla, že Thann má byť novým lordom veliteľom stráží a gardy. Zajatý mních tvrdil, že pre Thanna pracuje. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+
+## Otvorené otázky
+
+- Aké je Thannovo skutočné postavenie v Hlbine?
+- Je skutočne novým lordom veliteľom stráží a gardy?
+- Aký je jeho vzťah k útoku na stretnutie Zlodejského cechu?
+- Je zajatý mních skutočne jeho služobníkom?
+- Aký bol Thannov vzťah k Beatry?
+
+## Zdroje
+
+- [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
