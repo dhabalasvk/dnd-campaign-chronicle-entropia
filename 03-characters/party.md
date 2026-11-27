@@ -58,4 +58,5 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [038](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [040](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 - [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
+- [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.
