@@ -18,7 +18,8 @@ Mohutná postava zakutá v plátovej zbroji. V sedení 033 sa predstavil ako vod
 - Poprel, že jeho výpravu pri ceste do hostinca napadli stvorenia prázdnoty. Ide o jeho tvrdenie; družina ho nezávisle neoverila.
 - V sedení 038 ho Tristanova sovička spozorovala pri lietajúcom kočiari spolu s Erinyeou a abishaiom. Neskôr podľa toho istého pozorovania odišiel s časťou svojich ľudí preskúmať havarovaný Spelljammer.
 - V sedení 039 Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla. V sedení 043 ho družina spozorovala na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že Haruman prišiel o svojho pobočníka, ďalších členov výpravy a kočiar; tieto straty neboli v zápise nezávisle potvrdené.
-- V sedení 043 ho družina počas úteku pred linnormami spozorovala sedieť na hlave gigantickej matky linnormov. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu nie je známy.\n- V sedení 040 Kalten uviedol, že Zariel poverila Harumana získaním Drápu Revenancera. Podľa Kaltenovho sprostredkovania Haruman zlyhal; okolnosti ani dôvod zlyhania nie sú známe.
+- V sedení 043 ho družina počas úteku pred linnormami spozorovala sedieť na hlave gigantickej matky linnormov. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu nie je známy.
+- V sedení 040 Kalten uviedol, že Zariel poverila Harumana získaním Drápu Revenancera. Podľa Kaltenovho sprostredkovania Haruman zlyhal; okolnosti ani dôvod zlyhania nie sú známe.
 
 ## Interakcie s družinou
 
@@ -54,3 +55,4 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - [038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
 - [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)- [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
