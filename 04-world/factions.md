@@ -170,3 +170,14 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 - **Známe udalosti:** Skupina zaútočila na oddiel Šedých plášťov a pokúsila sa ho zasypať šípmi a šípkami; Šedé plášte napokon získali prevahu a útočníkov zahnali na ústup. Bronwyn potvrdila, že Červené šatky pôsobili v Hlbine už pred aktuálnou krízou.
 - **Otvorené otázky:** Kto frakciu vedie, aké má ciele a akú úlohu zohráva v aktuálnej kríze Hlbiny?
 - **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+
+## Zlodejský cech
+
+- **Stav:** Potvrdené; existencia frakcie a jej členov
+- **Účel:** Neznámy.
+- **Vedenie a členovia:** Podľa Astris je vodcom cechu legendami opradený Xanathar. Nie je známe, či sa mal zúčastniť plánovaného stretnutia s Vajrou. Astrisini dvaja spoločníci, ktorí zahynuli pri prepade v sedení 050, patrili k cechu.
+- **Vzťah k družine:** Astris sa po útoku vydala cech varovať pred tým, čo sa stalo, a pred možným donášačom v jeho radoch. Uviedla, že cech môže družinu sledovať alebo ju neskôr kontaktovať.
+- **Vzťahy a väzby:** Podľa Astris má cech spolu so „šedivákmi“ – shadar’kai – pod kontrolou stoky. Tí podľa nej konajú v mene Vajry. Astris označila cech za jednu z posledných nepodrobených organizácií v Hlbine. Ide o jej informácie; rozsah vplyvu cechu a jeho vzťahy nie sú nezávisle overené.
+- **Známe udalosti:** Astris dohodla stretnutie cechu s Vajrou. Keď družina dorazila na miesto, našla tam dvanásť tiel členov cechu a známky rozsiahleho magického boja. Kalten rozoznal v krvavej kaluži odtlačok so znakom stráží domu Thann. Útočníci si podľa Kaltenovho odhadu odniesli vlastných mŕtvych. [Sedenie 050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- **Otvorené otázky:** Kto cech skutočne vedie a aká je jeho štruktúra? Zúčastnil sa Xanathar plánovaného stretnutia? Kto zaútočil na stretnutie a kto z cechu donáša Corylusovi Thannovi? Aký je skutočný vzťah cechu k Vajre a shadar’kai?
+- **Zdroje:** [050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
