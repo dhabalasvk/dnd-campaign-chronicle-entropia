@@ -156,6 +156,13 @@ Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil S
 - **Súvisiace záznamy:** [Krvavé vtelenie Kiaransalee](../03-characters/important/npc-045-krvave-vtelenie-kiaransalee.md); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Dráp Revenancera](items.md#dráp-revenancera); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [041](../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
 
+## Entropia, jej väzenie a Vojna krvi
+
+- **Stav:** Tvrdenie; kozmologické informácie pochádzajú z rozprávania Tashy/Iggwilv
+- **Popis:** Tasha rozprávala, že Ao dal vzniknúť svetu a jeho dcéry Shar a Selune dotvorili vyššie sféry existencie. Podľa jej výkladu nižšie sféry stvorila ich tretia sestra Entropia. Tasha tvrdila, že Shar a Selune sa na počiatku spojili, aby Entropiu zničili, no dokázali ju iba uväzniť. Jej odstránenie podľa Tashy spôsobilo chaos v nižších sférach a začiatok Vojny krvi medzi diablami a démonmi, ktorí zostali bez pána. Podľa Tashinho rozprávania Entropiino väzenie putovalo medzi sférami a ona v ňom zbierala moc; po zničení Strahdovej ríše sa väzenie rúca. Tasha uviedla, že Entropia bola uväznená spolu so štyrmi pobočníkmi, ktorí mali podoby niektorých z jej detí. Gorim uvažoval, že jedným z nich by mohol byť Agralak; ide o jeho domnienku. Tasha sa domnievala, že Entropia zatiaľ nemusí byť dostatočne mocná na to, aby opustila materiálnu sféru a vyzvala svoje sestry. Podľa jej výkladu by otvorený konflikt božstiev mohol privolať zásah Aoa a viesť až k pretvoreniu sveta. Tasha odporučila hľadať pomoc uctievačov Shar a Selune v Hlbine; družina sa rozhodla pokúsiť sa ich vyhľadať a získať ich dôveru. Jej opis možného víťazstva Entropie, zjednotenia nižších sfér a zaplavenia vyšších sfér je predpoveďou, nie potvrdeným budúcim vývojom.
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Agralak](../03-characters/important/npc-031-agralak.md); [Teleportačná kríza a čierna sféra](../06-campaign/threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md); [Lorinthov tajomný zadávateľ a Agralak](../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)
+- **Zdroje:** [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
+
 ## Nepriateľské entity a hrozby
 
 ### Tvory prázdnoty

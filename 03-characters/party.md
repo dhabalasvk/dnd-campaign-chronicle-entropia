@@ -19,8 +19,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Povolanie:** Paladin
 - **Pôvod:** Spolu s Tristanom prišiel na Faerûn zo sveta Asterion.
 - **Božstvo:** Je paladinom Lamiusa, boha z panteónu Asterionu. Lamius na Faerûne neexistuje.
-- **Známe väzby a udalosti:** Navštívil Sieň spravodlivosti v Hlbine, chrám Tyra, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril Thalazarovu povahu. V jeho obojručnom meči je podľa zápisov usídlený duch; jeho identita a okolnosti nie sú v tomto prehľade rozvádzané. Pri audiencii v sedení 046 Iggwilv uviedla, že meč má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
-- **Známe vybavenie:** Kubickú bránu odovzdal Vajre Safahr ako kráľovský dar. Neskôr sa do jeho obojručného meča presunula esencia Xanaria; pozri [register predmetov](../04-world/items.md).
+- **Známe väzby a udalosti:** Navštívil Sieň spravodlivosti v Hlbine, chrám Tyra, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril Thalazarovu povahu. V jeho obojručnom meči bola usídlená esencia Xanaria. Po tom, ako sa meč napil krvi porazeného démona, prebudil sa ako Asperius; jeho premena z Xanaria nastala po tomto napití. Gorim identifikoval jeho nové vlastnosti ako vlastnosti Svätého pomstiteľa. Pri audiencii v sedení 046 Iggwilv uviedla, že meč má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
+- **Známe vybavenie:** Kubickú bránu odovzdal Vajre Safahr ako kráľovský dar. Neskôr sa do jeho obojručného meča presunula esencia Xanaria; po napití sa krvi démona sa z Xanaria stal Asperius. Pozri [register predmetov](../04-world/items.md#kaltenov-meč-asperius).
 - **Pegas:** V sedeniach 027 a 028 Kalten privolal pegasa (v 028 označeného ako nebeský). V 027 sa zviera v riedkom vzduchu nedokázalo udržať vo vzduchu, v 028 družinu na chrbte prenášalo.
 - **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
 
@@ -58,4 +58,5 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [038](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [040](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
 - [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
+- [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.

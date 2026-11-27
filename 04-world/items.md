@@ -194,3 +194,22 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Družina ho našla pri tele Narzugona po boji v Háde. Kalten si ho ponechal. Rovnaké symboly družina neskôr spozorovala na kočiari v areáli hostinca Brechajúci démon; Tok ich označil za symbol Zariel.
 - **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md); [Brechajúci démon](locations.md#brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
+
+
+## Lintirová tyč s mocou Čierneho prúta
+
+- **Stav:** V držbe družiny; posledný známy držiteľ Gorim
+- **Držiteľ / umiestnenie:** Gorim
+- **Známe účinky alebo vlastnosti:** Gorim ju identifikoval ako predmet s vlastnosťami Barly moci. Ohnivé runy sa na nej pohybujú a menia. Tyč obsahuje moc Čierneho prúta a duše jeho dávnych nositeľov. Trikrát medzi dvoma splnmi môže jej nositeľ prinútiť tieto duše odpovedať na otázku; tento spôsob donútenia im spôsobuje nesmierne utrpenie. Gorim sa rozhodol túto schopnosť nepoužiť.
+- **Pôvod a história:** Samostatnú lintirovú tyč priniesol Urias na audienciu u Iggwilv. V sedení 046 sa ukázalo, že do nej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov. Iggwilv ju v sedení 047 dovolila Gorimovi odniesť. Gorim plánuje po návrate do Hlbiny vrátiť duše do Vajrinej palice; tento plán zatiaľ neuskutočnil.
+- **Súvisiace záznamy:** [Čierny prút](#čierny-prút); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Urias](../03-characters/major/npc-011-urias.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
+
+## Kaltenov meč – Asperius
+
+- **Stav:** V držbe Kaltena
+- **Držiteľ / umiestnenie:** Kalten
+- **Známe účinky alebo vlastnosti:** Po prebudení sa meč predstavil ako Asperius. Gorim identifikoval jeho vlastnosti ako vlastnosti Svätého pomstiteľa; meč po premene žiari.
+- **Pôvod a história:** V meči bola predtým usídlená esencia Xanaria. Po tom, ako sa meč napil krvi porazeného Goristra, vznikol z Xanaria Asperius. Asperius uviedol, že bol vykovaný pred stáročiami a že na ňom pred mnohými rokmi robili experimenty; ich povahu si nepamätá. Tvrdil, že dlho spal a blúdil v hmlách. Jeho sľub pomsty a plány na krížovú výpravu proti démonom a diablom sú jeho vlastným vyjadrením, nie záväzkom družiny.
+- **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md); [Xanarius](../03-characters/important/npc-023-xanarius.md)
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
