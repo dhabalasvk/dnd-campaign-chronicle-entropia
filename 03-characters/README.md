@@ -62,6 +62,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-044 | Zariel | important | Sedenie 032 (spomenutá) | [Profil](./important/npc-044-zariel.md) |
 | npc-045 | Krvavé vtelenie Kiaransalee | important | Sedenie 041 | [Profil](./important/npc-045-krvave-vtelenie-kiaransalee.md) |
 | npc-046 | Mualio, Osamelý lovec | minor | Sedenie 043 | [Profil](./minor/npc-046-mualio.md) |
+| npc-047 | Čiernonoc | minor | Sedenie 044 | [Profil](./minor/npc-047-ciernonoc.md) |
 
 ## Pravidlá registra
 
