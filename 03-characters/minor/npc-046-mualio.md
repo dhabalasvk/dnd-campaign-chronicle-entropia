@@ -13,6 +13,7 @@ Goliáš, ktorý sa predstavil ako Mualio, Osamelý lovec. Má početné tetovan
 ## Známe informácie
 
 - Tvrdí, že ho do Hádu priviedla úloha pomôcť tunajším goliášskym klanom, ktorým podľa neho hrozí záhuba od démonov.
+- Gorim mu povedal, že jeho ľudia zmasakrovali Svendovu osadu a jej obyvateľov použili ako zdroj obživy. Ide o Gorimovo tvrdenie; Mualiova osobná účasť ani zodpovednosť konkrétneho klanu nie sú známe.
 - Podľa jeho slov sa klany pre svoju tvrdohlavosť zaplietli do bojov s démonmi, ktoré nemajú šancu vyhrať.
 - Chce požiadať Tashu o ochranu klanov, hoci za nimi zatiaľ osobne nebol.
 - Po tom, čo sa dozvedel o osude Svendovej osady, zarmútil sa, pokľakol pred Svendom, ospravedlnil sa a ponúkol mu svoje služby, aby odčinil hriechy svojich ľudí.
@@ -25,7 +26,7 @@ Gorim ho našiel nocovať v kočiari družiny. Mualio sa nechal odprevadiť do h
 ## Vzťahy a väzby
 
 - **Goliášske klany v Háde:** Mualio tvrdí, že im chce pomôcť a požiadať Tashu o ich ochranu.
-- **Svend Halfdanson:** Mualio sa mu ospravedlnil za činy svojich ľudí a ponúkol mu svoje služby. Osobná účasť Mualia na udalostiach v Svendovej osade nie je známa.
+- **Svend Halfdanson:** Po tom, čo mu Gorim opísal osud Svendovej osady a pripísal ho Mualiovým ľuďom, sa Mualio Svendovi ospravedlnil a ponúkol mu svoje služby. Osobná účasť Mualia na udalostiach v Svendovej osade nie je známa.
 
 ## Postoj k družine
 
