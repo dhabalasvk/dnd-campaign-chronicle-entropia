@@ -43,7 +43,7 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - **Eleint 23rd, 1499 DR:** Družine sprostredkoval informácie o teleportačnej kríze, čiernej sfére na mieste Jantárového chrámu a svojom neúspešnom pokuse spojiť sa s Mordenkainenom. Pri porovnaní textu na démonovej schránke s *Demonomiconom* súhlasil s Tristanovým záverom o rovnakom rukopise. Tashu/Iggwilv označil za autorku knihy a osobu, ktorá démona spútala; podporil zámer družiny vyhľadať ju. [Sedenie 011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminsterovo miesto pobytu nie je známe. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
-- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. [Sedenie 049](../../01-source-sessions/${source})
+- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Otvorené otázky
 
@@ -57,4 +57,4 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
-- [049](../../01-source-sessions/${source})
+- [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
