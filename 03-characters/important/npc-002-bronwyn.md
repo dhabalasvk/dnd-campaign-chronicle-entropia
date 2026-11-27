@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prijala družinu v Podivnej minulosti a poskytla jej informácie o aktuálnej situácii v Hlbine.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prijala družinu v Podivnej minulosti, poskytla jej ďalšie informácie o situácii v Hlbine a pomohla jej s nenápadným presunom po meste. Súhlasila, že sa dlhodobejšie postará o Svenda.
 
 ## Opis
 
@@ -24,6 +24,7 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 - **Eleint 24th, 1499 DR:** Odporučila družine svojho priateľa, alchymistu Dravena, kvôli nákupu magického vybavenia a lektvarov. Súhlasila tiež, že za 5-percentný poplatok popredá šperky, ktoré družina nazhromaždila. Nie je potvrdené, že predaj už uskutočnila. [Sedenie 013](../../01-source-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)
 
 - **Marpenoth 2nd, 1499 DR:** Po návrate družiny z Hádu ju prijala v Podivnej minulosti a informovala ju o stannom práve, obvineniach voči družine, odmene za jej dolapenie, povinnostiach mágov s povolením na čarovanie, neprítomnosti hlbinských predstaviteľov a Agralakovi. Potvrdila tiež, že Červené šatky pôsobili v meste už pred krízou. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- **Marpenoth 2nd, 1499 DR:** Pri ďalšom rozhovore informovala družinu o postupujúcej stene temnoty na východe, nezvestných oddieloch, odchode obyvateľov z mesta a nábore do gardy a medzi mágov. Súhlasila, že družine požičia povoz a pripraví ho na nenápadný presun. Prevzala do dlhodobejšej opatery Svenda; družina jej odovzdala peniaze na jeho výchovu. [Sedenie 049](../../01-source-sessions/${source})
 
 ## Vzťahy a väzby
 
@@ -45,3 +46,4 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- [049](../../01-source-sessions/${source})
