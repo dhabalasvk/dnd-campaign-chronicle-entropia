@@ -4,7 +4,7 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 190 riadkov, 27 záznamov
+- `locations.md` - 197 riadkov, 28 záznamov
 - `factions.md` - 184 riadkov, 18 záznamov
 - `items.md` - 215 riadkov, 23 záznamov
 - `lore.md` - 274 riadkov, 10 záznamov
@@ -78,7 +78,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
 | U červenookej sovy | locations.md | 94-99 | Potvrdené |
 | Veľký opilec | locations.md | 133-139 | Potvrdené |
-| Vila Cassalanter | locations.md | 184-190 | Potvrdené; komplex budov a jeho vonkajš… |
+| Vila Cassalanter | locations.md | 184-190 | Potvrdené; komplex budov a jeho vnútorn… |
+| Vila mesačný svit | locations.md | 191-197 | Potvrdené |
 | Výprava z Avernu | factions.md | 134-143 | Potvrdené; existencia a stretnutia; pôv… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
@@ -91,7 +92,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Červené šatky | factions.md | 164-173 | Potvrdené; existencia frakcie |
 | Čierne prúty – nositelia úradu | factions.md | 97-106 | Potvrdené; existencia úradu a jeho býva… |
 | Čiernoprútova veža | locations.md | 66-72 | Potvrdené |
-| Čierny prút | items.md | 69-77 | Vajra Safahr ho nosí; podľa jej zistení… |
+| Čierny prút | items.md | 69-77 | Posledný známy držiteľ Victoro Cassalan… |
 | Šedá sila | factions.md | 87-96 | Potvrdené; existencia a postavenie podľ… |
 | Šedé plášte | factions.md | 154-163 | Potvrdené; existencia frakcie a jej ozb… |
 | Šedé ruky | factions.md | 77-86 | Potvrdené; existencia a základné postav… |
