@@ -62,4 +62,4 @@ V sedení 033 ho družina stretla v pivnici hostinca Brechajúci démon. Po tom,
 - [038](../../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md](../../01-source-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)
 - [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [045](../../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
