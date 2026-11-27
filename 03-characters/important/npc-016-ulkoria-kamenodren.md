@@ -36,7 +36,7 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 
 - **Eleint 20th, 1499 DR:** Bronwyn povedala Kaltenovi a Tristanovi, že Ulkoria je jej dobrou známou a šéfkou Bedlivého rádu strážcov a magikov. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 22nd, 1499 DR:** Prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí Gorim získal povolenie na používanie mágie v Hlbine. [Sedenie 008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
-- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna počas vypočúvania uviedla, že Ulkoriu odvolala. [Sedenie 049](../../01-source-sessions/${source})
+- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna počas vypočúvania uviedla, že Ulkoriu odvolala. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 ## Otvorené otázky
 
@@ -47,4 +47,4 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
-- [049](../../01-source-sessions/${source})
+- [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
