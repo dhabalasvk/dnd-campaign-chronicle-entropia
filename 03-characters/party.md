@@ -29,7 +29,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Povolanie:** Barbar
 - **Pôvod:** Spolu s Kaltenom prišiel na Faerûn zo sveta Asterion.
 - **Známe väzby a udalosti:** Počas pátrania v Tajuplných tajomstvách našiel stránku, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*. V boji používal prilbu *Helm of Brilliance*.
-- **Známe vybavenie:** *Helm of Brilliance*; jeho kopija dočasne hostila esenciu Xanaria pred jej presunom do Kaltenovho meča. Pozri [register predmetov](../04-world/items.md).
+- **Známe vybavenie:** *Helm of Brilliance*; strieborný prsteň neviditeľnosti nájdený vo vraku Spelljammeru, ktorý si družina vzala späť od Svenda a Tristan sa s ním v sedení 049 začal zlaďovať; jeho kopija dočasne hostila esenciu Xanaria pred jej presunom do Kaltenovho meča. Pozri [register predmetov](../04-world/items.md).
 - **Sovička:** Tristan používa sovičku na prieskum a pozerá sa jej očami (sedenia 005, 017, 020, 038).
 - **Spojenie s prírodou:** V sedení 031 splietol rituál Spojenie s prírodou, aby našiel budovy v okolí a správny smer.
 - **Kniha posilovania:** V sedení 027 si vypýtal od Simulacra Tashy povolenie vziať si knihu posilovania; pozri [register predmetov](../04-world/items.md#kniha-posilovania).
