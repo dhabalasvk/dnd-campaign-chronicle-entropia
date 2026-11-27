@@ -166,6 +166,13 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Súvisiace záznamy:** [Krásavec Tok](../03-characters/minor/npc-039-krasavec-tok.md); [Aslaug](../03-characters/important/npc-040-aslaug.md); [Hendrik](../03-characters/minor/npc-041-hendrik.md); [Haruman](../03-characters/important/npc-042-haruman.md); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [033](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [034](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 
+## Tashina citadela v Háde
+
+- **Stav:** Potvrdené; citadela navštívená družinou, jej presná poloha a ďalšie súvislosti nie sú známe
+- **Popis:** Mohutná čierna citadela v Háde, ktorá je Tashinou pevnosťou a sídlom. K citadele vedie most lemovaný sochami amorfných tvorov s chápadlami a výrastkami. Na hradbách družina pozorovala dretchov opravujúcich múry a gargantuózneho démonického draka, ktorého totožnosť nepozná. Pri vstupe družinu privítala delegácia démonov; quasit Čiernonoc sa predstavil ako herold Iggwilv. Vnútri sa nachádza rozsiahly, členitý komplex plný démonov a družine bola pridelená vlastná luxusne zariadená veža so služobníkmi. Čiernonoc uviedol, že Iggwilv družinu dlhodobo sledovala a že ju môže prijať až o osem dní; po rokovaní skrátil čakanie o jeden deň. Ide o Čiernonocove tvrdenia a sprostredkované informácie, nie o potvrdené poznatky o Iggwilv. Táto citadela je Tashinou pevnosťou/sídlom a nie je totožná s [neznámou vežou v Háde](#neznáma-veža-v-háde), ktorú družina navštívila skôr a v ktorej sa nachádza jej staré Simulacrum.
+- **Súvisiace záznamy:** [Tasha/Iggwilv](../03-characters/major/npc-025-tasha-iggwylv.md); [Čiernonoc](../03-characters/minor/npc-047-ciernonoc.md); [Haruman](../03-characters/important/npc-042-haruman.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [Sedenie 044 – Tashin uvítací výbor](../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)
+
 ## Stratená nevinnosť
 
 - **Stav:** Tvrdenie; existencia a poloha neznáme, uvádza ju len Tok
