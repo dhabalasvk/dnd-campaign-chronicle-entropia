@@ -63,5 +63,5 @@ V sedení 032 sa s družinou rozprávala o probléme svojho klanu s Tashou. V se
 - [032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md](../../01-source-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)
 - [033](../../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)
 - [034](../../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)- [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
+- [041](../../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
 - [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md)
