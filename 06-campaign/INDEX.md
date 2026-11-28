@@ -8,9 +8,9 @@ Línií: 15 (aktívnych 4, otvorených 10, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 058 | 6.2 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
+| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 059 | 6.9 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
 | [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 056 | 10.1 KiB | Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 0… |
-| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 057 | 2.9 KiB | Družina súhlasila, že pre Alathene preverí skutočný osud jej dávneho predka Vanraka v Podhorí. Pátranie sa eš… |
+| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 059 | 3.5 KiB | Družina súhlasila, že pre Alathene preverí skutočný osud jej dávneho predka Vanraka v Podhorí; pátranie po Va… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom a záchrana Svenda | Aktívna | 056 | 2.5 KiB | Družina zverila Svenda Bronwyn do dlhodobejšej opatery a odovzdala jej peniaze na jeho výchovu. V sedení 056 … |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Otvorená | 054 | 11.0 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 010 | 1.8 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
