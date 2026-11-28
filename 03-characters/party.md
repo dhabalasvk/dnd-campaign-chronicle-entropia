@@ -8,7 +8,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Povolanie:** Kúzelník
 - **Úloha v kronike:** Rozprávač. Zápisy sú prevažne vedené v prvej osobe z jeho pohľadu.
 - **Pôvod:** V Halagare bol približne tisíc rokov väznený pomocou kúzla *Uväznenie* (*Imprisonment*); družina ho vyslobodila pred udalosťami podrobne zachytenými v kronike.
-- **Známe vybavenie:** Prsteň voľnej akcie (*Ring of Free Action*), ktorý Gorim vlastnil už pred začiatkom kampane (potvrdené používateľom 27. 11. 2026); Žezlo štyroch mesiacov, ktoré získal v Pokladnici hviezd v sedení 059. Gorim sa na žezlo naviazal a ukončil tým svoje naviazanie na Rubín bojového mága. [Sedenie 059](../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
+- **Známe vybavenie:** Prsteň voľnej akcie (*Ring of Free Action*), ktorý Gorim vlastnil už pred začiatkom kampane (potvrdené používateľom 27. 11. 2026); Žezlo štyroch mesiacov, ktoré získal v Pokladnici hviezd v sedení 059; Rajin plášť, ktorý prijal od Zlodejského cechu v sedení 065 a ktorý mu umožňuje dýchať pod vodou a pohybovať sa v nej ako ryba. Gorim sa na žezlo naviazal a ukončil tým svoje naviazanie na Rubín bojového mága. [Sedenie 059](../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 - **Známe väzby:** Ulkoria Kameňodreň je podľa zistenia počas rozhovoru jeho vzdialenou príbuznou; jej predkovia podľa Gorimovho zápisu siahajú až do Halagaru.
 - **Klan:** Podľa sedenia 027 Gorim po odchode z veže v Háde myslel na svoj mŕtvy klan; zápis neuvádza podrobnosti.
 - **Démonická podoba:** Gorim sa pomocou kúzla *True Polymorph* premieňa na démonickú bytosť označovanú ako „Marilith“. V tejto podobe bojoval v sedení 034 a v sedení 035 využil jej vrodenú schopnosť teleportácie.
