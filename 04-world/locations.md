@@ -170,10 +170,10 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 
 ## Chrám noci
 
-- **Stav:** Tvrdenie; existencia a poloha známe iba z Vajrinej spomienky
-- **Popis:** Podľa Vajrinej spomienky stál v tejto časti Hlbiny dávno pred jej narodením chrám zasvätený Selune, známy ako Chrám noci. Vajra uviedla, že ho vypálil Vanrak, uctievač Shar. Podľa legendy sa pod chrámom nachádzala Pokladnica hviezd s nesmiernym bohatstvom. Vajra tiež uviedla, že na mieste bývalého chrámu si rod Mesačný svit postavil vilu a Selune neskôr získala nový chrám na inom mieste v Hlbine. Presná poloha Chrámu noci ani existencia Pokladnice hviezd nie sú nezávisle potvrdené; nie je potvrdené ani to, že podzemný komplex objavený družinou v sedení 057 je súčasťou chrámu.
+- **Stav:** Potvrdené používateľom 28. 11. 2026; poloha Chrámu noci je v Podhorí
+- **Popis:** Chrám noci sa nachádza v Podhorí. Vajra si v sedení 057 nesprávne spomenula, že starý chrám Selune, ktorý vypálil Vanrak, stál v tejto časti Hlbiny. Podľa jej spomienky sa pod chrámom nachádzala Pokladnica hviezd a na mieste bývalého chrámu si rod Mesačný svit postavil vilu; tieto ďalšie podrobnosti zostávajú jej spomienkou a legendou, nie nezávisle potvrdenými skutočnosťami. Alathene v sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí, na 15. obzore. [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 - **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
-- **Zdroje:** [057](../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
+- **Zdroje:** [057](../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Brechajúci démon
 

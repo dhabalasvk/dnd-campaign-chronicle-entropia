@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** V sedení 052 súhlasila, že poskytne dočasný úkryt družine a Vajre, ak sa ju podarí zachrániť, výmenou za preverenie skutočného osudu jej predka Vanraka v Podhorí. Podľa dôveryhodných informácií od Diany sa v Marpenoth 3rd, 1499 DR ukrývala v miestnosti pod svätyňou Selune; smerovala k nej skupina dvanástich votrelcov. Družina sa rozhodla zachrániť ju.
+- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa nachádzala v laboratóriu pod svätyňou Selune. Po zničení laboratória zostala nažive a ujala sa vychudnutého muža nájdeného v truhlici. Družina sa zaviazala zastaviť avatara Shar a Alathene jej poskytla informácie o ceste do Chrámu noci.
 
 ## Opis
 
@@ -18,7 +18,11 @@
 - Podľa Gorimovho pozorovania Alathene nejavila záujem o dianie v meste a pôsobila, akoby väčšinu času trávila doma. Gorimova domnienka, že útok mohol súvisieť s majetkom, nebola potvrdená.
 - Diana v sedení 059 informovala družinu, že Alathene je najstaršou a najvernejšou služobníčkou Selune a ukrýva sa v miestnosti pod svätyňou v skutočnom svete. K miestnosti postupuje skupina dvanástich votrelcov; podľa Diany ich postup Selune dokáže iba spomaľovať. Tieto informácie sú dôveryhodné.
 
+- V sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí, na pätnástom obzore. Podľa jej slov sa tam viaceré výpravy služobníkov Selune nedostali; družina jej povedala o tajnej ceste z Hlbinského hradu aspoň do desiateho obzoru. Alathene varovala pred meniacimi sa chodbami, nemožnosťou magického premiestňovania a Halasterom a jeho učeníkmi. Ide o jej vlastné informácie a tvrdenia. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 ## Interakcie s družinou
+
+- **Marpenoth 3rd, 1499 DR:** Družina ju našla v laboratóriu, kde sa pokúšala privolať avatara Selune. Po vyjednávaní súhlasila, že od pokusu upustí, ak družina prisahá, že zastaví avatara Shar. Po zničení laboratória sa ujala vychudnutého muža nájdeného v truhlici. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - **Marpenoth 2nd, 1499 DR:** Družina ju navštívila vo Vile mesačný svit a požiadala o dočasný úkryt pre seba a Vajru, ak ju dokáže zachrániť. Alathene súhlasila, ale výmenou požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Družina s tým súhlasila. Alathene usúdila, že udalosti sú dielom Shar; družina jej vysvetlila, že situácia bude zrejme iná. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
@@ -39,6 +43,7 @@
 
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - **Marpenoth 3rd, 1499 DR:** Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť. [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
+- **Marpenoth 3rd, 1499 DR:** Družina našla Alathene v laboratóriu pod svätyňou Selune. Po rokovaní sa vzdala pokusu privolať avatara Selune a družina prisahala zastaviť avatara Shar. Alathene sa ujala vychudnutého muža nájdeného v truhlici a poskytla družine informácie o Chráme noci v Podhorí. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Otvorené otázky
 
@@ -49,6 +54,8 @@
 - Aký je skutočný rozsah a povaha rodinnej histórie spojenej s Vanrakom?
 
 ## Zdroje
+
+- [Sedenie 060 – Vyjednávanie s Alathene a Lorinthom](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 - [Sedenie 059 – Selunine skúšky](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)

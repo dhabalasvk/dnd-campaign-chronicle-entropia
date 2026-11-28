@@ -26,6 +26,10 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
 - **Zmeny vzhľadu:** Po neúspešnom pokuse otvoriť bránu veže v sedení 058 mal tvár neprirodzene bledú a zjazvenú krátermi, pripomínajúcu povrch mesiaca. Zápis zároveň uvádza, že nevrhá tieň a jeho pokožka je chladná ako mŕtvola. Trvalosť zmeny tváre nie je známa. [Sedenie 058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
 
+## Gorim – prísaha proti Entropii
+
+- **Marpenoth 3rd, 1499 DR:** Po tom, čo Alathene upustila od pokusu privolať avatara Selune, Gorim jej prisahal, že všetky jeho ďalšie činy budú smerovať k záchrane sveta pred Entropiou a že je za tento cieľ ochotný položiť život. [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 ## Tristan
 
 - **Povolanie:** Barbar
@@ -49,6 +53,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Tashin bozk:** Pri lúčení v Hlbine pobozkala Tasha (Iggwilv) každého člena družiny na líce. Jeho prípadné magické alebo iné účinky nie sú známe.
 
 ## Zdroje
+
+- [060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)

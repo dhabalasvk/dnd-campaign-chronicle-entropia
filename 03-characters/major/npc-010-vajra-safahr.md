@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: v skrytej chodbe pri vstupe do podzemného komplexu zostala s Amaliou čakať na návrat družiny. Dohodli sa, že ak sa družina do hodiny nevráti, Vajra pôjde nahor.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Jej presný pobyt ani účel odchodu nie sú známe.
 
 ## Opis
 
@@ -85,7 +85,11 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 2nd, 1499 DR:** Preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a následne zmluvu s menom Bronwyn. Družina potom pokračovala s Vajrou únikovou trasou cez zaplavené tunely a dostala sa do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 - **Marpenoth 2nd, 1499 DR:** Družina objavila skrytý vstup do podzemného komplexu v stokách. Vajra si spomenula na Chrám noci a Pokladnicu hviezd; následne zostala s Amaliou čakať v chodbe pri vstupe, kým družina pokračovala nadol. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
+- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 ## Otvorené otázky
+
+- Čo išla Vajra v noci zariadiť a kedy sa vráti do Vily mesačný svit?
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
 - Aké schopnosti a magickú špecializáciu Vajra skutočne má?
@@ -93,6 +97,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - Aké sú presné okolnosti povstania, smrti Samarka a Vajrinho zajatia?
 
 ## Zdroje
+
+- [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 - [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)

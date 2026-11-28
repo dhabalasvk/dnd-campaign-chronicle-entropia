@@ -19,7 +19,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Caladornov palcát | items.md | 207-215 | Zničený; zostala iba rukoväť. |
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Potvrdené; existencia; ďalšie podrobnos… |
 | Cech sklárov | factions.md | 114-124 | Potvrdené; existencia; rozsah činnosti … |
-| Chrám noci | locations.md | 171-177 | Tvrdenie; existencia a poloha známe iba… |
+| Chrám noci | locations.md | 171-177 | Potvrdené používateľom 28. 11. 2026; po… |
 | Demonomicon | items.md | 105-114 | Originál si prezrel Elminster; ďalšie u… |
 | Dráp Revenancera | items.md | 171-178 | V sedení 046 ho družina odovzdala Iggwi… |
 | Dýka s esenciou Xanaria | items.md | 96-104 | Osud dýky neznámy |

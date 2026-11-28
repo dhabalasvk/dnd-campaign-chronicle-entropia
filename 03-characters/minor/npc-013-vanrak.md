@@ -12,6 +12,8 @@ Historická postava a predok Alathene Mesačného svitu. Fyzický opis nie je zn
 
 ## Známe informácie
 
+- Alathene v sedení 060 uviedla, že Shar si za svojho avatara, Rytiera noci, vybrala práve Vanraka. Ide o jej presvedčenie; totožnosť Vanraka s avatarom Shar nie je potvrdená. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 Nasledujúce informácie o Vanrakovej minulosti pochádzajú z Uriamovho rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
 
 - Vanrak zavrhol bohyňu Selune a obrátil sa na Shar.
@@ -23,7 +25,7 @@ Nasledujúce informácie o Vanrakovej minulosti pochádzajú z Uriamovho rozprá
 - Podľa Uriama sa to odohralo približne pred 300 rokmi. Rodina Alathene dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude.
 - Uriam uviedol aj rodinnú zvláštnosť: majetok rodu vraj vždy dedí niekto, kto žije mimo Hlbiny.
 
-Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvätený Selune v tejto časti Hlbiny. Ide o jej spomienku; táto verzia udalostí nie je nezávisle potvrdená. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvätený Selune. Jej lokalizácia chrámu v tejto časti Hlbiny bola chybná; Chrám noci sa nachádza v Podhorí (potvrdené používateľom 28. 11. 2026). [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Interakcie s družinou
 
@@ -41,6 +43,8 @@ Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
 
 - **Približne pred 300 rokmi (presný dátum neznámy):** Podľa Uriamovho rozprávania Vanrak opakovane útočil na Hlbinu, pričom pri jednom útoku zničil chrám Selune. Neskôr útoky ustali a jeho osud zostal neznámy. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
+- **Marpenoth 3rd, 1499 DR:** Alathene sa domnievala, že Vanrak je Sharinho avatara, Rytierom noci. Ide o jej presvedčenie, nie potvrdenú totožnosť. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 ## Otvorené otázky
 
 - Čo sa s Vanrakom skutočne stalo?
@@ -49,6 +53,8 @@ Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
 - Prečo rodina Alathene posiela výpravy do Podhoria a aké výsledky priniesli?
 
 ## Zdroje
+
+- [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
