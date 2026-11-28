@@ -2,7 +2,7 @@
 
 - **ID:** thread-012
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania U Trollej lebky s Vajrou a ďalšími predstaviteľmi odporu proti Thannovmu režimu. Vajra mala pri sebe fyzický Čierny prút. Účastníci diskutovali o spoločnom postupe a o preniknutí do Hlbinského hradu; družina sa rozhodla pokúsiť sa dostať doň cez labyrint v Hlbinskej hore. Na konci rokovania Tristan zistil, že v okolitých uličkách čaká armáda. Gorim usúdil, že Astris družinu zradila, no jej priznanie ani dôkazy nie sú zaznamenané. Výsledok hroziaceho obkľúčenia nie je známy. Amalia podľa Trillasa zostala vo vile, bola nepríčetná a často hysterická a stále volala manžela a deti. Jej stav družina zatiaľ neoverila.
+- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania U Trollej lebky s Vajrou a ďalšími predstaviteľmi odporu proti Thannovmu režimu. Vajra mala pri sebe fyzický Čierny prút. Po útoku gardy družina unikla cez stoky. Astris počas výsluchu priznala, že už mesiace spolupracovala s Corylusom Thannom a prezradila mu miesto stretnutia. Družina ju odovzdala Zlodejskému cechu. Gorim vzal Xanatharovu komunikačnú sošku. Družina následne prijala ponuku cechu, aby ju odviedol do jedného zo svojich úkrytov; príchod do úkrytu nie je potvrdený. Ďalší stav Vajry a výsledok plánovaného postupu proti Thannovi nie sú známe. Amalia podľa Trillasa zostala vo vile, bola nepríčetná a často hysterická a stále volala manžela a deti. Jej stav družina zatiaľ neoverila.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 družina prenikla do Vily Cassalanter a našla Vajru omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá Čierny prút, a chcela ho ísť hľadať. Jej bezpečné vyslobodenie z vily nie je potvrdené. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -34,7 +34,10 @@
   - Xanathar sa predstavil ako hlava Zlodejského cechu a rokoval prostredníctvom komunikačnej sošky. Jeho informácie o Agralakovi, Elminsterovi a Methramarovi sú sprostredkované od informátorov a neboli nezávisle overené. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
   - Kalten vyslovil hypotézu, že ďalší generál Entropie by sa mohol nachádzať v blízkosti väčšej koncentrácie pretvorencov. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
+- V sedení 064 družina odrazila útok gardistov v Trollej lebke a unikla do stôk. Počas výsluchu v Zóne pravdy Astris priznala, že už mesiace spolupracovala s Corylusom Thannom a na jeho pokyn získavala dôveru družiny. Priznala, že mu oznámila miesto stretnutia U Trollej lebky. Družina ju odovzdala Zlodejskému cechu. Jej tvrdenie, že útok na ňu a smrť jej strážcov boli zinscenované Thannovými ľuďmi, nie je nezávisle potvrdené. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
+
 - **Tvrdenia a domnienky:**
+
   - Gorim usúdil, že voz mohol patriť Cassalanterovcom, a obchodník pripustil, že erb na ňom by mohol byť ich. Erb však nebol jednoznačne identifikovaný a vlastníctvo voza ani účasť rodiny na únose nie sú potvrdené. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
   - Podľa Astris je Zlodejský cech jednou z posledných nepodrobených organizácií v Hlbine a jeho vodcom je legendami opradený Xanathar. Nie je známe, či sa mal stretnutia zúčastniť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
   - Astris uviedla, že šediváci – shadar’kai – konajú v mene Vajry a spolu so Zlodejským cechom majú pod kontrolou stoky. Ide o jej informácie, ktoré družina nezávisle neoverila. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)

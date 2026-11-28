@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Hovorca biednych a prehliadaných
 - **Prvý známy výskyt:** Sedenie 063
-- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa zúčastnil stretnutia U Trollej lebky prostredníctvom hlasu vychádzajúceho z drevenej komunikačnej sošky. Ďalší priebeh rokovania ani jeho následný stav nie sú známe.
+- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa zúčastnil stretnutia U Trollej lebky prostredníctvom hlasu vychádzajúceho z drevenej komunikačnej sošky. Jeho fyzická poloha a ďalší stav nie sú známe.
 
 ## Opis
 
@@ -19,6 +19,7 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 - Rozhodol sa preveriť Kaltenovu hypotézu, že ďalší generál Entropie by sa mohol nachádzať v blízkosti väčšej koncentrácie pretvorencov.
 - Varoval družinu pred cestou cez labyrint v Hlbinskej hore. Podľa jeho slov tam žije krvilačné, primitívne a veľmi mocné stvorenie; miesto považoval za nebezpečnejšie než Halasterovo Podhorie. Uviedol, že pozná niekoho, kto labyrint prežil.
 - Bol ochotný uvažovať o dočasnom zapožičaní komunikačnej sošky, no k jej odovzdaniu na stretnutí nedošlo.
+- Počas úniku zo stretnutia U Trollej lebky Gorim vzal komunikačnú sošku so sebou. Nie je známe, či Xanathar vie, že ju družina má. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 - Naznačil možnosť materiálnej podpory v podobe zvitkov a lektvarov. Konkrétne dodanie ani rozsah pomoci neboli dohodnuté.
 
 ## Interakcie s družinou
@@ -37,6 +38,7 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 ## Časová os
 
 - **Marpenoth 3rd, 1499 DR:** Prostredníctvom komunikačnej sošky sa zúčastnil stretnutia U Trollej lebky a rokoval o spoločnom postupe proti Thannovmu režimu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- **Marpenoth 3rd, 1499 DR:** Počas úniku družiny zo stretnutia U Trollej lebky Gorim vzal komunikačnú sošku. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 
 ## Otvorené otázky
 
