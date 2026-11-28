@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 242 riadkov, 34 záznamov
 - `factions.md` - 197 riadkov, 19 záznamov
-- `items.md` - 289 riadkov, 31 záznamov
+- `items.md` - 316 riadkov, 34 záznamov
 - `lore.md` - 288 riadkov, 10 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
@@ -32,6 +32,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Helm of Brilliance | items.md | 16-24 | Posledný známy držiteľ Tristan; aktuáln… |
 | História a významné udalosti | lore.md | 125-141 | Tvrdenie; historické udalosti podľa roz… |
 | Hlbina | locations.md | 32-38 | Potvrdené |
+| Hlbinná svieca | items.md | 299-307 | V držbe družiny; ďalší držiteľ nie je u… |
 | Hlbinská hora | locations.md | 107-113 | Potvrdené |
 | Hlbinská výprava | factions.md | 5-15 | Potvrdené |
 | Hlbinský hrad | locations.md | 100-106 | Potvrdené |
@@ -45,6 +46,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kubická brána | items.md | 52-59 | Zničená; po návrate družiny do Hlbiny v… |
 | Kult uctievačov Krakena | factions.md | 125-133 | Tvrdenie; existencia kultu uvedená v zá… |
 | Kvety z Myth Eithné | items.md | 7-15 | Gorim si ich odniesol; ďalší stav nezná… |
+| Lampáš odhalenia | items.md | 290-298 | V držbe družiny; ďalší držiteľ nie je u… |
 | Lebka Balora | items.md | 43-51 | Podľa Uriamových slov sa nachádzala v Č… |
 | Lintirová tyč | items.md | 189-197 | Bez čarovnej moci; posledný známy držit… |
 | Morská štvrť | locations.md | 148-155 | Potvrdené; existencia štvrte spomenutá;… |
@@ -65,6 +67,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Pravidlá používania mágie | hlbina.md | 29-32 |  |
 | Prekliata dýka od Cassalanterovcov | items.md | 235-243 | Odovzdaná Naneathe Suaril na zničenie; … |
 | Prsteň ochrany | items.md | 253-261 | Družina ho našla u Victora; ďalší stav … |
+| Rajin plášť | items.md | 308-316 | V držbe Gorima. |
 | Rod Cassalanterovcov a historické väzby na rod Thannovcov | lore.md | 142-148 | Tvrdenie a Gorimove spomienky; časť inf… |
 | Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
 | Seldarinský chrám | locations.md | 128-133 | Potvrdené |
