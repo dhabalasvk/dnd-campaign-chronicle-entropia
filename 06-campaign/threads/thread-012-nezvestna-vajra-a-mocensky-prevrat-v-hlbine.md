@@ -2,7 +2,7 @@
 
 - **ID:** thread-012
 - **Stav:** Aktívna
-- **Posledný známy stav:** Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 055 bola s družinou v rodinnej krypte. Victoro zahynul vlastným Plamenným úderom a Amalia zostala po opätovnom omráčení v krypte pri východe. Vajra sprostredkovala informácie o prevrate, Temnom úsvite a zmiznutí Elminstera. V sedení 056 preskúmala zmluvy nájdené v krypte a pokračovala s družinou únikovou trasou cez zaplavené tunely do stôk. Družina sa rozhodla najprv zachrániť Svenda.
+- **Posledný známy stav:** Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 055 bola s družinou v rodinnej krypte. Victoro zahynul vlastným Plamenným úderom a Amalia zostala po opätovnom omráčení v krypte pri východe. Vajra sprostredkovala informácie o prevrate, Temnom úsvite a zmiznutí Elminstera. V sedení 056 preskúmala zmluvy nájdené v krypte a pokračovala s družinou únikovou trasou cez zaplavené tunely do stôk. V sedení 057 zostala s Amaliou čakať v chodbe pri skrytom vstupe do podzemného komplexu, zatiaľ čo družina pokračovala hlbšie.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 družina prenikla do Vily Cassalanter a našla Vajru omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá Čierny prút, a chcela ho ísť hľadať. Jej bezpečné vyslobodenie z vily nie je potvrdené. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -21,6 +21,7 @@
   - Caladorn poskytol družine informácie o tajnej ceste do Hlbinského hradu cez Hlbinskú horu a o šachte z hradu do Podhoria. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
   - V sedení 056 Vajra preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a zmluvu s menom Bronwyn. Družina s Vajrou pokračovala cez zaplavené tunely a vystúpila do stôk; na konci sedenia sledovala najčerstvejšie stopy v snahe nájsť východ. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+  - V sedení 057 družina v stokách objavila skrytý vstup do podzemného komplexu. Vajra si spomenula na starý Chrám noci a Pokladnicu hviezd; následne zostala s Amaliou čakať v chodbe pri vstupe, kým družina pokračovala nadol. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 - **Tvrdenia a domnienky:**
   - Gorim usúdil, že voz mohol patriť Cassalanterovcom, a obchodník pripustil, že erb na ňom by mohol byť ich. Erb však nebol jednoznačne identifikovaný a vlastníctvo voza ani účasť rodiny na únose nie sú potvrdené. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)

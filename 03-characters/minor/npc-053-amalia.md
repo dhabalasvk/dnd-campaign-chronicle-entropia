@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: družina ju zviazanú a v bezvedomí niesla cez zaplavené podzemné chodby. Po prebudení bola rozrušená, no Kalten ju upokojil. Na konci sedenia pokračovala s družinou do stôk; jej ďalší osud nie je známy.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: zostala s Vajrou čakať v chodbe pri skrytom vstupe do podzemného komplexu. Družina sa dohodla, že ak sa do hodiny nevráti, Vajra pôjde nahor. Amalia bola stále otrasená zo straty manžela.
 
 ## Opis
 
@@ -39,6 +39,7 @@
 - **Marpenoth 2nd, 1499 DR:** Kalten ju prebral k vedomiu. Spolu s Victoro a Vajrou sa presunula do rodinnej krypty pod Vilou Cassalanter; jej ďalší osud nie je známy. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 - **Marpenoth 2nd, 1499 DR:** Družina ju preniesla cez zatopené chodby pod kryptou. Po prebudení volala Victora a deti; Kalten ju upokojil tým, že Victora hľadajú. Družina ju vzala so sebou a dostala sa s ňou do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+- **Marpenoth 2nd, 1499 DR:** Družina ju nechala s Vajrou čakať v chodbe pri skrytom vstupe do podzemného komplexu. Amalia bola stále otrasená zo straty manžela. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Zdroje
 
@@ -49,3 +50,4 @@
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+- [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
