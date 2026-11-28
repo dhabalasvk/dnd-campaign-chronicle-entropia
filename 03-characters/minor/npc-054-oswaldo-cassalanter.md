@@ -19,7 +19,6 @@ Najstaršie dieťa Victora a Amalie Cassalanterovcov. Podľa Victoroovej výpove
 
 - **Victoro Cassalanter:** otec.
 - **Amalia:** matka.
-- **Terencio a Elzerina:** súrodenci, podľa Victoroovej výpovede.
 
 ## Postoj k družine
 
