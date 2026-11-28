@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: zostala s Vajrou čakať v chodbe pri skrytom vstupe do podzemného komplexu. Družina sa dohodla, že ak sa do hodiny nevráti, Vajra pôjde nahor. Amalia bola stále otrasená zo straty manžela.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: podľa Trillasa zostala vo Vile mesačný svit. Bola nepríčetná a často hysterická; služobníctvo sa o ňu staralo a ona stále volala manžela a deti.
 
 ## Opis
 
@@ -30,6 +30,8 @@
 
 
 ## Časová os
+
+- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa zostala vo Vile mesačný svit, bola nepríčetná a často hysterická a stále volala manžela a deti. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 - **Marpenoth 2nd, 1499 DR:** Po zrušení Vypudenia ju Tristan opäť omráčil a družina ju odtiahla k východu z miestnosti v rodinnej krypte. Jej ďalší osud nie je známy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
 
@@ -42,6 +44,8 @@
 - **Marpenoth 2nd, 1499 DR:** Družina ju nechala s Vajrou čakať v chodbe pri skrytom vstupe do podzemného komplexu. Amalia bola stále otrasená zo straty manžela. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Zdroje
+
+- [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 

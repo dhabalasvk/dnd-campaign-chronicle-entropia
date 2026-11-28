@@ -2,11 +2,12 @@
 
 - **ID:** thread-013
 - **Stav:** Otvorená
-- **Posledný známy stav:** Bronwyn informovala družinu o stene temnoty postupujúcej z východu k Hlbine. Gorim pozoroval na východe sivú clonu, ktorá tlmila slnečné svetlo, a nezvyčajné ochladenie. Pôvod javu ani osud vyslaných prieskumníkov nie sú známe.
+- **Posledný známy stav:** Gorim v Marpenoth 3rd, 1499 DR pozoroval, že čierna stena za Hlbinou je omnoho bližšie než pri poslednom pozorovaní. Pôvod a povaha javu zostávajú neznáme.
 
 - **Potvrdené udalosti a poznatky:**
   - Bronwyn v sedení 049 oznámila, že sa od východu blíži stena temnoty. Podľa jej správy sa nevrátili predsunuté prieskumné oddiely ani časť grifej kavalérie vyslanej na prieskum. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
   - Gorim pozoroval na východe sivú clonu, ktorá tlmila slnečné svetlo napriek tomu, že slnko bolo vysoko, a sprevádzalo ju nezvyčajné ochladenie. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+  - V Marpenoth 3rd, 1499 DR Gorim z okna Vily mesačný svit pozoroval čiernu stenu za mestom a všimol si, že je omnoho bližšie než pri poslednom pozorovaní. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - **Tvrdenia a domnienky:**
   - Zajatý mních v sedení 050 tvrdil, že Corylus Thann si nerobí starosti s čiernou stenou blížiacou sa k mestu. Jeho vyjadrenie neobjasňuje pôvod ani povahu javu. Nie je potvrdené, či označenie „čierna stena“ označuje presne ten istý jav, o ktorom hovorila Bronwyn. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
@@ -17,4 +18,4 @@
 
 - **Súvisiace záznamy:** [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 
-- **Zdroje:** [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- **Zdroje:** [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)

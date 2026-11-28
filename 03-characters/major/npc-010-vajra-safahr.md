@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: v skrytej chodbe pri vstupe do podzemného komplexu zostala s Amaliou čakať na návrat družiny. Dohodli sa, že ak sa družina do hodiny nevráti, Vajra pôjde nahor.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Jej presný pobyt ani účel odchodu nie sú známe.
 
 ## Opis
 
@@ -65,6 +65,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Časová os
 
+- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 
 - **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - **Eleint 19th, 1499 DR:** Požiadala družinu, aby skontrolovala podzemie veže, a následne jej poďakovala za pomoc. Oznámila, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s družinou stretnutie na nasledujúce ráno. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
@@ -87,12 +89,16 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Otvorené otázky
 
+- Čo išla Vajra v noci zariadiť a kedy sa vráti do Vily mesačný svit?
+
 - Čo spôsobilo útok na Čiernoprútovu vežu?
 - Aké schopnosti a magickú špecializáciu Vajra skutočne má?
 - Čo spôsobuje slabnutie Čierneho prúta a ako ho možno napraviť?
 - Aké sú presné okolnosti povstania, smrti Samarka a Vajrinho zajatia?
 
 ## Zdroje
+
+- [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 - [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
