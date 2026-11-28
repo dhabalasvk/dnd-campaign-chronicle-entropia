@@ -23,7 +23,7 @@ Družinu vyzvala na skúšku schopností a bojovala s ňou. Družina ju napokon 
 
 ## Časová os
 
-- **Marpenoth 3rd, 1499 DR:** Na vrchole mramorovej veže sa predstavila družine ako vyvolená služobnica Selune a vyhlásila skúšku schopností. [Sedenie 058](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
+- **Marpenoth 3rd, 1499 DR:** Na vrchole Pokladnice hviezd sa predstavila družine ako vyvolená služobníčka Selune a vyhlásila skúšku schopností. Družina ju porazila; mesačná žiara ju obnovila a Diana uzdravila Kaltena. Následne družine poskytla informácie o votrelcoch a Alathene a po úspešnej skúške viery prisľúbila, že ju prevedie bludiskom. [Sedenie 058](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 
 ## Zdroje
 
