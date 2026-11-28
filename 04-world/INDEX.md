@@ -4,7 +4,7 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 213 riadkov, 30 záznamov
+- `locations.md` - 220 riadkov, 31 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 261 riadkov, 28 záznamov
 - `lore.md` - 288 riadkov, 10 záznamov
@@ -47,6 +47,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Lebka Balora | items.md | 43-51 | Podľa Uriamových slov sa nachádzala v Č… |
 | Lintirová tyč | items.md | 189-197 | Bez čarovnej moci; posledný známy držit… |
 | Morská štvrť | locations.md | 148-155 | Potvrdené; existencia štvrte spomenutá;… |
+| Mramorová veža v mesačnom labyrinte | locations.md | 214-220 | Potvrdené; totožnosť a pôvod neznáme |
 | Myth Drannor | locations.md | 60-65 | Potvrdené ako miesto Gorimovej spomienky |
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
