@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: po preskúmaní krypty a nájdení zmlúv pokračovala s družinou únikovou trasou cez zaplavené tunely a dostala sa s ňou do stôk. Na konci sedenia sledovali najčerstvejšie stopy v snahe nájsť východ.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: v skrytej chodbe pri vstupe do podzemného komplexu zostala s Amaliou čakať na návrat družiny. Dohodli sa, že ak sa družina do hodiny nevráti, Vajra pôjde nahor.
 
 ## Opis
 
@@ -36,6 +36,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 - V sedení 054 sa duše dávnych nositeľov vrátili do Čierneho prúta a jeho moc sa obnovila. Vajra ho mala pri sebe a jej stav sa viditeľne zlepšil. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 - V sedení 055 informovala družinu o pokuse o prevrat v Hlbine, o zmiznutí Elminstera a o svojej záchrane skupinou shadar-kaiov zvanou Temný úsvit. Uviedla, že od nich zachytila informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar, ktorý má pôsobiť v Hlbine. Vajra sa obáva, že Temný úsvit plánuje privolať avatara Shar. Ide o jej sprostredkované informácie a obavy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
+- Vajra si v sedení 057 spomenula na starý Chrám noci zasvätený Selune, ktorý mal stáť v tejto časti mesta a podľa jej spomienky ho vypálil Vanrak. Spomenula aj legendu o Pokladnici hviezd pod chrámom a vilu rodu Mesačný svit postavenú na mieste bývalého chrámu. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Interakcie s družinou
 
@@ -81,6 +83,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že po jej odchode z Hlbiny sa prevalilo „Vajrino spiknutie“, Laeral ju obvinila z pokusu o prevrat a ozbrojenci ju neskôr prenasledovali. Uviedla tiež, že ju ukrývali shadar-kaiovia z Temného úsvitu. Od nich zachytila informáciu o Plameni temnoty a možnom pláne privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - **Marpenoth 2nd, 1499 DR:** Preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a následne zmluvu s menom Bronwyn. Družina potom pokračovala s Vajrou únikovou trasou cez zaplavené tunely a dostala sa do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+- **Marpenoth 2nd, 1499 DR:** Družina objavila skrytý vstup do podzemného komplexu v stokách. Vajra si spomenula na Chrám noci a Pokladnicu hviezd; následne zostala s Amaliou čakať v chodbe pri vstupe, kým družina pokračovala nadol. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Otvorené otázky
 
@@ -104,3 +107,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+- [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)

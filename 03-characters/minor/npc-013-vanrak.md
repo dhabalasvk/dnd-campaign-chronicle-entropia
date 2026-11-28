@@ -12,7 +12,7 @@ Historická postava a predok Alathene Mesačného svitu. Fyzický opis nie je zn
 
 ## Známe informácie
 
-Všetky nasledujúce informácie pochádzajú z Uriamovho rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
+Nasledujúce informácie o Vanrakovej minulosti pochádzajú z Uriamovho rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
 
 - Vanrak zavrhol bohyňu Selune a obrátil sa na Shar.
 - Vybudoval si armádu žoldnierov.
@@ -22,6 +22,8 @@ Všetky nasledujúce informácie pochádzajú z Uriamovho rozprávania zaznamena
 - Útoky napokon prestali, no Vanrakov osud zostal neznámy.
 - Podľa Uriama sa to odohralo približne pred 300 rokmi. Rodina Alathene dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude.
 - Uriam uviedol aj rodinnú zvláštnosť: majetok rodu vraj vždy dedí niekto, kto žije mimo Hlbiny.
+
+Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvätený Selune v tejto časti Hlbiny. Ide o jej spomienku; táto verzia udalostí nie je nezávisle potvrdená. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Interakcie s družinou
 
@@ -49,3 +51,4 @@ Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
 ## Zdroje
 
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)

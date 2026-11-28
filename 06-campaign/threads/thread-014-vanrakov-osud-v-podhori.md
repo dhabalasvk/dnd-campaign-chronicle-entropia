@@ -13,6 +13,7 @@
   - Podľa Uriamovho rozprávania Vanrak, predok Alathene, pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Ide o Uriamovo podanie rodinnej histórie, nie o nezávisle overené skutočnosti. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
   Vajra v sedení 055 uviedla, že od Temného úsvitu zachytila informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar pôsobiacom v Hlbine. Gorim uvažoval, či by ním nemohol byť Vanrak; ide o jeho domnienku. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+  Vajra si v sedení 057 spomenula na Chrám noci, starý chrám Selune, ktorý podľa jej spomienky vypálil Vanrak. Podľa legendy sa pod ním mala nachádzať Pokladnica hviezd a na mieste chrámu si rod Mesačný svit postavil vilu. Ide o Vajrinu spomienku a sprostredkovanú legendu, nie o nezávisle potvrdené skutočnosti. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 
 - **Možné stopy / ďalšie kroky:** Vydať sa do Podhoria a preveriť Vanrakov skutočný osud; preveriť možnú totožnosť Vanraka s Plameňom temnoty.
@@ -23,4 +24,4 @@
 
 - **Zdroje:** [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
-- [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)

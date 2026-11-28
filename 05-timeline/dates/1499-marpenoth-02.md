@@ -65,3 +65,9 @@ Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-ses
 - V zaplavených tuneloch družina obišla Froghemotha tým, že mu poskytla zvyšky zásob a pivo. V blízkosti sa objavil aj ostnatý krab s chápadlom na chrbte.
 - Družina vystúpila cez zrútený strop do stôk pod Hlbinou. Presnú polohu nepoznala a rozhodla sa sledovať najčerstvejšie stopy v snahe nájsť východ.
 - Družina zmenila priority: namiesto hľadania úkrytu sa rozhodla najprv zachrániť Svenda a konfrontovať Bronwyn. Amaliu vzala so sebou; dvaja akolyti zostali v krypte čakať na záchranu. [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
+
+- Družina pokračovala v sledovaní čerstvých stôp v stokách. Našla skrytý vstup chránený ilúziou, za ktorým ležali kamenné dvere so symbolom Selune a zuhoľnatené telo. Stopy naznačovali, že skupina približne dvanástich osôb pokračovala schodmi hlbšie do podzemia. Vajra si spomenula na starý Chrám noci, ktorý mal podľa nej vypáliť Vanrak, a na legendu o Pokladnici hviezd pod chrámom. Uviedla tiež, že rod Mesačný svit postavil vilu na mieste bývalého chrámu. Gorim usúdil, že družina sa možno nachádza pod vilou Alathene; ide o jeho domnienku.
+- Vajra a Amalia zostali čakať v chodbe pri skrytom vstupe, zatiaľ čo družina pokračovala hlbšie do podzemia. Chodba sa zmenila na labyrint živého plota pod mesiacom v splne. Družina v ňom našla čistinku s kamennou nádržou, štyrmi lavičkami a nápisom v neznámom jazyku, ktorý Gorim prečítal pomocou helmy porozumenia. Význam miesta a spôsob pokračovania zostali neznáme.
+
+Zdroj: [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
