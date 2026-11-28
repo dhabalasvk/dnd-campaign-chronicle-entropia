@@ -23,13 +23,14 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Známe vybavenie:** Kubickú bránu odovzdal Vajre Safahr ako kráľovský dar. Neskôr sa do jeho obojručného meča presunula esencia Xanaria; po napití sa krvi démona sa z Xanaria stal Asperius. Pozri [register predmetov](../04-world/items.md#kaltenov-meč-asperius).
 - **Pegas:** V sedeniach 027 a 028 Kalten privolal pegasa (v 028 označeného ako nebeský). V 027 sa zviera v riedkom vzduchu nedokázalo udržať vo vzduchu, v 028 družinu na chrbte prenášalo.
 - **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
+- **Zmeny vzhľadu:** Po neúspešnom pokuse otvoriť bránu veže v sedení 058 mal tvár neprirodzene bledú a zjazvenú krátermi, pripomínajúcu povrch mesiaca. Zápis zároveň uvádza, že nevrhá tieň a jeho pokožka je chladná ako mŕtvola. Trvalosť zmeny tváre nie je známa. [Sedenie 058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
 
 ## Tristan
 
 - **Povolanie:** Barbar
 - **Pôvod:** Spolu s Kaltenom prišiel na Faerûn zo sveta Asterion.
 - **Známe väzby a udalosti:** Počas pátrania v Tajuplných tajomstvách našiel stránku, ktorú Gorim identifikoval ako súčasť *Manuálu golemov*. V boji používal prilbu *Helm of Brilliance*.
-- **Známe vybavenie:** *Helm of Brilliance*; strieborný prsteň neviditeľnosti nájdený vo vraku Spelljammeru, ktorý si družina vzala späť od Svenda a Tristan sa s ním v sedení 049 začal zlaďovať; jeho kopija dočasne hostila esenciu Xanaria pred jej presunom do Kaltenovho meča. Pozri [register predmetov](../04-world/items.md).
+- **Známe vybavenie:** *Helm of Brilliance*; strieborný prsteň neviditeľnosti nájdený vo vraku Spelljammeru, ktorý si družina vzala späť od Svenda. Tristan sa s prsteňom začal zlaďovať v sedení 049, no v sedení 058 zladenie zrušil a namiesto neho sa zladil s *Helm of Brilliance*. Jeho kopija dočasne hostila esenciu Xanaria pred jej presunom do Kaltenovho meča. Pozri [register predmetov](../04-world/items.md). [Sedenie 058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
 - **Sovička:** Tristan používa sovičku na prieskum a pozerá sa jej očami (sedenia 005, 017, 020, 038).
 - **Spojenie s prírodou:** V sedení 031 splietol rituál Spojenie s prírodou, aby našiel budovy v okolí a správny smer.
 - **Kniha posilovania:** V sedení 027 si vypýtal od Simulacra Tashy povolenie vziať si knihu posilovania; pozri [register predmetov](../04-world/items.md#kniha-posilovania).

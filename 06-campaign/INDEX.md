@@ -8,7 +8,7 @@ Línií: 15 (aktívnych 4, otvorených 10, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 055 | 5.7 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
+| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 058 | 6.2 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
 | [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 056 | 10.1 KiB | Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 0… |
 | [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 057 | 2.9 KiB | Družina súhlasila, že pre Alathene preverí skutočný osud jej dávneho predka Vanraka v Podhorí. Pátranie sa eš… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom a záchrana Svenda | Aktívna | 056 | 2.5 KiB | Družina zverila Svenda Bronwyn do dlhodobejšej opatery a odovzdala jej peniaze na jeho výchovu. V sedení 056 … |

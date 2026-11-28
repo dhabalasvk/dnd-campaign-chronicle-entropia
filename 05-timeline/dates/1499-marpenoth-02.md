@@ -71,3 +71,10 @@ Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-ses
 - Vajra a Amalia zostali čakať v chodbe pri skrytom vstupe, zatiaľ čo družina pokračovala hlbšie do podzemia. Chodba sa zmenila na labyrint živého plota pod mesiacom v splne. Družina v ňom našla čistinku s kamennou nádržou, štyrmi lavičkami a nápisom v neznámom jazyku, ktorý Gorim prečítal pomocou helmy porozumenia. Význam miesta a spôsob pokračovania zostali neznáme.
 
 Zdroj: [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+
+- Kalten sa pri kamennej nádržke sústredil na nájdenie cesty z labyrintu. Na hladine sa namiesto mesiaca objavil obraz vysokej bielej mramorovej veže. Keď sa Gorim s ostatnými sústredil na to, aby sa veža objavila priamo pred nimi, z nádržky vyrástla mohutná stavba a roztrhala ju. Družina sa pred jej rastom stiahla; veža sa napokon prestala zväčšovať.
+- Družina preskúmala vežu a na dvojkrídlovej bráne vyriešila hádanku s pohyblivými symbolmi mesačných fáz. Kaltenov nesprávny pokus vyvolal svetelný výboj, ktorý ho zrazil k zemi a zmenil vzhľad jeho tváre. Gorim následne obrazce správne usporiadal a brána sa otvorila.
+- Vnútri veže sa nachádzalo špirálové schodisko vedúce nahor. Cez okná družina pozorovala rôzne krajiny a prostredia. Gorim usúdil, že môžu predstavovať brány do jednotlivých svetov; ide o jeho interpretáciu.
+- Po približne troch hodinách výstupu, keď sa družina dostala asi do polovice veže, sa rozhodla odpočinúť si na schodoch. Gorim sa znovu zladil so svojím kladivom a umiestnil doň Rubín bojového mága. Tristan zrušil zladenie so strieborným prsteňom neviditeľnosti a namiesto neho sa zladil s Trblietavou prilbou (*Helm of Brilliance*).
+
+Zdroj: [Sedenie 058 – Vo veži Selune](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)

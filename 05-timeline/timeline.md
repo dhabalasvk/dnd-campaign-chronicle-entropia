@@ -24,6 +24,7 @@ Chronologický index udalostí vo svete Entropie. Časová os je rozdelená do s
 - [Sviatok žatvy, 1499 DR – prieskum Tashinej citadely](dates/1499-highharvestide.md)
 - [Marpenoth 1st, 1499 DR – audiencia u Iggwilv](dates/1499-marpenoth-01.md)
 - [Marpenoth 2nd, 1499 DR – návrat z Hádu do Hlbiny](dates/1499-marpenoth-02.md)
+- [Marpenoth 3rd, 1499 DR – výstup na vrchol veže Selune](dates/1499-marpenoth-03.md)
 
 ## Pravidlá
 
