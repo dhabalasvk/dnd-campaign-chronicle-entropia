@@ -244,6 +244,20 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
 - **Zdroje:** [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
 
+### Klepetnatci a Hulklingovia
+
+- **Stav:** Tvrdenie; Gorimove spomienky a identifikácia
+- **Popis:** Gorim si spomenul na Hulklingov ako potomkov Klepetnatcov. Podľa jeho poznatkov ešte nemajú schopnosti dospelých jedincov: horninou sa prekopávajú namiesto toho, aby ňou prechádzali, nevedia ochromovať pohľadom a ťukaním do kameňa komunikujú s rodičmi, ktorí sa zdržiavajú neďaleko. Gorim uviedol, že Klepetnatci vytvárajú škôlky, v ktorých potomstvo chránia viaceré rodiny. Družina počula ťukanie v umelo vytesanom otvore a následne ju prenasledoval nezvyčajný zelenošedý až takmer čierny Klepetnatec, ktorého porazila. Súvislosť tohto jedinca s konkrétnym potomkom alebo škôlkou nebola potvrdená.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [068](../01-source-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)
+
+### Aboleth
+
+- **Stav:** Domnienka; Gorimove poznatky a interpretácia pozorovaných javov
+- **Popis:** Gorim uviedol, že v okolí jednej míle od brlohu Aboletha sa všetko pokrýva slizom a že vrstva slizu je bližšie k brlohu hrubšia. Za ďalší znak jeho prítomnosti považoval skazené vodné zdroje, po ktorých vypití majú postihnutí v priebehu niekoľkých minút zvracať a pociťovať slabosť a kŕče. Podľa Gorimových poznatkov sa Aboleth vie v okolí svojho brlohu prejavovať ilúziou samého seba, cez ktorú dokáže vnímať inteligentné tvory, počuť, hovoriť a zosielať kúzla; ilúziu možno zničiť útokom. Gorim mu pripísal aj vysávanie psychickej energie, vyvolávanie nočných môr, pokusy o zotročenie mysle a schopnosť vycítiť túžby a nálady tvorov. Uviedol, že Aboleth dýcha vzduch aj vodu a vo vode šíri hnus, ktorý spôsobuje, že zasiahnuté tvory niekoľko dní dokážu dýchať len vodu. Jeho dotyk má spôsobovať chorobu oslabujúcu organizmus, ktorú možno vyliečiť len veľmi mocnou liečivou mágiou. Tieto vlastnosti sú Gorimovými poznatkami zaznamenanými v jeho rozprávaní; družina Aboletha nevidela. Gorim usúdil, že sliz a kontaminovaná voda v tuneloch môžu signalizovať jeho blízkosť. Kalten vyslovil domnienku, že Aboleth mohol vysať životnú energiu z troch tiel vyplavených riekou. Prítomnosť Aboletha v oblasti ani súvislosť s týmito telami nie sú potvrdené.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [068](../01-source-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)
+
 ### Agralak a jemu podobní Illithidi
 
 - **Stav:** Tvrdenie; sprostredkované Lorinthom; nezávisle nepotvrdené
