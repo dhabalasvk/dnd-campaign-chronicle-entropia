@@ -165,11 +165,11 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 
 - **Stav:** Potvrdené; existencia frakcie
 - **Účel:** Neznámy.
-- **Vedenie a členovia:** Členovia sa pri útoku na oddiel Šedých plášťov vyznačovali červenými šatkami na ústach. Jeden vysoký, svalnatý muž s obojručným mečom na chrbte sa oddelil od skupiny a odovzdal družine plagát s jej podobizňami. Jeho meno ani postavenie vo frakcii nie sú známe.
+- **Vedenie a členovia:** Členovia sa pri útoku na oddiel Šedých plášťov vyznačovali červenými šatkami na ústach. Jeden vysoký, svalnatý muž s obojručným mečom na chrbte sa oddelil od skupiny a odovzdal družine plagát s jej podobizňami. V sedení 062 sa objavil ďalší muž s tvárou zahalenou červenou šatkou; patril k Červeným šatkám. Jeho meno ani postavenie vo frakcii nie sú známe.
 - **Vzťah k družine:** Neznámy. Jeden z členov družinu varoval, aby zmizla z ulíc, a odovzdal jej plagát; zároveň uviedol, že družinu nepozná a nedôveruje jej.
 - **Známe udalosti:** Skupina zaútočila na oddiel Šedých plášťov a pokúsila sa ho zasypať šípmi a šípkami; Šedé plášte napokon získali prevahu a útočníkov zahnali na ústup. Bronwyn potvrdila, že Červené šatky pôsobili v Hlbine už pred aktuálnou krízou.
 - **Otvorené otázky:** Kto frakciu vedie, aké má ciele a akú úlohu zohráva v aktuálnej kríze Hlbiny?
-- **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [062](../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
 
 ## Zlodejský cech
 

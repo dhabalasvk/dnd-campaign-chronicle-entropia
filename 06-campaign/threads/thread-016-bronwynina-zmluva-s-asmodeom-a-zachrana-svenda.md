@@ -12,6 +12,7 @@
 
 - Družina v sedení 061 odovzdala Bronwyninu zmluvu Naneathe Suaril a požiadala Dom mesiaca o pomoc pri nájdení a zadržaní Bronwyn v Podivnej minulosti. Ide o konkrétnu žiadosť družiny; jej prijatie a vykonanie zatiaľ nie sú potvrdené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
+  - V sedení 062 družina našla na plagáte hľadaných osôb Bronwyninu podobizeň; vypísaná odmena bola 750 zlatých drakov. Gorim usúdil, že Bronwyn unikla pred zákonom predchádzajúci deň, no jej útek ani aktuálny pobyt nie sú potvrdené. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
 - **Tvrdenia a domnienky:**
   - Družina usúdila, že predmetom Bronwyninho záväzku môže byť Svend, ktorého jej zverila do opatery. Zmluva však podľa zápisu Svenda nemenovala a presný predmet záväzku nie je známy. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 
@@ -21,4 +22,4 @@
 
 - **Súvisiace záznamy:** [Bronwyn](../../03-characters/important/npc-002-bronwyn.md); [Svend Halfdanson](../../03-characters/minor/npc-038-svend-halfdanson.md); [Zmluvy s diablom z krypty Cassalanterovcov](../../04-world/items.md#zmluvy-s-diablom-z-krypty-cassalanterovcov); [Vila Cassalanter](../../04-world/locations.md#vila-cassalanter)
 
-- **Zdroje:** [061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+- **Zdroje:** [062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

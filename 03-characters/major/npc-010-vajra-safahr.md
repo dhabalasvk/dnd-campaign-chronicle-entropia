@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Jej presný pobyt ani účel odchodu nie sú známe.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: na stretnutí U Trollej lebky mala pri sebe fyzický Čierny prút. Ďalší priebeh stretnutia ani jej následný pobyt nie sú známe.
 
 ## Opis
 
@@ -42,6 +42,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 - Vajra si v sedení 057 spomenula na starý Chrám noci zasvätený Selune, ktorý mal stáť v tejto časti mesta a podľa jej spomienky ho vypálil Vanrak. Spomenula aj legendu o Pokladnici hviezd pod chrámom a vilu rodu Mesačný svit postavenú na mieste bývalého chrámu. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Interakcie s družinou
+
+- **Marpenoth 3rd, 1499 DR:** Družina sa s ňou stretla U Trollej lebky; mala pri sebe fyzický Čierny prút. Stretnutie sa ešte len začínalo. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
 
 - **Marpenoth 2nd, 1499 DR:** Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať; Vajra si uvedomila, že nemá Čierny prút. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 - **Marpenoth 2nd, 1499 DR:** Po skončení boja jej Kalten odovzdal Čierny prút. Po jeho prevzatí sa jej stav viditeľne zlepšil. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
@@ -95,6 +97,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Marpenoth 3rd, 1499 DR:** Družina dostala list podpísaný jej menom s pozvaním na stretnutie U Trollej lebky; jeho autorstvo zostalo neoverené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
+- **Marpenoth 3rd, 1499 DR:** Družina sa s ňou stretla U Trollej lebky; mala pri sebe fyzický Čierny prút. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
+
 ## Otvorené otázky
 
 - Čo išla Vajra v noci zariadiť a kedy sa vráti do Vily mesačný svit?
@@ -106,6 +110,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Zdroje
 
+- [Sedenie 062 – Nočná prechádzka do Trollej lebky](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
 - [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 - [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)

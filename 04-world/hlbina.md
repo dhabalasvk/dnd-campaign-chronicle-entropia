@@ -52,6 +52,7 @@ Medzi charakteristické prvky mesta patria veľká aréna, chrámy ľudských bo
 - **U červenookej sovy:** Hostinec.
 - **Gunárova taverna:** Podnik neďaleko sídla Alathene Mesačného svitu. Podľa Gorimovho zápisu je určený služobníctvu zo štvrte plnej zbohatlíkov.
 - **Veľký opilec:** Hostinec.
+- **U Trollej lebky:** Budova, v ktorej sa nachádza rovnomenná taverna; v čase návštevy družiny bola zanedbaná a zatlčená. [Register miest](locations.md#u-trollej-lebky).
 
 ### Ďalšie miesta
 
