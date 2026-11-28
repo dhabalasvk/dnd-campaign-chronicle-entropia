@@ -12,6 +12,8 @@ Podľa Lorintha prastarý Illithid s veľkou mocou nad mysľou. Ďalší opis ni
 
 ## Známe informácie
 
+- V sedení 061 Kalten navrhol vyhľadať Agralaka a zničiť ho, pretože podľa podozrenia družiny otravuje Laeral myseľ. Ide o domnienku družiny; jeho súčasná poloha ani vplyv na Laeral nie sú potvrdené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
 - Lorinth tvrdil, že slaadi slúžia Agralakovi.
 - Podľa Lorintha má Agralak veľkú moc nad mysľou.
 - Lorinth uviedol, že existujú aj ďalší podobní Illithidi, z ktorých každý sa špecializuje na niečo iné, a spoločne majú so svetom nebezpečné plány. Ide o sprostredkované tvrdenie, nie o nezávisle potvrdenú skutočnosť.
@@ -38,6 +40,8 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 
+- **Marpenoth 3rd, 1499 DR:** Kalten navrhol vyhľadať Agralaka a zničiť ho pre podozrenie, že ovplyvňuje Laeral. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
 ## Otvorené otázky
 
 - Je Agralak skutočne pánom slaadov?
@@ -46,6 +50,8 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 - Existujú ďalší Illithidi podobní Agralakovi a aké plány sledujú?
 
 ## Zdroje
+
+- [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 - [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)

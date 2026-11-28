@@ -43,6 +43,7 @@ Medzi charakteristické prvky mesta patria veľká aréna, chrámy ľudských bo
 - **Cech prekladateľov a tlmočníkov:** Cech, ktorý poskytuje prekladateľské a tlmočnícke služby. [Záznam frakcie](factions.md#cech-prekladateľov-a-tlmočníkov).
 - **Sieň spravodlivosti:** Chrám Tyra. [Register miest](locations.md#sieň-spravodlivosti).
 - **Seldarinský chrám:** Chrám zasvätený elfským božstvám. [Register miest](locations.md#seldarinský-chrám).
+- **Dom mesiaca:** Veľký chrám Selune neďaleko Vily mesačný svit; jeho predstavenou je Naneatha Suaril. [Register miest](locations.md#dom-mesiaca).
 
 ### Hostince a spoločenské miesta
 
