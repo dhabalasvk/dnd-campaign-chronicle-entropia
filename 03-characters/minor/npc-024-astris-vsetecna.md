@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 011
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Po útoku sa vydala varovať Zlodejský cech a podľa možnosti aj Bronwyn; jej ďalší osud nie je známy. V Marpenoth 3rd, 1499 DR sa zúčastnila stretnutia U Trollej lebky, no na ňom neprehovorila. Keď ju Kalten konfrontoval po tom, čo družina zistila, že sa v okolí nachádza armáda, Gorim usúdil, že ju nepriatelia zlomili a že družinu zradila; ide o Gorimov záver, nie o potvrdené priznanie alebo dôkaz.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: po výsluchu v Zóne pravdy priznala dlhodobú spoluprácu s Corylusom Thannom a prezradenie miesta stretnutia U Trollej lebky. Družina ju odovzdala Zlodejskému cechu; jej ďalší osud nie je známy.
 
 ## Opis
 
@@ -18,10 +18,11 @@ Elfka a novinárka, ktorá chce písať o družine do novín.
 - Po vypočutí očarovaného muža sa s družinou dohodla, že nebude o prípade Uriasa nič publikovať, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a priebežne ju informovať o postupe. Astris sa zaviazala pomáhať so získavaním informácií, keď bude vedieť.
 - Dohodli sa, že odkazy pre Astris bude družina nechávať v Seldarinskom chráme. Neskôr sa stratila z dohľadu.
 - V sedení 049 sa s družinou opäť stretla pri soche Corellona Larethiana na Seldarinskom námestí. Čakala tam s dvoma spoločníkmi; podľa jej slov neboli nepriateľskými agentmi. Dohodla sa, že bude sledovať povoz družiny a na bezpečnom mieste doň nastúpi. Počas presunu ich sledovali ďalšie osoby a napokon došlo k prepadu. V sedení 050 družina útočníkov porazila; obaja Astrisini spoločníci zahynuli a Astris prežila. Následne sa vydala varovať Zlodejský cech pred útokom a možným donášačom a podľa možnosti aj Bronwyn. Uviedla, že sa s družinou spojí ona alebo Zlodejský cech; ďalší kontakt zatiaľ nie je potvrdený.
+- V sedení 064 Astris priznala, že už mesiace spolupracovala s Corylusom Thannom. Podľa jej výpovede ju Thann požiadal, aby vyhľadala družinu a získala si jej dôveru. Priznala, že sprostredkovala stretnutie Xanathara s Vajrou a následne Thannovi oznámila miesto schôdzky U Trollej lebky. Uviedla tiež, že Thannovi ľudia na ňu zaútočili a zabili jej strážcov, aby posilnili dojem, že je na strane družiny; dôvod útoku nepoznala s istotou. Astris poprela účasť na predchádzajúcom útoku, pri ktorom bola unesená Vajra. Družina ju po výsluchu odovzdala Zlodejskému cechu. Jej výpoveď o Thannových motívoch a o útoku na ňu nie je nezávisle potvrdená. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 
 ## Interakcie s družinou
 
-Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu. V sedení 012 sa s Astris dohodla na dočasnom pozastavení publikovania informácií o prípade Uriasa a na vzájomnej spolupráci pri získavaní a odovzdávaní informácií. V sedení 049 sa s ňou družina opäť stretla pri Seldarinskom chráme; Astris sa dohodla, že nastúpi do povozu družiny, no skupinu cestou napadli neznámi útočníci. V sedení 050 sa jej podarilo prežiť a po útoku sa vydala varovať Zlodejský cech.
+Družina ju konfrontovala po tom, čo si všimla, že ju sleduje. Rozhovor prerušil príchod neznámeho muža, ktorý oslovil družinu. V sedení 012 sa s Astris dohodla na dočasnom pozastavení publikovania informácií o prípade Uriasa a na vzájomnej spolupráci pri získavaní a odovzdávaní informácií. V sedení 049 sa s ňou družina opäť stretla pri Seldarinskom chráme; Astris sa dohodla, že nastúpi do povozu družiny, no skupinu cestou napadli neznámi útočníci. V sedení 050 sa jej podarilo prežiť a po útoku sa vydala varovať Zlodejský cech. V sedení 064 priznala, že na pokyn Corylusa Thanna získavala dôveru družiny a prezradila mu miesto stretnutia U Trollej lebky. Po výsluchu ju družina odovzdala Zlodejskému cechu. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 
 ## Vzťahy a väzby
 
@@ -29,7 +30,7 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 
 ## Postoj k družine
 
-**Neutrálny** — Predchádzajúce podozrenia a sledovanie vystriedala pragmatická dohoda o spolupráci. Po prepade spolupracovala s družinou a pomohla jej varovaním Zlodejského cechu; nie je však doložené, že by sa stala jej trvalou spojenkyňou.
+**Nepriateľský** — Dlhodobo získavala dôveru družiny na Thannov pokyn a prezradila mu miesto tajnej schôdzky, čím vedome konala proti družine. Hodnotenie vychádza z jej priznania a konania. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 
 ## Časová os
 
@@ -39,6 +40,7 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 - **Marpenoth 2nd, 1499 DR:** Prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Vydala sa varovať Zlodejský cech a podľa možnosti aj Bronwyn. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
 - **Marpenoth 3rd, 1499 DR:** Zúčastnila sa stretnutia U Trollej lebky, no počas rokovania neprehovorila. Keď ju Kalten konfrontoval po zistení, že v okolitých uličkách čaká armáda, roztriasla sa. Gorim usúdil, že ju nepriatelia zlomili a zradila družinu; jej priznanie ani dôkazy o zrade však zaznamenané nie sú. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- **Marpenoth 3rd, 1499 DR:** Počas výsluchu v Zóne pravdy priznala spoluprácu s Corylusom Thannom a prezradenie miesta stretnutia U Trollej lebky. Družina ju odovzdala Zlodejskému cechu. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 
 ## Otvorené otázky
 
@@ -57,3 +59,4 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 - [063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- [064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)

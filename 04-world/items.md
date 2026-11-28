@@ -276,3 +276,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Žezlo sa vznášalo medzi predmetmi v Pokladnici hviezd. Kalten ho rozpoznal ako legendárne Žezlo štyroch mesiacov. Gorim ho získal po úspešnom absolvovaní skúšky viery v Selune a okamžite sa naň naviazal, čím ukončil svoje naviazanie na Rubín bojového mága.
 - **Súvisiace záznamy:** [Gorim](../03-characters/party.md#gorim); [Pokladnica hviezd](locations.md#mramorová-veža-v-mesačnom-labyrinte); [Diana](../03-characters/minor/npc-056-diana.md)
 - **Zdroje:** [059](../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
+
+
+## Xanatharova komunikačná soška
+
+- **Stav:** V držbe družiny; posledný známy držiteľ je Gorim.
+- **Držiteľ / umiestnenie:** Gorim.
+- **Známe účinky alebo vlastnosti:** Drevená soška zobrazujúca deformovaného človeka v handrách. Prostredníctvom sošky sa na stretnutí U Trollej lebky ozýval Xanatharov hlas.
+- **Pôvod a história:** Xanathar sa jej prostredníctvom zúčastnil rokovania U Trollej lebky. Počas úniku zo stretnutia ju Gorim vzal so sebou. Ďalšie vlastnosti a spôsob fungovania nie sú známe.
+- **Súvisiace záznamy:** [Xanathar](../03-characters/important/npc-058-xanathar.md); [Zlodejský cech](factions.md#zlodejský-cech)
+- **Zdroje:** [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [064](../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
