@@ -165,22 +165,22 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 
 - **Stav:** Potvrdené; existencia frakcie
 - **Účel:** Neznámy.
-- **Vedenie a členovia:** Členovia sa pri útoku na oddiel Šedých plášťov vyznačovali červenými šatkami na ústach. Jeden vysoký, svalnatý muž s obojručným mečom na chrbte sa oddelil od skupiny a odovzdal družine plagát s jej podobizňami. V sedení 062 sa objavil ďalší muž s tvárou zahalenou červenou šatkou; patril k Červeným šatkám. Jeho meno ani postavenie vo frakcii nie sú známe.
+- **Vedenie a členovia:** Členovia sa pri útoku na oddiel Šedých plášťov vyznačovali červenými šatkami na ústach. Jeden vysoký, svalnatý muž s obojručným mečom na chrbte sa oddelil od skupiny a odovzdal družine plagát s jej podobizňami. V sedení 062 sa objavil muž s tvárou zahalenou červenou šatkou, ktorý sa v sedení 063 predstavil ako Durnan. Na rokovaní zastupoval Červené šatky; jeho formálne členstvo ani postavenie vo frakcii nie sú bližšie známe.
 - **Vzťah k družine:** Neznámy. Jeden z členov družinu varoval, aby zmizla z ulíc, a odovzdal jej plagát; zároveň uviedol, že družinu nepozná a nedôveruje jej.
 - **Známe udalosti:** Skupina zaútočila na oddiel Šedých plášťov a pokúsila sa ho zasypať šípmi a šípkami; Šedé plášte napokon získali prevahu a útočníkov zahnali na ústup. Bronwyn potvrdila, že Červené šatky pôsobili v Hlbine už pred aktuálnou krízou.
 - **Otvorené otázky:** Kto frakciu vedie, aké má ciele a akú úlohu zohráva v aktuálnej kríze Hlbiny?
-- **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [062](../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
+- **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [062](../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 ## Zlodejský cech
 
 - **Stav:** Potvrdené; existencia frakcie a jej členov
 - **Účel:** Neznámy.
-- **Vedenie a členovia:** Podľa Astris je vodcom cechu legendami opradený Xanathar. Nie je známe, či sa mal zúčastniť plánovaného stretnutia s Vajrou. Astrisini dvaja spoločníci, ktorí zahynuli pri prepade v sedení 050, patrili k cechu.
+- **Vedenie a členovia:** Podľa Astris je vodcom cechu legendami opradený Xanathar. V sedení 063 sa Xanathar sám predstavil ako hlava Zlodejského cechu; rokovania sa zúčastnil prostredníctvom hlasu vychádzajúceho z drevenej komunikačnej sošky. Astrisini dvaja spoločníci, ktorí zahynuli pri prepade v sedení 050, patrili k cechu.
 - **Vzťah k družine:** Astris sa po útoku vydala cech varovať pred tým, čo sa stalo, a pred možným donášačom v jeho radoch. Uviedla, že cech môže družinu sledovať alebo ju neskôr kontaktovať.
 - **Vzťahy a väzby:** Podľa Astris má cech spolu so „šedivákmi“ – shadar’kai – pod kontrolou stoky. Tí podľa nej konajú v mene Vajry. Astris označila cech za jednu z posledných nepodrobených organizácií v Hlbine. Ide o jej informácie; rozsah vplyvu cechu a jeho vzťahy nie sú nezávisle overené.
-- **Známe udalosti:** Astris dohodla stretnutie cechu s Vajrou. Keď družina dorazila na miesto, našla tam dvanásť tiel členov cechu a známky rozsiahleho magického boja. Kalten rozoznal v krvavej kaluži odtlačok so znakom stráží domu Thann. Útočníci si podľa Kaltenovho odhadu odniesli vlastných mŕtvych. [Sedenie 050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
-- **Otvorené otázky:** Kto cech skutočne vedie a aká je jeho štruktúra? Zúčastnil sa Xanathar plánovaného stretnutia? Kto zaútočil na stretnutie a kto z cechu donáša Corylusovi Thannovi? Aký je skutočný vzťah cechu k Vajre a shadar’kai?
-- **Zdroje:** [050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- **Známe udalosti:** Astris dohodla stretnutie cechu s Vajrou. V sedení 063 sa Xanathar prostredníctvom komunikačnej sošky zúčastnil rokovania U Trollej lebky. Sprostredkoval informácie svojich informátorov o Agralakovi, Elminsterovi a Methramarovi a prisľúbil preveriť možnú prítomnosť ďalšieho generála Entropie pri koncentrácii pretvorencov. Uvažoval aj o materiálnej podpore a dočasnom zapožičaní komunikačnej sošky; konkrétne odovzdanie ani dodanie pomoci sa neuskutočnilo. [Sedenie 063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md) Keď družina dorazila na miesto, našla tam dvanásť tiel členov cechu a známky rozsiahleho magického boja. Kalten rozoznal v krvavej kaluži odtlačok so znakom stráží domu Thann. Útočníci si podľa Kaltenovho odhadu odniesli vlastných mŕtvych. [Sedenie 050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- **Otvorené otázky:** Aká je štruktúra cechu a kto sú jeho ďalší predstavitelia? Kto zaútočil na stretnutie v sedení 050 a kto z cechu donáša Corylusovi Thannovi? Aký je skutočný vzťah cechu k Vajre a shadar’kai?
+- **Zdroje:** [050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 ## Temný úsvit
 

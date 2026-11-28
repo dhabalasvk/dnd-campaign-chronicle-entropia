@@ -42,6 +42,7 @@
 **Spojenecký** — Súhlasila, že poskytne družine a prípadne aj Vajre dočasný úkryt, a podporu podmienila spoločným cieľom: preveriť osud jej predka Vanraka. Ide o postoj vyvodený z jej aktívnej spolupráce.
 
 ## Časová os
+- **Marpenoth 3rd, 1499 DR:** Zúčastnila sa rokovania U Trollej lebky a ponúkla, že bude pôsobiť na šľachtické rody v prospech odporu proti Thannovmu režimu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - **Marpenoth 3rd, 1499 DR:** Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť. [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)

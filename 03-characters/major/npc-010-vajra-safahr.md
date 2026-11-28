@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: na stretnutí U Trollej lebky mala pri sebe fyzický Čierny prút. Ďalší priebeh stretnutia ani jej následný pobyt nie sú známe.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: zúčastnila sa rokovania U Trollej lebky s predstaviteľmi odporu proti Thannovmu režimu. Mala pri sebe fyzický Čierny prút. Ďalší priebeh stretnutia ani jej následný pobyt nie sú známe.
 
 ## Opis
 
@@ -40,6 +40,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 - V sedení 055 informovala družinu o pokuse o prevrat v Hlbine, o zmiznutí Elminstera a o svojej záchrane skupinou shadar-kaiov zvanou Temný úsvit. Uviedla, že od nich zachytila informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar, ktorý má pôsobiť v Hlbine. Vajra sa obáva, že Temný úsvit plánuje privolať avatara Shar. Ide o jej sprostredkované informácie a obavy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
 - Vajra si v sedení 057 spomenula na starý Chrám noci zasvätený Selune, ktorý mal stáť v tejto časti mesta a podľa jej spomienky ho vypálil Vanrak. Spomenula aj legendu o Pokladnici hviezd pod chrámom a vilu rodu Mesačný svit postavenú na mieste bývalého chrámu. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+
+- Na rokovaní U Trollej lebky predstavila prítomných a zdôraznila prínos družiny pre spoločnú vec. Opätovne navrhla využiť Kráčajúce sochy a prevziať kontrolu nad Čiernoprútovou vežou a lojálnymi Šedými rukami. Navrhla tiež možnosť otvoriť magické väzenie vo veži ako diverziu; družina tento návrh odmietla pre riziko, ktoré by predstavovali väzni. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 ## Interakcie s družinou
 

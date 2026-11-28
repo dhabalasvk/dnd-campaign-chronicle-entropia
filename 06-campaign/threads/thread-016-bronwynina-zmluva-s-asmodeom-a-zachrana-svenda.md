@@ -16,6 +16,8 @@
 - **Tvrdenia a domnienky:**
   - Družina usúdila, že predmetom Bronwyninho záväzku môže byť Svend, ktorého jej zverila do opatery. Zmluva však podľa zápisu Svenda nemenovala a presný predmet záväzku nie je známy. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 
+- V sedení 063 Kalten požiadal Ulkoriu, aby vyhľadala Bronwyn a pomohla so záchranou Svenda. Ulkoria uviedla, že ju Bronwyn nedávno kontaktovala a požiadala o stretnutie; sľúbila, že ju osobne vyhľadá a bude od nej žiadať vysvetlenie. Vyhľadanie ani záchrana sa zatiaľ neuskutočnili. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
 - **Možné stopy / ďalšie kroky:** Zistiť, či Dom mesiaca vyslal niekoho do Podivnej minulosti, či sa podarilo nájsť a zadržať Bronwyn a aký je ďalší osud odovzdanej zmluvy. Keď to okolnosti dovolia, obnoviť pátranie po Svendovi a preveriť jeho stav.
 
 - **Otvorené otázky:** Čo presne mala Bronwyn odovzdať Asmodeovi? Je predmetom záväzku Svend? Bola zmluva platná a aká bola jej účinnosť? Urobila Bronwyn už nejaké kroky na jej splnenie? Kde sa Svend nachádza a v akom je stave?
