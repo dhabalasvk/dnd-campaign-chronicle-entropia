@@ -188,12 +188,21 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Lintirová tyč
 
-- **Stav:** Bez čarovnej moci; posledný známy držiteľ Gorim
-- **Držiteľ / umiestnenie:** Gorim
-- **Známe účinky alebo vlastnosti:** Predmet s ohnivými, pohyblivými runami. Gorim ho pred zásahom identifikoval ako predmet s vlastnosťami Barly moci; obsahoval moc Čierneho prúta a duše jeho dávnych nositeľov. Po Gorimovom zásahu stratila tyč všetku čarovnú moc a zostala obyčajnou lintirovou tyčou.
-- **Pôvod a história:** Samostatnú lintirovú tyč priniesol Urias na audienciu u Iggwilv. V sedení 046 sa ukázalo, že do nej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov. Iggwilv ju v sedení 047 dovolila Gorimovi odniesť. V sedení 054 Gorim zoslal na tyč Rozptýlenie mágie na deviatom stupni; duše sa vrátili do Čierneho prúta a moc tyče zanikla.
+- **Stav:** Bez čarovnej moci; odovzdaná Maridom, poslední známi držitelia Yomodo a Gazeebri
+- **Držiteľ / umiestnenie:** Maridi Yomodo a Gazeebri
+- **Známe účinky alebo vlastnosti:** Predmet s ohnivými, pohyblivými runami. Uriasova palica, ktorú Gorim odovzdal Maridom v sedení 067, je táto lintirová tyč. Pred zásahom Gorima mala vlastnosti Barly moci a obsahovala moc Čierneho prúta spolu s dušami jeho dávnych nositeľov – mágov, ktorí v nej boli väznení a Urias ich mučil, aby z nich získal vedomosti. Po Gorimovom zásahu stratila tyč všetku čarovnú moc a zostala obyčajnou lintirovou tyčou.
+- **Pôvod a história:** Samostatnú lintirovú tyč priniesol Urias na audienciu u Iggwilv. V sedení 046 sa ukázalo, že do nej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov. Iggwilv ju v sedení 047 dovolila Gorimovi odniesť. V sedení 054 Gorim zoslal na tyč Rozptýlenie mágie na deviatom stupni; duše sa vrátili do Čierneho prúta a moc tyče zanikla. V sedení 067 ju družina odovzdala Maridom ako odškodnenie za zabitých Sahuaginov.
 - **Súvisiace záznamy:** [Čierny prút](#čierny-prút); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Urias](../03-characters/major/npc-011-urias.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+- **Zdroje:** [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md); [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
+
+## Čierny fazetovaný orb
+
+- **Stav:** U Maridov; družina ho po preskúmaní vrátila Yomodovi a Gazeebrimu
+- **Držiteľ / umiestnenie:** Maridi Yomodo a Gazeebri
+- **Známe účinky alebo vlastnosti:** Čierny orb s množstvom faziet, ktorý Gorim v sedení 067 identifikoval ako artefakt. Pri rituáli identifikácie Gorim zistil energiu umožňujúcu pritiahnuť tvora z inej sféry a účinok, ktorý by po naviazaní poskytol rezistenciu na nekrotické zranenia. Gorim počas skúmania zažil víziu tunelov, tvorov pohybujúcich sa po stenách a veľkej sály, do ktorej vbehli ozbrojenci. Maridi tvrdili, že orb odrádza neznáme tvory z útrob Hlbinskej hory od útokov a že má ďalšie, zatiaľ neodhalené schopnosti. Gorim usúdil, že orb má vlastné vedomie; ide o jeho interpretáciu.
+- **Pôvod a história:** Yomodo ho v sedení 067 krátko vytiahol z vaku. Maridi odmietli jeho predaj, no po dohode dovolili Gorimovi preskúmať ho rituálom identifikácie. Gorim im orb po skúmaní vrátil. Podľa Maridov pochádza z útrob Hlbinskej hory; jeho skutočný pôvod nie je potvrdený.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
 
 ## Kaltenov meč – Asperius
 
@@ -298,12 +307,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Hlbinná svieca
 
-- **Stav:** V držbe družiny; ďalší držiteľ nie je určený.
-- **Držiteľ / umiestnenie:** Družina.
+- **Stav:** V držbe družiny; v sedení 067 našla ďalšie dve.
+- **Držiteľ / umiestnenie:** Družina; presné rozdelenie sviec nie je uvedené.
 - **Známe účinky alebo vlastnosti:** Podľa opisu členov Zlodejského cechu dokáže svietiť aj pod vodou.
-- **Pôvod a história:** Družina ju prijala od Zlodejského cechu v jednom z jeho neoficiálnych prekladísk.
-- **Súvisiace záznamy:** [Zlodejský cech](factions.md#zlodejský-cech)
-- **Zdroje:** [065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
+- **Pôvod a história:** Družina prijala sviecu od Zlodejského cechu v jednom z jeho neoficiálnych prekladísk. V sedení 067 našla v opustenom prístrešku dve ďalšie hlbinné sviece a rozdelila si ich.
+- **Súvisiace záznamy:** [Zlodejský cech](factions.md#zlodejský-cech); [Hlbinská hora](locations.md#hlbinská-hora)
+- **Zdroje:** [065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md); [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
 
 ## Rajin plášť
 
