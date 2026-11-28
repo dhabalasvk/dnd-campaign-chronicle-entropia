@@ -20,6 +20,8 @@
   - Victoro zahynul v krypte po tom, čo na seba a družinu zoslal Plamenný úder. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
   - Caladorn poskytol družine informácie o tajnej ceste do Hlbinského hradu cez Hlbinskú horu a o šachte z hradu do Podhoria. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
+  - V sedení 056 Vajra preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a zmluvu s menom Bronwyn. Družina s Vajrou pokračovala cez zaplavené tunely a vystúpila do stôk; na konci sedenia sledovala najčerstvejšie stopy v snahe nájsť východ. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
 - **Tvrdenia a domnienky:**
   - Gorim usúdil, že voz mohol patriť Cassalanterovcom, a obchodník pripustil, že erb na ňom by mohol byť ich. Erb však nebol jednoznačne identifikovaný a vlastníctvo voza ani účasť rodiny na únose nie sú potvrdené. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
   - Podľa Astris je Zlodejský cech jednou z posledných nepodrobených organizácií v Hlbine a jeho vodcom je legendami opradený Xanathar. Nie je známe, či sa mal stretnutia zúčastniť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
@@ -33,7 +35,6 @@
   - Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Podľa protichodných správ ho v kobkách vypočúva lich alebo už môže byť mŕtvy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
   - Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách a pomohli jej kontaktovať dôveryhodných partnerov. Podľa nej sa obáva, že skupina plánuje privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
-  - V sedení 056 Vajra preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a zmluvu s menom Bronwyn. Družina s Vajrou pokračovala cez zaplavené tunely a vystúpila do stôk; na konci sedenia sledovala najčerstvejšie stopy v snahe nájsť východ. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 
 - **Možné stopy / ďalšie kroky:** Preveriť Victoroove tvrdenia o deťoch Cassalanterovcov a úlohe Corylusa Thanna; zistiť ďalší osud Amalie a detí. Využiť Caladornove informácie pri hľadaní cesty do Hlbinského hradu a pripraviť postup na oslobodenie Elminstera. Zistiť, kto zaútočil na stretnutie a či má rod Cassalanterovcov s únosom alebo vozom nejakú súvislosť.
 
