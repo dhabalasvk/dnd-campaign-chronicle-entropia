@@ -286,3 +286,30 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Xanathar sa jej prostredníctvom zúčastnil rokovania U Trollej lebky. Počas úniku zo stretnutia ju Gorim vzal so sebou. Ďalšie vlastnosti a spôsob fungovania nie sú známe.
 - **Súvisiace záznamy:** [Xanathar](../03-characters/important/npc-058-xanathar.md); [Zlodejský cech](factions.md#zlodejský-cech)
 - **Zdroje:** [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [064](../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
+
+## Lampáš odhalenia
+
+- **Stav:** V držbe družiny; ďalší držiteľ nie je určený.
+- **Držiteľ / umiestnenie:** Družina.
+- **Známe účinky alebo vlastnosti:** Podľa opisu členov Zlodejského cechu má podobu klasického lampáša s okenicami. Jeho jasné svetlo odhaľuje neviditeľné tvory a predmety.
+- **Pôvod a história:** Družina ho prijala od Zlodejského cechu v jednom z jeho neoficiálnych prekladísk.
+- **Súvisiace záznamy:** [Zlodejský cech](factions.md#zlodejský-cech)
+- **Zdroje:** [065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
+
+## Hlbinná svieca
+
+- **Stav:** V držbe družiny; ďalší držiteľ nie je určený.
+- **Držiteľ / umiestnenie:** Družina.
+- **Známe účinky alebo vlastnosti:** Podľa opisu členov Zlodejského cechu dokáže svietiť aj pod vodou.
+- **Pôvod a história:** Družina ju prijala od Zlodejského cechu v jednom z jeho neoficiálnych prekladísk.
+- **Súvisiace záznamy:** [Zlodejský cech](factions.md#zlodejský-cech)
+- **Zdroje:** [065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
+
+## Rajin plášť
+
+- **Stav:** V držbe Gorima.
+- **Držiteľ / umiestnenie:** Gorim.
+- **Známe účinky alebo vlastnosti:** Podľa opisu členov Zlodejského cechu umožňuje nositeľovi dýchať pod vodou a pohybovať sa v nej ako ryba.
+- **Pôvod a história:** Družina ho prijala od Zlodejského cechu v jednom z jeho neoficiálnych prekladísk. Gorim si ho prehodil cez plecia a použil ho pri zostupe do mora a pohybe pod vodou.
+- **Súvisiace záznamy:** [Gorim – prehľad družiny](../03-characters/party.md#gorim); [Zlodejský cech](factions.md#zlodejský-cech)
+- **Zdroje:** [065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
