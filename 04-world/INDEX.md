@@ -4,11 +4,11 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 235 riadkov, 33 záznamov
+- `locations.md` - 242 riadkov, 34 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 279 riadkov, 30 záznamov
 - `lore.md` - 288 riadkov, 10 záznamov
-- `hlbina.md` - 80 riadkov, 7 záznamov
+- `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
 |---|---|---|---|
@@ -79,20 +79,21 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný prsteň z vraku Spelljammeru | items.md | 161-170 | Družina ho našla vo vraku Spelljammeru … |
 | Strieborný roh | items.md | 124-132 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 87-95 | V držbe družiny podľa Gorimovho zápisu |
-| Súvisiace záznamy | hlbina.md | 72-80 |  |
+| Súvisiace záznamy | hlbina.md | 73-81 |  |
 | Súvisiace záznamy | lore.md | 269-275 |  |
 | Tajuplné tajomstvá | locations.md | 134-140 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 200-206 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 185-196 | Tvrdenie; skupinu a jej označenie opísa… |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
+| U Trollej lebky | locations.md | 236-242 | Potvrdené |
 | U červenookej sovy | locations.md | 94-99 | Potvrdené |
 | Veľký opilec | locations.md | 141-147 | Potvrdené |
 | Vila Cassalanter | locations.md | 215-221 | Potvrdené; komplex budov a jeho vnútorn… |
 | Vila mesačný svit | locations.md | 222-228 | Potvrdené |
 | Výprava z Avernu | factions.md | 134-143 | Potvrdené; existencia a stretnutia; pôv… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
-| Zdroje | hlbina.md | 63-71 |  |
+| Zdroje | hlbina.md | 64-72 |  |
 | Zdroje | lore.md | 276-288 |  |
 | Zlodejský cech | factions.md | 174-184 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
@@ -107,7 +108,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Šedá sila | factions.md | 87-96 | Potvrdené; existencia a postavenie podľ… |
 | Šedé plášte | factions.md | 154-163 | Potvrdené; existencia frakcie a jej ozb… |
 | Šedé ruky | factions.md | 77-86 | Potvrdené; existencia a základné postav… |
-| Štvrte a významné miesta | hlbina.md | 33-62 |  |
+| Štvrte a významné miesta | hlbina.md | 33-63 |  |
 | Železná Balorova lebka | items.md | 69-77 | Družina ju odniesla do Čiernoprútovej v… |
 | Žezlo panovania | items.md | 244-252 | Družina ho našla u Victora; ďalší stav … |
 | Žezlo štyroch mesiacov | items.md | 271-279 | V držbe Gorima; Gorim sa naň naviazal. |
