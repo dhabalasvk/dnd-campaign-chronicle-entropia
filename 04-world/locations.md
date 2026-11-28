@@ -73,9 +73,9 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Hlbinský palác
 
 - **Stav:** Potvrdené
-- **Popis:** Centrum miestnej byrokracie v Hlbine. Družina tu Eleint 20th, 1499 DR absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej.
+- **Popis:** Budova slúžiaca ako centrum miestnej byrokracie v Hlbine. Je odlišná od Hlbinského hradu. Družina tu Eleint 20th, 1499 DR absolvovala niekoľkohodinovú audienciu u Laeral Striebrorukej. Vajra v sedení 055 uviedla, že Elminstera pozvali do paláca a odvtedy ho nikto nevidel.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Hlbina](hlbina.md)
-- **Zdroje:** [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
+- **Zdroje:** [006](../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
 ## Zdroj znalostí
 
@@ -97,11 +97,19 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 - **Popis:** Hostinec v Hlbine, v ktorom sa družina ubytovala v noci z Eleint 20th na Eleint 21st, 1499 DR.
 - **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 
+## Hlbinský hrad
+
+- **Stav:** Potvrdené
+- **Popis:** Hrad v Hlbine, odlišný od Hlbinského paláca. Nachádzajú sa v ňom kobky a väzenie. Caladorn pozná tajnú cestu do hradu cez Hlbinskú horu. Z hradu vedie tajná šachta do Podhoria, ktorú dal Caladorn vybudovať pre prípad útoku na Halastera.
+- **Súvisiace záznamy:** [Hlbinská hora](#hlbinská-hora); [Caladorn Cassalanter](../03-characters/important/npc-055-caladorn-cassalanter.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
 ## Hlbinská hora
 
 - **Stav:** Potvrdené
-- **Popis:** Vyvýšené miesto v Hlbine, na ktoré zlodejíček zaviedol družinu počas Dňa blyštivých mečov. Odtiaľ mala dobrý výhľad na slávnostné atrakcie.
-- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+- **Popis:** Vyvýšené miesto v Hlbine, na ktoré zlodejíček zaviedol družinu počas Dňa blyštivých mečov. Odtiaľ mala dobrý výhľad na slávnostné atrakcie. Caladorn uviedol, že cez Hlbinskú horu vedie tajná cesta z hradných kobiek. Jeden väzeň tadiaľ unikol a neskôr ho našli pomäteného na pláži, kde rozprával o prastarých mocných bytostiach žijúcich v hore.
+- **Súvisiace záznamy:** [Hlbinský hrad](#hlbinský-hrad); [Caladorn Cassalanter](../03-characters/important/npc-055-caladorn-cassalanter.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
 ## Kolbište triumfu
 
@@ -184,9 +192,9 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Vila Cassalanter
 
 - **Stav:** Potvrdené; komplex budov a jeho vnútorné priestory pozorovala družina
-- **Popis:** Komplex honosných budov v Morskej štvrti, obohnaný múrom vysokým dvadsať stôp. Družina k nemu vystopovala voz, ktorý podľa jej predpokladu odviezol Vajru. Pri prieskume videla elfské stráže na terase a jedno pootvorené okno na treťom poschodí smerom do dvora. Do vily prenikla cez toto okno. Na treťom poschodí sa nachádzala miestnosť s poklopom vedúcim do pracovne, odkiaľ viedli ďalšie dvere do honosnej spálne. Družina našla Vajru v zajatí; Victoro a Amalia Cassalanterovci sa nachádzali v ďalšej spálni. Počas pokračujúceho boja vznikol požiar, ktorý zničil knižnicu. Družina ho uhasila pomocou Bezodnej karafy. Victoro a Amalia boli vyradení a služobníctvo sa vzdalo; Victoro prežil a zostal v moci družiny. Kalten získal Čierny prút a odovzdal ho Vajre, ktorej stav sa po jeho prevzatí viditeľne zlepšil. V sedení 054 Gorim vrátil duše dávnych nositeľov do Čierneho prúta a obnovil jeho moc. Družina následne zistila, že pod domom sa nachádza rodinná krypta. V pivnici Victoro otvoril tajný vstup za sudom; točité schodisko viedlo do priestrannej miestnosti s kamennou misou naplnenou plameňmi a sochou Asmodea. Počas udalostí sa vila otriasala, okná sa rozbili, lustre popadali, steny praskali a omietka sa lúpala; dom sa začal rozpadať, no jeho úplné zničenie nie je potvrdené.
+- **Popis:** Komplex honosných budov v Morskej štvrti, obohnaný múrom vysokým dvadsať stôp. Družina k nemu vystopovala voz, ktorý podľa jej predpokladu odviezol Vajru. Pri prieskume videla elfské stráže na terase a jedno pootvorené okno na treťom poschodí smerom do dvora. Do vily prenikla cez toto okno. Na treťom poschodí sa nachádzala miestnosť s poklopom vedúcim do pracovne, odkiaľ viedli ďalšie dvere do honosnej spálne. Družina našla Vajru v zajatí; Victoro a Amalia Cassalanterovci sa nachádzali v ďalšej spálni. Počas pokračujúceho boja vznikol požiar, ktorý zničil knižnicu. Družina ho uhasila pomocou Bezodnej karafy. Victoro a Amalia boli vyradení a služobníctvo sa vzdalo; Victoro prežil a zostal v moci družiny. Kalten získal Čierny prút a odovzdal ho Vajre, ktorej stav sa po jeho prevzatí viditeľne zlepšil. V sedení 054 Gorim vrátil duše dávnych nositeľov do Čierneho prúta a obnovil jeho moc. Družina následne zistila, že pod domom sa nachádza rodinná krypta. V pivnici Victoro otvoril tajný vstup za sudom; točité schodisko viedlo do priestrannej miestnosti s kamennou misou naplnenou plameňmi a sochou Asmodea. V sedení 055 družina zničila sochu Asmodea a uzavrela ohnivé portály. V hrobke pod kryptou našla Caladornove telesné pozostatky a jeho palcát. Počas udalostí sa vila otriasala, okná sa rozbili, lustre popadali, steny praskali a omietka sa lúpala; dom sa začal rozpadať, no jeho úplné zničenie nie je potvrdené.
 - **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
-- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md); [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
 ## Vila mesačný svit
 

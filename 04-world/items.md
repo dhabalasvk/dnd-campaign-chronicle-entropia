@@ -203,3 +203,21 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** V meči bola predtým usídlená esencia Xanaria. Po tom, ako sa meč napil krvi porazeného Goristra, vznikol z Xanaria Asperius. Asperius uviedol, že bol vykovaný pred stáročiami a že na ňom pred mnohými rokmi robili experimenty; ich povahu si nepamätá. Tvrdil, že dlho spal a blúdil v hmlách. Jeho sľub pomsty a plány na krížovú výpravu proti démonom a diablom sú jeho vlastným vyjadrením, nie záväzkom družiny.
 - **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md); [Xanarius](../03-characters/important/npc-023-xanarius.md)
 - **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
+
+## Caladornov palcát
+
+- **Stav:** Zničený; zostala iba rukoväť.
+- **Držiteľ / umiestnenie:** Neznáme; palcát držal Tristan počas útoku na sochu.
+- **Známe účinky alebo vlastnosti:** Skvostný palcát, ktorého podobu družina videla na obrazoch v dome Cassalanterovcov. Po tom, čo ho Tristan uchopil v Caladornovej hrobke, zažiaril zlatistým svetlom. Ďalšie vlastnosti nie sú známe.
+- **Pôvod a história:** Družina ho našla v zložených rukách Caladornovej kostry v hrobke pod rodinnou kryptou Cassalanterovcov. Tristan ním zasadil posledný úder soche Asmodea; palcát sa pri tom zničil.
+- **Súvisiace záznamy:** [Caladorn Cassalanter](../03-characters/important/npc-055-caladorn-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
+## Strieborný kalich z krypty Cassalanterovcov
+
+- **Stav:** Ďalší stav neznámy.
+- **Držiteľ / umiestnenie:** Tristan ho prevzal od Gorima; ďalšie umiestnenie nie je známe.
+- **Známe účinky alebo vlastnosti:** Strieborný kalich sa nachádzal v dutine pod dlaždicou v rodinnej krypte. Po jeho vyzdvihnutí zmizol obrazec kalicha na podlahe a duch rytiera sa prihovoril Gorimovi. Ďalšie vlastnosti nie sú známe.
+- **Pôvod a história:** Družina ho našla spolu s kosťou v dutine pod dlaždicou pod obrazcom kalicha. Gorim ho vytiahol a odovzdal Tristanovi.
+- **Súvisiace záznamy:** [Caladorn Cassalanter](../03-characters/important/npc-055-caladorn-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)

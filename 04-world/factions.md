@@ -181,3 +181,15 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 - **Známe udalosti:** Astris dohodla stretnutie cechu s Vajrou. Keď družina dorazila na miesto, našla tam dvanásť tiel členov cechu a známky rozsiahleho magického boja. Kalten rozoznal v krvavej kaluži odtlačok so znakom stráží domu Thann. Útočníci si podľa Kaltenovho odhadu odniesli vlastných mŕtvych. [Sedenie 050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 - **Otvorené otázky:** Kto cech skutočne vedie a aká je jeho štruktúra? Zúčastnil sa Xanathar plánovaného stretnutia? Kto zaútočil na stretnutie a kto z cechu donáša Corylusovi Thannovi? Aký je skutočný vzťah cechu k Vajre a shadar’kai?
 - **Zdroje:** [050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+
+## Temný úsvit
+
+- **Stav:** Tvrdenie; skupinu a jej označenie opísala Vajra Safahr.
+- **Účel:** Podľa Vajry ide o skupinu shadar-kaiov uctievajúcich Shar. Ich skutočné ciele nie sú nezávisle overené.
+- **Vedenie a členovia:** Neznámi.
+- **Vzťah k družine:** Vajra uviedla, že jej členovia ju ukrývali v stokách a pomohli jej kontaktovať dôveryhodných partnerov. Družina sa s nimi priamo nestretla.
+- **Vzťahy a väzby:** Vajra im napriek poskytnutej pomoci nedôveruje.
+- **Známe udalosti:** Vajra uviedla, že Temný úsvit plánuje privolať avatara Shar. Ide o jej obavu založenú na informáciách, ktoré zachytila počas ukrývania; samotný plán nie je potvrdený.
+- **Otvorené otázky:** Kto skupinu vedie? Aké má ciele a aké sú jej skutočné plány týkajúce sa avatara Shar?
+- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Entropia, jej väzenie a Vojna krvi](lore.md#entropia-jej-väzenie-a-vojna-krvi); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)

@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po skončení boja vo Vile Cassalanter jej Kalten odovzdal fyzický Čierny prút. Po jeho prevzatí sa jej viditeľne vrátila životná energia; narovnala sa a jej pohľad sa zaostril.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po prevzatí obnoveného Čierneho prúta sa jej stav viditeľne zlepšil. Na konci sedenia 055 sa nachádzala v krypte pod Vilou Cassalanter spolu s družinou a plánovala s ňou nájsť bezpečný úkryt.
 
 ## Opis
 
@@ -35,6 +35,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 
 - V sedení 054 sa duše dávnych nositeľov vrátili do Čierneho prúta a jeho moc sa obnovila. Vajra ho mala pri sebe a jej stav sa viditeľne zlepšil. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
+- V sedení 055 informovala družinu o pokuse o prevrat v Hlbine, o zmiznutí Elminstera a o svojej záchrane skupinou shadar-kaiov zvanou Temný úsvit. Uviedla, že od nich zachytila informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar, ktorý má pôsobiť v Hlbine. Vajra sa obáva, že Temný úsvit plánuje privolať avatara Shar. Ide o jej sprostredkované informácie a obavy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
 ## Interakcie s družinou
 
 - **Marpenoth 2nd, 1499 DR:** Družina ju našla vo Vile Cassalanter omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať; Vajra si uvedomila, že nemá Čierny prút. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -58,7 +60,9 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 **Spojenecký** — Zachránila Gorima, spolupracovala s družinou a zverila jej dôležité pátranie.
 
+
 ## Časová os
+
 
 - **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - **Eleint 19th, 1499 DR:** Požiadala družinu, aby skontrolovala podzemie veže, a následne jej poďakovala za pomoc. Oznámila, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s družinou stretnutie na nasledujúce ráno. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
@@ -75,6 +79,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 2nd, 1499 DR:** Kalten pomocou kúzla lokalizoval Vajru vo Vile Cassalanter. Vycítil ju z jedného z poschodí hlavnej vily; podľa jeho zistenia sa nehýbala. Družina ju priamo nevidela. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
 - **Marpenoth 2nd, 1499 DR:** Družina ju našla omámenú a pripútanú k stoličke. Tristan ju oslobodil z pút a začal ju odvádzať; Vajra si všimla, že nemá Čierny prút. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
+- **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že po jej odchode z Hlbiny sa prevalilo „Vajrino spiknutie“, Laeral ju obvinila z pokusu o prevrat a ozbrojenci ju neskôr prenasledovali. Uviedla tiež, že ju ukrývali shadar-kaiovia z Temného úsvitu. Od nich zachytila informáciu o Plameni temnoty a možnom pláne privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 ## Otvorené otázky
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
@@ -94,3 +99,5 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+
+- [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)

@@ -20,6 +20,8 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 
 - Victoro Cassalanter v sedení 054 tvrdil, že Corylus Thann Cassalanterovcom sľúbil návrat ich detí, ak budú poslúchať, a hrozil im večným utrpením detí v pekle, ak odmietnu spolupracovať. Podľa Victora ich Corylus oslovil až po Oswaldovej premene a smrti ďalších dvoch detí. Tieto tvrdenia nie sú nezávisle potvrdené. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
+- Victoro Cassalanter v sedení 055 priznal, že s Corylusom spolupracoval dobrovoľne a že Vajru uniesol na jeho pokyn. Tvrdil, že z nej chcel najprv získať spôsob, ako zachrániť svoje deti. Ide o Victoroovu výpoveď, nie o nezávislé potvrdenie okolností únosu. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
 ## Interakcie s družinou
 
 Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňom dozvedela prostredníctvom vlastnej spomienky, Astris a výpovede zajatého mnícha.
@@ -34,10 +36,13 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 
 **Neznámy** — Thann s družinou priamo neinteragoval. Gorimovo podozrenie na jeho účasť na prepade a výpoveď zajatého mnícha nepreukazujú jeho osobný postoj.
 
+
 ## Časová os
+
 
 - **Marpenoth 2nd, 1499 DR:** Gorim si spomenul na stretnutie so zajatým mníchom na recepcii po exhibícii na Kolbišti triumfu, kde ho videl v Thannovej spoločnosti. Astris uviedla, že Thann má byť novým lordom veliteľom stráží a gardy. Zajatý mních tvrdil, že pre Thanna pracuje. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
+- **Marpenoth 2nd, 1499 DR:** Victoro Cassalanter uviedol, že s Corylusom spolupracoval dobrovoľne a Vajru uniesol na jeho pokyn. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 ## Otvorené otázky
 
 - Aké je Thannovo skutočné postavenie v Hlbine?
@@ -50,3 +55,5 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 
 - [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+
+- [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)

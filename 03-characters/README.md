@@ -70,6 +70,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-052 | Victoro Cassalanter | important | Sedenie 051 (spomenutý); Sedenie 052 (stretnutie) | [Profil](./important/npc-052-victoro-cassalanter.md) |
 | npc-053 | Amalia | minor | Sedenie 051 (spomenutá); Sedenie 052 (stretnutie) | [Profil](./minor/npc-053-amalia.md) |
 | npc-054 | Oswaldo Cassalanter | minor | Sedenie 054 (spomenutý) | [Profil](./minor/npc-054-oswaldo-cassalanter.md) |
+| npc-055 | Caladorn Cassalanter | important | Sedenie 055 | [Profil](./important/npc-055-caladorn-cassalanter.md) |
 
 ## Pravidlá registra
 
