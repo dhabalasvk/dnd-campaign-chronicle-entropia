@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa nachádzala v laboratóriu pod svätyňou Selune. Po zničení laboratória zostala nažive a ujala sa vychudnutého muža nájdeného v truhlici. Družina sa s ňou dohodla, že sa vydá do Podhoria a pokúsi sa zastaviť avatara Shar.
+- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa nachádzala v laboratóriu pod svätyňou Selune. Po zničení laboratória zostala nažive a ujala sa vychudnutého muža nájdeného v truhlici. Družina sa zaviazala zastaviť avatara Shar a Alathene jej poskytla informácie o ceste do Chrámu noci.
 
 ## Opis
 
@@ -17,8 +17,6 @@
 - Podľa Uriamovho rozprávania pochádza z rodu, ktorého predok Vanrak pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Ide o Uriamovo podanie rodinnej histórie, nie o nezávisle overené skutočnosti.
 - Podľa Gorimovho pozorovania Alathene nejavila záujem o dianie v meste a pôsobila, akoby väčšinu času trávila doma. Gorimova domnienka, že útok mohol súvisieť s majetkom, nebola potvrdená.
 - Diana v sedení 059 informovala družinu, že Alathene je najstaršou a najvernejšou služobníčkou Selune a ukrýva sa v miestnosti pod svätyňou v skutočnom svete. K miestnosti postupuje skupina dvanástich votrelcov; podľa Diany ich postup Selune dokáže iba spomaľovať. Tieto informácie sú dôveryhodné.
-
-## Známe informácie
 
 - V sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí, na pätnástom obzore. Podľa jej slov sa tam viaceré výpravy služobníkov Selune nedostali; družina jej povedala o tajnej ceste z Hlbinského hradu aspoň do desiateho obzoru. Alathene varovala pred meniacimi sa chodbami, nemožnosťou magického premiestňovania a Halasterom a jeho učeníkmi. Ide o jej vlastné informácie a tvrdenia. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
@@ -45,6 +43,7 @@
 
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - **Marpenoth 3rd, 1499 DR:** Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť. [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
+- **Marpenoth 3rd, 1499 DR:** Družina našla Alathene v laboratóriu pod svätyňou Selune. Po rokovaní sa vzdala pokusu privolať avatara Selune a družina prisahala zastaviť avatara Shar. Alathene sa ujala vychudnutého muža nájdeného v truhlici a poskytla družine informácie o Chráme noci v Podhorí. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Otvorené otázky
 

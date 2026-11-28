@@ -37,8 +37,6 @@
   - Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Podľa protichodných správ ho v kobkách vypočúva lich alebo už môže byť mŕtvy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
   - Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách a pomohli jej kontaktovať dôveryhodných partnerov. Podľa nej sa obáva, že skupina plánuje privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
-
-- **Tvrdenia a domnienky:**
   - Informácie o Vajrinom odchode a Amaliinom stave v sedení 060 pochádzajú od komorníka Trillasa; družina ich priamo neoverila. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - **Možné stopy / ďalšie kroky:** Preveriť Victoroove tvrdenia o deťoch Cassalanterovcov a úlohe Corylusa Thanna; zistiť ďalší osud Amalie a detí. Využiť Caladornove informácie pri hľadaní cesty do Hlbinského hradu a pripraviť postup na oslobodenie Elminstera. Zistiť, kto zaútočil na stretnutie a či má rod Cassalanterovcov s únosom alebo vozom nejakú súvislosť.

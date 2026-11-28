@@ -21,8 +21,6 @@ Shadar-kai. Na rukách má tetovanie so symbolom bohyne Shar.
 - O totožnosti svojho zadávateľa odmietol hovoriť.
 - Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k Illithidovmu brlohu. Požiadal ju, aby o ich stretnutí nikomu nehovorila.
 
-## Známe informácie
-
 - V Marpenoth 3rd, 1499 DR uviedol, že Rytier temnoty je vyvoleným bojovníkom a avatarom Shar. Keď mu družina vysvetlila hrozbu Entropie, sľúbil, že preverí, či na jej tvrdeniach niečo je. Jeho skutočné presvedčenie a ďalšie kroky nie sú známe. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Interakcie s družinou
@@ -45,8 +43,6 @@ Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho pre
 ## Časová os
 
 - **Eleint 24th, 1499 DR:** Družina sa s Lorinthom stretla v stokách po boji s jeho prenasledovateľmi. Lorinth jej poskytol informácie o Agralakovi a tajomnom zadávateľovi a eskortoval ju k tajnému východu na povrch. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
-
-## Časová os
 
 - **Marpenoth 3rd, 1499 DR:** Objavil sa medzi shadar-kai uctievačmi Shar v laboratóriu Alathene, nariadil zničenie laboratória a po rozhovore s družinou odišiel s prísľubom preveriť hrozbu Entropie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
