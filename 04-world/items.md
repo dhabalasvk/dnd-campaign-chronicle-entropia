@@ -221,3 +221,40 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Družina ho našla spolu s kosťou v dutine pod dlaždicou pod obrazcom kalicha. Gorim ho vytiahol a odovzdal Tristanovi.
 - **Súvisiace záznamy:** [Caladorn Cassalanter](../03-characters/important/npc-055-caladorn-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
 - **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
+
+## Zmluvy s diablom z krypty Cassalanterovcov
+
+- **Stav:** 31 vyplnených dokumentov nájdených; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Odovzdané Vajre na preskúmanie; ďalšie umiestnenie neznáme
+- **Známe účinky alebo vlastnosti:** Dokumenty sú formulármi zmlúv s diablom. Na podpis bolo potrebné uviesť meno a podpísať krvou. Obsahujú mená a písomné záväzky; ich magická účinnosť ani platnosť nie sú potvrdené.
+- **Pôvod a história:** Družina našla v skrytej schránke 31 vyplnených zmlúv. Vajra rozpoznala zmluvu Victora a Amalie, ktorá podľa textu zaväzuje obetovať Asmodeovi duše ich potomkov výmenou za život v dostatku. Následne našla zmluvu s menom Bronwyn, ktorá podľa textu sľubuje odovzdať Asmodeovi to, čo dostane od priateľov do úschovy. Družina usúdila, že by to mohlo súvisieť so Svendom; jeho meno však v zmluve podľa zápisu nie je.
+- **Súvisiace záznamy:** [Rod Cassalanterovcov](lore.md#rod-cassalanterovcov-a-historické-väzby-na-rod-thannovcov); [Bronwyn](../03-characters/important/npc-002-bronwyn.md); [Svend Halfdanson](../03-characters/minor/npc-038-svend-halfdanson.md); [Pakt Cassalanterovcov a osud ich detí](../06-campaign/threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md); [Bronwynina zmluva s Asmodeom a záchrana Svenda](../06-campaign/threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md)
+- **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
+## Žezlo panovania
+
+- **Stav:** Družina ho našla u Victora; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Gorim ho rituálne identifikoval ako Žezlo panovania.
+- **Pôvod a história:** Družina ho našla u Victora a Gorim ho identifikoval počas odpočinku v krypte.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
+## Prsteň ochrany
+
+- **Stav:** Družina ho našla u Victora; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Gorim ho rituálne identifikoval ako Prsteň ochrany.
+- **Pôvod a história:** Družina ho našla u Victora a Gorim ho identifikoval počas odpočinku v krypte.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
+## Okovaná kožená zbroj majstra prevlekov +1
+
+- **Stav:** Družina ju našla u Victora; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Gorim ju rituálne identifikoval ako Okovanú koženú zbroj majstra prevlekov +1.
+- **Pôvod a história:** Družina ju našla u Victora a Gorim ju identifikoval počas odpočinku v krypte.
+- **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
+- **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

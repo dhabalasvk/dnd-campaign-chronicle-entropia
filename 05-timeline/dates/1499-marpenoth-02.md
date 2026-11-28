@@ -55,3 +55,13 @@ Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/05
 - Caladorn poskytol družine informácie o tajnej ceste do Hlbinského hradu cez Hlbinskú horu a o šachte vedúcej z hradu do Podhoria. Uviedol aj možné prístupy do Podhoria cez cesty Zlodejského cechu a Zívajúci portál. Družina plánovala nájsť bezpečný úkryt a pripraviť postup na oslobodenie Elminstera.
 
 Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
+
+- Po Caladornovom odchode družina vrátila kalich s jeho relikviou do dutiny pod podlahou a pokračovala v prieskume krypty pod Vilou Cassalanter.
+- V bočnej miestnosti našla tajný priechod a dvoch akolytov Asmodeovho kultu. Tí uviedli, že slúžili Victoroovi, pripravovali obete na rituály a počas približne pol roka sa uskutočnili štyri obete. Tvrdili, že sa na nich zúčastňovala približne dvanásťčlenná skupina zámožných osôb vrátane Victorovej manželky.
+- Družina našla 31 vyplnených zmlúv s diablom. Vajra rozpoznala zmluvu Victora a Amalie, podľa ktorej mali Asmodeovi obetovať duše svojich potomkov výmenou za život v dostatku. Obsah dokumentu nepotvrdzuje, či a ako bola zmluva naplnená.
+- Vajra medzi zmluvami našla aj zmluvu s menom Bronwyn. Podľa jej textu sľúbila Asmodeovi odovzdať to, čo dostane od priateľov do úschovy. Družina usúdila, že by to mohlo súvisieť so Svendom, ktorého zverila Bronwyn do opatery; zmluva však Svenda nemenovala. Družina sa rozhodla uprednostniť jeho záchranu.
+- Družina objavila priechod za gobelínom k potôčiku a pokračovala cez zaplavené staré tunely. Gorim počas odpočinku identifikoval predmety nájdené u Victora ako Žezlo panovania, Prsteň ochrany a Okovanú koženú zbroj majstra prevlekov +1.
+- V zaplavených tuneloch družina obišla Froghemotha tým, že mu poskytla zvyšky zásob a pivo. V blízkosti sa objavil aj ostnatý krab s chápadlom na chrbte.
+- Družina vystúpila cez zrútený strop do stôk pod Hlbinou. Presnú polohu nepoznala a rozhodla sa sledovať najčerstvejšie stopy v snahe nájsť východ.
+- Družina zmenila priority: namiesto hľadania úkrytu sa rozhodla najprv zachrániť Svenda a konfrontovať Bronwyn. Amaliu vzala so sebou; dvaja akolyti zostali v krypte čakať na záchranu. [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
