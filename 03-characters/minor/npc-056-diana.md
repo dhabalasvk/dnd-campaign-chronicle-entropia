@@ -27,9 +27,9 @@ Družinu vyzvala na skúšku schopností a bojovala s ňou. Družina ju napokon 
 
 ## Časová os
 
-- **Marpenoth 3rd, 1499 DR:** Po smrti svojej druhej verzie v inej ilúzii zoslabla, družinu doviedla k východu z bludiska a po odovzdaní posledných pokynov sa jej telo rozplynulo v mesačnom svite. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
-
 - **Marpenoth 3rd, 1499 DR:** Na vrchole Pokladnice hviezd sa predstavila družine ako vyvolená služobníčka Selune a vyhlásila skúšku schopností. Družina ju porazila; mesačná žiara ju obnovila a Diana uzdravila Kaltena. Následne družine poskytla informácie o votrelcoch a Alathene a po úspešnej skúške viery prisľúbila, že ju prevedie bludiskom. [Sedenie 058](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
+
+- **Marpenoth 3rd, 1499 DR:** Po smrti svojej druhej verzie v inej ilúzii zoslabla, družinu doviedla k východu z bludiska a po odovzdaní posledných pokynov sa jej telo rozplynulo v mesačnom svite. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Zdroje
 

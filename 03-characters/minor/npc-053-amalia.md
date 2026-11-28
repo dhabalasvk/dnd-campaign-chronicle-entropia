@@ -31,7 +31,6 @@
 
 ## Časová os
 
-- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa zostala vo Vile mesačný svit, bola nepríčetná a často hysterická a stále volala manžela a deti. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 - **Marpenoth 2nd, 1499 DR:** Po zrušení Vypudenia ju Tristan opäť omráčil a družina ju odtiahla k východu z miestnosti v rodinnej krypte. Jej ďalší osud nie je známy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
 
@@ -42,6 +41,8 @@
 
 - **Marpenoth 2nd, 1499 DR:** Družina ju preniesla cez zatopené chodby pod kryptou. Po prebudení volala Victora a deti; Kalten ju upokojil tým, že Victora hľadajú. Družina ju vzala so sebou a dostala sa s ňou do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 - **Marpenoth 2nd, 1499 DR:** Družina ju nechala s Vajrou čakať v chodbe pri skrytom vstupe do podzemného komplexu. Amalia bola stále otrasená zo straty manžela. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+
+- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa zostala vo Vile mesačný svit, bola nepríčetná a často hysterická a stále volala manžela a deti. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Zdroje
 

@@ -43,6 +43,8 @@ Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
 
 - **Približne pred 300 rokmi (presný dátum neznámy):** Podľa Uriamovho rozprávania Vanrak opakovane útočil na Hlbinu, pričom pri jednom útoku zničil chrám Selune. Neskôr útoky ustali a jeho osud zostal neznámy. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
+- **Marpenoth 3rd, 1499 DR:** Alathene sa domnievala, že Vanrak je Sharinho avatara, Rytierom noci. Ide o jej presvedčenie, nie potvrdenú totožnosť. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
 ## Otvorené otázky
 
 - Čo sa s Vanrakom skutočne stalo?

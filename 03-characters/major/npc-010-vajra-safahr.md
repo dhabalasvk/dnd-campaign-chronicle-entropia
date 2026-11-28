@@ -65,8 +65,6 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Časová os
 
-- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
-
 
 - **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
 - **Eleint 19th, 1499 DR:** Požiadala družinu, aby skontrolovala podzemie veže, a následne jej poďakovala za pomoc. Oznámila, že musí varovať ostatných mágov v meste pred teleportáciou, a dohodla si s družinou stretnutie na nasledujúce ráno. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
@@ -86,6 +84,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že po jej odchode z Hlbiny sa prevalilo „Vajrino spiknutie“, Laeral ju obvinila z pokusu o prevrat a ozbrojenci ju neskôr prenasledovali. Uviedla tiež, že ju ukrývali shadar-kaiovia z Temného úsvitu. Od nich zachytila informáciu o Plameni temnoty a možnom pláne privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - **Marpenoth 2nd, 1499 DR:** Preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a následne zmluvu s menom Bronwyn. Družina potom pokračovala s Vajrou únikovou trasou cez zaplavené tunely a dostala sa do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 - **Marpenoth 2nd, 1499 DR:** Družina objavila skrytý vstup do podzemného komplexu v stokách. Vajra si spomenula na Chrám noci a Pokladnicu hviezd; následne zostala s Amaliou čakať v chodbe pri vstupe, kým družina pokračovala nadol. [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+
+- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Otvorené otázky
 
