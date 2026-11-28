@@ -237,6 +237,13 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Zdroje:** [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
 
 
+### Hnilobné larvy
+
+- **Stav:** Domnienka; Gorimova identifikácia a opis
+- **Popis:** V sedení 067 družina našla tri telá vojakov Gardy v podzemí Hlbinskej hory. Keď sa ich pokúsila vytiahnuť na breh, z tiel sa vyvalili klbká zubatých červov, ktoré družina porazila. Gorim ich identifikoval ako Hnilobné larvy. Podľa jeho znalostí sa larvy po kontakte s kožou zavŕtajú do tela a postupujú k vnútorným orgánom; na ich odstránenie je potrebné ich rýchlo vypáliť alebo použiť kúzla proti chorobe. Presný pôvod lariev ani príčina smrti vojakov nie sú známe.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
+
 ### Agralak a jemu podobní Illithidi
 
 - **Stav:** Tvrdenie; sprostredkované Lorinthom; nezávisle nepotvrdené
