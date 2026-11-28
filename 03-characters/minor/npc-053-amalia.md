@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Počas boja vo Vile Cassalanter ju Tristan zrazil na zem a neskôr ju družina využila ako rukojemníčku pri vyjednávaní. Kalten ju prebral k vedomiu a spolu s Victoro a Vajrou sa presunula do rodinnej krypty. Jej ďalší osud po udalostiach v krypte nie je známy.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po zrušení Vypudenia ju Tristan opäť omráčil. Družina ju odtiahla k východu z miestnosti v rodinnej krypte; jej ďalší osud nie je známy.
 
 ## Opis
 
@@ -28,7 +28,10 @@
 
 **Nepriateľský** — Zaútočila na Gorima kúzlom; Gorim jeho účinku odolal.
 
+
 ## Časová os
+- **Marpenoth 2nd, 1499 DR:** Po zrušení Vypudenia ju Tristan opäť omráčil a družina ju odtiahla k východu z miestnosti v rodinnej krypte. Jej ďalší osud nie je známy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
 
 - **Marpenoth 2nd, 1499 DR:** Družina ju našla s Victorom vo Vile Cassalanter. Zaútočila na Gorima kúzlom piateho stupňa; jeho účinku odolal. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 - **Marpenoth 2nd, 1499 DR:** Počas boja ju Tristan zrazil na zem a družina ju využila ako rukojemníčku. Na konci konfliktu zostala v bezvedomí. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
@@ -41,3 +44,5 @@
 
 - [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
 - [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [Sedenie 054 – Victoroove bachorky](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+
+- [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
