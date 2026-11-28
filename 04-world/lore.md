@@ -142,9 +142,9 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 ## Rod Cassalanterovcov a historické väzby na rod Thannovcov
 
 - **Stav:** Tvrdenie a Gorimove spomienky; časť informácií je fáma alebo Gorimova interpretácia
-- **Popis:** Gorim si spomenul, že Cassalanterovci patria medzi staré zakladateľské a najbohatšie rody Hlbiny a že ich majetok a moc súviseli s finančnými službami. Podľa jeho spomienok bol Caladorn Cassalanter pred sto rokmi Otvoreným lordom a najlepším priateľom Danila Thanna, študenta Čiernoprútovej veže. Gorim uviedol, že rody Cassalanterovcov a Thannovcov mali v minulosti blízko. Povrávalo sa, že Cassalanterovci boli pred niekoľkými rokmi pred krachom a predávali svoje majetky; Gorim však usúdil, že sa následne opäť dostali k veľkému bohatstvu. Victoro Cassalanter a jeho manželka Amalia boli podľa Gorimovej spomienky na recepcii na Kolbišti triumfu, no pohybovali sa vo vlastnej spoločnosti a Gorim ich nevidel v spoločnosti Corylusa Thanna. Táto okolnosť sama osebe nedokazuje konflikt ani prerušenie vzťahov medzi rodmi. Spojenie sledovaného voza s Cassalanterovcami zostáva domnienkou; erb nebol jednoznačne identifikovaný. V sedení 053 Victoro počas vyjednávania uviedol, že Vajru potrebuje na záchranu svojich detí. Z rozhovoru vyplynulo, že mu na deťoch záleží viac než na Amalii a bol by ochotný ju obetovať. Dôvod, pre ktorý má Vajra pomôcť jeho deťom, ani pravdivosť Victoroovho vysvetlenia nie sú nezávisle potvrdené.
+- **Popis:** Gorim si spomenul, že Cassalanterovci patria medzi staré zakladateľské a najbohatšie rody Hlbiny a že ich majetok a moc súviseli s finančnými službami. Podľa jeho spomienok bol Caladorn Cassalanter pred sto rokmi Otvoreným lordom a najlepším priateľom Danila Thanna, študenta Čiernoprútovej veže. Gorim uviedol, že rody Cassalanterovcov a Thannovcov mali v minulosti blízko. Povrávalo sa, že Cassalanterovci boli pred niekoľkými rokmi pred krachom a predávali svoje majetky; Gorim však usúdil, že sa následne opäť dostali k veľkému bohatstvu. Victoro Cassalanter a jeho manželka Amalia boli podľa Gorimovej spomienky na recepcii na Kolbišti triumfu, no pohybovali sa vo vlastnej spoločnosti a Gorim ich nevidel v spoločnosti Corylusa Thanna. Táto okolnosť sama osebe nedokazuje konflikt ani prerušenie vzťahov medzi rodmi. Spojenie sledovaného voza s Cassalanterovcami zostáva domnienkou; erb nebol jednoznačne identifikovaný. V sedení 053 Victoro počas vyjednávania uviedol, že Vajru potrebuje na záchranu svojich detí. Z rozhovoru vyplynulo, že mu na deťoch záleží viac než na Amalii a bol by ochotný ju obetovať. V sedení 054 Victoro tvrdil, že Oswaldo sa po chorobe premenil na reťazového diabla a ďalšie dve deti, Terencio a Elzerina, zomreli; podľa jeho výpovede sa ich duchovia neskôr prejavovali v dome. Tvrdil, že Corylus Thann mu sľúbil návrat detí výmenou za poslušnosť a hrozil večným utrpením detí v pekle. Victoro tiež poprel, že by on alebo jeho predkovia uzavreli pakt s diablami, no následne pred sochou Asmodea pokľakol a žiadal návrat detí výmenou za družinu. Gorim usúdil, že Victoro uzavrel pakt s peklom; ide o jeho domnienku. Victoroove tvrdenia o kliatbe, deťoch a Corylusovi nie sú nezávisle potvrdené.
 - **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Amalia](../03-characters/minor/npc-053-amalia.md); [Corylus Thann](../03-characters/important/npc-051-corylus-thann.md); [Vila Cassalanter](locations.md#vila-cassalanter)
-- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [053](../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
+- **Zdroje:** [051](../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [053](../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 ## Náboženstvá a božstvá
 
@@ -165,6 +165,20 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 ### Lamius, Tyr, Selune a Shar
 
 Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil Sieň spravodlivosti, chrám Tyra, ktorý Gorim prirovnal k miestnej verzii Lamiusa. Uriamovo rozprávanie o Vanrakovi spája jeho príbeh so Selune a Shar. Podrobnosti o Vanrakovi a rode Alathene sú uvedené vyššie v časti [Vanrak a rod Alathene Mesačného svitu](#vanrak-a-rod-alathene-mesačného-svitu).
+
+### Siamorf
+
+- **Stav:** Tvrdenie; informácie uvedené Gorimom pri skúmaní posvätenej siene vo Vile Cassalanter
+- **Popis:** Gorim uviedol, že symbol kalicha sa spája so Siamorf, polobožskou bytosťou zobrazovanou väčšinou ako žena. Podľa jeho vysvetlenia je populárna medzi šľachtou, pretože prezentuje božské právo šľachty vládnuť nad nižšími vrstvami; zároveň je populárna aj medzi sedliakmi, pretože šľachticom ukladá povinnosť chrániť ich a správať sa k nim čo najlepšie. Sieň s kalichom vo Vile Cassalanter bola podľa Kaltenovho Vnímania božstva posvätená a najvyššia koncentrácia božej prítomnosti sa nachádzala pri kalichu. [Sedenie 054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+- **Súvisiace záznamy:** [Vila Cassalanter](locations.md#vila-cassalanter); [Rod Cassalanterovcov a historické väzby na rod Thannovcov](#rod-cassalanterovcov-a-historické-väzby-na-rod-thannovcov)
+- **Zdroje:** [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+
+### Asmodeus
+
+- **Stav:** Potvrdené; družina videla sochu identifikovanú Gorimom ako Asmodea
+- **Popis:** V rodinnej krypte pod Vilou Cassalanter sa nachádzala socha, ktorú Gorim identifikoval ako Asmodea, najvyššieho pána pekiel. Victoro pred sochou pokľakol a požiadal ju, aby si vzala družinu výmenou za návrat jeho detí. Družina videla sochu Asmodea; jeho osobné zjavenie ani priama komunikácia s ním potvrdené nie sú. [Sedenie 054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+- **Súvisiace záznamy:** [Vila Cassalanter](locations.md#vila-cassalanter); [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Pakt Cassalanterovcov a osud ich detí](../06-campaign/threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md)
+- **Zdroje:** [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 ### Kiaransalee
 

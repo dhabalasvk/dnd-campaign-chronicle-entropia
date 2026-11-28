@@ -8,7 +8,7 @@
 
 ## Opis
 
-Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsuna. Gorim si všimol tmavú farbu jej pokožky. Ďalšie fyzické detaily v zápise nie sú uvedené.
+Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktorý je totožný s Palicou Khelbena Arunsuna. Gorim si všimol tmavú farbu jej pokožky. Ďalšie fyzické detaily v zápise nie sú uvedené.
 
 ## Známe informácie
 
@@ -32,6 +32,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka palice Khelbena Arunsun
 - Ponúkla družine výber medzi výpravou do Hádu na záchranu moci Čierneho prúta a zásahom proti Agralakovmu komplotu. Družina si vybrala výpravu do Hádu a Vajra sa zaviazala zabezpečiť jej potrebné vybavenie po odpočinku.
 - Pri odchode zaútočili na družinu a Vajru strážne golemy, ktoré ignorovali jej príkazy. Dvere výsluchovej miestnosti sa na jej príkaz neotvorili; Vajre sa napokon podarilo otvoriť cestu iným spôsobom. Po úniku bola otrasená. [Sedenie 019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)
 - Eleint 23rd, 1499 DR preskúmala železnú Balorovu lebku, ktorú družina priniesla z obchodu Tajuplné tajomstvá. Zistila, že lebka slúžila na uchovávanie duší bývalých Čiernych prútov a že ich prítomnosť v nej spôsobovala postupnú stratu moci Čierneho prúta. Ampulka v lebke chýbala, ale družina našla dôkazy, že bola vybratá len nedávno. [Sedenie 010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
+
+- V sedení 054 sa duše dávnych nositeľov vrátili do Čierneho prúta a jeho moc sa obnovila. Vajra ho mala pri sebe a jej stav sa viditeľne zlepšil. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 ## Interakcie s družinou
 

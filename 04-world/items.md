@@ -13,15 +13,6 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Súvisiace záznamy:** [Myth Eithné](locations.md#myth-eithné); [Myth Drannor](locations.md#myth-drannor)
 - **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 
-## Palica Khelbena Arunsuna
-
-- **Stav:** Naposledy ju držala Vajra Safahr
-- **Držiteľ / umiestnenie:** Vajra Safahr
-- **Známe účinky alebo vlastnosti:** Gorim ju označil ako palicu Khelbena Arunsuna.
-- **Pôvod a história:** Gorim uvádza Khelbena Arunsuna ako zakladateľa Čiernoprútovej veže. Ďalšie okolnosti nie sú známe.
-- **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [003](../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
-
 ## Helm of Brilliance
 
 - **Stav:** Posledný známy držiteľ Tristan; aktuálny stav neznámy
@@ -70,8 +61,8 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 - **Stav:** Vrátený Vajre Safahr po skončení boja vo Vile Cassalanter.
 - **Držiteľ / umiestnenie:** Vajra Safahr
-- **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny. Podľa udalostí v Čiernoprútovej veži jej oslabenie môže ovplyvňovať aj schopnosť ovládať staré Khelbenove konštrukty. V sedení 046 sa ukázalo, že moc Čierneho prúta bola prenesená do samostatnej lintirovej tyče, ktorú držal Urias; nejde o samotný Čierny prút. V sedení 052 družina zistila, že fyzický Čierny prút drží Victoro Cassalanter.
-- **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Po útoku strážnych golemov vo výsluchovej miestnosti Gorim usúdil, že Čierny prút stratil takmer všetku svoju moc. V sedení 046 družina zistila, že jeho moc bola prenesená do samostatnej lintirovej tyče spolu s dušami dávnych nositeľov. Tyč držal Urias a Iggwilv prisľúbila, že ju venuje družine. Samotný Čierny prút sa v sedení 052 nachádzal u Victora Cassalantera; ten sa s ním pokúšal uniknúť. V sedení 053 ho Kalten získal a odovzdal Vajre. Po prevzatí sa Vajrin stav viditeľne zlepšil. Príčina pôvodného slabnutia ani spôsob nápravy zatiaľ nie sú známe.
+- **Známe účinky alebo vlastnosti:** Magická palica a odznak úradu Čierneho prúta; ide o tú istú palicu, ktorú Gorim označuje ako Palicu Khelbena Arunsuna. Slúži na ovládanie pohyblivých sôch, ktoré tvoria hlavný obranný mechanizmus Hlbiny. Podľa udalostí v Čiernoprútovej veži jej oslabenie môže ovplyvňovať aj schopnosť ovládať staré Khelbenove konštrukty. V sedení 046 sa ukázalo, že moc Čierneho prúta bola prenesená do samostatnej lintirovej tyče, ktorú držal Urias; táto tyč je od Čierneho prúta odlišná. V sedení 052 družina zistila, že fyzický Čierny prút drží Victoro Cassalanter.
+- **Pôvod a história:** Podľa Vajry v posledných rokoch postupne stráca svoju moc. Po útoku strážnych golemov vo výsluchovej miestnosti Gorim usúdil, že Čierny prút stratil takmer všetku svoju moc. V sedení 046 družina zistila, že jeho moc bola prenesená do samostatnej lintirovej tyče spolu s dušami dávnych nositeľov. Tyč držal Urias a Iggwilv prisľúbila, že ju venuje družine. Samotný Čierny prút sa v sedení 052 nachádzal u Victora Cassalantera; ten sa s ním pokúšal uniknúť. V sedení 053 ho Kalten získal a odovzdal Vajre. V sedení 054 Gorim preniesol duše dávnych nositeľov z lintirovej tyče späť do Čierneho prúta a jeho moc sa obnovila. Vajrin stav sa po obnove viditeľne zlepšil.
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Hlbina](hlbina.md)
 - **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [019](../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [052](../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
@@ -195,14 +186,14 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Zdroje:** [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
 
 
-## Lintirová tyč s mocou Čierneho prúta
+## Lintirová tyč
 
-- **Stav:** V držbe družiny; posledný známy držiteľ Gorim
+- **Stav:** Bez čarovnej moci; posledný známy držiteľ Gorim
 - **Držiteľ / umiestnenie:** Gorim
-- **Známe účinky alebo vlastnosti:** Gorim ju identifikoval ako predmet s vlastnosťami Barly moci. Ohnivé runy sa na nej pohybujú a menia. Tyč obsahuje moc Čierneho prúta a duše jeho dávnych nositeľov. Trikrát medzi dvoma splnmi môže jej nositeľ prinútiť tieto duše odpovedať na otázku; tento spôsob donútenia im spôsobuje nesmierne utrpenie. Gorim sa rozhodol túto schopnosť nepoužiť.
-- **Pôvod a história:** Samostatnú lintirovú tyč priniesol Urias na audienciu u Iggwilv. V sedení 046 sa ukázalo, že do nej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov. Iggwilv ju v sedení 047 dovolila Gorimovi odniesť. Gorim plánuje po návrate do Hlbiny vrátiť duše do Vajrinej palice; tento plán zatiaľ neuskutočnil.
+- **Známe účinky alebo vlastnosti:** Predmet s ohnivými, pohyblivými runami. Gorim ho pred zásahom identifikoval ako predmet s vlastnosťami Barly moci; obsahoval moc Čierneho prúta a duše jeho dávnych nositeľov. Po Gorimovom zásahu stratila tyč všetku čarovnú moc a zostala obyčajnou lintirovou tyčou.
+- **Pôvod a história:** Samostatnú lintirovú tyč priniesol Urias na audienciu u Iggwilv. V sedení 046 sa ukázalo, že do nej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov. Iggwilv ju v sedení 047 dovolila Gorimovi odniesť. V sedení 054 Gorim zoslal na tyč Rozptýlenie mágie na deviatom stupni; duše sa vrátili do Čierneho prúta a moc tyče zanikla.
 - **Súvisiace záznamy:** [Čierny prút](#čierny-prút); [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Urias](../03-characters/major/npc-011-urias.md); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
+- **Zdroje:** [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [054](../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 ## Kaltenov meč – Asperius
 

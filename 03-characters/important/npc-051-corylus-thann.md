@@ -18,6 +18,8 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 - Kalten si na mieste útoku na stretnutie Zlodejského cechu všimol v krvavej kaluži odtlačok zbrane, v ktorom rozoznal znak stráží domu Thann. Ide o indíciu; sama osebe nepotvrdzuje, kto útok nariadil ani kto sa na ňom podieľal.
 - Zajatý mních v sedení 050 uviedol, že pracuje pre Thanna. Tvrdil tiež, že Thann vlastní v meste mnoho nehnuteľností a môže byť aj v paláci. Ide o výpoveď zajatca, ktorú družina nezávisle neoverila.
 
+- Victoro Cassalanter v sedení 054 tvrdil, že Corylus Thann Cassalanterovcom sľúbil návrat ich detí, ak budú poslúchať, a hrozil im večným utrpením detí v pekle, ak odmietnu spolupracovať. Podľa Victora ich Corylus oslovil až po Oswaldovej premene a smrti ďalších dvoch detí. Tieto tvrdenia nie sú nezávisle potvrdené. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+
 ## Interakcie s družinou
 
 Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňom dozvedela prostredníctvom vlastnej spomienky, Astris a výpovede zajatého mnícha.
@@ -47,4 +49,4 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 ## Zdroje
 
 - [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
-- [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)

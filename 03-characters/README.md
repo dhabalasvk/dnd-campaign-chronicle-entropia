@@ -69,6 +69,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-051 | Corylus Thann | important | Sedenie 020 (spomenutý) | [Profil](./important/npc-051-corylus-thann.md) |
 | npc-052 | Victoro Cassalanter | important | Sedenie 051 (spomenutý); Sedenie 052 (stretnutie) | [Profil](./important/npc-052-victoro-cassalanter.md) |
 | npc-053 | Amalia | minor | Sedenie 051 (spomenutá); Sedenie 052 (stretnutie) | [Profil](./minor/npc-053-amalia.md) |
+| npc-054 | Oswaldo Cassalanter | minor | Sedenie 054 (spomenutý) | [Profil](./minor/npc-054-oswaldo-cassalanter.md) |
 
 ## Pravidlá registra
 
