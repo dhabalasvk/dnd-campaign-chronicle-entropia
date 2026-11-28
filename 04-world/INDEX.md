@@ -4,7 +4,7 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 205 riadkov, 29 záznamov
+- `locations.md` - 213 riadkov, 30 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 261 riadkov, 28 záznamov
 - `lore.md` - 288 riadkov, 10 záznamov
@@ -14,11 +14,12 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 |---|---|---|---|
 | Bedlivý rád strážcov a magikov | factions.md | 47-57 | Potvrdené; existencia; niektoré informá… |
 | Bezpečnosť a obrana mesta | hlbina.md | 20-28 |  |
-| Brechajúci démon | locations.md | 170-176 | Potvrdené; hostinec navštívený družinou… |
+| Brechajúci démon | locations.md | 178-184 | Potvrdené; hostinec navštívený družinou… |
 | Brána dvoch bratov | locations.md | 19-24 | Potvrdené |
 | Caladornov palcát | items.md | 207-215 | Zničený; zostala iba rukoväť. |
 | Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Potvrdené; existencia; ďalšie podrobnos… |
 | Cech sklárov | factions.md | 114-124 | Potvrdené; existencia; rozsah činnosti … |
+| Chrám noci | locations.md | 171-177 | Tvrdenie; existencia a poloha známe iba… |
 | Demonomicon | items.md | 105-114 | Originál si prezrel Elminster; ďalšie u… |
 | Dráp Revenancera | items.md | 171-178 | V sedení 046 ho družina odovzdala Iggwi… |
 | Dýka s esenciou Xanaria | items.md | 96-104 | Osud dýky neznámy |
@@ -68,8 +69,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Služobníci prázdnoty | factions.md | 37-46 | Potvrdené; existencia a stretnutia; ich… |
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 107-113 |  |
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
-| Stoky pod Hlbinou | locations.md | 163-169 | Potvrdené; vstup a viacero podzemných p… |
-| Stratená nevinnosť | locations.md | 184-191 | Tvrdenie; existencia a poloha neznáme, … |
+| Stoky pod Hlbinou | locations.md | 163-170 | Potvrdené; vstup a viacero podzemných p… |
+| Stratená nevinnosť | locations.md | 192-199 | Tvrdenie; existencia a poloha neznáme, … |
 | Strieborný kalich z krypty Cassalanterovcov | items.md | 216-225 | Ďalší stav neznámy. |
 | Strieborný prsteň z vraku Spelljammeru | items.md | 161-170 | Družina ho našla vo vraku Spelljammeru … |
 | Strieborný roh | items.md | 124-132 | Odnesený družinou; ďalšie vlastnosti a … |
@@ -77,14 +78,14 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Súvisiace záznamy | hlbina.md | 71-79 |  |
 | Súvisiace záznamy | lore.md | 269-275 |  |
 | Tajuplné tajomstvá | locations.md | 134-140 | Potvrdené; existencia a miesto nájdenia… |
-| Tashina citadela v Háde | locations.md | 177-183 | Potvrdené; citadela navštívená družinou… |
+| Tashina citadela v Háde | locations.md | 185-191 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 185-196 | Tvrdenie; skupinu a jej označenie opísa… |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
 | U červenookej sovy | locations.md | 94-99 | Potvrdené |
 | Veľký opilec | locations.md | 141-147 | Potvrdené |
-| Vila Cassalanter | locations.md | 192-198 | Potvrdené; komplex budov a jeho vnútorn… |
-| Vila mesačný svit | locations.md | 199-205 | Potvrdené |
+| Vila Cassalanter | locations.md | 200-206 | Potvrdené; komplex budov a jeho vnútorn… |
+| Vila mesačný svit | locations.md | 207-213 | Potvrdené |
 | Výprava z Avernu | factions.md | 134-143 | Potvrdené; existencia a stretnutia; pôv… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 62-70 |  |
