@@ -9,7 +9,7 @@ Línií: 15 (aktívnych 3, otvorených 11, uzavretých 1).
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 059 | 6.9 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
-| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 060 | 10.6 KiB | V Marpenoth 3rd, 1499 DR Vajra nebola vo Vile mesačný svit. Podľa Trillasa odišla v noci niečo zariadiť a mal… |
+| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 060 | 10.5 KiB | V Marpenoth 3rd, 1499 DR Vajra nebola vo Vile mesačný svit. Podľa Trillasa odišla v noci niečo zariadiť a mal… |
 | [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 060 | 3.8 KiB | Družina sa v Marpenoth 3rd, 1499 DR zaviazala zastaviť avatara Shar a plánuje cestu do Chrámu noci v Podhorí.… |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Otvorená | 054 | 11.0 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 010 | 1.8 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
