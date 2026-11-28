@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 011
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Po útoku sa vydala varovať Zlodejský cech a podľa možnosti aj Bronwyn; jej ďalší osud nie je známy.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Po útoku sa vydala varovať Zlodejský cech a podľa možnosti aj Bronwyn; jej ďalší osud nie je známy. V Marpenoth 3rd, 1499 DR sa zúčastnila stretnutia U Trollej lebky, no na ňom neprehovorila. Keď ju Kalten konfrontoval po tom, čo družina zistila, že sa v okolí nachádza armáda, Gorim usúdil, že ju nepriatelia zlomili a že družinu zradila; ide o Gorimov záver, nie o potvrdené priznanie alebo dôkaz.
 
 ## Opis
 
@@ -38,6 +38,8 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 - **Marpenoth 2nd, 1499 DR:** Opätovne sa stretla s družinou pri Seldarinskom chráme. Dohodla sa, že nastúpi do ich povozu na bezpečnom mieste. Počas presunu došlo k prepadu. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 - **Marpenoth 2nd, 1499 DR:** Prežila prepad, pri ktorom zahynuli obaja jej spoločníci. Vydala sa varovať Zlodejský cech a podľa možnosti aj Bronwyn. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
+- **Marpenoth 3rd, 1499 DR:** Zúčastnila sa stretnutia U Trollej lebky, no počas rokovania neprehovorila. Keď ju Kalten konfrontoval po zistení, že v okolitých uličkách čaká armáda, roztriasla sa. Gorim usúdil, že ju nepriatelia zlomili a zradila družinu; jej priznanie ani dôkazy o zrade však zaznamenané nie sú. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
 ## Otvorené otázky
 
 - Kto boli jej dvaja spoločníci a kto ich zabil?
@@ -54,3 +56,4 @@ V dostupných zápisoch nie sú doložené osobné väzby; jej záujem o družin
 - [012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
+- [063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)

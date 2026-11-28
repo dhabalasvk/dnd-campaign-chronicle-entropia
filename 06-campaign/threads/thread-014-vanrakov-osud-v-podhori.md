@@ -2,7 +2,7 @@
 
 - **ID:** thread-014
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zaviazala zastaviť avatara Shar a plánuje cestu do Chrámu noci v Podhorí. Alathene sa domnieva, že avatarom Shar, Rytierom noci, je Vanrak; jeho totožnosť s avatarom nie je potvrdená.
+- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania, na ktorom Kalten predstavil plán vydať sa po stabilizovaní situácie na povrchu do Chrámu temnoty, teda do Chrámu noci na osemnástom obzore Podhoria. Alathene sa domnieva, že avatarom Shar, Rytierom noci, je Vanrak; jeho totožnosť s avatarom nie je potvrdená.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 Alathene požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Družina s požiadavkou súhlasila. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -21,6 +21,8 @@
 
 
 - Alathene v sedení 061 opísala prvých osemnásť obzorov Podhoria. Podľa jej podania sa na osemnástom obzore nachádza Vanrakova skaza a Chrám noci. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
+- V sedení 063 Kalten zopakoval plán vydať sa do Chrámu temnoty po vyriešení situácie na povrchu. Označenie „Chrám temnoty“ v tomto sedení odkazuje na už známy Chrám noci na osemnástom obzore Podhoria. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - **Možné stopy / ďalšie kroky:** Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
 

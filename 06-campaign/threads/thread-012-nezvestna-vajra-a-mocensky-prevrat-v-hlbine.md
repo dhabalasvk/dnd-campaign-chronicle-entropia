@@ -2,7 +2,7 @@
 
 - **ID:** thread-012
 - **Stav:** Aktívna
-- **Posledný známy stav:** Pred stretnutím družina dostala list podpísaný Vajriným menom s pozvaním U Trollej lebky; jeho autorstvo zostáva neoverené. V Marpenoth 3rd, 1499 DR sa družina s Vajrou na tomto mieste stretla; mala pri sebe fyzický Čierny prút. Stretnutie sa ešte len začínalo a ďalší priebeh ani dohoda nie sú známe. Amalia podľa Trillasa zostala vo vile, bola nepríčetná a často hysterická a stále volala manžela a deti. Jej stav družina zatiaľ neoverila.
+- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania U Trollej lebky s Vajrou a ďalšími predstaviteľmi odporu proti Thannovmu režimu. Vajra mala pri sebe fyzický Čierny prút. Účastníci diskutovali o spoločnom postupe a o preniknutí do Hlbinského hradu; družina sa rozhodla pokúsiť sa dostať doň cez labyrint v Hlbinskej hore. Na konci rokovania Tristan zistil, že v okolitých uličkách čaká armáda. Gorim usúdil, že Astris družinu zradila, no jej priznanie ani dôkazy nie sú zaznamenané. Výsledok hroziaceho obkľúčenia nie je známy. Amalia podľa Trillasa zostala vo vile, bola nepríčetná a často hysterická a stále volala manžela a deti. Jej stav družina zatiaľ neoverila.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 družina prenikla do Vily Cassalanter a našla Vajru omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá Čierny prút, a chcela ho ísť hľadať. Jej bezpečné vyslobodenie z vily nie je potvrdené. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -30,6 +30,10 @@
   - Cestou na stretnutie družina pozorovala vraždu muža, ktorého Gorim podľa talára považoval za magistráta alebo sudcu. Tri osoby s tvárami zakrytými vykonali útok; ich totožnosť, príslušnosť a motív nie sú známe. Gorim uvažoval, že muž mohol byť na Thannovej výplatnej listine alebo naopak patriť k jeho odporcom, no išlo len o jeho domnienky. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
   - Neznámy urastený muž s tvárou zahalenou červenou šatkou, ktorého družina nasledovala do budovy U Trollej lebky, patril k frakcii Červené šatky. Jeho meno, postavenie a úloha na stretnutí nie sú známe. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
 
+  - V sedení 063 Durnan identifikoval zavraždeného muža z predchádzajúcej noci ako Umbera Zastra a označil ho za prísneho vykonávateľa zákona. Predpokladal, že Zastr je mŕtvy, no vychádzal iba z Gorimovho opisu incidentu. Gorim považoval Durnanovu okamžitú znalosť mena za podozrivú; jeho účasť na vražde nebola potvrdená. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+  - Xanathar sa predstavil ako hlava Zlodejského cechu a rokoval prostredníctvom komunikačnej sošky. Jeho informácie o Agralakovi, Elminsterovi a Methramarovi sú sprostredkované od informátorov a neboli nezávisle overené. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+  - Kalten vyslovil hypotézu, že ďalší generál Entropie by sa mohol nachádzať v blízkosti väčšej koncentrácie pretvorencov. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
 - **Tvrdenia a domnienky:**
   - Gorim usúdil, že voz mohol patriť Cassalanterovcom, a obchodník pripustil, že erb na ňom by mohol byť ich. Erb však nebol jednoznačne identifikovaný a vlastníctvo voza ani účasť rodiny na únose nie sú potvrdené. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
   - Podľa Astris je Zlodejský cech jednou z posledných nepodrobených organizácií v Hlbine a jeho vodcom je legendami opradený Xanathar. Nie je známe, či sa mal stretnutia zúčastniť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
@@ -44,6 +48,8 @@
   - Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách a pomohli jej kontaktovať dôveryhodných partnerov. Podľa nej sa obáva, že skupina plánuje privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
   - Informácie o Vajrinom odchode a Amaliinom stave v sedení 060 pochádzajú od komorníka Trillasa; družina ich priamo neoverila. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
+- V sedení 063 Ulkoria ponúkla, že zvolá mágov ochotných podporiť odpor; uviedla však, že antimagické hradby Hlbinského hradu by ich proti nemu znefunkčnili. Alathene sa ponúkla, že bude pôsobiť na šľachtické rody. Durnan ponúkol pomoc, no Červené šatky podľa neho nemajú dostatok síl na priamy stret s gardou. Xanathar naznačil možnosť materiálnej podpory a dočasného zapožičania komunikačnej sošky, no k odovzdaniu sošky ani dodaniu pomoci nedošlo. Družina odmietla návrh otvoriť magické väzenie v Čiernoprútovej veži. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - **Možné stopy / ďalšie kroky:** Preveriť Victoroove tvrdenia o deťoch Cassalanterovcov a úlohe Corylusa Thanna; zistiť ďalší osud Amalie a detí. Využiť Caladornove informácie pri hľadaní cesty do Hlbinského hradu a pripraviť postup na oslobodenie Elminstera. Zistiť, kto zaútočil na stretnutie a či má rod Cassalanterovcov s únosom alebo vozom nejakú súvislosť.
 

@@ -1,0 +1,51 @@
+# Xanathar
+
+- **ID:** npc-058
+- **Kategória:** important
+- **Iné mená:** Hovorca biednych a prehliadaných
+- **Prvý známy výskyt:** Sedenie 063
+- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa zúčastnil stretnutia U Trollej lebky prostredníctvom hlasu vychádzajúceho z drevenej komunikačnej sošky. Ďalší priebeh rokovania ani jeho následný stav nie sú známe.
+
+## Opis
+
+Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. Družina počula iba jeho hlas vychádzajúci z drevenej sošky zobrazujúcej deformovaného človeka v handrách; jeho fyzický vzhľad nie je známy.
+
+## Známe informácie
+
+- Na stretnutí U Trollej lebky hovoril s typickou iróniou a vyjadril nespokojnosť s pomermi v Hlbine pod Thannovým režimom.
+- Podľa informácií svojich „malých vtáčikov“ predpokladal, že Agralak sa zdržiava v Hlbinskom hrade. Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich Agralak možno premieňa na bezmyšlienkovitých služobníkov.
+- Podľa jeho posledných informácií mal byť v Hlbinskom hrade väznený aj Elminster; Xanathar predpokladal, že sa ho Agralak pokúša zlomiť a získať jeho znalosti.
+- Podľa Xanatharových informácií mal v Hlbinskom paláci pobývať Laeralin synovec Methramar so svojou suitou.
+- Rozhodol sa preveriť Kaltenovu hypotézu, že ďalší generál Entropie by sa mohol nachádzať v blízkosti väčšej koncentrácie pretvorencov.
+- Varoval družinu pred cestou cez labyrint v Hlbinskej hore. Podľa jeho slov tam žije krvilačné, primitívne a veľmi mocné stvorenie; miesto považoval za nebezpečnejšie než Halasterovo Podhorie. Uviedol, že pozná niekoho, kto labyrint prežil.
+- Bol ochotný uvažovať o dočasnom zapožičaní komunikačnej sošky, no k jej odovzdaniu na stretnutí nedošlo.
+- Naznačil možnosť materiálnej podpory v podobe zvitkov a lektvarov. Konkrétne dodanie ani rozsah pomoci neboli dohodnuté.
+
+## Interakcie s družinou
+
+- **Marpenoth 3rd, 1499 DR:** Zúčastnil sa rokovania U Trollej lebky prostredníctvom komunikačnej sošky. S družinou a ostatnými prítomnými diskutoval o možnostiach odporu proti Thannovmu režimu a o príprave preniknutia do Hlbinského hradu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
+## Vzťahy a väzby
+
+- **Zlodejský cech:** Predstavil sa ako jeho hlava.
+- **Durnan:** Zúčastnil sa toho istého rokovania; Durnan ponúkol pomoc pri bojovej stránke odporu.
+
+## Postoj k družine
+
+**Neutrálny** — Rokoval s družinou ako s potenciálnym spojencom proti spoločnému nepriateľovi a ponúkol možné zdroje podpory. Konkrétna spolupráca zatiaľ nebola uzavretá. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
+## Časová os
+
+- **Marpenoth 3rd, 1499 DR:** Prostredníctvom komunikačnej sošky sa zúčastnil stretnutia U Trollej lebky a rokoval o spoločnom postupe proti Thannovmu režimu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
+## Otvorené otázky
+
+- Kde sa Xanathar fyzicky nachádzal počas stretnutia?
+- Aké sú jeho skutočné ciele a aká je štruktúra Zlodejského cechu?
+- Kto je osoba, ktorá podľa neho prežila labyrint v Hlbinskej hore?
+- Poskytne družine komunikačnú sošku alebo materiálnu podporu?
+- Aký je rozsah jeho informátorskej siete a nakoľko sú jeho informácie presné?
+
+## Zdroje
+
+- [Sedenie 063 – Porada v Trollej lebke](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)

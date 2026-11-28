@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006 (spomenutá)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa výpovede Patriny Velikovny ju Patrina odvolala z jej postavenia. Kde sa Ulkoria nachádza a aký je jej ďalší stav, nie je známe.
+- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: po odvolaní z vedenia Bedlivého rádu sa zúčastnila rokovania U Trollej lebky a ponúkla, že zvolá mágov ochotných podporiť odpor proti Thannovmu režimu. Ďalší vývoj nie je známy.
 
 ## Opis
 
@@ -17,7 +17,8 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 - Podľa vlastných slov mala sliz pod kontrolou a požiadala družinu, aby jej pomohla zničiť ho.
 - Po stretnutí s družinou bolo získanie Gorimovho povolenia na používanie mágie v meste formalitou; výmenou zaň poskytol niekoľko vlasov.
 - Presný rozsah jej právomocí a spôsob vybavenia povolenia nie sú v zápise vysvetlené.
-- Patrina Velikovna počas vypočúvania v sedení 049 uviedla, že Ulkoriu odvolala. Dôvody neuviedla; jej tvrdenie neobjasňuje, kde sa Ulkoria nachádza ani kto sa stal novou hlavou Bedlivého rádu.
+- Patrina Velikovna počas vypočúvania v sedení 049 uviedla, že Ulkoriu odvolala. Dôvody neuviedla; jej tvrdenie neobjasňuje, kto sa stal novou hlavou Bedlivého rádu.
+- Na rokovaní U Trollej lebky uviedla, že ju Bronwyn nedávno kontaktovala a požiadala o stretnutie. Ulkoria prisľúbila, že Bronwyn osobne vyhľadá a bude od nej žiadať vysvetlenie jej paktovania s diablami. Vyhľadanie ani konfrontácia zatiaľ nie sú potvrdené. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 ## Interakcie s družinou
 
@@ -33,6 +34,8 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 **Naklonený** — Prijala družinu, pomohla jej a vybavila Gorimovi povolenie na používanie mágie.
 
 ## Časová os
+
+- **Marpenoth 3rd, 1499 DR:** Na rokovaní U Trollej lebky uviedla, že mnohí mágovia sú proti svojej vôli nútení pracovať pre Thannov režim a že by jej na zavolanie poskytli magickú podporu. Podľa jej vysvetlenia by mágovia nedokázali účinne zaútočiť na Hlbinský hrad pre jeho antimagické hradby. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - **Eleint 20th, 1499 DR:** Bronwyn povedala Kaltenovi a Tristanovi, že Ulkoria je jej dobrou známou a šéfkou Bedlivého rádu strážcov a magikov. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - **Eleint 22nd, 1499 DR:** Prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí Gorim získal povolenie na používanie mágie v Hlbine. [Sedenie 008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
