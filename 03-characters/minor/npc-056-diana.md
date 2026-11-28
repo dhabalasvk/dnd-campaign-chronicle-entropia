@@ -3,7 +3,7 @@
 - **ID:** npc-056
 - **Kategória:** minor
 - **Prvý známy výskyt:** Sedenie 058
-- **Posledný známy stav:** Na vrchole mramorovej veže v mesačnom labyrinte vyzvala družinu na skúšku schopností. Výsledok skúšky nie je známy.
+- **Posledný známy stav:** Po tom, čo ju družina porazila v skúške schopností, obnovila ju mesačná žiara. Diana následne uzdravila Kaltena a informovala družinu o votrelcoch, ktorí postupujú k Alathene. Po úspešnom absolvovaní skúšky viery prisľúbila, že družinu prevedie bludiskom k miestu, kde sa možno vrátiť do skutočného sveta.
 
 ## Opis
 
@@ -11,20 +11,21 @@
 
 ## Známe informácie
 
-Diana sa predstavila ako vyvolená služobnica Selune. Uviedla, že miesto, kde sa družina nachádza, je určené len pre najzasvätenejších služobníkov Selune. Obe informácie pochádzajú z jej vlastných slov a nie sú nezávisle potvrdené.
+Diana sa predstavila ako vyvolená služobníčka Selune. Uviedla, že miesto je určené len pre najzasvätenejších služobníkov Selune. Družine vysvetlila, že bludisko je ilúzia, ktorá sa nanovo vytvára pre každého návštevníka. Informovala ju, že v inej verzii bludiska postupuje dvanásť votrelcov k miestnosti pod svätyňou, kde sa ukrýva Alathene. Selune dokáže ich postup iba spomaľovať. Dianine informácie sú dôveryhodné.
 
 ## Interakcie s družinou
 
-Družine oznámila, že bude jej poslednou skúškou. Ako prvú vyhlásila skúšku schopností, vytasila meč a postavila sa do strehu. Pravidlá súboja nevysvetlila; povedala, že družina ju musí poraziť, inak príde o život. Sedenie sa skončilo pred začiatkom skúšky.
+Družinu vyzvala na skúšku schopností a bojovala s ňou. Družina ju napokon porazila; keď v bezvedomí klesala k zemi, zachytila ju mesačná žiara, zacelila jej zranenia a Diana sa zniesla späť na strechu. Oznámila, že družina skúškou prešla, a priviedla Kaltena k vedomiu. Následne vyhlásila skúšku znalostí viery v Selune a po jej úspešnom absolvovaní prisľúbila družinu previesť bludiskom. Informovala ju o votrelcoch a o Alathene.
 
 ## Postoj k družine
 
-- **Nepriateľský:** Družinu vyzvala na súboj a pohrozila jej smrťou, ak ju neporazí. Ide o hodnotenie jej výslovného konania.
+- **Naklonený:** Po skúške družinu uznala, uzdravila Kaltena, poskytla jej dôveryhodné informácie o votrelcoch a Alathene a prisľúbila pomoc pri prechode bludiskom. Hodnotenie vychádza z jej konania po skončení skúšky.
 
 ## Časová os
 
-- **Marpenoth 3rd, 1499 DR:** Na vrchole mramorovej veže sa predstavila družine ako vyvolená služobnica Selune a vyhlásila skúšku schopností. [Sedenie 058](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
+- **Marpenoth 3rd, 1499 DR:** Na vrchole Pokladnice hviezd sa predstavila družine ako vyvolená služobníčka Selune a vyhlásila skúšku schopností. Družina ju porazila; mesačná žiara ju obnovila a Diana uzdravila Kaltena. Následne družine poskytla informácie o votrelcoch a Alathene a po úspešnej skúške viery prisľúbila, že ju prevedie bludiskom. [Sedenie 058](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 
 ## Zdroje
 
 - [Sedenie 058 – Vo veži Selune](../../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
+- [Sedenie 059 – Selunine skúšky](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)

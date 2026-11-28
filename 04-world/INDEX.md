@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 220 riadkov, 31 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
-- `items.md` - 261 riadkov, 28 záznamov
+- `items.md` - 270 riadkov, 29 záznamov
 - `lore.md` - 288 riadkov, 10 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
@@ -47,7 +47,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Lebka Balora | items.md | 43-51 | Podľa Uriamových slov sa nachádzala v Č… |
 | Lintirová tyč | items.md | 189-197 | Bez čarovnej moci; posledný známy držit… |
 | Morská štvrť | locations.md | 148-155 | Potvrdené; existencia štvrte spomenutá;… |
-| Mramorová veža v mesačnom labyrinte | locations.md | 214-220 | Potvrdené; totožnosť a pôvod neznáme |
+| Mramorová veža v mesačnom labyrinte | locations.md | 214-220 | Potvrdené; Pokladnica hviezd |
 | Myth Drannor | locations.md | 60-65 | Potvrdené ako miesto Gorimovej spomienky |
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
@@ -107,3 +107,4 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Štvrte a významné miesta | hlbina.md | 33-61 |  |
 | Železná Balorova lebka | items.md | 69-77 | Družina ju odniesla do Čiernoprútovej v… |
 | Žezlo panovania | items.md | 235-243 | Družina ho našla u Victora; ďalší stav … |
+| Žezlo štyroch mesiacov | items.md | 262-270 | V držbe Gorima; Gorim sa naň naviazal. |

@@ -258,3 +258,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Družina ju našla u Victora a Gorim ju identifikoval počas odpočinku v krypte.
 - **Súvisiace záznamy:** [Victoro Cassalanter](../03-characters/important/npc-052-victoro-cassalanter.md); [Vila Cassalanter](locations.md#vila-cassalanter)
 - **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
+## Žezlo štyroch mesiacov
+
+- **Stav:** V držbe Gorima; Gorim sa naň naviazal.
+- **Držiteľ / umiestnenie:** Gorim.
+- **Známe účinky alebo vlastnosti:** Výrazne posilňuje magické schopnosti svojho majiteľa; môže slúžiť ako mocná magická zbraň alebo štít pred útokmi.
+- **Pôvod a história:** Žezlo sa vznášalo medzi predmetmi v Pokladnici hviezd. Kalten ho rozpoznal ako legendárne Žezlo štyroch mesiacov. Gorim ho získal po úspešnom absolvovaní skúšky viery v Selune a okamžite sa naň naviazal, čím ukončil svoje naviazanie na Rubín bojového mága.
+- **Súvisiace záznamy:** [Gorim](../03-characters/party.md#gorim); [Pokladnica hviezd](locations.md#mramorová-veža-v-mesačnom-labyrinte); [Diana](../03-characters/minor/npc-056-diana.md)
+- **Zdroje:** [059](../01-source-sessions/059-08.10.2022-Selunine_skusky.md)

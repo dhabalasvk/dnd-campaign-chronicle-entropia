@@ -164,7 +164,7 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 ### Lamius, Tyr, Selune a Shar
 
-Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil Sieň spravodlivosti, chrám Tyra, ktorý Gorim prirovnal k miestnej verzii Lamiusa. Uriamovo rozprávanie o Vanrakovi spája jeho príbeh so Selune a Shar. Podrobnosti o Vanrakovi a rode Alathene sú uvedené vyššie v časti [Vanrak a rod Alathene Mesačného svitu](#vanrak-a-rod-alathene-mesačného-svitu).
+Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil Sieň spravodlivosti, chrám Tyra, ktorý Gorim prirovnal k miestnej verzii Lamiusa. Uriamovo rozprávanie o Vanrakovi spája jeho príbeh so Selune a Shar. Podrobnosti o Vanrakovi a rode Alathene sú uvedené vyššie v časti [Vanrak a rod Alathene Mesačného svitu](#vanrak-a-rod-alathene-mesačného-svitu). V sedení 059 družina pri skúške viery v Selune správne určila Selunine úlomky ako planetárov; Diana medzi ne nepatrí. [Sedenie 059](../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 
 ### Siamorf
 
