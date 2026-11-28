@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: prijala družinu v Podivnej minulosti, poskytla jej ďalšie informácie o situácii v Hlbine a pomohla jej s nenápadným presunom po meste. Súhlasila, že sa dlhodobejšie postará o Svenda.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: družina zistila, že medzi zmluvami s diablom nájdenými v krypte Cassalanterovcov je aj zmluva s jej menom. Podľa textu sľúbila Asmodeovi odovzdať to, čo dostane od priateľov do úschovy. Družina sa domnieva, že záväzok môže súvisieť so Svendom, ktorého jej zverila do opatery; predmet zmluvy však nie je jednoznačne určený.
 
 ## Opis
 
@@ -25,6 +25,10 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 
 - **Marpenoth 2nd, 1499 DR:** Po návrate družiny z Hádu ju prijala v Podivnej minulosti a informovala ju o stannom práve, obvineniach voči družine, odmene za jej dolapenie, povinnostiach mágov s povolením na čarovanie, neprítomnosti hlbinských predstaviteľov a Agralakovi. Potvrdila tiež, že Červené šatky pôsobili v meste už pred krízou. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Marpenoth 2nd, 1499 DR:** Pri ďalšom rozhovore informovala družinu o postupujúcej stene temnoty na východe, nezvestných oddieloch, odchode obyvateľov z mesta a nábore do gardy a medzi mágov. Súhlasila, že družine požičia povoz a pripraví ho na nenápadný presun. Prevzala do dlhodobejšej opatery Svenda; družina jej odovzdala peniaze na jeho výchovu. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+
+## Časová os
+
+- **Marpenoth 2nd, 1499 DR:** Družina jej zverila Svenda do dlhodobejšej opatery a odovzdala jej peniaze na jeho výchovu. Neskôr Vajra medzi nájdenými zmluvami s diablom rozpoznala zmluvu s menom Bronwyn. Podľa textu sľúbila Asmodeovi odovzdať to, čo dostane od priateľov do úschovy. Družina usúdila, že by to mohlo súvisieť so Svendom; presný predmet zmluvy nie je známy. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 
 ## Vzťahy a väzby
 
@@ -47,3 +51,4 @@ Cestovala spolu s družinou pri pokuse o teleportáciu z Halagaru.
 - [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- [056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

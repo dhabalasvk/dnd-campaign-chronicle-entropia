@@ -4,13 +4,14 @@
 
 Každá línia je samostatný súbor v `06-campaign/threads/`. Najprv čítaj tento index, potom len súbory línií, ktorých sa úloha týka. Pregeneruj: `python scripts/build_indexes.py`.
 
-Línií: 14 (aktívnych 3, otvorených 10, uzavretých 1).
+Línií: 15 (aktívnych 4, otvorených 10, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 055 | 5.7 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
-| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 055 | 9.2 KiB | Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 0… |
+| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 056 | 9.7 KiB | Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 0… |
 | [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 055 | 2.4 KiB | Družina súhlasila, že pre Alathene preverí skutočný osud jej dávneho predka Vanraka v Podhorí. Pátranie sa eš… |
+| [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom a záchrana Svenda | Aktívna | 056 | 2.5 KiB | Družina zverila Svenda Bronwyn do dlhodobejšej opatery a odovzdala jej peniaze na jeho výchovu. V sedení 056 … |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Otvorená | 054 | 11.0 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 010 | 1.8 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Otvorená | 012 | 2.2 KiB | Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že h… |
@@ -20,5 +21,5 @@ Línií: 14 (aktívnych 3, otvorených 10, uzavretých 1).
 | [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Otvorená | 054 | 48.9 KiB | Družina sa v sedení 048 rozlúčila s Iggwilv a po deviatich kalendárnych dňoch v Háde sa vrátila do Hlbiny. Ku… |
 | [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 0.7 KiB | Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina… |
 | [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Temnota postupujúca z východu | Otvorená | 050 | 2.0 KiB | Bronwyn informovala družinu o stene temnoty postupujúcej z východu k Hlbine. Gorim pozoroval na východe sivú … |
-| [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 055 | 3.9 KiB | Victoro v sedení 055 zahynul v rodinnej krypte po tom, čo na seba a družinu zoslal Plamenný úder. Družina zni… |
+| [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 056 | 5.1 KiB | Victoro v sedení 055 zahynul v rodinnej krypte po tom, čo na seba a družinu zoslal Plamenný úder. Družina zni… |
 | [thread-011](threads/thread-011-unik-z-domu-dellovych-rodicov.md) | Únik z domu Dellových rodičov | Uzavretá | 014 | 0.9 KiB | Družina získala späť svoje vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Únik z bezprostredné… |

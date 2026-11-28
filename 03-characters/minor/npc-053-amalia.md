@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po zrušení Vypudenia ju Tristan opäť omráčil. Družina ju odtiahla k východu z miestnosti v rodinnej krypte; jej ďalší osud nie je známy.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: družina ju zviazanú a v bezvedomí niesla cez zaplavené podzemné chodby. Po prebudení bola rozrušená, no Kalten ju upokojil. Na konci sedenia pokračovala s družinou do stôk; jej ďalší osud nie je známy.
 
 ## Opis
 
@@ -38,6 +38,8 @@
 
 - **Marpenoth 2nd, 1499 DR:** Kalten ju prebral k vedomiu. Spolu s Victoro a Vajrou sa presunula do rodinnej krypty pod Vilou Cassalanter; jej ďalší osud nie je známy. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
+- **Marpenoth 2nd, 1499 DR:** Družina ju preniesla cez zatopené chodby pod kryptou. Po prebudení volala Victora a deti; Kalten ju upokojil tým, že Victora hľadajú. Družina ju vzala so sebou a dostala sa s ňou do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
 ## Zdroje
 
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -46,3 +48,4 @@
 - [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [Sedenie 054 – Victoroove bachorky](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

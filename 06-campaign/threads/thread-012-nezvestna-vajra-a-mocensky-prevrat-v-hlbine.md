@@ -2,7 +2,7 @@
 
 - **ID:** thread-012
 - **Stav:** Aktívna
-- **Posledný známy stav:** Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 055 bola s družinou v rodinnej krypte. Victoro zahynul vlastným Plamenným úderom a Amalia zostala po opätovnom omráčení v krypte pri východe. Vajra sprostredkovala informácie o prevrate, Temnom úsvite a zmiznutí Elminstera. Družina sa rozhodla nájsť bezpečný úkryt a pripraviť plán na oslobodenie Elminstera.
+- **Posledný známy stav:** Vajra bola zachránená z Vily Cassalanter a po obnove Čierneho prúta sa jej stav viditeľne zlepšil. V sedení 055 bola s družinou v rodinnej krypte. Victoro zahynul vlastným Plamenným úderom a Amalia zostala po opätovnom omráčení v krypte pri východe. Vajra sprostredkovala informácie o prevrate, Temnom úsvite a zmiznutí Elminstera. V sedení 056 preskúmala zmluvy nájdené v krypte a pokračovala s družinou únikovou trasou cez zaplavené tunely do stôk. Družina sa rozhodla najprv zachrániť Svenda.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 družina prenikla do Vily Cassalanter a našla Vajru omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá Čierny prút, a chcela ho ísť hľadať. Jej bezpečné vyslobodenie z vily nie je potvrdené. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -20,6 +20,8 @@
   - Victoro zahynul v krypte po tom, čo na seba a družinu zoslal Plamenný úder. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
   - Caladorn poskytol družine informácie o tajnej ceste do Hlbinského hradu cez Hlbinskú horu a o šachte z hradu do Podhoria. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
+  - V sedení 056 Vajra preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a zmluvu s menom Bronwyn. Družina s Vajrou pokračovala cez zaplavené tunely a vystúpila do stôk; na konci sedenia sledovala najčerstvejšie stopy v snahe nájsť východ. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
 - **Tvrdenia a domnienky:**
   - Gorim usúdil, že voz mohol patriť Cassalanterovcom, a obchodník pripustil, že erb na ňom by mohol byť ich. Erb však nebol jednoznačne identifikovaný a vlastníctvo voza ani účasť rodiny na únose nie sú potvrdené. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
   - Podľa Astris je Zlodejský cech jednou z posledných nepodrobených organizácií v Hlbine a jeho vodcom je legendami opradený Xanathar. Nie je známe, či sa mal stretnutia zúčastniť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
@@ -33,12 +35,11 @@
   - Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Podľa protichodných správ ho v kobkách vypočúva lich alebo už môže byť mŕtvy. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
   - Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách a pomohli jej kontaktovať dôveryhodných partnerov. Podľa nej sa obáva, že skupina plánuje privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 
+
 - **Možné stopy / ďalšie kroky:** Preveriť Victoroove tvrdenia o deťoch Cassalanterovcov a úlohe Corylusa Thanna; zistiť ďalší osud Amalie a detí. Využiť Caladornove informácie pri hľadaní cesty do Hlbinského hradu a pripraviť postup na oslobodenie Elminstera. Zistiť, kto zaútočil na stretnutie a či má rod Cassalanterovcov s únosom alebo vozom nejakú súvislosť.
 
 - **Otvorené otázky:** Čo sa skutočne stalo s deťmi Cassalanterovcov a aká bola úloha Corylusa Thanna? Aký je ďalší osud Amalie? Je rod Cassalanterovcov zapojený do jej únosu? Bola Vajra na stretnutí? Bola osobou, ktorú útočníci odniesli? Kto útok zorganizoval a kto sa ho zúčastnil? Kto vedie Zlodejský cech a zúčastnil sa Xanathar stretnutia? Je Thann skutočne novým lordom veliteľom stráží a gardy? Aký je jeho vzťah k útoku? Kto je možným donášačom v Zlodejskom cechu?
 
 - **Súvisiace záznamy:** [Vajra Safahr](../../03-characters/major/npc-010-vajra-safahr.md); [Vila Cassalanter](../../04-world/locations.md#vila-cassalanter); [Hlbinský hrad](../../04-world/locations.md#hlbinský-hrad); [Caladorn Cassalanter](../../03-characters/important/npc-055-caladorn-cassalanter.md); [Temný úsvit](../../04-world/factions.md#temný-úsvit); [Victoro Cassalanter](../../03-characters/important/npc-052-victoro-cassalanter.md); [Amalia](../../03-characters/minor/npc-053-amalia.md); [Astris Všetečná](../../03-characters/minor/npc-024-astris-vsetecna.md); [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Zlodejský cech](../../04-world/factions.md#zlodejský-cech); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 
-- **Zdroje:** [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
-
-- [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- **Zdroje:** [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md); [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

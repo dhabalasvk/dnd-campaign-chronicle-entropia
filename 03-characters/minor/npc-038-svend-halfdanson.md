@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 030
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: po návrate do Hlbiny ho družina zverila do dlhodobejšej opatery Bronwyn. Odovzdala jej peniaze na jeho výchovu.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: zostal v dlhodobejšej opatere Bronwyn. Družina následne našla zmluvu s jej menom, ktorá obsahuje prísľub odovzdať Asmodeovi to, čo dostane od priateľov do úschovy. Družina sa domnieva, že by to mohlo súvisieť so Svendom, no jeho meno v zmluve podľa zápisu nie je a jeho aktuálny stav nie je známy.
 
 ## Opis
 
@@ -52,6 +52,7 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 - **Marpenoth 1st, 1499 DR:** Zúčastnil sa spolu s družinou audiencie u Iggwilv. [Sedenie 046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
 - **Marpenoth 1st, 1499 DR:** Po rozhovore s Kaltenom vyjadril nedôveru voči Tashe a želanie stať sa dobrodruhom. Družina sa dohodla, že mu po úspešnom návrate pomôže s výcvikom. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 - **Marpenoth 2nd, 1499 DR:** Družina ho zverila do dlhodobejšej opatery Bronwyn a odovzdala jej peniaze na jeho výchovu. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- **Marpenoth 2nd, 1499 DR:** Družina sa dozvedela, že Bronwyn uzavrela zmluvu s Asmodeom, v ktorej sľúbila odovzdať to, čo dostane od priateľov do úschovy. Družina sa obáva, že predmetom dohody môže byť Svend, no zmluva ho nemenovala. Jeho stav zostáva neznámy. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 
 ## Otvorené otázky
 
@@ -62,4 +63,4 @@ Družina ho našla v zrube, kde objímal pozostatky svojho otca. Kalten mu ošet
 ## Zdroje
 
 - [030](../../01-source-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md); [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [040](../../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [042](../../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
-- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- [043](../../01-source-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [044](../../01-source-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [046](../../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

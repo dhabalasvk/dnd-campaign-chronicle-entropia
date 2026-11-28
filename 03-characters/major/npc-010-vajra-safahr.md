@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po prevzatí obnoveného Čierneho prúta sa jej stav viditeľne zlepšil. Na konci sedenia 055 sa nachádzala v krypte pod Vilou Cassalanter spolu s družinou a plánovala s ňou nájsť bezpečný úkryt.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: po preskúmaní krypty a nájdení zmlúv pokračovala s družinou únikovou trasou cez zaplavené tunely a dostala sa s ňou do stôk. Na konci sedenia sledovali najčerstvejšie stopy v snahe nájsť východ.
 
 ## Opis
 
@@ -80,6 +80,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 2nd, 1499 DR:** Družina ju našla omámenú a pripútanú k stoličke. Tristan ju oslobodil z pút a začal ju odvádzať; Vajra si všimla, že nemá Čierny prút. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že po jej odchode z Hlbiny sa prevalilo „Vajrino spiknutie“, Laeral ju obvinila z pokusu o prevrat a ozbrojenci ju neskôr prenasledovali. Uviedla tiež, že ju ukrývali shadar-kaiovia z Temného úsvitu. Od nich zachytila informáciu o Plameni temnoty a možnom pláne privolať avatara Shar. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- **Marpenoth 2nd, 1499 DR:** Preskúmala 31 zmlúv nájdených v skrytej schránke v krypte Cassalanterovcov. Rozpoznala zmluvu Victora a Amalie a následne zmluvu s menom Bronwyn. Družina potom pokračovala s Vajrou únikovou trasou cez zaplavené tunely a dostala sa do stôk. [Sedenie 056](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+
 ## Otvorené otázky
 
 - Čo spôsobilo útok na Čiernoprútovu vežu?
@@ -101,3 +103,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)

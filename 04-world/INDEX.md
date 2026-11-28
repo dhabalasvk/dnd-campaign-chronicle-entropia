@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 205 riadkov, 29 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
-- `items.md` - 224 riadkov, 24 záznamov
+- `items.md` - 261 riadkov, 28 záznamov
 - `lore.md` - 288 riadkov, 10 záznamov
 - `hlbina.md` - 79 riadkov, 7 záznamov
 
@@ -56,8 +56,10 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Náboženstvá a božstvá | lore.md | 149-189 | Tvrdenie Koritha Iskena |
 | Obyvatelia a spoločenské pomery | hlbina.md | 14-19 |  |
 | Oceľový prsteň | items.md | 115-123 | Nájdený družinou; ďalší osud neznámy |
+| Okovaná kožená zbroj majstra prevlekov +1 | items.md | 253-261 | Družina ju našla u Victora; ďalší stav … |
 | Organizácia, ktorá vyslala Uriama | factions.md | 16-25 | Potvrdené; existencia; názov a identita… |
 | Pravidlá používania mágie | hlbina.md | 29-32 |  |
+| Prsteň ochrany | items.md | 244-252 | Družina ho našla u Victora; ďalší stav … |
 | Rod Cassalanterovcov a historické väzby na rod Thannovcov | lore.md | 142-148 | Tvrdenie a Gorimove spomienky; časť inf… |
 | Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
 | Seldarinský chrám | locations.md | 128-133 | Potvrdené |
@@ -68,7 +70,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
 | Stoky pod Hlbinou | locations.md | 163-169 | Potvrdené; vstup a viacero podzemných p… |
 | Stratená nevinnosť | locations.md | 184-191 | Tvrdenie; existencia a poloha neznáme, … |
-| Strieborný kalich z krypty Cassalanterovcov | items.md | 216-224 | Ďalší stav neznámy. |
+| Strieborný kalich z krypty Cassalanterovcov | items.md | 216-225 | Ďalší stav neznámy. |
 | Strieborný prsteň z vraku Spelljammeru | items.md | 161-170 | Družina ho našla vo vraku Spelljammeru … |
 | Strieborný roh | items.md | 124-132 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 87-95 | V držbe družiny podľa Gorimovho zápisu |
@@ -89,6 +91,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Zdroje | lore.md | 276-288 |  |
 | Zlodejský cech | factions.md | 174-184 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
+| Zmluvy s diablom z krypty Cassalanterovcov | items.md | 226-234 | 31 vyplnených dokumentov nájdených; ďal… |
 | Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 34-42 | Darovaný družine; ďalší stav neznámy |
 | Zvitok kúzla Vyčerpanie | items.md | 25-33 | Darovaný družine; ďalší stav neznámy |
 | Zívajúci portál | locations.md | 87-93 | Potvrdené |
@@ -101,3 +104,4 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Šedé ruky | factions.md | 77-86 | Potvrdené; existencia a základné postav… |
 | Štvrte a významné miesta | hlbina.md | 33-61 |  |
 | Železná Balorova lebka | items.md | 69-77 | Družina ju odniesla do Čiernoprútovej v… |
+| Žezlo panovania | items.md | 235-243 | Družina ho našla u Victora; ďalší stav … |
