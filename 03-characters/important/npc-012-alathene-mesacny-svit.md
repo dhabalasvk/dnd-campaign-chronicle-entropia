@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** Po útoku davu na jej vilu ju družina osobne stretla. V sedení 052 súhlasila, že poskytne dočasný úkryt družine a Vajre, ak sa ju podarí zachrániť. Výmenou požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí; družina súhlasila.
+- **Posledný známy stav:** V sedení 052 súhlasila, že poskytne dočasný úkryt družine a Vajre, ak sa ju podarí zachrániť, výmenou za preverenie skutočného osudu jej predka Vanraka v Podhorí. Podľa dôveryhodných informácií od Diany sa v Marpenoth 3rd, 1499 DR ukrývala v miestnosti pod svätyňou Selune; smerovala k nej skupina dvanástich votrelcov. Družina sa rozhodla zachrániť ju.
 
 ## Opis
 
@@ -16,6 +16,7 @@
 - Dav ju obviňoval z paktovania sa so zlom, no Gorim nezaznamenal žiadne konkrétne dôkazy ani podrobnosti obvinenia. Samotné obvinenie preto nie je potvrdením jej konania.
 - Podľa Uriamovho rozprávania pochádza z rodu, ktorého predok Vanrak pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Ide o Uriamovo podanie rodinnej histórie, nie o nezávisle overené skutočnosti.
 - Podľa Gorimovho pozorovania Alathene nejavila záujem o dianie v meste a pôsobila, akoby väčšinu času trávila doma. Gorimova domnienka, že útok mohol súvisieť s majetkom, nebola potvrdená.
+- Diana v sedení 059 informovala družinu, že Alathene je najstaršou a najvernejšou služobníčkou Selune a ukrýva sa v miestnosti pod svätyňou v skutočnom svete. K miestnosti postupuje skupina dvanástich votrelcov; podľa Diany ich postup Selune dokáže iba spomaľovať. Tieto informácie sú dôveryhodné.
 
 ## Interakcie s družinou
 
@@ -37,6 +38,7 @@
 ## Časová os
 
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- **Marpenoth 3rd, 1499 DR:** Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť. [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 
 ## Otvorené otázky
 
@@ -49,6 +51,7 @@
 ## Zdroje
 
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- [Sedenie 059 – Selunine skúšky](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 
 - [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)

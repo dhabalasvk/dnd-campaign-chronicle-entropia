@@ -2,12 +2,14 @@
 
 - **ID:** thread-014
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina súhlasila, že pre Alathene preverí skutočný osud jej dávneho predka Vanraka v Podhorí. Pátranie sa ešte nezačalo. V sedení 055 Vajra sprostredkovala informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar, ktorý má pôsobiť v Hlbine. Gorim uvažoval, či by ním nemohol byť Vanrak.
+- **Posledný známy stav:** Družina súhlasila, že pre Alathene preverí skutočný osud jej dávneho predka Vanraka v Podhorí; pátranie po Vanrakovi sa ešte nezačalo. V sedení 059 sa družina dozvedela od Diany, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a postupuje k nej dvanásť votrelcov. Tieto informácie sú dôveryhodné a družina sa rozhodla Alathene zachrániť. V sedení 055 Vajra sprostredkovala informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar, ktorý má pôsobiť v Hlbine. Gorim uvažoval, či by ním nemohol byť Vanrak.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 Alathene požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Družina s požiadavkou súhlasila. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
   - Caladorn uviedol, že z Hlbinského hradu vedie tajná šachta do Podhoria. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
+  - Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť; pátranie po Vanrakovom osude zostáva nevykonané. [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 
 - **Tvrdenia a domnienky:**
   - Podľa Uriamovho rozprávania Vanrak, predok Alathene, pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Ide o Uriamovo podanie rodinnej histórie, nie o nezávisle overené skutočnosti. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
@@ -24,4 +26,4 @@
 
 - **Zdroje:** [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
-- [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+- [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
