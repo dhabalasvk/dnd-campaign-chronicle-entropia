@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutý); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Počas boja vo Vile Cassalanter ho Tristan zrazil na zem a Kalten ho omráčil. Victoro prežil; na konci sedenia bol v bezvedomí a v moci družiny.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Po udalostiach vo Vile Cassalanter a v rodinnej krypte sa Victoro naposledy nachádzal pred sochou Asmodea, pred ktorou pokľakol a požiadal o výmenu družiny za návrat svojich detí. Jeho ďalší osud nie je známy.
 
 ## Opis
 
@@ -18,6 +18,10 @@ Poloelf. Hlava rodu Cassalanterovcov a manžel Amalie.
 - Podľa Gorimovej spomienky sa spolu s Amaliou zúčastnil recepcie na Kolbišti triumfu. Na recepcii sa pohybovali vo vlastnej spoločnosti.
 - Gorim uviedol, že rod Cassalanterovcov patrí medzi staré a najbohatšie zakladateľské rody Hlbiny. Informáciu o ich nedávnom takmer krachu považoval za povesť; následné opätovné zbohatnutie bolo jeho pozorovaním a interpretáciou.
 - Spojenie rodu Cassalanterovcov so sledovaným vozom je iba Gorimovou domnienkou; erb na voze nebol jednoznačne identifikovaný.
+
+- Victoro uviedol, že jeho najstarší syn Oswaldo sa po dlhšej chorobe premenil na reťazového diabla. Tvrdil, že ďalšie dve deti, Terencio a Elzerina, zomreli a po smrti sa v dome prejavovali ako duchovia. Podľa jeho výpovede boli on a Amalia prekliati a duše detí ich opustili. Ide o Victoroove tvrdenia, ktoré družina nezávisle neoverila.
+- Victoro tvrdil, že Corylus Thann Cassalanterovcom sľúbil návrat detí, ak budú poslúchať, a hrozil im večným utrpením detí v pekle, ak odmietnu spolupracovať. Tvrdil tiež, že Corylus ich oslovil až po Oswaldovej premene a smrti ďalších detí. Tieto tvrdenia nie sú nezávisle potvrdené.
+- Victoro poprel, že by on alebo niektorý z jeho predkov uzavrel pakt s diablami. Neskôr však pred sochou Asmodea pokľakol a požiadal ju, aby si vzala družinu výmenou za návrat jeho detí. Gorim usúdil, že Victoro rodinný príbeh zatajil a uzavrel pakt s peklom; ide o Gorimovu domnienku.
 
 ## Vzťahy a väzby
 
@@ -38,9 +42,11 @@ Poloelf. Hlava rodu Cassalanterovcov a manžel Amalie.
 
 - **Marpenoth 2nd, 1499 DR:** Družina ho našla vo Vile Cassalanter s Čiernym prútom; pokúsil sa uniknúť a privolať posily. Výsledok konfliktu nie je známy. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
+- **Marpenoth 2nd, 1499 DR:** Victoro družine rozprával o kliatbe, osude svojich detí a údajnom zapojení Corylusa Thanna. Neskôr doviedol družinu do rodinnej krypty a pokľakol pred sochou Asmodea, ktorú požiadal o výmenu družiny za návrat detí. Jeho ďalší osud nie je známy. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+
 ## Zdroje
 
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
-- [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
+- [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [Sedenie 054 – Victoroove bachorky](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)

@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Počas boja vo Vile Cassalanter ju Tristan zrazil na zem a neskôr ju družina využila ako rukojemníčku pri vyjednávaní. Na konci konfliktu zostala v bezvedomí; jej ďalší stav nie je známy.
+- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: Počas boja vo Vile Cassalanter ju Tristan zrazil na zem a neskôr ju družina využila ako rukojemníčku pri vyjednávaní. Kalten ju prebral k vedomiu a spolu s Victoro a Vajrou sa presunula do rodinnej krypty. Jej ďalší osud po udalostiach v krypte nie je známy.
 
 ## Opis
 
@@ -17,6 +17,8 @@
 
 - Podľa Gorimovej spomienky sa spolu s Victorem zúčastnila recepcie na Kolbišti triumfu. Na recepcii sa pohybovali vo vlastnej spoločnosti.
 - Má s Victorom dvoch synov a jednu dcéru; mená detí nie sú známe.
+
+- Victoro uviedol, že s Amaliou mali tri deti: najstaršieho Oswalda a ďalšie dve deti, Terencia a Elzerinu. Tvrdil, že Oswaldo sa premenil na reťazového diabla a Terencio s Elzerinou zomreli a po smrti sa v dome prejavovali ako duchovia. Tieto informácie pochádzajú z Victoroovej výpovede a nie sú nezávisle overené.
 
 ## Vzťahy a väzby
 
@@ -31,9 +33,11 @@
 - **Marpenoth 2nd, 1499 DR:** Družina ju našla s Victorom vo Vile Cassalanter. Zaútočila na Gorima kúzlom piateho stupňa; jeho účinku odolal. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 - **Marpenoth 2nd, 1499 DR:** Počas boja ju Tristan zrazil na zem a družina ju využila ako rukojemníčku. Na konci konfliktu zostala v bezvedomí. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
+- **Marpenoth 2nd, 1499 DR:** Kalten ju prebral k vedomiu. Spolu s Victoro a Vajrou sa presunula do rodinnej krypty pod Vilou Cassalanter; jej ďalší osud nie je známy. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+
 ## Zdroje
 
 - [Sedenie 052 – Operácia Vajra sa začína](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
 
 - [Sedenie 051 – Únoscom na stope](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
-- [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
+- [Sedenie 053 – Boj o Vilu Cassalanter](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [Sedenie 054 – Victoroove bachorky](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)

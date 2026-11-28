@@ -2,7 +2,7 @@
 
 - **ID:** thread-012
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina našla Vajru vo Vile Cassalanter a v sedení 053 ju úspešne zachránila. Kalten získal fyzický Čierny prút od Victora Cassalantera a odovzdal ho Vajre; jej stav sa po prevzatí viditeľne zlepšil. Victoro a Amalia boli vyradení a služobníctvo sa vzdalo. Victoro zostal v moci družiny.
+- **Posledný známy stav:** Družina našla Vajru vo Vile Cassalanter a v sedení 053 ju zachránila. Kalten jej odovzdal Čierny prút, totožný s Palicou Khelbena Arunsuna; v sedení 054 Gorim vrátil do prúta duše dávnych nositeľov a obnovil jeho moc. Vajrin stav sa viditeľne zlepšil. Victoro a Amalia sa prebrali; Victoro rozprával o kliatbe a osude svojich detí a doviedol družinu do rodinnej krypty, kde pokľakol pred sochou Asmodea.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 družina prenikla do Vily Cassalanter a našla Vajru omámenú a pripútanú k stoličke. Tristan preťal jej putá a začal ju odvádzať. Vajra si uvedomila, že nemá Čierny prút, a chcela ho ísť hľadať. Jej bezpečné vyslobodenie z vily nie je potvrdené. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -14,6 +14,8 @@
 
   - V sedení 053 družina porazila obrancov Vily Cassalanter. Victoro a Amalia boli vyradení a služobníctvo sa vzdalo. Kalten získal fyzický Čierny prút od Victora a odovzdal ho Vajre; po jeho prevzatí sa jej stav viditeľne zlepšil. Victoro prežil, no zostal v moci družiny. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
+- V sedení 054 Victoro tvrdil, že jeho najstarší syn Oswaldo sa premenil na reťazového diabla a ďalšie deti, ďalšie dve deti, zomreli a po smrti sa prejavovali v dome ako duchovia. Tvrdil, že Corylus Thann im sľúbil návrat detí výmenou za poslušnosť a hrozil im večným utrpením detí v pekle. Tieto informácie nie sú nezávisle overené. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
+- Gorim usúdil, že Victoro uzavrel pakt s peklom. Victoro predtým poprel, že by on alebo jeho predkovia uzavreli takýto pakt; jeho pokľaknutie pred sochou Asmodea a prosba o výmenu družiny za návrat detí sú potvrdeným konaním, no skutočná povaha prípadnej zmluvy zostáva neznáma. [Sedenie 054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 - **Tvrdenia a domnienky:**
   - Gorim usúdil, že voz mohol patriť Cassalanterovcom, a obchodník pripustil, že erb na ňom by mohol byť ich. Erb však nebol jednoznačne identifikovaný a vlastníctvo voza ani účasť rodiny na únose nie sú potvrdené. [Sedenie 051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md)
   - Podľa Astris je Zlodejský cech jednou z posledných nepodrobených organizácií v Hlbine a jeho vodcom je legendami opradený Xanathar. Nie je známe, či sa mal stretnutia zúčastniť. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
@@ -24,10 +26,10 @@
 
   - Victoro počas vyjednávania uviedol, že Vajru potrebuje na záchranu svojich detí. Dal najavo, že mu na deťoch záleží viac než na Amalii a bol by ochotný ju obetovať. Dôvod potreby Vajry ani pravdivosť jeho vysvetlenia nie sú nezávisle potvrdené. Gorimov záver, že Victoro bol do udalostí zapletený pod hrozbou vydierania, zostáva jeho domnienkou. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
-- **Možné stopy / ďalšie kroky:** Pokračovať v pátraní po Vajre a preveriť Vilu Cassalanter. Zistiť, kto zaútočil na stretnutie a či má rod Cassalanterovcov s únosom alebo vozom nejakú súvislosť.
+- **Možné stopy / ďalšie kroky:** Preveriť Victoroove tvrdenia o únose Vajry, deťoch Cassalanterovcov a úlohe Corylusa Thanna; zistiť, čo sa deje v rodinnej krypte a aký je Victoroov ďalší osud. Zistiť, kto zaútočil na stretnutie a či má rod Cassalanterovcov s únosom alebo vozom nejakú súvislosť.
 
-- **Otvorené otázky:** Kto a prečo odviezol Vajru do Vily Cassalanter? V akom stave sa nachádza a prečo sa podľa Kaltenovho kúzla nehýbala? Je rod Cassalanterovcov zapojený do jej únosu? Bola Vajra na stretnutí? Bola osobou, ktorú útočníci odniesli? Kto útok zorganizoval a kto sa ho zúčastnil? Kto vedie Zlodejský cech a zúčastnil sa Xanathar stretnutia? Je Thann skutočne novým lordom veliteľom stráží a gardy? Aký je jeho vzťah k útoku? Kto je možným donášačom v Zlodejskom cechu?
+- **Otvorené otázky:** Čo sa skutočne stalo s deťmi Cassalanterovcov a aká bola úloha Corylusa Thanna? V akom stave sa nachádza a prečo sa podľa Kaltenovho kúzla nehýbala? Je rod Cassalanterovcov zapojený do jej únosu? Bola Vajra na stretnutí? Bola osobou, ktorú útočníci odniesli? Kto útok zorganizoval a kto sa ho zúčastnil? Kto vedie Zlodejský cech a zúčastnil sa Xanathar stretnutia? Je Thann skutočne novým lordom veliteľom stráží a gardy? Aký je jeho vzťah k útoku? Kto je možným donášačom v Zlodejskom cechu?
 
 - **Súvisiace záznamy:** [Vajra Safahr](../../03-characters/major/npc-010-vajra-safahr.md); [Vila Cassalanter](../../04-world/locations.md#vila-cassalanter); [Victoro Cassalanter](../../03-characters/important/npc-052-victoro-cassalanter.md); [Amalia](../../03-characters/minor/npc-053-amalia.md); [Astris Všetečná](../../03-characters/minor/npc-024-astris-vsetecna.md); [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Zlodejský cech](../../04-world/factions.md#zlodejský-cech); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 
-- **Zdroje:** [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
+- **Zdroje:** [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [051](../../01-source-sessions/051-08.06.2022-Unoscom_na_stope.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
