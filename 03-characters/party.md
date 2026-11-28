@@ -11,7 +11,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Známe vybavenie:** Prsteň voľnej akcie (*Ring of Free Action*), ktorý Gorim vlastnil už pred začiatkom kampane (potvrdené používateľom 27. 11. 2026); Žezlo štyroch mesiacov, ktoré získal v Pokladnici hviezd v sedení 059. Gorim sa na žezlo naviazal a ukončil tým svoje naviazanie na Rubín bojového mága. [Sedenie 059](../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 - **Známe väzby:** Ulkoria Kameňodreň je podľa zistenia počas rozhovoru jeho vzdialenou príbuznou; jej predkovia podľa Gorimovho zápisu siahajú až do Halagaru.
 - **Klan:** Podľa sedenia 027 Gorim po odchode z veže v Háde myslel na svoj mŕtvy klan; zápis neuvádza podrobnosti.
-- **Démonická podoba:** V sedení 034 sa Gorim premenil na démonickú bytosť, ktorú zápis nazýva „Marilith“, a v tejto podobe bojoval; v sedení 035 bol ešte v démonickej podobe a využil jej vrodenú schopnosť teleportácie. Zápisy neuvádzajú, ako sa premenil ani ako dlho podoba trvá, ani to, či ide o druh tvora alebo o podobu NPC Marilith (npc-036).
+- **Démonická podoba:** Gorim sa pomocou kúzla *True Polymorph* premieňa na démonickú bytosť označovanú ako „Marilith“. V tejto podobe bojoval v sedení 034 a v sedení 035 využil jej vrodenú schopnosť teleportácie.
 - **Poznámka k perspektíve:** Vety v prvej osobe sa vzťahujú na Gorimove činy, pozorovania, myšlienky a názory. Jeho domnienky sa nesmú zamieňať za potvrdené fakty.
 
 ## Kalten
@@ -20,6 +20,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Pôvod:** Spolu s Tristanom prišiel na Faerûn zo sveta Asterion.
 - **Božstvo:** Je paladinom Lamiusa, boha z panteónu Asterionu. Lamius na Faerûne neexistuje.
 - **Známe väzby a udalosti:** Navštívil Sieň spravodlivosti v Hlbine, chrám Tyra, aby hľadal rozhrešenie za svoje činy od vstupu do Barovie a preveril Thalazarovu povahu. V jeho obojručnom meči bola usídlená esencia Xanaria. Po tom, ako sa meč napil krvi porazeného démona, prebudil sa ako Asperius; jeho premena z Xanaria nastala po tomto napití. Gorim identifikoval jeho nové vlastnosti ako vlastnosti Svätého pomstiteľa. Pri audiencii v sedení 046 Iggwilv uviedla, že meč má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
+- **Odolnosti a zraniteľnosti:** V dôsledku oživenia temnými entitami v predchádzajúcej kampani má Kalten zraniteľnosť voči ohnivému zraneniu a odolnosť voči chladnému zraneniu. V sedení 023 sa prejavil aj praktický dôsledok jeho odolnosti voči chladu.
 - **Známe vybavenie:** Kubickú bránu odovzdal Vajre Safahr ako kráľovský dar. Neskôr sa do jeho obojručného meča presunula esencia Xanaria; po napití sa krvi démona sa z Xanaria stal Asperius. Pozri [register predmetov](../04-world/items.md#kaltenov-meč-asperius).
 - **Pegas:** V sedeniach 027 a 028 Kalten privolal pegasa (v 028 označeného ako nebeský). V 027 sa zviera v riedkom vzduchu nedokázalo udržať vo vzduchu, v 028 družinu na chrbte prenášalo.
 - **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
@@ -41,9 +42,16 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - Kalten a Tristan pochádzajú z Asterionu, sveta s odlišným panteónom bohov.
 - Podrobnejšie osobné príbehy, ciele, schopnosti, vzťahy a inventár sa doplnia, keď ich zachytia ďalšie zápisy alebo ich používateľ výslovne potvrdí.
 
+## Požehnania a neobvyklé dary
+
+- **Corellonovo požehnanie (*Blessing of Wound Closure*):** Po odchode z Myth Eithne nám honosne odetý elf udelil požehnanie označené ako *Blessing of Wound Closure*. Pri príprave na audienciu v sedení 046 sme ho označili za požehnanie od Corellona Larethiana. Ide o jedno a to isté požehnanie, nie o dve samostatné udalosti.
+- **Požehnanie silou všetkých elfích bohov:** Umierajúca elfská kňažka sa nás dotkla, požehnala nám silou všetkých elfích bohov a následne zomrela. Konkrétne účinky tohto požehnania nie sú známe.
+- **Tashin bozk:** Pri lúčení v Hlbine pobozkala Tasha (Iggwilv) každého člena družiny na líce. Jeho prípadné magické alebo iné účinky nie sú známe.
+
 ## Zdroje
 
 - [001](../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
+- [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
 - [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - [008](../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
@@ -51,6 +59,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
 - [017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md](../01-source-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)
 - [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
+- [023](../01-source-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md)
 - [027](../01-source-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)
 - [028](../01-source-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)
 - [031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md](../01-source-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)
@@ -58,6 +67,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
 - [038](../01-source-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)
 - [040](../01-source-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)
+- [045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md](../01-source-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)
 - [046](../01-source-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md)
+- [048-14.05.2022-Vrele_uvitanie_v_Hlbine.md](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.
