@@ -20,6 +20,8 @@
 
 - V sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí, na pätnástom obzore. Podľa jej slov sa tam viaceré výpravy služobníkov Selune nedostali; družina jej povedala o tajnej ceste z Hlbinského hradu aspoň do desiateho obzoru. Alathene varovala pred meniacimi sa chodbami, nemožnosťou magického premiestňovania a Halasterom a jeho učeníkmi. Ide o jej vlastné informácie a tvrdenia. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
+- V sedení 061 Alathene opísala družine Podhorie až po osemnásty obzor. Podľa jej informácií sa na osemnástom obzore nachádza Vanrakova skaza a Chrám noci. Informácie o jednotlivých obzoroch sú jej podaním. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
 ## Interakcie s družinou
 
 - **Marpenoth 3rd, 1499 DR:** Družina ju našla v laboratóriu, kde sa pokúšala privolať avatara Selune. Po vyjednávaní súhlasila, že od pokusu upustí, ak družina prisahá, že zastaví avatara Shar. Po zničení laboratória sa ujala vychudnutého muža nájdeného v truhlici. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
@@ -54,6 +56,8 @@
 - Aký je skutočný rozsah a povaha rodinnej histórie spojenej s Vanrakom?
 
 ## Zdroje
+
+- [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 - [Sedenie 060 – Vyjednávanie s Alathene a Lorinthom](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 

@@ -171,9 +171,24 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Chrám noci
 
 - **Stav:** Potvrdené používateľom 28. 11. 2026; poloha Chrámu noci je v Podhorí
-- **Popis:** Chrám noci sa nachádza v Podhorí. Vajra si v sedení 057 nesprávne spomenula, že starý chrám Selune, ktorý vypálil Vanrak, stál v tejto časti Hlbiny. Podľa jej spomienky sa pod chrámom nachádzala Pokladnica hviezd a na mieste bývalého chrámu si rod Mesačný svit postavil vilu; tieto ďalšie podrobnosti zostávajú jej spomienkou a legendou, nie nezávisle potvrdenými skutočnosťami. Alathene v sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí, na 15. obzore. [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+- **Popis:** Chrám noci sa nachádza v Podhorí. Vajra si v sedení 057 nesprávne spomenula, že starý chrám Selune, ktorý vypálil Vanrak, stál v tejto časti Hlbiny. Podľa jej spomienky sa pod chrámom nachádzala Pokladnica hviezd a na mieste bývalého chrámu si rod Mesačný svit postavil vilu; tieto ďalšie podrobnosti zostávajú jej spomienkou a legendou, nie nezávisle potvrdenými skutočnosťami. Alathene v sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí; správna poloha je na 18. obzore (potvrdené používateľom 28. 11. 2026). [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 - **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
-- **Zdroje:** [057](../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+- **Zdroje:** [057](../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [061](../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
+
+## Podhorie
+
+- **Stav:** Potvrdené miesto; opis obzorov sprostredkovaný Alathene
+- **Popis:** Rozsiahle podzemie pod Hlbinou, ku ktorému vedie vstup v Zívajúcom portáli a tajná cesta z Hlbinského hradu. Alathene v sedení 061 opísala prvých osemnásť obzorov; podľa jej informácií sa na osemnástom obzore nachádza Vanrakova skaza a Chrám noci. Podrobnosti o osídlení, tvoroch a pomeroch jednotlivých obzorov sú jej podaním, nie nezávisle overenými skutočnosťami.
+- **Súvisiace záznamy:** [Hlbina](hlbina.md); [Hlbinský hrad](#hlbinský-hrad); [Chrám noci](#chrám-noci); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [007](../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md); [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [061](../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
+## Dom mesiaca
+
+- **Stav:** Potvrdené
+- **Popis:** Veľký chrám Selune v Hlbine, neďaleko Vily mesačný svit. Má štyri poschodia a výšku približne 25 metrov; je postavený z čierneho granitu s bielym obložením a zlatými vežičkami. Na južnej strane má veľké portálové dvere. Chrám je otvorený návštevníkom a podľa Gorimovho pozorovania ho navštevuje veľa obyvateľov. Predstavenou chrámu je Naneatha Suaril.
+- **Súvisiace záznamy:** [Naneatha Suaril](../03-characters/important/npc-057-naneatha-suaril.md); [Hlbina](hlbina.md); [Žezlo štyroch mesiacov](items.md#žezlo-štyroch-mesiacov)
+- **Zdroje:** [Sedenie 061](../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 ## Brechajúci démon
 

@@ -225,12 +225,21 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Zmluvy s diablom z krypty Cassalanterovcov
 
-- **Stav:** 31 vyplnených dokumentov nájdených; ďalší stav neznámy
-- **Držiteľ / umiestnenie:** Odovzdané Vajre na preskúmanie; ďalšie umiestnenie neznáme
+- **Stav:** 31 vyplnených dokumentov nájdených; Bronwynina zmluva odovzdaná Naneathe Suaril; stav ostatných dokumentov neznámy
+- **Držiteľ / umiestnenie:** Bronwynina zmluva je v držbe Naneathy Suaril; umiestnenie ostatných zmlúv nie je známe
 - **Známe účinky alebo vlastnosti:** Dokumenty sú formulármi zmlúv s diablom. Na podpis bolo potrebné uviesť meno a podpísať krvou. Obsahujú mená a písomné záväzky; ich magická účinnosť ani platnosť nie sú potvrdené.
-- **Pôvod a história:** Družina našla v skrytej schránke 31 vyplnených zmlúv. Vajra rozpoznala zmluvu Victora a Amalie, ktorá podľa textu zaväzuje obetovať Asmodeovi duše ich potomkov výmenou za život v dostatku. Následne našla zmluvu s menom Bronwyn, ktorá podľa textu sľubuje odovzdať Asmodeovi to, čo dostane od priateľov do úschovy. Družina usúdila, že by to mohlo súvisieť so Svendom; jeho meno však v zmluve podľa zápisu nie je.
+- **Pôvod a história:** Družina našla v skrytej schránke 31 vyplnených zmlúv. Vajra rozpoznala zmluvu Victora a Amalie, ktorá podľa textu zaväzuje obetovať Asmodeovi duše ich potomkov výmenou za život v dostatku. Následne našla zmluvu s menom Bronwyn, ktorá podľa textu sľubuje odovzdať Asmodeovi to, čo dostane od priateľov do úschovy. Družina usúdila, že by to mohlo súvisieť so Svendom; jeho meno však v zmluve podľa zápisu nie je. V sedení 061 družina odovzdala Bronwyninu zmluvu Naneathe Suaril, predstavenej Domu mesiaca, a požiadala ju o pomoc pri nájdení Bronwyn.
 - **Súvisiace záznamy:** [Rod Cassalanterovcov](lore.md#rod-cassalanterovcov-a-historické-väzby-na-rod-thannovcov); [Bronwyn](../03-characters/important/npc-002-bronwyn.md); [Svend Halfdanson](../03-characters/minor/npc-038-svend-halfdanson.md); [Pakt Cassalanterovcov a osud ich detí](../06-campaign/threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md); [Bronwynina zmluva s Asmodeom a záchrana Svenda](../06-campaign/threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md)
-- **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
+- **Zdroje:** [056](../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md); [061](../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
+## Prekliata dýka od Cassalanterovcov
+
+- **Stav:** Odovzdaná Naneathe Suaril na zničenie; výsledok neznámy
+- **Držiteľ / umiestnenie:** Naneatha Suaril, Dom mesiaca (posledný známy držiteľ)
+- **Známe účinky alebo vlastnosti:** Družina ju označila za prekliatu. Presný typ, účinky ani pôvodnejší držiteľ nie sú známe.
+- **Pôvod a história:** Kalten ju v sedení 061 odovzdal Naneathe Suaril so žiadosťou, aby ju chrám zničil. Nie je potvrdené, či sa to podarilo.
+- **Súvisiace záznamy:** [Naneatha Suaril](../03-characters/important/npc-057-naneatha-suaril.md); [Dom mesiaca](locations.md#dom-mesiaca)
+- **Zdroje:** [Sedenie 061](../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 ## Žezlo panovania
 

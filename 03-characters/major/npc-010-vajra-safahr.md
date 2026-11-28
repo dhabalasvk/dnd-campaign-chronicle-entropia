@@ -12,6 +12,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 
 ## Známe informácie
 
+- V sedení 061 dostala družina list podpísaný jej menom a s pozvaním na stretnutie U Trollej lebky o jednej v noci. List priniesol chlapec, ktorý uviedol, že ho asi pred polhodinou dostal od neznámej ženy. Na pečati nebol zvláštny symbol. Tristan na liste zachytil slabú vôňu Vajrinho parfumu. Autorstvo listu ani totožnosť ženy nie sú potvrdené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
 - Po návrate fyzického Čierneho prúta sa jej stav viditeľne zlepšil. Kalten jej ho odovzdal po skončení boja vo Vile Cassalanter. [Sedenie 053](../../01-source-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)
 
 - Zasiahla do boja na druhom poschodí Čiernoprútovej veže.
@@ -52,6 +54,10 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Eleint 24th, 1499 DR:** Dohodla sa s družinou na zabezpečení vybavenia pre cestu do Hádu a informovala ju, že Beatry si vzali ľudia pracujúci pre jedného zo zahalených lordov. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 - **Eleint 25th, 1499 DR:** Podľa Uriamových informácií bola predvolaná na audienciu k Laeral Striebrorukej. [Sedenie 020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)
 
+## Interakcie s družinou
+
+- **Marpenoth 3rd, 1499 DR:** Družina dostala list podpísaný Vajriným menom s pozvaním na stretnutie U Trollej lebky o jednej v noci. List doručil chlapec, ktorý ho mal od neznámej ženy; Tristan na ňom zachytil slabú vôňu Vajrinho parfumu. Pravosť listu ani Vajrina účasť na plánovanom stretnutí nie sú potvrdené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
 ## Vzťahy a väzby
 
 - **Elminster:** Družina si všimla ich familiárny vzťah; jeho povaha nie je potvrdená.
@@ -87,6 +93,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 - **Marpenoth 3rd, 1499 DR:** Podľa Trillasa odišla v noci z Vily mesačný svit niečo zariadiť a mala sa vrátiť najneskôr počas tejto noci. Ide o Trillasovo sprostredkované hlásenie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
+- **Marpenoth 3rd, 1499 DR:** Družina dostala list podpísaný jej menom s pozvaním na stretnutie U Trollej lebky; jeho autorstvo zostalo neoverené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
 ## Otvorené otázky
 
 - Čo išla Vajra v noci zariadiť a kedy sa vráti do Vily mesačný svit?
@@ -97,6 +105,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - Aké sú presné okolnosti povstania, smrti Samarka a Vajrinho zajatia?
 
 ## Zdroje
+
+- [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 - [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
