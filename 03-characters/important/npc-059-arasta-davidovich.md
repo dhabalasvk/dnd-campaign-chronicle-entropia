@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 069 (meno na podstavci sochy)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju priamo videla v Chrámu Lolth v Hlbinskej hore, v znetvorenej pavúčej podobe na vysokej časti steny. Jej vlasy zaútočili na gardistov a tí sa rozpustili. Družina s ňou nekomunikovala.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju priamo videla v Chrámu Lolth v Hlbinskej hore, v znetvorenej pavúčej podobe na vysokej časti steny. Jej vlasy zaútočili na gardistov a tí sa rozpustili. Počas boja proti Šedým rukám a ich spojencom zasiahla proti nepriateľom družiny. Po boji s družinou komunikovala a súhlasila, že zastaví útoky svojich služobníkov na pozície Hlbiňanov.
 
 ## Opis
 
@@ -17,7 +17,9 @@ Keptolo ju opísal ako veľkňažku Lolth, ktorú bohyňa premenila na obrovskú
 - **Tvrdenie Keptola:** Arastina nenávisť sa obrátila proti obyvateľom podzemia, najmä mužom. Keptolo uviedol, že ho nedokázala zabiť, a preto ho spútala. Tvrdil tiež, že neskôr začala páriť s tvormi žijúcimi v podzemí a tak vznikli pavúkoidi, ktorých sú tam tisíce.
 - **Tvrdenie Keptola:** Arasta má dúpä v najväčšom chráme Lolth a v posledných stáročiach ho opúšťa len zriedkakedy. Keptolo sa domnieval, že nové vedenie Hlbiny ju chce zneužiť, nie zabiť. Družina tieto informácie nezávisle neoverila.
 - **Pozorovanie družiny v sedení 074:** Arasta sa nachádzala vysoko na stene veľkej sály Chrámu Lolth v znetvorenej pavúčej podobe. Jej predĺžené vlasy obmotali gardistov, ktorí sa následne rozpustili. Nemagické šípy a šípky jej podľa Gorimovho pozorovania nedokázali ublížiť; Gorim usúdil, že je voči nemagickým zraneniam imúnna, no jej skutočné odolnosti neboli overené.
-- **Neznáme:** Nie je známe, či Keptolovo rozprávanie presne opisuje Arastinu minulosť ani pôvod pavúkoidov. Družina s Arastou priamo nehovorila a jej ďalšie schopnosti ani úmysly nie sú známe.
+- **Pozorovanie družiny v sedení 075:** Arasta sa zapojila do boja proti Šedým rukám a ich spojencom. Po boji družine povedala, že nemôže opustiť chrám, pretože musí udržiavať zatvorenú trhlinu do medzipriestoru. Podľa jej vysvetlenia to, čo družina považovala za kokón, je v skutočnosti trhlina vedúca do priestoru medzi svetmi, kde sa nachádza armáda Entropie. Arasta uviedla, že trhlina vznikla dávno počas jej zúrivého besnenia. Ide o jej vlastné vysvetlenie; družina pôvod ani cieľ trhliny nezávisle neoverila.
+- **Potvrdené konanie v sedení 075:** Arasta súhlasila s Kaltenovou požiadavkou, aby zastavila útoky svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup; obrancovia to krátko nato oslavovali.
+- **Neznáme:** Nie je známe, či Keptolovo rozprávanie presne opisuje Arastinu minulosť ani pôvod pavúkoidov. Skutočný pôvod a vlastnosti trhliny neboli nezávisle overené.
 
 ## Interakcie s družinou
 
@@ -33,13 +35,14 @@ Družina sa v sedení 072 dozvedela o Araste z Keptolovho rozprávania a rozhodl
 
 ## Postoj k družine
 
-**Neznámy.** Arasta s družinou nekomunikovala a nijako na ňu nereagovala; jej postoj k družine zostáva neznámy.
+**Nedôverčivý.** Po boji sa na družinu pozerala nedôverčivo a nevraživo, no bola ochotná sa s ňou rozprávať. Napriek výhradám súhlasila so zastavením útokov svojich služobníkov na pozície Hlbiňanov. Hodnotenie postoja vychádza z jej správania v sedení 075.
 
 ## Časová os
 
 - **Marpenoth 4th, 1499 DR (5.10.1499):** Družina našla v starej drowskej strážnici zvyšky sochy s menom Arasta Davidovich a nápisom „Zradkyňa“. [Sedenie 069](../../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
 - **Marpenoth 4th, 1499 DR (5.10.1499):** Keptolo družine porozprával svoju verziu Arastinej minulosti, premeny a súčasného pôsobenia v Hlbinskej hore. Družina Arastu vtedy nevidela a jeho tvrdenia neoverila. [Sedenie 072](../../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
-- **Marpenoth 5th, 1499 DR:** Družina Arastu uvidela v Chrámu Lolth v Hlbinskej hore v znetvorenej pavúčej podobe. Jej vlasy obmotali gardistov a tí sa rozpustili. Družina sa rozhodla zaútočiť na Šedé ruky, aby jej naznačila, že stojí na jej strane; priamy kontakt s Arastou nenadviazala. [Sedenie 074](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
+- **Marpenoth 5th, 1499 DR:** Družina Arastu uvidela v Chrámu Lolth v Hlbinskej hore v znetvorenej pavúčej podobe. Jej vlasy obmotali gardistov a tí sa rozpustili. Družina sa rozhodla zaútočiť na Šedé ruky, aby jej naznačila, že stojí na jej strane. [Sedenie 074](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
+- **Marpenoth 5th, 1499 DR:** Arasta zasiahla proti Šedým rukám a ich spojencom. Po boji vysvetlila družine, že musí udržiavať zatvorenú trhlinu do medzipriestoru, a súhlasila so zastavením útokov svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup. [Sedenie 075](../../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)
 
 ## Otvorené otázky
 
@@ -48,9 +51,11 @@ Družina sa v sedení 072 dozvedela o Araste z Keptolovho rozprávania a rozhodl
 - Kde sa Arasta v súčasnosti nachádza a aký je jej skutočný stav?
 - Sú pavúkoidi skutočne jej potomkami a ide o tie isté tvory, ktoré opísal Kansaldi?
 - Aké plány má nové vedenie Hlbiny vo vzťahu k Araste?
+- Aký je skutočný pôvod a cieľ trhliny, ktorú Arasta udržiava?
 
 ## Zdroje
 
 - [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
 - [Sedenie 072 – Keptolove rozprávanie a dary](../../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 - [Sedenie 074 – Dohoda s Dragomirom](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
+- [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)

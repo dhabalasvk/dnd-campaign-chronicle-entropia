@@ -15,12 +15,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Helm of Brilliance
 
-- **Stav:** Posledný známy držiteľ Tristan; aktuálny stav neznámy
-- **Držiteľ / umiestnenie:** Tristan
-- **Známe účinky alebo vlastnosti:** Prilba mu umožňuje zosielať kúzla. Počas boja v podzemí Čiernoprútovej veže ju použil na zoslanie steny ohňa.
+- **Stav:** Zničená
+- **Držiteľ / umiestnenie:** Zničená počas boja v Chrámu Lolth; už nemá držiteľa
+- **Známe účinky alebo vlastnosti:** Prilba mu umožňuje zosielať kúzla. Počas boja v podzemí Čiernoprútovej veže ju použil na zoslanie steny ohňa. V sedení 075 počas boja v Chrámu Lolth uvoľnila svoju zostávajúcu energiu v explózii a bola zničená.
 - **Pôvod a história:** V dostupných zápisoch neuvedené.
 - **Súvisiace záznamy:** [Tristan – prehľad družiny](../03-characters/party.md); [Čiernoprútova veža](locations.md#čiernoprútova-veža)
-- **Zdroje:** [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); používateľovo upresnenie z 24. 11. 2026
+- **Zdroje:** [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [075](../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md); používateľovo upresnenie z 24. 11. 2026
 
 ## Zvitok kúzla Vyčerpanie
 
