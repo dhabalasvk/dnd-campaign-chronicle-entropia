@@ -70,3 +70,4 @@ Družina Agralaka napokon stretla v jeho veži a porazila ho. Gorim po jeho rozp
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
