@@ -48,7 +48,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 
 ## Požehnania a neobvyklé dary
 
-- **Corellonovo požehnanie (*Blessing of Wound Closure*):** Po odchode z Myth Eithne nám honosne odetý elf udelil požehnanie označené ako *Blessing of Wound Closure*. Pri príprave na audienciu v sedení 046 sme ho označili za požehnanie od Corellona Larethiana. Ide o jedno a to isté požehnanie, nie o dve samostatné udalosti.
+- **Corellonovo požehnanie (*Blessing of Wound Closure*):** Po odchode z Myth Eithné nám honosne odetý elf udelil požehnanie označené ako *Blessing of Wound Closure*. Pri príprave na audienciu v sedení 046 sme ho označili za požehnanie od Corellona Larethiana. V sedení 071 sme ho odovzdali Keptolovi; požehnanie zregenerovalo jeho telo a družina oň prišla. Už ho nemáme. [Sedenia 002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md), [071](../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 - **Požehnanie silou všetkých elfích bohov:** Umierajúca elfská kňažka sa nás dotkla, požehnala nám silou všetkých elfích bohov a následne zomrela. Konkrétne účinky tohto požehnania nie sú známe.
 - **Tashin bozk:** Pri lúčení v Hlbine pobozkala Tasha (Iggwilv) každého člena družiny na líce. Jeho prípadné magické alebo iné účinky nie sú známe.
 

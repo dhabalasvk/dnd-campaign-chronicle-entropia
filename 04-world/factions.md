@@ -77,12 +77,13 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 ## Šedé ruky
 
 - **Stav:** Potvrdené; existencia a základné postavenie podľa Gorimovho zápisu
+- **Iné označenie:** Šedé plášte.
 - **Účel:** Bojovníci, ktorí podľa Gorimovho zápisu priamo podliehajú Vajre Safahr.
-- **Vedenie a členovia:** Vajra Safahr bola ich nadriadenou podľa informácií zaznamenaných Gorimom. Patrina Velikovna počas vypočúvania v sedení 049 tvrdila, že po zmiznutí Vajry prevzala velenie nad Šedými rukami. Jej tvrdenie nebolo nezávisle overené. Kansaldi Ohnivé oko, ktorého družina v sedení 018 poznala ako Billeasa, je príslušníkom Šedých rúk. V sedení 070 uviedol, že sa zúčastnil prieskumnej akcie v Hlbinskej hore; ďalšie zloženie ani vnútorná štruktúra jednotky nie sú známe.
-- **Vzťahy a väzby:** Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou.
-- **Vzťah k družine:** Družina ich videla pri príchode do Čiernoprútovej veže. Pri Tajuplných tajomstvách si Gorim všimol podobnosť sivej látky s látkou na ich plášťoch; táto podobnosť sama osebe nespája útočníkov so Šedými rukami. V sedení 018 družinu zadržali pre mŕtvoly zanechané v dome sklárskeho majstra, odobrali jej zbrane a odviezli ju na vypočúvanie do Čiernoprútovej veže. Billeas, jeden z príslušníkov, sa pokúsil presvedčiť svojho nadriadeného, aby družinu neviezol za Vajrou. Gorim si všimol odtrhnutý kus Billeasovho plášťa a vyslovil domnienku o možnom spojení niektorých príslušníkov s Uriasom; toto spojenie nie je potvrdené. V sedení 020 Uriam informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo, zajali Agralaka a odviedli ho do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o Uriamovu správu; družina sa operácie nezúčastnila. V sedení 070 Kansaldi uviedol, že jeho skupina dostala rozkaz preskúmať podzemie Hlbinskej hory. Tvrdil, že pred vyslaním Šedých rúk do najnebezpečnejších miest boli do tunelov po desiatkach až stovkách posielaní radoví gardisti; ide o jeho výpoveď, ktorú družina neoverila.
+- **Vedenie a členovia:** Vajra Safahr bola ich nadriadenou podľa informácií zaznamenaných Gorimom. Patrina Velikovna počas vypočúvania v sedení 049 tvrdila, že po zmiznutí Vajry prevzala velenie nad Šedými rukami. Jej tvrdenie nebolo nezávisle overené. Kansaldi Ohnivé oko, ktorého družina v sedení 018 poznala ako Billeasa, je príslušníkom Šedých rúk. V sedení 070 uviedol, že sa zúčastnil prieskumnej akcie v Hlbinskej hore. V sedení 048 družina narazila pri Čiernoprútovej veži na šesťčlenný oddiel Šedých plášťov vedený ženou; väčšinu tvorili ľudia, medzi členmi bol elf a drakorodený a dvaja členovia boli mágovia a jeden z nich sa premenil na veľkého medveďa. Mená členov ani širšie vedenie frakcie nie sú známe.
+- **Vzťahy a väzby:** Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou. Označenia Šedé ruky a Šedé plášte označujú tú istú frakciu.
+- **Vzťah k družine:** Nepriateľský. Družina ich videla pri príchode do Čiernoprútovej veže. Pri Tajuplných tajomstvách si Gorim všimol podobnosť sivej látky s látkou na ich plášťoch; táto podobnosť sama osebe nespája útočníkov so Šedými rukami. V sedení 018 družinu zadržali pre mŕtvoly zanechané v dome sklárskeho majstra, odobrali jej zbrane a odviezli ju na vypočúvanie do Čiernoprútovej veže. Billeas, jeden z príslušníkov, sa pokúsil presvedčiť svojho nadriadeného, aby družinu neviezol za Vajrou. Gorim si všimol odtrhnutý kus Billeasovho plášťa a vyslovil domnienku o možnom spojení niektorých príslušníkov s Uriasom; toto spojenie nie je potvrdené. V sedení 020 Uriam informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo, zajali Agralaka a odviedli ho do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o Uriamovu správu; družina sa operácie nezúčastnila. V sedení 048 oddiel Šedých plášťov zaútočil na družinu po tom, čo odmietla nechať sa odviesť k Vajre a žiadala, aby Vajru priviedli k nej. V sedení 070 Kansaldi uviedol, že jeho skupina dostala rozkaz preskúmať podzemie Hlbinskej hory. Tvrdil, že pred vyslaním Šedých rúk do najnebezpečnejších miest boli do tunelov po desiatkach až stovkách posielaní radoví gardisti; ide o jeho výpoveď, ktorú družina neoverila.
 - **Otvorené otázky:** Aké úlohy plnia, aká je ich početnosť a aký je presný vzťah ich velenia k Čiernoprútovej veži? Je Patrina skutočne ich novou veliteľkou? Bol Billeasov odtrhnutý plášť akokoľvek spojený s Uriasom, alebo išlo o náhodnú okolnosť?
-- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [018](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [018](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
 ## Šedá sila
 
@@ -150,16 +151,6 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 - **Vzťah k družine:** Po neúspešnom rokovaní Ruago prikázal svojim spoločníkom zaútočiť (sedenie 033). V sedení 034 skupina bojovala proti družine v hostinci; Ruago zmizol.
 - **Otvorené otázky:** Kto skupinu poslal a ako sa k nej Illithidi dostali? Čo sa stalo s Ruagom po zmiznutí? Mala skupina Dráp pri sebe?
 - **Zdroje:** [033](../01-source-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [034](../01-source-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md](../01-source-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)
-
-## Šedé plášte
-
-- **Stav:** Potvrdené; existencia frakcie a jej ozbrojeného oddielu
-- **Účel:** Neznámy.
-- **Vedenie a členovia:** V sedení 048 družina narazila pri Čiernoprútovej veži na šesťčlenný oddiel vedený ženou. Väčšinu tvorili ľudia; medzi členmi bol elf a drakorodený. Dvaja členovia boli mágovia a jeden z nich sa premenil na veľkého medveďa. Mená členov ani širšie vedenie frakcie nie sú známe.
-- **Vzťah k družine:** Nepriateľský. Oddiel zaútočil na družinu po tom, čo odmietla nechať sa odviesť k Vajre a žiadala, aby Vajru priviedli k nej.
-- **Vzťahy a väzby:** Nie je potvrdené spojenie so Šedými rukami ani so Šedou silou; ide o samostatne evidovanú frakciu.
-- **Otvorené otázky:** Aké sú ciele Šedých plášťov, kto ich vedie a aké majú postavenie v Hlbine?
-- **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 
 ## Červené šatky
 

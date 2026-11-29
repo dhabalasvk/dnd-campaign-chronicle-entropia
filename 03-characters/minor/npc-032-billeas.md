@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Billeas
 - **Prvý známy výskyt:** Sedenie 018 (vtedy známy ako Billeas)
-- **Posledný známy stav:** Marpenoth 4th, 1499 DR: Po prebudení uviedol, že ho družina vyslobodila spod vplyvu Aboletha; následne ho vypočula v starej drowskej strážnici. Zostal v jej zajatí; jeho ďalší osud nie je známy.
+- **Posledný známy stav:** Marpenoth 4th, 1499 DR: Družina ho rozviazala, vrátila mu kopiju a Kansaldi ju sprevádzal do stavby s obrazcom hríbu. Jeho ďalší osud po udalostiach v stavbe nie je známy.
 
 ## Opis
 
@@ -19,12 +19,14 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 - Kansaldi tvrdil, že ho Aboleth ovládal natoľko, že nemohol riadiť vlastné telo. Po prebudení tvrdil, že ho družina oslobodila spod vplyvu Aboletha; Aboletha samotného nevidela.
 - Kansaldi uviedol, že rozkaz na prieskum dostali od veliteľa gardy, ktorého označil za Elminstera. Gorim o tomto tvrdení pochyboval; nie je potvrdené, kto rozkaz vydal ani či Kansaldi správne identifikoval jeho pôvodcu.
 - Kansaldi tvrdil, že jeho skupina vstúpila do tunelov z kobiek pod Hlbinským hradom. Uviedol, že pred vyslaním Šedých rúk boli do tunelov po desiatkach až stovkách posielaní radoví gardisti. Ide o jeho výpoveď, ktorú družina nezávisle neoverila.
-- Podľa Kansaldiho boli jeho dvaja zostávajúci druhovia odvedení do neďalekého chrámu, na ktorého dverách bol obrazec hríbu. Nepamätal si, čo sa s nimi dialo vo vnútri. Ich stav a osud nie sú známe.
+- Podľa Kansaldiho boli jeho dvaja zostávajúci druhovia odvedení do neďalekého chrámu, na ktorého dverách bol obrazec hríbu. Nepamätal si, čo sa s nimi dialo vo vnútri. Ich stav a osud nie sú známe. V sedení 071 družine povedal, že mapy podzemia mali pri sebe stopári, ktorých zanechal v chráme; sám by družinu späť k Hlbinskému hradu nedokázal navigovať a mapy by pravdepodobne nevedel prečítať. Družina ich v prehľadaných priestoroch nenašla. [Sedenie 071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
+- Kansaldi potvrdil, že družinu videl pri zatýkaní v meste spolu s ďalšími príslušníkmi, ktorých označil ako Šedé plášte. Ide o synonymné označenie Šedých rúk. Tvrdil, že Laeral žiadala odviesť družinu do Hlbinského hradu a pokyn sprostredkoval vysoko postavený príslušník Šedých rúk; jeho meno odmietol prezradiť. [Sedenie 071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 
 ## Interakcie s družinou
 
 - **Eleint 24th, 1499 DR:** Ako Billeas bol jedným z príslušníkov Šedých rúk, ktorí zadržali družinu a odviezli ju na vypočúvanie do Čiernoprútovej veže. Pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 - **Marpenoth 4th, 1499 DR:** Družina ho stretla v starej drowskej strážnici ako albína s rubínovým okom, počas boja ho premohla a zajala. Časť Scumov zahynula, ďalší unikli do studne. Kalten ho po boji prebral k vedomiu. Kansaldi sa predstavil a poďakoval družine; tvrdil, že ho zachránila pred zotročením Abolethom. Následne odpovedal na jej otázky v Zóne pravdy. [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+- **Marpenoth 4th, 1499 DR:** Kansaldi sprevádzal družinu do stavby s obrazcom hríbu. Uviedol, že mapy podzemia mali pri sebe stopári, ktorých zanechal v chráme. Počas rozhovoru tvrdil, že Laeral žiadala odviesť družinu do Hlbinského hradu a že pokyn sprostredkoval vysoko postavený príslušník Šedých rúk. [Sedenie 071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 
 ## Vzťahy a väzby
 
@@ -53,3 +55,4 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 
 - [Sedenie 018 – Konečne na povrchu a zatknutie](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 - [Sedenie 070 – Boj s Abolethovými otrokmi](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+- [Sedenie 071 – Oslobodenie Keptola](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
