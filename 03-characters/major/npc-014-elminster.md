@@ -79,3 +79,4 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - [Sedenie 082 – Zúčtovanie s Agralakom](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
