@@ -1,45 +1,55 @@
-# Billeas
+# Kansaldi Ohnivé oko
 
 - **ID:** npc-032
 - **Kategória:** minor
-- **Iné mená:** Neznáme
-- **Prvý známy výskyt:** Sedenie 018
-- **Posledný známy stav:** Po príchode okovaného voza k Čiernoprútovej veži jeho ďalší osud nie je známy.
+- **Iné mená:** Billeas
+- **Prvý známy výskyt:** Sedenie 018 (vtedy známy ako Billeas)
+- **Posledný známy stav:** Marpenoth 4th, 1499 DR: Po prebudení uviedol, že ho družina vyslobodila spod vplyvu Aboletha; následne ho vypočula v starej drowskej strážnici. Zostal v jej zajatí; jeho ďalší osud nie je známy.
 
 ## Opis
 
-Príslušník Šedých rúk. Gorim si všimol, že má odtrhnutý kus plášťa.
+Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. Namiesto ľavého oka mal v očnej jamke vložený rubín. V sedení 018 ho družina poznala pod menom Billeas. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
 ## Známe informácie
 
-- Bol prítomný pri prevoze družiny na vypočúvanie do Čiernoprútovej veže.
-- Pokúsil sa presvedčiť svojho nadriadeného, aby družinu neviezol priamo za Vajrou, no jeho návrh nebol prijatý.
-- Gorim si všimol odtrhnutý kus jeho plášťa a vyslovil domnienku, že niektorí príslušníci Šedých rúk môžu pracovať pre Uriasa. Žiadny dôkaz o Billeasovom spojení s Uriasom však zápis neuvádza.
+- Je príslušníkom Šedých rúk. V sedení 018 sa pokúsil presvedčiť svojho nadriadeného, aby družinu neviezol priamo za Vajrou. Gorim si všimol odtrhnutý kus jeho plášťa a vyslovil domnienku, že niektorí príslušníci Šedých rúk môžu pracovať pre Uriasa; spojenie Kansaldiho s Uriasom nie je potvrdené. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- V sedení 070 ho družina spoznala ako albína, s ktorým sa stretla počas zatýkania v sedení 018. Predstavil sa ako Kansaldi Ohnivé oko.
+- Kansaldi uviedol, že bol súčasťou šesťčlennej prieskumnej skupiny vyslanej do podzemia Hlbinskej hory. Ich úlohou bolo vyhľadávať hniezda neznámych pavúčích tvorov a zistiť ich počet a rozšírenie. Tvrdil, že ich mohli byť tisíce.
+- Podľa Kansaldiho skupina narazila na hniezdo Kruthikov a neskôr sa dostala do starej drowskej strážnice, kde ich napadli Su monštrá a Abolethovi splodenci. Skupina bola porazená a zajatá.
+- Kansaldi tvrdil, že ho Aboleth ovládal natoľko, že nemohol riadiť vlastné telo. Po prebudení tvrdil, že ho družina oslobodila spod vplyvu Aboletha; Aboletha samotného nevidela.
+- Kansaldi uviedol, že rozkaz na prieskum dostali od veliteľa gardy, ktorého označil za Elminstera. Gorim o tomto tvrdení pochyboval; nie je potvrdené, kto rozkaz vydal ani či Kansaldi správne identifikoval jeho pôvodcu.
+- Kansaldi tvrdil, že jeho skupina vstúpila do tunelov z kobiek pod Hlbinským hradom. Uviedol, že pred vyslaním Šedých rúk boli do tunelov po desiatkach až stovkách posielaní radoví gardisti. Ide o jeho výpoveď, ktorú družina nezávisle neoverila.
+- Podľa Kansaldiho boli jeho dvaja zostávajúci druhovia odvedení do neďalekého chrámu, na ktorého dverách bol obrazec hríbu. Nepamätal si, čo sa s nimi dialo vo vnútri. Ich stav a osud nie sú známe.
 
 ## Interakcie s družinou
 
-Billeas bol jedným z príslušníkov Šedých rúk, ktorí odviezli družinu na vypočúvanie. Zápis neuvádza, že by s družinou priamo hovoril alebo proti nej osobne zakročil.
+- **Eleint 24th, 1499 DR:** Ako Billeas bol jedným z príslušníkov Šedých rúk, ktorí zadržali družinu a odviezli ju na vypočúvanie do Čiernoprútovej veže. Pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Marpenoth 4th, 1499 DR:** Družina ho stretla v starej drowskej strážnici ako albína s rubínovým okom, počas boja ho premohla a zajala. Časť Scumov zahynula, ďalší unikli do studne. Kalten ho po boji prebral k vedomiu. Kansaldi sa predstavil a poďakoval družine; tvrdil, že ho zachránila pred zotročením Abolethom. Následne odpovedal na jej otázky v Zóne pravdy. [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
 ## Vzťahy a väzby
 
-- **Šedé ruky:** Billeas je ich príslušníkom.
-- **Neznámy nadriadený:** Billeas sa ho pokúsil presvedčiť, aby družinu neviezol za Vajrou. Jeho meno ani ďalšie údaje nie sú známe.
+- **Šedé ruky:** Kansaldi je ich príslušníkom.
+- **Neznámy nadriadený:** V sedení 018 sa ho pokúsil presvedčiť, aby družinu neviezol za Vajrou. Jeho meno ani ďalšie údaje nie sú známe.
+- **Prieskumná skupina:** Kansaldi uviedol, že do Hlbinskej hory vstúpil s piatimi ďalšími druhmi. Ich totožnosť a osudy nie sú úplne známe.
 
 ## Postoj k družine
 
-**Neznámy** — Zápis opisuje jeho pokus ovplyvniť rozhodnutie nadriadeného, nie však jeho vlastný postoj k družine.
+**Naklonený** — Po prebudení družine poďakoval a ochotne odpovedal na jej otázky. Ide o hodnotenie jeho posledného známeho postoja, nie o potvrdenie formálneho spojenectva. [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
 ## Časová os
 
-- **Eleint 24th, 1499 DR:** Billeas sa zúčastnil prevozu družiny na vypočúvanie do Čiernoprútovej veže. Pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Eleint 24th, 1499 DR:** Ako Billeas sa zúčastnil zadržania družiny a pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- **Marpenoth 4th, 1499 DR:** Družina ho spoznala ako Kansaldiho Ohnivé oko a vypočula; po prebudení tvrdil, že ho oslobodila spod vplyvu Aboletha. Zostal v zajatí družiny. [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
 ## Otvorené otázky
 
-- Aká je jeho presná úloha v Šedých rukách?
-- Prečo sa pokúsil zabrániť tomu, aby družinu odviezli za Vajrou?
-- Má odtrhnutý kus plášťa nejaký význam, alebo išlo o náhodnú okolnosť?
-- Má akékoľvek spojenie s Uriasom?
+- Aké sú ďalšie podrobnosti Kansaldiho úlohy v Šedých rukách?
+- Je jeho domnienka o rozkaze od Elminstera správna, alebo bol oklamaný?
+- Kde sa nachádza chrám s obrazcom hríbu a čo sa stalo s jeho dvoma druhmi?
+- Kto boli ostatní členovia prieskumnej skupiny a aký bol ich osud?
+- Aké je Kansaldiho ďalšie postavenie po zajatí družinou?
 
 ## Zdroje
 
-- [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- [Sedenie 018 – Konečne na povrchu a zatknutie](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- [Sedenie 070 – Boj s Abolethovými otrokmi](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)

@@ -47,7 +47,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-029 | Illina Draslen | important | Sedenie 017 | [Profil](./important/npc-029-illina-draslen.md) |
 | npc-030 | Lorinth | important | Sedenie 018 | [Profil](./important/npc-030-lorinth.md) |
 | npc-031 | Agralak | important | Sedenie 018 (spomenutý) | [Profil](./important/npc-031-agralak.md) |
-| npc-032 | Billeas | minor | Sedenie 018 | [Profil](./minor/npc-032-billeas.md) |
+| npc-032 | Kansaldi Ohnivé oko (Billeas) | minor | Sedenie 018 (vtedy Billeas; meno zistené v sedení 070) | [Profil](./minor/npc-032-billeas.md) |
 | npc-033 | Sorikin | important | Sedenie 022 | [Profil](./important/npc-033-sorikin.md) |
 | npc-034 | Solar Admus | important | Sedenie 024 | [Profil](./important/npc-034-solar-admus.md) |
 | npc-035 | Ssazaram | important | Sedenie 025 | [Profil](./important/npc-035-ssazaram.md) |

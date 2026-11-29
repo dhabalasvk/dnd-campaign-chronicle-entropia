@@ -340,3 +340,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Družina ho prijala od Zlodejského cechu v jednom z jeho neoficiálnych prekladísk. Gorim si ho prehodil cez plecia a použil ho pri zostupe do mora a pohybe pod vodou.
 - **Súvisiace záznamy:** [Gorim – prehľad družiny](../03-characters/party.md#gorim); [Zlodejský cech](factions.md#zlodejský-cech)
 - **Zdroje:** [065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
+
+
+## Kavanova kopija
+
+- **Stav:** V držbe Tristana
+- **Držiteľ / umiestnenie:** Tristan
+- **Známe účinky alebo vlastnosti:** Tristanova primárna zbraň. V sedení 070 po porážke jedného zo Scumov absorbovala jeho životnú energiu. Presný rozsah a ďalšie účinky tohto javu nie sú známe.
+- **Pôvod a história:** Tristan kopiju vlastní počas celej kampane. V sedení 010 do nej na krátky čas prešla esencia Xanaria z rozbitého flakónika; následne z kopije vyletela a usídlila sa v Kaltenovom obojručnom meči. Pôvod kopije a význam jej mena nie sú známe.
+- **Súvisiace záznamy:** [Tristan](../03-characters/party.md#tristan); [Kaltenov meč – Asperius](#kaltenov-meč--asperius); [Scumi](lore.md#scumi)
+- **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
