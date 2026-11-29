@@ -2,7 +2,7 @@
 
 - **ID:** thread-008
 - **Stav:** Otvorená
-- **Posledný známy stav:** Lorinthov zadávateľ zostáva neznámy. V sedení 082 družina porazila Agralaka a oslobodila Elminstera. Agralakovo telo sa rozpadlo, no Elminster vyjadril presvedčenie, že jeho pani ho môže vzkriesiť. Nie je potvrdené, že sa Agralak vráti. Ďalšie pátranie po Lorinthovom zadávateľovi ani postup proti možnému Agralakovu vzkrieseniu nie sú v tomto sedení potvrdené.
+- **Posledný známy stav:** V sedení 083 družina preskúmala Agralakovu knižnicu a grimoár, ktorý obsahuje množstvo kúziel, z ktorých mnohé sú čiernou mágiou. V Agralakovej róbe našla aj magickú tetovaciu ihlicu s tetovaním Krvavá zúrivosť; jej držiteľ po náleze nie je známy. Elminster už v sedení 082 vyjadril presvedčenie, že Agralakova pani ho môže vzkriesiť; nie je potvrdené, že sa Agralak vráti. Lorinthov zadávateľ zostáva neznámy.
 - **Potvrdené udalosti a poznatky:**
   - Družina zničila Prizmatickú stenu, porazila Agralaka a oslobodila Elminstera. Agralakovo telo sa rozpadlo; zostali po ňom hábit a kniha, ktorú získal Gorim. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
   - Elminster po prebudení uviedol, že Agralak sa ho pokúšal ovládnuť a získať jeho znalosti. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
@@ -16,6 +16,8 @@
 - Beatry v sedení 080 poskytla družine informácie o Agralakovi a rozmiestnení nepriateľského velenia v troch vežiach Hlbinského hradu. Uviedla, že Agralak potrebuje na velenie armády ľudí schopných samostatne myslieť, pretože sám nie je taktik. Družina jej výpoveď prijala ako dôveryhodnú. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
   - Družina v sedení 080 vstúpila do veže, v ktorej sa podľa Beatry ukrýva Agralak; s Agralakom sa však do konca sedenia nestretla. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
   - Tristan počas prieskumu najvyššieho podlažia veže uvidel Agralaka a Elminstera v magickej kopule. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál a kopula bola napájaná naružovelým práškom. Družina sa s Agralakom priamo nestretla a účel rituálu nepozná. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+  - V sedení 083 družina našla v Agralakovej róbe magickú tetovaciu ihlicu, ktorá po hodine zlaďovania vytvorí tetovanie Krvavá zúrivosť. Gorim zaznamenal jej účinky; družina sa nerozhodla, kto ju bude používať. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
+  - Agralakova kniha, ktorú Gorim získal v sedení 082, je jeho magickým grimoárom a obsahuje množstvo kúziel, z ktorých mnohé sú čiernou mágiou. Gorim uvažoval, že ich prepisom by rozšíril svoju zbierku kúziel, no nemal na to čas. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 - **Tvrdenia a domnienky:**
   - Elminster vyjadril presvedčenie, že Agralak nie je definitívne mŕtvy a jeho pani ho môže vzkriesiť. Agralakova pani je Entropia; samotné vzkriesenie zatiaľ nenastalo a nie je potvrdené. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
   - Patrina Velikovna počas vypočúvania uviedla, že o Agralakovi nič nevie. Ide o jej vyjadrenie, nie o dôkaz o Agralakovej nevine alebo neprítomnosti v meste. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)

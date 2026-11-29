@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa informácií, ktoré Bronwyn poskytla družine, sa Laeral neobjavovala na verejnosti.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: jej aktuálny stav a miesto pobytu zostávajú neznáme. Methrammar pred smrťou tvrdil, že ju zachránil a že je v bezpečí; družina ju však nevidela.
 
 ## Opis
 
@@ -18,6 +18,8 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 - Chcela sa uistiť, že vypustenie entity bolo nešťastnou zhodou okolností, nie úmyselným činom.
 - Na konci audiencie družinu vyzvala, aby pokračovala v pátraní a sledovala Vajru a jej ďalšie kroky.
 - Gorim vnímal medzi Laeral a Vajrou napätie a nedôveru. Ide o jeho pozorovanie, nie potvrdené vysvetlenie ich vzťahu.
+
+- Methrammar pred smrťou tvrdil, že Laeral zachránil pred útočníkmi a že sa k nej nikto nedostal. Jeho slová zazneli v stave silnej straty krvi a blúznenia; jej skutočný stav tým nebol potvrdený. Družina ju po príchode do prijímacej siene zatiaľ neidentifikovala. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
 ## Interakcie s družinou
 

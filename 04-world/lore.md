@@ -395,6 +395,33 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Výprava do Hádu a záchrana moci Čierneho prúta](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
+## Aurinax a Hlbinská pokladnica
+
+- **Stav:** Tvrdenie – informácie sprostredkoval Elminster
+- **Popis:** Elminster identifikoval Aurinaxa ako zlatého draka, ktorý stráži Hlbinskú pokladnicu. Podľa jeho slov sa pokladnica nachádza v starých kobkách pod Hlbinským palácom, ktoré sú súčasťou dávnych trpasličích tunelov. Aurinax podľa Elminstera v minulosti niekedy opúšťal pokladnicu v prestrojení za trpaslíka Baroka Zvonivého kladiva. Mapa nájdená družinou v sedení 083 zobrazuje rozsiahle podzemie s centrálnou miestnosťou označenou menom Aurinax; Elminster ju označil za mapu pokladnice. Družina Aurinaxa zatiaľ nestretla a presnosť mapy neoverila.
+- **Súvisiace záznamy:** [Hlbinská pokladnica](locations.md#hlbinská-pokladnica); [Mapa Hlbinskej pokladnice](items.md#mapa-hlbinskej-pokladnice)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
+## Agaironova palica a ochrana Mythalu
+
+- **Stav:** Tvrdenie – informácie sprostredkoval Elminster
+- **Popis:** Podľa Elminstera sa v Hlbinskej pokladnici nachádza Agaironova palica. Tvrdil, že dotyk draka touto palicou spôsobí, že sa naňho nebude vzťahovať ochrana Mythalu. Uviedol, že túto vlastnosť pozná len hŕstka ľudí a že Corylus Thann túto znalosť odovzdal nepriateľom Hlbiny. Elminster tiež uviedol, že Corylusov titul Ochranca Hlbiny mu môže umožniť prikázať Aurinaxovi, aby palicu vydal; nie je potvrdené, že Corylus taký príkaz vydal alebo palicu získal.
+- **Súvisiace záznamy:** [Aurinax a Hlbinská pokladnica](#aurinax-a-hlbinská-pokladnica); [Corylus Thann](../03-characters/important/npc-051-corylus-thann.md)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
+## Chadvik a predchádzajúca krádež Agaironovej palice
+
+- **Stav:** Tvrdenie – historické rozprávanie Elminstera
+- **Popis:** Elminster rozprával, že Aurinaxov učeň Chadvik v opitosti prezradil tajomstvo ochrany Agaironovej palice. Chadvika uniesli a prinútili ho odhaliť, ako je palica chránená; následne ju ukradli. Aurinax ju neskôr získal späť spolu so skupinou dobrodruhov. Podľa Elminstera sa takáto situácia už v minulosti stala, no okolnosti poznáme iba z jeho rozprávania.
+- **Súvisiace záznamy:** [Aurinax a Hlbinská pokladnica](#aurinax-a-hlbinská-pokladnica); [Agaironova palica a ochrana Mythalu](#agaironova-palica-a-ochrana-mythalu)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
+## Ashardalon a greatwyrmovia
+
+- **Stav:** Tvrdenie – informácie sprostredkoval Elminster; časť založená na legendách
+- **Popis:** Podľa Elminstera bol Ashardalon posadnutý mocou a pohlcoval esencie, aby ju zväčšoval. Po utrpení fatálnych zranení prežil vďaka splynutiu s Balorom. Neskôr opustil Faerûn; podľa legiend je stále nažive a zhromažďuje moc a poklady. Elminster uviedol, že existovali aj ďalší greatwyrmovia, z ktorých niektorých sa podarilo zabiť, a že nie všetci sú zlí alebo túžia po moci; spomenul aj metalické greatwyrmy. Družina tieto informácie nezávisle neoverila.
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)

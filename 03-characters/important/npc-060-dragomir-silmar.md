@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 074
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: senešal a podľa Kansaldiho veliteľ Hlbinského hradu. Po skončení boja s Patrinou súhlasil so stiahnutím svojich vojakov z tunelov do hradu, poskytol družine útočisko v hradných kobkách a prisľúbil dočasne zadržiavať poslov z povrchu. Navrhol ďalší postup proti vedeniu mesta.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: počas operácie v Hlbinskom hrade jeho muži prehľadávali priestory a Dragomir riadil operáciu. Zabezpečil väčšinu dokumentov a predmetov z hlavného veliteľského stanu a poskytol družine oddiel na cestu do paláca.
 
 ## Opis
 
@@ -20,6 +20,8 @@ Starší muž so šedivejúcimi vlasmi a impozantnou postavou, oblečený v plne
 - V sedení 078 sa s družinou stretol po boji s Patrinou. Súhlasil so stiahnutím svojich vojakov z tunelov do hradu a navrhol presun do hradných pivníc a kobiek, kde sa družina aj vojaci môžu zotaviť. Prisľúbil zadržiavať poslov z povrchu, aby získali čas. Poskytol informácie o troch vežiach vojnového štábu a ich strážení. Po tom, čo sa dozvedel o Xanatharových informáciách o Elminsterovi, povedal, že Xanatharovi nemožno dôverovať, no napokon súhlasil, že bude dôverovať úsudku družiny. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 
 - V sedení 079 osobne preveril vraždu v hradných kobkách a vyhlásil, že zavraždenú vojačku ani Solomona nepozná a že nepatria k jeho mužom či ženám. Solomona si odviedol; družina ho odovzdala s požiadavkou, aby ho Dragomir zatkol a postavil pred súd. Dragomir sa následne dozvedel o Sedmokráske od jedného z vojakov a nariadil, aby sa na ňu vypytovali aj velitelia jednotiek. Uviedol, že neznámu ženu niekoľkokrát videl v prítomnosti Corylusa Thanna. Poskytol družine človeka, ktorý poznal hrad a pomáhal pri prieskume. Po uvoľnení vstupnej haly mal podľa dohody s družinou obsadiť čo najväčšiu časť hradu, zabezpečiť vstupnú bránu a zabrániť vstupu Agralakových ľudí. Výsledok týchto plánov nie je známy. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+
+- V sedení 083 sa stretol s družinou po porážke Agralaka. Poďakoval jej za záchranu Elminstera, oznámil, že Corylus Thann unikol z hradu so svojou ochrankou, a uviedol, že jeho muži zaistili väčšinu dokumentov a predmetov z hlavného veliteľského stanu. Podľa Dragomirovej správy Agralak zničil myseľ takmer šesťsto vojakov, približne polovice hradnej posádky. Dragomir následne pridelil družine oddiel vojakov, ktorý ju mal sprevádzať do paláca. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
 ## Interakcie s družinou
 
