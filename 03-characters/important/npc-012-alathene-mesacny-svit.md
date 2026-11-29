@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa nachádzala v laboratóriu pod svätyňou Selune. Po zničení laboratória zostala nažive a ujala sa vychudnutého muža nájdeného v truhlici. Družina sa zaviazala zastaviť avatara Shar a Alathene jej poskytla informácie o ceste do Chrámu noci.
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR prijala pozvanie na večernú poradu v Hlbinskom paláci. Uviedla, že cíti rastúcu moc Rytiera temnoty, a sprostredkovala informáciu o agentoch Shar v Prístavnej štvrti. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Opis
 
@@ -21,6 +21,8 @@
 - V sedení 060 uviedla, že Chrám noci sa nachádza hlboko v Podhorí, na pätnástom obzore. Podľa jej slov sa tam viaceré výpravy služobníkov Selune nedostali; družina jej povedala o tajnej ceste z Hlbinského hradu aspoň do desiateho obzoru. Alathene varovala pred meniacimi sa chodbami, nemožnosťou magického premiestňovania a Halasterom a jeho učeníkmi. Ide o jej vlastné informácie a tvrdenia. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - V sedení 061 Alathene opísala družine Podhorie až po osemnásty obzor. Podľa jej informácií sa na osemnástom obzore nachádza Vanrakova skaza a Chrám noci. Informácie o jednotlivých obzoroch sú jej podaním. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
+- V sedení 085 Alathene prijala pozvanie na večernú poradu v Hlbinskom paláci. Uviedla, že cíti rastúcu moc Rytiera temnoty, a oznámila, že agentov Shar videli na Slimačej ulici v Prístavnej štvrti ešte pred rozruchom, ktorý družina spôsobila v meste. Totožnosť agentov ani ich spojenie so Shadar-kai či Lorinthom nie sú potvrdené. Neskôr priviedla Naneathu Suaril, aby vyšetrila Kaltenov stav. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Interakcie s družinou
 
@@ -47,6 +49,8 @@
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - **Marpenoth 3rd, 1499 DR:** Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť. [Sedenie 059](../../01-source-sessions/059-08.10.2022-Selunine_skusky.md)
 - **Marpenoth 3rd, 1499 DR:** Družina našla Alathene v laboratóriu pod svätyňou Selune. Po rokovaní sa vzdala pokusu privolať avatara Selune a družina prisahala zastaviť avatara Shar. Alathene sa ujala vychudnutého muža nájdeného v truhlici a poskytla družine informácie o Chráme noci v Podhorí. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
+- **Marpenoth 5th, 1499 DR:** Prijala pozvanie na večernú poradu v paláci. Uviedla, že cíti rastúcu moc Rytiera temnoty, a sprostredkovala informáciu o agentoch Shar v Prístavnej štvrti. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Otvorené otázky
 

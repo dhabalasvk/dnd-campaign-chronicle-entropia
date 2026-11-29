@@ -42,6 +42,8 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Laeral sa vôbec neobjavuje na verejnosti. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - **Marpenoth 5th, 1499 DR:** Družina ju našla v Hlbinskom paláci v stave vážneho fyzického a psychického vyčerpania. Pomohla jej vymaniť sa z mentálneho väzenia; Laeral následne uviedla, že ju doň vlákal a jej myseľ otrávil Agralak. Rozhodla sa opäť čeliť hrozbám pre Hlbinu. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
+- **Marpenoth 5th, 1499 DR:** Elminster a Laeral plánovali verejné zhromaždenie na Kolbišti triumfu a následnú poradu predstaviteľov mestských mocenských skupín. Elminster chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+
 ## Otvorené otázky
 
 - Čo presne Laeral vie o vypustenej entite?

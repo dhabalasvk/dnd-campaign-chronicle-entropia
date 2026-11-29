@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. Ďalší vývoj jeho zdravotného stavu nie je známy. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. V ten deň plánoval verejné zhromaždenie na Kolbišti triumfu a následnú poradu predstaviteľov mestských mocenských skupín. Družine oznámil, že jej poskytne vojenskú eskortu a dekrét udeľujúci mu plnú moc. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Opis
 
@@ -60,6 +60,8 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - **Marpenoth 5th, 1499 DR:** Družina zničila bariéru a oslobodila Elminstera. Po prebudení sa s Kaltenovou pomocou postavil a poskytol družine informácie o Agralakovi, Chronepsisovi a Agaironovom Mythale. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 - **Marpenoth 5th, 1499 DR:** Po odpočinku v Hlbinskom paláci sa mu podarilo privolať svoju fajku a poslal Dragomirovi správu so žiadosťou, aby vyslal čo najviac vojakov na zabezpečenie hradu. S Laeral a družinou diskutoval o možných spojencoch a súhlasil s návrhom opätovne sa pokúsiť kontaktovať Mordenkainena. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+
+- Elminster plánoval na večer Marpenoth 5th, 1499 DR verejné zhromaždenie na Kolbišti triumfu a po ňom poradu predstaviteľov mestských mocenských skupín. S Laeral chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. Prisľúbil jej vojenskú eskortu a dekrét udeľujúci mu plnú moc; družina tieto dokumenty a sprievod dostala. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Otvorené otázky
 
