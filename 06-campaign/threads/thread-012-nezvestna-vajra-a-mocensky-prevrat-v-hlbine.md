@@ -156,3 +156,4 @@ V sedení 084 družina pomohla Laeral vymaniť sa z mentálneho väzenia. Laeral
 - [077](../../01-source-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)
 
 - [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
