@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 018 (spomenutý Lorinthom)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Beatry sa Agralak ukrýva v jednej z veží Hlbinského hradu. Družina sa s ním zatiaľ nestretla.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Tristanovho prieskumu sa Agralak nachádzal v magickej kopule na najvyššom podlaží veže spolu s Elminsterom a vykonával nad ním neznámy rituál. Družina s Agralakom priamo nehovorila ani sa s ním nestretla.
 
 ## Opis
 
@@ -17,7 +17,7 @@ Podľa Lorintha prastarý Illithid s veľkou mocou nad mysľou. Ďalší opis ni
 - Lorinth tvrdil, že slaadi slúžia Agralakovi.
 - Podľa Lorintha má Agralak veľkú moc nad mysľou.
 - Lorinth uviedol, že existujú aj ďalší podobní Illithidi, z ktorých každý sa špecializuje na niečo iné, a spoločne majú so svetom nebezpečné plány. Ide o sprostredkované tvrdenie, nie o nezávisle potvrdenú skutočnosť.
-- Družina sa s Agralakom zatiaľ nestretla; informácie o jeho schopnostiach a úlohe pochádzajú od Lorintha.
+- Družina sa s Agralakom priamo nestretla; jeho prítomnosť v kopule a konanie nad Elminsterom sprostredkoval Tristan po prieskume veže. Účel rituálu nie je známy. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
 - Beatry družine oznámila, že Agralak sa ukrýva v najbližšej veži Hlbinského hradu. V ďalších dvoch vežiach sa podľa nej nachádza Corylus Thann a velenie s ďalšími ovládnutými. Beatry vysvetlila, že Agralak potrebuje na velenie armády ľudí schopných samostatne myslieť, pretože sám nie je taktik. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - Uriam v sedení 020 informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo a Agralaka zajali. Podľa Uriama kládol malý odpor a bol eskortovaný do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o sprostredkovanú informáciu; družina sa útoku ani zajatia nezúčastnila. Bronwyn v sedení 048 potvrdila, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade.
 
@@ -44,11 +44,14 @@ Družina sa s Agralakom nestretla. O jeho existencii a údajnej úlohe sa dozved
 - **Marpenoth 3rd, 1499 DR:** Kalten navrhol vyhľadať Agralaka a zničiť ho pre podozrenie, že ovplyvňuje Laeral. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 - **Marpenoth 5th, 1499 DR:** Beatry oznámila družine, že Agralak sa ukrýva v jednej z veží Hlbinského hradu a že v ďalších vežiach sa nachádza Corylus Thann a ovládnuté velenie. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 
+- **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Agralaka v magickej kopule spolu s Elminsterom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; kopula čerpala energiu z naružovelého prášku. Družina sa s Agralakom priamo nestretla. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+
 ## Otvorené otázky
 
 - Je Agralak skutočne pánom slaadov?
 - Je totožný s prastarým bledým Illithidom, ktorého videl Gorim cez Trebbeho oko?
 - Aké sú jeho schopnosti a ciele?
+- Aký bol účel rituálu, ktorý podľa Tristanovho hlásenia vykonával nad Elminsterom?
 - Existujú ďalší Illithidi podobní Agralakovi a aké plány sledujú?
 
 ## Zdroje

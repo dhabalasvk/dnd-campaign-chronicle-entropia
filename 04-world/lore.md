@@ -226,10 +226,24 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 ### Deformovaní humanoidi z prázdnoty
 
 - **Stav:** Domnienka; Gorimova identifikácia tvorov; ich presná totožnosť a súvislosti neznáme
-- **Popis:** V knižnici domu sklárskeho majstra družina narazila na zdeformovaných humanoidov, z ktorých dvaja mali obludné rozmery. Gorim ich identifikoval ako tvory žijúce v prázdnote medzi hviezdami, ktoré boli pritiahnuté do prírodnej sféry a ukotvené v ľuďoch. Podľa jeho poznatkov ich ukotvenie po niekoľkých hodinách zmenilo na monštrá. Zápis nepotvrdzuje, či ide o tú istú skupinu alebo druh ako už známe tvory prázdnoty.
+- **Popis:** V knižnici domu sklárskeho majstra družina narazila na zdeformovaných humanoidov, z ktorých dvaja mali obludné rozmery. Gorim ich identifikoval ako tvory žijúce v prázdnote medzi hviezdami, ktoré boli pritiahnuté do prírodnej sféry a ukotvené v ľuďoch. Podľa jeho poznatkov ich ukotvenie po niekoľkých hodinách zmenilo na monštrá. V sedení 081 družina v Agralakovej veži stretla ďalšieho znetvoreného humanoida podobného tvorovi z domu sklárskeho majstra. Gorim si spomenul na jeho schopnosti: Kolaps vzdialenosti, psychické orby a fázovanie cez tvory a predmety. Podobnosť sama osebe nepotvrdzuje ich spoločný pôvod ani priame spojenie s Agralakom.
 - **Súvisiace záznamy:** [Tvory prázdnoty](factions.md#tvory-prázdnoty); [Aktívne dejové línie](../06-campaign/active-threads.md)
 - **Zdroje:** [014](../01-source-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)
 
+
+## Neznáma rastlinná obluda v Agralakovej veži
+
+- **Stav:** Potvrdené pozorovanie a porážka; totožnosť neznáma
+- **Popis:** V jednej z miestností Agralakovej veže družina našla obrovskú rastlinnú bytosť s lianami, úponkami a tlamou. Útočila na družinu a z jej tlamy vychádzali hnijúce ľudské ostatky; počas boja z nej vyliezli aj ďalšie telá, ktoré sa správali ako nemŕtvi. Po porážke rastliny začal vädnúť aj ostatný porast na poschodí. Družina pri telách našla insignie naznačujúce, že mohli patriť hlbinským vojakom, ich totožnosť však neoverila. Presný druh ani pôvod rastliny nie sú známe. [Sedenie 081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- **Súvisiace záznamy:** [Hlbinský hrad](locations.md#hlbinský-hrad)
+- **Zdroje:** [081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+
+## Larva mág a jeho služobníci
+
+- **Stav:** Gorimova identifikácia podľa jeho znalostí; presná totožnosť a pôvod tvorov nie sú nezávisle overené
+- **Popis:** V alchymistickom laboratóriu Agralakovej veže družina narazila na bledých škratov, ktorých Gorim identifikoval ako nízkych služobníkov splodencov hviezd, a na bytosť označenú ako Larva mág. Gorim uviedol, že Larva mágovia patria k najvyšším kastám splodencov hviezd, ovládajú mocnú mágiu, dokážu útočiť končatinami tvorenými larvami a zaplavovať okolie larvami, z ktorých požierania obetí čerpajú silu. Podľa Gorimových znalostí sú imúnni voči väčšine stavov. Družina porazila služobníkov a Gorim zoslal Vypudenie, ktorým Larva mága a ďalšieho znetvoreného humanoida vyhnal do ich domovskej sféry. Tieto poznatky sú Gorimovou identifikáciou a vysvetlením, nie nezávislým potvrdením pôvodu všetkých tvorov v miestnosti. [Sedenie 081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- **Súvisiace záznamy:** [Deformovaní humanoidi z prázdnoty](#deformovaní-humanoidi-z-prázdnoty); [Hlbinský hrad](locations.md#hlbinský-hrad)
+- **Zdroje:** [081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
 
 ### Mäsovitá bytosť z väzenskej cely
 

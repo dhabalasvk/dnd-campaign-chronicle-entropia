@@ -350,3 +350,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Tristan kopiju vlastní počas celej kampane. V sedení 010 do nej na krátky čas prešla esencia Xanaria z rozbitého flakónika; následne z kopije vyletela a usídlila sa v Kaltenovom obojručnom meči. Pôvod kopije a význam jej mena nie sú známe.
 - **Súvisiace záznamy:** [Tristan](../03-characters/party.md#tristan); [Kaltenov meč – Asperius](#kaltenov-meč--asperius); [Scumi](lore.md#scumi)
 - **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+
+
+## Naružovelý prášok
+
+- **Stav:** V držbe družiny; posledný známy držiteľ a umiestnenie sú rozdelené medzi Gorima a Kaltenovo Vrece beztiaže.
+- **Držiteľ / umiestnenie:** Gorim vzal približne dve libry prášku. Ďalší plný mech s približne 50 kilogramami uložil Kalten do Vreca beztiaže.
+- **Známe účinky alebo vlastnosti:** Podľa Gorimovho odhadu ide o koncentrovaný zdroj magickej energie, ktorý by sa dal použiť pri rozsiahlych rituáloch. Gorim usúdil, že prášok umiestnený v blízkosti aktívneho magického efektu môže tento efekt začať napájať, preťažiť a zmeniť jeho správanie. Ako príklad uviedol Silovú klietku. Tieto vlastnosti neboli experimentálne overené.
+- **Pôvod a história:** Prášok družina našla v alchymistickom laboratóriu a susednej miestnosti v Agralakovej veži. Podľa Gorimovho odhadu mal mech s približne 50 kilogramami hodnotu až 100 000 zlatých; nejde o overenú trhovú cenu. Presný pôvod, zloženie a bezpečný spôsob manipulácie nie sú známe.
+- **Súvisiace záznamy:** [Hlbinský hrad](locations.md#hlbinský-hrad); [Agralak](../03-characters/important/npc-031-agralak.md)
+- **Zdroje:** [081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
