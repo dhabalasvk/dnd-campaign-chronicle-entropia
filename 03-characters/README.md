@@ -75,6 +75,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-057 | Naneatha Suaril | important | Sedenie 061 | [Profil](./important/npc-057-naneatha-suaril.md) |
 | npc-058 | Xanathar | important | Sedenie 063 | [Profil](./important/npc-058-xanathar.md) |
 | npc-059 | Arasta Davidovich | important | Sedenie 069 | [Profil](./important/npc-059-arasta-davidovich.md) |
+| npc-060 | Dragomir Silmar | important | Sedenie 074 | [Profil](./important/npc-060-dragomir-silmar.md) |
 
 ## Pravidlá registra
 

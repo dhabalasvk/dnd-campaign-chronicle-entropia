@@ -26,7 +26,7 @@ Chronologický index udalostí vo svete Entropie. Časová os je rozdelená do s
 - [Marpenoth 2nd, 1499 DR – návrat z Hádu do Hlbiny](dates/1499-marpenoth-02.md)
 - [Marpenoth 3rd, 1499 DR – výstup na vrchol veže Selune a príprava výpravy do Hlbinskej hory](dates/1499-marpenoth-03.md)
 - [Marpenoth 4th, 1499 DR – vstup do podvodných tunelov Hlbinskej hory](dates/1499-marpenoth-04.md)
-- [Marpenoth 5th, 1499 DR – postup k barikáde v Hlbinskej hore](dates/1499-marpenoth-05.md)
+- [Marpenoth 5th, 1499 DR – priechod cez barikádu, stretnutie s Dragomirom a Chrám Lolth](dates/1499-marpenoth-05.md)
 
 ## Pravidlá
 

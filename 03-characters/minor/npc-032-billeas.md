@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Billeas
 - **Prvý známy výskyt:** Sedenie 018 (vtedy známy ako Billeas)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: Kansaldi sprevádzal družinu tunelmi Hlbinskej hory a bojoval po jej boku proti arachnidným tvorom. Na konci sedenia sa družina nachádzala pri barikáde, no ďalší postup ani Kansaldiho neskorší osud nie sú známe.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: Kansaldi bojoval po boku družiny pri barikáde, potom sa s ňou zúčastnil hlásenia Dragomirovi. Dragomir priradil družinu k jednotke dobrovoľníkov smerujúcej do Chrámu Lolth; nie je známe, či Kansaldi vstúpil do chrámu spolu s ňou.
 
 ## Opis
 
@@ -29,6 +29,7 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 - **Marpenoth 4th, 1499 DR:** Kansaldi sprevádzal družinu do stavby s obrazcom hríbu. Uviedol, že mapy podzemia mali pri sebe stopári, ktorých zanechal v chráme. Počas rozhovoru tvrdil, že Laeral žiadala odviesť družinu do Hlbinského hradu a že pokyn sprostredkoval vysoko postavený príslušník Šedých rúk. [Sedenie 071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 
 - **Marpenoth 5th, 1499 DR:** Kansaldi pokračoval s družinou tunelmi Hlbinskej hory, pomáhal pri postupe a zapojil sa do boja proti arachnidným tvorom. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+- **Marpenoth 5th, 1499 DR:** Bojoval po boku družiny pri barikáde a zúčastnil sa hlásenia Dragomirovi. Po pridelení družiny k dobrovoľníckej jednotke smerujúcej do Chrámu Lolth nie je jeho ďalší postup potvrdený. [Sedenie 074](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
 
 ## Vzťahy a väzby
 
@@ -61,3 +62,4 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 - [Sedenie 070 – Boj s Abolethovými otrokmi](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 - [Sedenie 071 – Oslobodenie Keptola](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 - [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+- [Sedenie 074 – Dohoda s Dragomirom](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
