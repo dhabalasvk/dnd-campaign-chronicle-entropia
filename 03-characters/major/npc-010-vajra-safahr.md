@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: dorazila do Hlbinského paláca so Šedými rukami a rozhodla sa osobne viesť zásah proti Corylusovi Thannovi. Aktivovala skrytý vstup do kobiek pod palácom a odišla tam so svojou skupinou. Výsledok zásahu a jej ďalší pobyt nie sú známe. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po zásahu proti Corylusovi Thannovi sa zúčastnila verejného zhromaždenia na Kolbišti triumfu. Počas útoku siedmich ozbrojencov ochránila družinu Spektrálnou stenou pred padajúcim balvanom; následne bola zasiahnutá strelou a upadla do bezvedomia. Po podaní antitoxínu, ktorý poskytol Kalten, sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Opis
 
@@ -44,6 +44,7 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 - Na rokovaní U Trollej lebky predstavila prítomných a zdôraznila prínos družiny pre spoločnú vec. Opätovne navrhla využiť Kráčajúce sochy a prevziať kontrolu nad Čiernoprútovou vežou a lojálnymi Šedými rukami. Navrhla tiež možnosť otvoriť magické väzenie vo veži ako diverziu; družina tento návrh odmietla pre riziko, ktoré by predstavovali väzni. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - V sedení 086 na verejnom zhromaždení oznámila, že Šedé ruky zajali Corylusa Thanna živého. Podľa jej hlásenia väčšinu pascí v podzemí aktivovala už Thannova skupina a Corylus sa dostal takmer až k Aurinaxovi; Vajra a jej čarodeji jeho únikové kúzla zrušili protizaklínadlami. Uviedla, že Corylus ešte nebol vypočúvaný. Zároveň oznámila plán oživiť Kráčajúce sochy, okrem tých obostavaných budovami, a priviesť ich ku Kolbišťu triumfu ako verejnú ukážku moci mesta a potvrdenie jej legitimity ako Čierneho prúta. Ide o Vajrino hlásenie a plán; družina výsledok zásahu ani oživenie sôch priamo nevidela. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- Počas útoku na Kolbišti triumfu zastavila Spektrálnou stenou padajúci balvan, ktorý Chronepsis zhodil na arénu. V následnom boji bola zasiahnutá strelou z ručnej kuše a upadla do bezvedomia. Elminster usúdil, že išlo o jed; po podaní Kaltenovho antitoxínu sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Interakcie s družinou
 
@@ -77,7 +78,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 
 ## Časová os
 
-- **Marpenoth 5th, 1499 DR:** Na verejnom zhromaždení oznámila zajatie Corylusa Thanna živého a predstavila plán verejne ukázať oživené Kráčajúce sochy. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Marpenoth 5th, 1499 DR:** Na verejnom zhromaždení oznámila zajatie Corylusa Thanna živého a predstavila plán verejne ukázať oživené Kráčajúce sochy. Neskôr ochránila družinu Spektrálnou stenou pred padajúcim balvanom a počas útoku bola dočasne vyradená z boja; po podaní antitoxínu sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 
 - **Eleint 19th, 1499 DR:** Zasiahla do boja na druhom poschodí Čiernoprútovej veže a pomohla družine poraziť protivníkov. [Sedenie 003](../../01-source-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)
