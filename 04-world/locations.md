@@ -107,6 +107,13 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 - **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md); [068](../01-source-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [069](../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [074](../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [078](../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 
 
+## Hlbinská pokladnica
+
+- **Stav:** Tvrdenie – poloha a charakteristika podľa Elminstera; družina má mapu označenú ako mapa pokladnice
+- **Popis:** Podľa Elminstera sa nachádza v starých kobkách pod Hlbinským palácom, ktoré sú súčasťou dávnych trpasličích tunelov. Stráži ju zlatý drak Aurinax. Družina v sedení 083 získala mapu rozsiahleho podzemia, ktorú Elminster označil za mapu pokladnice; jej presnosť a úplnosť neoverila.
+- **Súvisiace záznamy:** [Hlbinský palác](#hlbinský-palác); [Aurinax](lore.md#aurinax-a-hlbinská-pokladnica); [Mapa Hlbinskej pokladnice](items.md#mapa-hlbinskej-pokladnice)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
 ## Hlbinská hora
 
 - **Stav:** Potvrdené

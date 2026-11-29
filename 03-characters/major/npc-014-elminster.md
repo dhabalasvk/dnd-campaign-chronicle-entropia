@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina zničila bariéru, porazila Agralaka a oslobodila Elminstera. Elminster sa prebral, s Kaltenovou pomocou vstal a dokázal komunikovať. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý; Kalten ho musel podopierať pri chôdzi. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
 ## Opis
 
@@ -27,6 +27,8 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 - Elminster po prebudení uviedol, že Agralak sa ho pokúšal ovládnuť a získať všetky jeho znalosti. Podľa Elminstera ho Agralak v minulosti premohol až vďaka lsti a mocnému spojencovi Laeral Striebrorukej. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 - Elminster označil Chronepsisa za ďalšieho zo štyroch jazdcov Entropie, greatwyrma a ničivú zbraň v jej službách. O Agaironovom Mythale nad Hlbinou uviedol, že má chrániť mesto pred drakmi a nepustiť ich bližšie ako na míľu od hradieb; pochyboval však o ochrane celej súčasnej Hlbiny a o účinnosti proti greatwyrmovi. Ide o Elminsterove tvrdenia. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 - Elminster odporučil ako prioritu zosadenie Laeral a prevzatie kontroly nad mestom. Možnosť, že Laeral už zomrela, uviedol ako neistú. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+- V sedení 083 zostal po Agralakovej mentálnej manipulácii veľmi slabý. Uviedol, že Agralak sa pokúšal preniknúť do jeho tajomstiev aj do tajomstiev Mystry. Družine vysvetlil, čo vie o Ashardalonovi a greatwyrmoch, o Aurinaxovi, Hlbinskej pokladnici, Agaironovej palici a ochrane Mythalu. Všetky tieto informácie sú Elminsterovým podaním; legendárne a historické udalosti neboli družinou nezávisle overené. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
 ## Interakcie s družinou
 

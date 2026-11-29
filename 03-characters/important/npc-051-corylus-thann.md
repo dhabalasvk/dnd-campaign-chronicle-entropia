@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 020 (spomenutý)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Beatry sa nachádzal v jednej z veží Hlbinského hradu. Beatry uviedla, že dal do jej hlavy vložiť tvora a výslovne zakázal, aby ju ovládol, aby mohla trpieť za údajnú zradu.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Dragomira unikol z Hlbinského hradu spolu so svojou osobnou strážou, keď zistil, že do hradu vstúpili Dragomirovi vojaci. Jeho aktuálne miesto pobytu nie je známe.
 
 ## Opis
 
@@ -24,6 +24,8 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 - V sedení 064 Astris priznala, že s Thannom spolupracovala už mesiace a že ju požiadal, aby vyhľadala družinu a získala si jej dôveru. Podľa Astris jej Thannovi ľudia zinscenovali útok a zabili jej strážcov, aby posilnili dojem, že stojí na strane družiny. Priznala tiež, že Thannovi oznámila miesto stretnutia s Vajrou a Xanatharom. Ide o výpoveď Astris; Thannovo priame zapojenie ani jeho pokyny nie sú nezávisle potvrdené. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 - V sedení 079 Dragomir uviedol, že neznámu ženu, ktorú družina spája so Sedmokráskou a neskôr rozpoznala ako Beatry, niekoľkokrát videl v Corylusovej prítomnosti. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
 - Beatry uviedla, že Corylus dal do jej hlavy vložiť tvora, ktorý jej bránil prezrádzať tajomstvá. Podľa jej výpovede Corylus výslovne zakázal, aby ju tvor ovládol, pretože chcel, aby za údajnú zradu trpela. Beatry zároveň uviedla, že Corylus sa nachádzal v jednej z veží Hlbinského hradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+
+- Dragomir v sedení 083 uviedol, že Corylus po zistení prítomnosti jeho vojakov v hrade okamžite utiekol aj so svojou osobnou strážou. Ide o Dragomirovu správu; družina Corylusov útek priamo nevidela. Elminster zároveň uviedol, že Corylus má titul Ochranca Hlbiny a môže mať právomoc požiadať Aurinaxa o vydanie Agaironovej palice; nie je potvrdené, že tak urobil alebo že palicu získal. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
 ## Interakcie s družinou
 

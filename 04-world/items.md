@@ -362,11 +362,29 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Zdroje:** [081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 
+## Tetovacia ihlica – Krvavá zúrivosť
+
+- **Stav:** Nájdená v Agralakovej róbe; ďalší stav neznámy.
+- **Držiteľ / umiestnenie:** Neznáme. Družina sa rozprávala o tom, ktorý z jej bojovníkov by ju mohol využiť, ale nerozhodla o držiteľovi.
+- **Známe účinky alebo vlastnosti:** Magická ihlica umožňuje po hodine zlaďovania vytvoriť na tele tetovanie Krvavá zúrivosť; ihlica pritom zmizne a po skončení zladenia sa znovu objaví. Tetovanie možno aktivovať desaťkrát medzi dvoma úsvitmi. Pri zásahu útokom spôsobí cieľu 4d6 nekrotického zranenia a nositeľa vylieči o rovnakú hodnotu. Keď nositeľa zasiahne tvor, ktorého vidí, môže použiť jednu aktiváciu na reakčný útok s výhodou.
+- **Pôvod a história:** Gorim ju našiel pripnutú vo vnútornom vrecku Agralakovej róby. Družina sa nedohodla, kto ju bude používať; držiteľ po náleze nie je známy.
+- **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
+## Mapa Hlbinskej pokladnice
+
+- **Stav:** V držbe družiny; posledný známy stav po náleze v sedení 083.
+- **Držiteľ / umiestnenie:** Družina ju vzala z veliteľskej veže Hlbinského hradu; ďalšie umiestnenie nie je známe.
+- **Známe účinky alebo vlastnosti:** Zložená mapa zachytáva rozsiahle podzemie s miestnosťami, chodbami, dverami, nástrahami a poznámkami. Mnohé prvky smerujú k centrálnej miestnosti označenej menom Aurinax.
+- **Pôvod a história:** Družina ju našla založenú v knihe medzi dokumentmi z hlavného veliteľského stanu. Elminster ju identifikoval ako mapu Hlbinskej pokladnice; jej presnosť a úplnosť neboli overené.
+- **Súvisiace záznamy:** [Hlbinská pokladnica](locations.md#hlbinská-pokladnica); [Aurinax](lore.md#aurinax-a-hlbinská-pokladnica)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
 ## Agralakova kniha
 
 - **Stav:** V držbe družiny; posledný známy držiteľ Gorim.
 - **Držiteľ / umiestnenie:** Gorim ju zdvihol po Agralakovej porážke; ďalší stav nie je známy.
-- **Známe účinky alebo vlastnosti:** Agralakova magická kniha, jeho grimoár. Obsah, konkrétne kúzla a ďalšie vlastnosti nie sú známe.
-- **Pôvod a história:** Agralak ju držal v rukách počas rituálu nad Elminsterom. Po Agralakovej porážke a rozpade jeho tela Gorim knihu zdvihol. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Známe účinky alebo vlastnosti:** Agralakova magická kniha, jeho grimoár. Obsahuje množstvo kúziel, z ktorých mnohé sú čiernou mágiou; konkrétne kúzla nie sú zaznamenané.
+- **Pôvod a história:** Agralak ju držal v rukách počas rituálu nad Elminsterom. Po Agralakovej porážke a rozpade jeho tela Gorim knihu zdvihol. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md) V sedení 083 si Gorim prezrel jej obsah a usúdil, že prepis kúziel by výrazne rozšíril jeho zbierku, no nemal na to čas. [Sedenie 083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
 - **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md)
 - **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
