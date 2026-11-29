@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Billeas
 - **Prvý známy výskyt:** Sedenie 018 (vtedy známy ako Billeas)
-- **Posledný známy stav:** Marpenoth 4th, 1499 DR: Družina ho rozviazala, vrátila mu kopiju a Kansaldi ju sprevádzal do stavby s obrazcom hríbu. Jeho ďalší osud po udalostiach v stavbe nie je známy.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: Kansaldi sprevádzal družinu tunelmi Hlbinskej hory a bojoval po jej boku proti arachnidným tvorom. Na konci sedenia sa družina nachádzala pri barikáde, no ďalší postup ani Kansaldiho neskorší osud nie sú známe.
 
 ## Opis
 
@@ -28,6 +28,8 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 - **Marpenoth 4th, 1499 DR:** Družina ho stretla v starej drowskej strážnici ako albína s rubínovým okom, počas boja ho premohla a zajala. Časť Scumov zahynula, ďalší unikli do studne. Kalten ho po boji prebral k vedomiu. Kansaldi sa predstavil a poďakoval družine; tvrdil, že ho zachránila pred zotročením Abolethom. Následne odpovedal na jej otázky v Zóne pravdy. [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 - **Marpenoth 4th, 1499 DR:** Kansaldi sprevádzal družinu do stavby s obrazcom hríbu. Uviedol, že mapy podzemia mali pri sebe stopári, ktorých zanechal v chráme. Počas rozhovoru tvrdil, že Laeral žiadala odviesť družinu do Hlbinského hradu a že pokyn sprostredkoval vysoko postavený príslušník Šedých rúk. [Sedenie 071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 
+- **Marpenoth 5th, 1499 DR:** Kansaldi pokračoval s družinou tunelmi Hlbinskej hory, pomáhal pri postupe a zapojil sa do boja proti arachnidným tvorom. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+
 ## Vzťahy a väzby
 
 - **Šedé ruky:** Kansaldi je ich príslušníkom.
@@ -43,6 +45,8 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 - **Eleint 24th, 1499 DR:** Ako Billeas sa zúčastnil zadržania družiny a pokúsil sa presvedčiť nadriadeného, aby ju neviezol za Vajrou. [Sedenie 018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 - **Marpenoth 4th, 1499 DR:** Družina ho spoznala ako Kansaldiho Ohnivé oko a vypočula; po prebudení tvrdil, že ho oslobodila spod vplyvu Aboletha. Zostal v zajatí družiny. [Sedenie 070](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
+- **Marpenoth 5th, 1499 DR:** Sprevádzal družinu tunelmi Hlbinskej hory a bojoval po jej boku; na konci sedenia sa nachádzali pri barikáde. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+
 ## Otvorené otázky
 
 - Aké sú ďalšie podrobnosti Kansaldiho úlohy v Šedých rukách?
@@ -56,3 +60,4 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 - [Sedenie 018 – Konečne na povrchu a zatknutie](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
 - [Sedenie 070 – Boj s Abolethovými otrokmi](../../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 - [Sedenie 071 – Oslobodenie Keptola](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
+- [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)

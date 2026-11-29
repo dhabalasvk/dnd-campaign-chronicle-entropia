@@ -26,6 +26,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Kontakt so Zariel:** V sedení 040 podľa vlastných slov (sprostredkovaných Gorimom) komunikovala s Kaltenom prostredníctvom hlavy na oltári Zariel; Kalten odolal jej tlaku. Ide o Kaltenovo tvrdenie.
 - **Zmeny vzhľadu:** Po neúspešnom pokuse otvoriť bránu veže v sedení 058 mal tvár neprirodzene bledú a zjazvenú krátermi, pripomínajúcu povrch mesiaca. Zápis zároveň uvádza, že nevrhá tieň a jeho pokožka je chladná ako mŕtvola. Trvalosť zmeny tváre nie je známa. [Sedenie 058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
 
+- **Pavúčí sprievodca:** Po udalostiach v Keptolovom chráme sa Kaltenovi zavŕtal pod kožu na predlaktí malý pavúk, ktorého Keptolo ponúkol ako sprievodcu k povrchu. Kalten s ním dokáže mentálne komunikovať; v sedení 073 ho pavúk navigoval tunelmi a varoval pred pocitom akútneho nebezpečenstva. Keptolo tvrdil, že pavúk bude vnímať okolie Kaltenovými zmyslami; toto sa zatiaľ priamo nepotvrdilo. [Sedenia 072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md), [073](../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+
 ## Gorim – prísaha proti Entropii
 
 - **Marpenoth 3rd, 1499 DR:** Po tom, čo Alathene upustila od pokusu privolať avatara Selune, Gorim jej prisahal, že všetky jeho ďalšie činy budú smerovať k záchrane sveta pred Entropiou a že je za tento cieľ ochotný položiť život. [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)

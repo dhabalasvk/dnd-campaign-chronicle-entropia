@@ -40,3 +40,4 @@
 - Pri ústupe smerom k bývalému brlohu Aboletha družina porazila tvora, ktorého Gorim a Kalten identifikovali ako Skittering Horror. Po návrate do strážnice Gorim identifikoval Keptolove prášky a pasty ako drowské hubové stimulanty a opísal ich účinky a riziká. Družina zostala odpočívať pred ďalším postupom k hradu. [Sedenie 072](../../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 
 Zdroj: [Sedenie 065 – Od zlodejov cez hradby do boja pod hladinou mora](../../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
+- Družina po udalostiach v Keptolovom chráme odpočívala v starej strážnici. Tristan počas dlhého odpočinku držal stráž s pomocou Lektvaru občerstvujúcej hliadky. Noc prebehla pokojne; Gorim a Tristan však v noci pocítili ťažobu po konzumácii krabieho mäsa. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
