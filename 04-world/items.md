@@ -178,12 +178,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Strieborný prsteň z vraku Spelljammeru
 
-- **Stav:** Družina ho našla vo vraku Spelljammeru a Gorim ho identifikoval ako legendárny prsteň neviditeľnosti; družina si ho v sedení 049 vzala späť od Svenda a Tristan sa s ním začal zlaďovať
-- **Držiteľ / umiestnenie:** Tristan (zlaďovanie sa začalo; jeho dokončenie nie je potvrdené)
+- **Stav:** Družina ho našla vo vraku Spelljammeru a Gorim ho identifikoval ako legendárny prsteň neviditeľnosti; družina si ho v sedení 049 vzala späť od Svenda a Tristan sa s ním začal zlaďovať, no v sedení 086 zlaďovanie ukončil
+- **Držiteľ / umiestnenie:** Tristan (zlaďovanie ukončené v sedení 086)
 - **Známe účinky alebo vlastnosti:** Malý strieborný prsteň. Gorim ho identifikoval ako mimoriadne mocný legendárny prsteň neviditeľnosti. Jeho konkrétne účinky ani prípadné použitie družinou nie sú v zápise opísané.
-- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. V sedení 037 ho Gorim identifikoval. Neskôr zostal u Svenda; v sedení 049 si ho družina vzala späť a Tristan sa s ním začal zlaďovať. Nie je potvrdené, že zlaďovanie dokončil.
+- **Pôvod a história:** Družina ho našla v jednej z truhlíc v zabezpečenej miestnosti havarovaného Spelljammeru. V sedení 037 ho Gorim identifikoval. Neskôr zostal u Svenda; v sedení 049 si ho družina vzala späť a Tristan sa s ním začal zlaďovať. V sedení 086 zlaďovanie ukončil.
 - **Súvisiace záznamy:** [Spelljammer nad hostincom Brechajúci démon](lore.md#spelljammer-nad-hostincom-brechajúci-démon); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
-- **Zdroje:** [036](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- **Zdroje:** [036](../01-source-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [086](../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
  
 ## Dráp Revenancera
@@ -364,12 +364,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Tetovacia ihlica – Krvavá zúrivosť
 
-- **Stav:** Nájdená v Agralakovej róbe; ďalší stav neznámy.
-- **Držiteľ / umiestnenie:** Neznáme. Družina sa rozprávala o tom, ktorý z jej bojovníkov by ju mohol využiť, ale nerozhodla o držiteľovi.
+- **Stav:** Tristan sa s ňou v sedení 086 začal zlaďovať; dokončenie zlaďovania nie je potvrdené.
+- **Držiteľ / umiestnenie:** Tristan (zlaďovanie začaté; dokončenie nepotvrdené).
 - **Známe účinky alebo vlastnosti:** Magická ihlica umožňuje po hodine zlaďovania vytvoriť na tele tetovanie Krvavá zúrivosť; ihlica pritom zmizne a po skončení zladenia sa znovu objaví. Tetovanie možno aktivovať desaťkrát medzi dvoma úsvitmi. Pri zásahu útokom spôsobí cieľu 4d6 nekrotického zranenia a nositeľa vylieči o rovnakú hodnotu. Keď nositeľa zasiahne tvor, ktorého vidí, môže použiť jednu aktiváciu na reakčný útok s výhodou.
-- **Pôvod a história:** Gorim ju našiel pripnutú vo vnútornom vrecku Agralakovej róby. Družina sa nedohodla, kto ju bude používať; držiteľ po náleze nie je známy.
+- **Pôvod a história:** Gorim ju našiel pripnutú vo vnútornom vrecku Agralakovej róby. Družina sa po náleze nedohodla na držiteľovi. V sedení 086 Tristan oznámil, že sa s ihlicou začal zlaďovať; dokončenie zlaďovania nie je potvrdené.
 - **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md)
-- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
+- **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md); [086](../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Mapa Hlbinskej pokladnice
 
@@ -394,7 +394,7 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 - **Stav:** V držbe Kaltena ako záloha za Dravenov dlh; nejde o potvrdené vyrovnanie dlhu.
 - **Držiteľ / umiestnenie:** Kalten.
-- **Známe účinky alebo vlastnosti:** V sedení 085 neboli opísané.
+- **Známe účinky alebo vlastnosti:** V sedení 085 neboli opísané. Kalten sa s plášťom začal zlaďovať v sedení 086; dokončenie zlaďovania nie je potvrdené.
 - **Pôvod a história:** Draven v sedení 085 našiel Plášť klamu vo svojom obchode. Kalten si ho prevzal ako zálohu, pretože Draven nemal peniaze na refundáciu skonfiškovaných elixírov. Kalten a Draven podpísali písomný dokument o dlhu; jeho suma nie je uvedená.
 - **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md#kalten); [Draven](../03-characters/minor/npc-026-draven.md)
-- **Zdroje:** [085](../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Zdroje:** [085](../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md); [086](../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)

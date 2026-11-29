@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. V ten deň plánoval verejné zhromaždenie na Kolbišti triumfu a následnú poradu predstaviteľov mestských mocenských skupín. Družine oznámil, že jej poskytne vojenskú eskortu a dekrét udeľujúci mu plnú moc. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. Na verejnom zhromaždení na Kolbišti triumfu sa objavil po boku Laeral a Vajry; Gorimovi pripadal silnejší a istejší než pri oslobodení. Zhromaždenie sa na konci sedenia iba začínalo. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Opis
 
@@ -29,6 +29,8 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 - Elminster odporučil ako prioritu zosadenie Laeral a prevzatie kontroly nad mestom. Možnosť, že Laeral už zomrela, uviedol ako neistú. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 - V sedení 083 zostal po Agralakovej mentálnej manipulácii veľmi slabý. Uviedol, že Agralak sa pokúšal preniknúť do jeho tajomstiev aj do tajomstiev Mystry. Družine vysvetlil, čo vie o Ashardalonovi a greatwyrmoch, o Aurinaxovi, Hlbinskej pokladnici, Agaironovej palici a ochrane Mythalu. Všetky tieto informácie sú Elminsterovým podaním; legendárne a historické udalosti neboli družinou nezávisle overené. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
+- Na začiatku verejného zhromaždenia na Kolbišti triumfu vystúpil na balkón spolu s družinou, Laeral a Vajrou. Gorim pozoroval, že pôsobí silnejšie a istejšie než pri oslobodení z Agralakovej veže. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Interakcie s družinou
 
