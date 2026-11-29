@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 257 riadkov, 36 záznamov
 - `factions.md` - 188 riadkov, 18 záznamov
 - `items.md` - 353 riadkov, 38 záznamov
-- `lore.md` - 367 riadkov, 10 záznamov
+- `lore.md` - 374 riadkov, 10 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -57,7 +57,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
 | Neobvyklé javy | lore.md | 108-124 | Potvrdené; pozorované javy; pôvod a pov… |
-| Nepriateľské entity a hrozby | lore.md | 213-347 | Domnienka; Gorimova identifikácia tvoro… |
+| Nepriateľské entity a hrozby | lore.md | 213-354 | Tvrdenie; Gorimova identifikácia a pozn… |
 | Neznáma veža v Háde | locations.md | 171-177 | Potvrdené; miesto navštívené družinou; … |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Tvrdenie; spomenutá; informácia o absol… |
 | Náboženstvá a božstvá | lore.md | 149-205 | Tvrdenie Koritha Iskena |
@@ -86,7 +86,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 348-354 |  |
+| Súvisiace záznamy | lore.md | 355-361 |  |
 | Tajuplné tajomstvá | locations.md | 149-155 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 215-221 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 177-188 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -101,7 +101,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 355-367 |  |
+| Zdroje | lore.md | 362-374 |  |
 | Zlodejský cech | factions.md | 165-176 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
