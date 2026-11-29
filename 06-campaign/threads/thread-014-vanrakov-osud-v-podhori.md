@@ -24,6 +24,8 @@
 
 - V sedení 063 Kalten zopakoval plán vydať sa do Chrámu temnoty po vyriešení situácie na povrchu. Označenie „Chrám temnoty“ v tomto sedení odkazuje na už známy Chrám noci na osemnástom obzore Podhoria. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
+  - Keptolo v sedení 072 uviedol, že z tunelov pod Hlbinskou horou vedú spojenia do Podtemna a pripustil, že môžu existovať aj prepojenia na Podhorie. Akúkoľvek spoluprácu drowov so Shar odmietol. Ide o Keptolovu výpoveď; konkrétna cesta na Podhorie ani jej súvislosť s Vanrakom nie sú potvrdené. [Sedenie 072](../../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
+
 - **Možné stopy / ďalšie kroky:** Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
 
 - **Otvorené otázky:** Aký bol Vanrakov skutočný osud? Kde sa nachádza alebo čo sa s ním stalo? Čo sa stalo s jeho nasledovníkmi a chrámom Shar?

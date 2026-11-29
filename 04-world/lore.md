@@ -166,9 +166,10 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 
 - **Stav:** Potvrdené
 - **Popis:** Keptolo je boh drowov, mužského pohlavia, spájaný s hedonizmom, rozkošami a telesnými pôžitkami. Jeho symbolom je hríb, ktorý Gorim poznal ako znak plodnosti v drowskej symbolike. Družina ho našla v stavbe s hríbovým symbolom pod Hlbinskou horou, kde bol uväznený levitujúci a kostrovitý, pripútaný povrazcami pripomínajúcimi pavučinu. Po tom, čo mu družina odovzdala Corellonovo požehnanie, jeho telo zregenerovalo a povrazy sa roztrhli.
-- **Tvrdenie Keptola:** Uviedol, že bol na nesprávnom mieste v nesprávnom čase, keď na stavbu dopadla skaza, a že bytosť, ktorá ho uväznila, stále vládne týmto jaskyniam. Tvrdil tiež, že družine pomôže, no k dúpätiu tejto bytosti sa nepriblíži.
-- **Súvisiace záznamy:** [Stavba s obrazcom hríbu](locations.md#stavba-s-obrazcom-hribu); [Corellon Larethian](#corellon-larethian); [Požehnanie „blessing of wound closure“](#požehnanie-blessing-of-wound-closure)
-- **Zdroje:** [071](../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
+- **Tvrdenia Keptola:** V sedení 071 uviedol, že ho uväznila bytosť, ktorá stále vládne týmto jaskyniam, a že družine pomôže, no k dúpätiu tejto bytosti sa nepriblíži. V sedení 072 družine porozprával svoju verziu príbehu Arasty Davidovich, Kearana Morského ducha a Baldalyn. Tvrdil, že Arasta bola veľkňažkou Lolth, ktorú bohyňa premenila na obrovskú pavúčicu a prekliala, aby zacelila škody v Hlbinskej hore. Podľa Keptola Arasta vytvorila pavúkoidov párením s tvormi žijúcimi v podzemí, má dúpä v najväčšom chráme Lolth a nové vedenie Hlbiny ju chce zneužiť. Keptolo tiež identifikoval čierny fazetovaný orb, ktorý družina predtým videla u Maridov, ako jedno z Arastiných očí. Tieto informácie sú jeho výpoveďou a neboli nezávisle overené.
+- **Interakcia s družinou:** V sedení 072 Keptolo ponúkol družine malého pavúka ako sprievodcu na cestu k povrchu. Pavúk sa zavŕtal Kaltenovi pod kožu na predlaktí; Keptolo tvrdil, že umožní mentálnu komunikáciu a bude vnímať okolie Kaltenovými zmyslami. Neskôr družina našla na mieste Keptola strieborný podnos s nápojom, práškom, pastou a odkazom. Keptolo už na mieste nebol; jeho ďalší pohyb nie je známy.
+- **Súvisiace záznamy:** [Stavba s obrazcom hríbu](locations.md#stavba-s-obrazcom-hribu); [Arasta Davidovich](../03-characters/important/npc-059-arasta-davidovich.md); [Hlbinská hora](locations.md#hlbinská-hora); [Corellon Larethian](#corellon-larethian); [Požehnanie „blessing of wound closure“](#požehnanie-blessing-of-wound-closure)
+- **Zdroje:** [071](../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 
 ### Lamius, Tyr, Selune a Shar
 
@@ -300,6 +301,20 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Popis:** Kansaldi uviedol, že úlohou jeho prieskumnej skupiny bolo vyhľadávať hniezda zvláštnych pavúčích tvorov v útrobách Hlbinskej hory a zisťovať ich počet a rozšírenie. Opísal ich ako krížencov človeka, pavúka a mravca s mravčou hlavou a tykadlami. Ich počet odhadoval na tisíce. Družina sa s nimi nestretla; ich presný druh, počet a poloha hniezd nie sú potvrdené.
 - **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Kansaldi Ohnivé oko](../03-characters/minor/npc-032-billeas.md)
 - **Zdroje:** [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+
+### Pavúkoidi v Hlbinskej hore
+
+- **Stav:** Tvrdenie; opis sprostredkovaný Keptolom
+- **Popis:** Keptolo tvrdil, že pavúkoidi vznikli párením Arasty Davidovich s tvormi, ktoré žili v podzemí, a že ich sú v Hlbinskej hore tisíce. Družina sa s nimi v sedení 072 nestretla. Nie je potvrdené, či ide o tie isté tvory, ktoré v sedení 070 opísal Kansaldi ako krížencov človeka, pavúka a mravca.
+- **Súvisiace záznamy:** [Arasta Davidovich](../03-characters/important/npc-059-arasta-davidovich.md); [Neznáme pavúčie tvory v Hlbinskej hore](#neznáme-pavúčie-tvory-v-hlbinskej-hore); [Hlbinská hora](locations.md#hlbinská-hora)
+- **Zdroje:** [072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
+
+### Skittering Horror
+
+- **Stav:** Tvrdenie; identifikácia a opis podľa Gorimových a Kaltenových znalostí
+- **Popis:** Družina sa v tuneloch pod Hlbinskou horou stretla s obrovským hmyzím tvorom, ktorý ju prenasledoval a napadol. Gorim a Kalten ho identifikovali ako Skittering Horror. Podľa ich znalostí ide o hmyz pretvorený skazenou mágiou, ktorý dokáže vyvolať paralyzujúci strach, podkopávať sa a liezť po stenách. Slnečné svetlo ho oslabuje a je zraniteľný voči žiarivým zraneniam. Družina ho porazila; jeho ďalšie vlastnosti neboli overené.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora)
+- **Zdroje:** [072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 
 ### Agralak a jemu podobní Illithidi
 
