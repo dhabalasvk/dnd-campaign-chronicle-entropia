@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: dorazila do Hlbinského paláca so Šedými rukami a rozhodla sa osobne viesť zásah proti Corylusovi Thannovi. Aktivovala skrytý vstup do kobiek pod palácom a odišla tam so svojou skupinou. Výsledok zásahu a jej ďalší pobyt nie sú známe. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po zásahu proti Corylusovi Thannovi sa zúčastnila verejného zhromaždenia na Kolbišti triumfu. Počas útoku siedmich ozbrojencov ochránila družinu Spektrálnou stenou pred padajúcim balvanom; následne bola zasiahnutá strelou a upadla do bezvedomia. Po podaní antitoxínu, ktorý poskytol Kalten, sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Opis
 
