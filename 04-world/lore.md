@@ -65,10 +65,10 @@ Pri každej položke sa zachováva pôvod informácie: pozorovanie, tvrdenie kon
 
 ### Požehnanie „blessing of wound closure“
 
-- **Stav:** Potvrdené
-- **Popis:** Neznámy honosne odetý elf z Myth Eithné udelil družine požehnanie označené v zápise ako „blessing of wound closure“. Jeho presné mechanické účinky nie sú v týchto sedeniach opísané.
-- **Súvisiace záznamy:** [Neznámy elf z Myth Eithné](../03-characters/minor/npc-007-neznamy-elf-z-myth-eithne.md)
-- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md)
+- **Stav:** Potvrdené; požehnanie už družina nemá
+- **Popis:** Neznámy honosne odetý elf z Myth Eithné udelil družine požehnanie označené v zápise ako „blessing of wound closure“, ktoré družina neskôr označila za požehnanie od Corellona Larethiana. V sedení 071 družina odovzdala požehnanie Keptolovi; ono zregenerovalo jeho telo a družina oň prišla. Družina ho už nemá.
+- **Súvisiace záznamy:** [Neznámy elf z Myth Eithné](../03-characters/minor/npc-007-neznamy-elf-z-myth-eithne.md); [Keptolo](#keptolo); [Družina](../03-characters/party.md)
+- **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [071](../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 
 ### Samoopravujúca sa hradba Čiernoprútovej veže
 
@@ -161,6 +161,14 @@ Gorim pozoroval slabo ozbrojenú mestskú hliadku a jazdcov na grifoch. O siedmi
 - **Popis:** Kalten a Tristan sa pri soche elfa v Seldarinskom chráme dozvedeli, že ide o Corellona Larethiana, najvyššieho elfského boha.
 - **Súvisiace záznamy:** [Seldarinský chrám](locations.md#seldarinský-chrám)
 - **Zdroje:** [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
+
+### Keptolo
+
+- **Stav:** Potvrdené
+- **Popis:** Keptolo je boh drowov, mužského pohlavia, spájaný s hedonizmom, rozkošami a telesnými pôžitkami. Jeho symbolom je hríb, ktorý Gorim poznal ako znak plodnosti v drowskej symbolike. Družina ho našla v stavbe s hríbovým symbolom pod Hlbinskou horou, kde bol uväznený levitujúci a kostrovitý, pripútaný povrazcami pripomínajúcimi pavučinu. Po tom, čo mu družina odovzdala Corellonovo požehnanie, jeho telo zregenerovalo a povrazy sa roztrhli.
+- **Tvrdenie Keptola:** Uviedol, že bol na nesprávnom mieste v nesprávnom čase, keď na stavbu dopadla skaza, a že bytosť, ktorá ho uväznila, stále vládne týmto jaskyniam. Tvrdil tiež, že družine pomôže, no k dúpätiu tejto bytosti sa nepriblíži.
+- **Súvisiace záznamy:** [Stavba s obrazcom hríbu](locations.md#stavba-s-obrazcom-hribu); [Corellon Larethian](#corellon-larethian); [Požehnanie „blessing of wound closure“](#požehnanie-blessing-of-wound-closure)
+- **Zdroje:** [071](../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
 
 ### Lamius, Tyr, Selune a Shar
 
