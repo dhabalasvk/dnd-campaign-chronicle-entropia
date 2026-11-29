@@ -268,9 +268,30 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 ### Aboleth
 
 - **Stav:** Domnienka; Gorimove poznatky a interpretácia pozorovaných javov
-- **Popis:** Gorim uviedol, že v okolí jednej míle od brlohu Aboletha sa všetko pokrýva slizom a že vrstva slizu je bližšie k brlohu hrubšia. Za ďalší znak jeho prítomnosti považoval skazené vodné zdroje, po ktorých vypití majú postihnutí v priebehu niekoľkých minút zvracať a pociťovať slabosť a kŕče. Podľa Gorimových poznatkov sa Aboleth vie v okolí svojho brlohu prejavovať ilúziou samého seba, cez ktorú dokáže vnímať inteligentné tvory, počuť, hovoriť a zosielať kúzla; ilúziu možno zničiť útokom. Gorim mu pripísal aj vysávanie psychickej energie, vyvolávanie nočných môr, pokusy o zotročenie mysle a schopnosť vycítiť túžby a nálady tvorov. Uviedol, že Aboleth dýcha vzduch aj vodu a vo vode šíri hnus, ktorý spôsobuje, že zasiahnuté tvory niekoľko dní dokážu dýchať len vodu. Jeho dotyk má spôsobovať chorobu oslabujúcu organizmus, ktorú možno vyliečiť len veľmi mocnou liečivou mágiou. Tieto vlastnosti sú Gorimovými poznatkami zaznamenanými v jeho rozprávaní; družina Aboletha nevidela. Gorim usúdil, že sliz a kontaminovaná voda v tuneloch môžu signalizovať jeho blízkosť. Kalten vyslovil domnienku, že Aboleth mohol vysať životnú energiu z troch tiel vyplavených riekou. Prítomnosť Aboletha v oblasti ani súvislosť s týmito telami nie sú potvrdené.
+- **Popis:** Gorim uviedol, že v okolí jednej míle od brlohu Aboletha sa všetko pokrýva slizom a že vrstva slizu je bližšie k brlohu hrubšia. Za ďalší znak jeho prítomnosti považoval skazené vodné zdroje, po ktorých vypití majú postihnutí v priebehu niekoľkých minút zvracať a pociťovať slabosť a kŕče. Podľa Gorimových poznatkov sa Aboleth vie v okolí svojho brlohu prejavovať ilúziou samého seba, cez ktorú dokáže vnímať inteligentné tvory, počuť, hovoriť a zosielať kúzla; ilúziu možno zničiť útokom. Gorim mu pripísal aj vysávanie psychickej energie, vyvolávanie nočných môr, pokusy o zotročenie mysle a schopnosť vycítiť túžby a nálady tvorov. Uviedol, že Aboleth dýcha vzduch aj vodu a vo vode šíri hnus, ktorý spôsobuje, že zasiahnuté tvory niekoľko dní dokážu dýchať len vodu. Jeho dotyk má spôsobovať chorobu oslabujúcu organizmus, ktorú možno vyliečiť len veľmi mocnou liečivou mágiou. Tieto vlastnosti sú Gorimovými poznatkami zaznamenanými v jeho rozprávaní; družina Aboletha nevidela. Gorim usúdil, že sliz a kontaminovaná voda v tuneloch môžu signalizovať jeho blízkosť. Kalten vyslovil domnienku, že Aboleth mohol vysať životnú energiu z troch tiel vyplavených riekou. Prítomnosť Aboletha v oblasti ani súvislosť s týmito telami nie sú potvrdené. V sedení 070 družina bojovala so Scumami a chápadlami vychádzajúcimi zo studne v starej drowskej strážnici a studňu následne zatarasila. Kansaldi Ohnivé oko po prebudení tvrdil, že studňa je Abolethovou skrýšou a že Aboleth ovládal jeho telo. Družina Aboletha priamo nevidela a Kansaldiho výpoveď nebola nezávisle overená.
 - **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
-- **Zdroje:** [068](../01-source-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)
+- **Zdroje:** [068](../01-source-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+
+### Scumi
+
+- **Stav:** Domnienka; Gorimova identifikácia a opis
+- **Popis:** Gorim označil bledé chápadlovité bytosti, ktoré sa objavili v starej drowskej strážnici, ako Scumov a opísal ich ako splodencov Aboletha. Podľa jeho poznatkov ovládajú telepatiu, vidia v temnote a sú odolní voči psychickým zraneniam. Útočia zbraňami, psychickými zášľahmi a chápadlami, ktorými dokážu znehybniť obeť; každých desať minút sa potrebujú namočiť, inak schradnú. Gorim uviedol, že existujú dva podobné druhy, ktoré si navzájom posilňujú útoky. Družina so Scumami bojovala a časť z nich porazila; ďalší unikli do studne. Aboletha samotného nevidela. Všeobecné vlastnosti sú Gorimovými poznatkami, nie nezávisle overeným opisom.
+- **Súvisiace záznamy:** [Aboleth](#aboleth); [Hlbinská hora](locations.md#hlbinská-hora); [Kavanova kopija](items.md#kavanova-kopija)
+- **Zdroje:** [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+
+### Kruthikovia
+
+- **Stav:** Tvrdenie; informácie sprostredkované Kansaldim Ohnivým okom
+- **Popis:** Kansaldi uviedol, že jeho prieskumná skupina v podzemí Hlbinskej hory narazila na hniezdo Kruthikov, ktorých opísal ako hmyzákov. Tvrdil, že pri strete prišli o dvoch druhov. Družina Kruthikov nevidela a hniezdo nepreskúmala; jeho presná poloha, počet a ďalšie vlastnosti nie sú známe.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Kansaldi Ohnivé oko](../03-characters/minor/npc-032-billeas.md)
+- **Zdroje:** [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+
+### Neznáme pavúčie tvory v Hlbinskej hore
+
+- **Stav:** Tvrdenie; opis sprostredkovaný Kansaldim Ohnivým okom
+- **Popis:** Kansaldi uviedol, že úlohou jeho prieskumnej skupiny bolo vyhľadávať hniezda zvláštnych pavúčích tvorov v útrobách Hlbinskej hory a zisťovať ich počet a rozšírenie. Opísal ich ako krížencov človeka, pavúka a mravca s mravčou hlavou a tykadlami. Ich počet odhadoval na tisíce. Družina sa s nimi nestretla; ich presný druh, počet a poloha hniezd nie sú potvrdené.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Kansaldi Ohnivé oko](../03-characters/minor/npc-032-billeas.md)
+- **Zdroje:** [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
 
 ### Agralak a jemu podobní Illithidi
 
