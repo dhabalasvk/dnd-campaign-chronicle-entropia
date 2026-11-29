@@ -52,3 +52,4 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
