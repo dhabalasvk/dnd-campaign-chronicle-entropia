@@ -25,7 +25,7 @@ Obyvatelia podľa Gorimovho pozorovania bežne nenosia zbrane a bezpečnosť zab
 - Mesto strážia aj jazdci na grifoch.
 
 Informácie o schopnosti sôch ožiť a o ich pôvode sú zaznamenané ako informácie, ktoré mal Gorim k dispozícii; samostatné overenie v zápisoch nie je.
-
+- Podľa informácií uvedených na večernej porade v Marpenoth 5th, 1499 DR je mesto schopné vyzbrojiť približne stotisíc ľudí; bežný stav mestskej gardy je okolo desaťtisíc vojakov. Ide o údaje oznámené počas porady, nie o nezávisle overený súpis. [Sedenie 088](../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 ## Pravidlá používania mágie
 
 Podľa Gorimovho zápisu je mágia v meste zakázaná s výnimkou sebaobrany. Používatelia mágie sa môžu tomuto obmedzeniu vyhnúť registráciou v cechu. Každý mág, ktorý v Hlbine získa povolenie na čarovanie, musí podľa zákona podpísať zmluvu, ktorou sa zaväzuje chrániť mesto v prípade potreby. Presné znenie pravidiel ani názov príslušného cechu zatiaľ nie sú známe. [Sedenie 048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
