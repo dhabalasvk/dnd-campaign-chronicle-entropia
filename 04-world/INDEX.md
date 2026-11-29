@@ -30,7 +30,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Goristrov roh s neznámymi symbolmi | items.md | 197-206 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 136-142 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
-| Helm of Brilliance | items.md | 16-24 | Posledný známy držiteľ Tristan; aktuáln… |
+| Helm of Brilliance | items.md | 16-24 | Zničená |
 | História a významné udalosti | lore.md | 125-141 | Tvrdenie; historické udalosti podľa roz… |
 | Hlbina | locations.md | 32-38 | Potvrdené |
 | Hlbinná svieca | items.md | 326-334 | V držbe družiny; v sedení 067 našla ďal… |
