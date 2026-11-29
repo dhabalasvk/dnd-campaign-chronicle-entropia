@@ -6,8 +6,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 242 riadkov, 34 záznamov
 - `factions.md` - 197 riadkov, 19 záznamov
-- `items.md` - 343 riadkov, 37 záznamov
-- `lore.md` - 323 riadkov, 10 záznamov
+- `items.md` - 353 riadkov, 38 záznamov
+- `lore.md` - 344 riadkov, 10 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -40,6 +40,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Iounský kameň | items.md | 151-159 | Odnesený družinou; presný druh a ďalšie… |
 | Jantárový chrám | locations.md | 12-18 | Potvrdené miesto; aktuálny stav podľa E… |
 | Kaltenov meč – Asperius | items.md | 225-233 | V držbe Kaltena |
+| Kavanova kopija | items.md | 345-353 | V držbe Tristana |
 | Kniha démonického žalárnika | items.md | 169-178 | Vybuchla Gorimovi pod rukami; stav príp… |
 | Kniha posilovania | items.md | 160-168 | Tristan si ju vzal so súhlasom Simulacr… |
 | Kolbište triumfu | locations.md | 114-120 | Potvrdené |
@@ -55,7 +56,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
 | Neobvyklé javy | lore.md | 108-124 | Potvrdené; pozorované javy; pôvod a pov… |
-| Nepriateľské entity a hrozby | lore.md | 204-303 | Domnienka; Gorimova identifikácia tvoro… |
+| Nepriateľské entity a hrozby | lore.md | 204-324 | Domnienka; Gorimova identifikácia tvoro… |
 | Neznáma veža v Háde | locations.md | 156-162 | Potvrdené; miesto navštívené družinou; … |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Tvrdenie; spomenutá; informácia o absol… |
 | Náboženstvá a božstvá | lore.md | 149-196 | Tvrdenie Koritha Iskena |
@@ -67,7 +68,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Pravidlá používania mágie | hlbina.md | 29-32 |  |
 | Prekliata dýka od Cassalanterovcov | items.md | 262-270 | Odovzdaná Naneathe Suaril na zničenie; … |
 | Prsteň ochrany | items.md | 280-288 | Družina ho našla u Victora; ďalší stav … |
-| Rajin plášť | items.md | 335-343 | V držbe Gorima. |
+| Rajin plášť | items.md | 335-344 | V držbe Gorima. |
 | Rod Cassalanterovcov a historické väzby na rod Thannovcov | lore.md | 142-148 | Tvrdenie a Gorimove spomienky; časť inf… |
 | Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
 | Seldarinský chrám | locations.md | 128-133 | Potvrdené |
@@ -83,7 +84,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 304-310 |  |
+| Súvisiace záznamy | lore.md | 325-331 |  |
 | Tajuplné tajomstvá | locations.md | 134-140 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 200-206 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 186-197 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -98,7 +99,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 311-323 |  |
+| Zdroje | lore.md | 332-344 |  |
 | Zlodejský cech | factions.md | 174-185 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
