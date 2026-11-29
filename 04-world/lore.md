@@ -383,7 +383,7 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ### Agaironov Mythal nad Hlbinou
-- V sedení 087 Chronepsis vychrlil na Kolbište triumfu oblak temnoty. Elminster ubezpečil zhromaždených, že Agaironova ochrana je pevná; oblak sa následne zmenil na neškodnú hmlu. Ide o pozorovaný výsledok udalosti a Elminsterovo vysvetlenie, nie o nezávislé overenie rozsahu alebo účinnosti Mythalu. Neskôr Chronepsis zhodil na arénu obrovský balvan, ktorý Vajra zastavila Spektrálnou stenou. [Sedenie 087](../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu)
+- V sedení 087 Chronepsis vychrlil na Kolbište triumfu oblak temnoty. Elminster ubezpečil zhromaždených, že Agaironova ochrana je pevná; oblak sa následne zmenil na neškodnú hmlu. Ide o pozorovaný výsledok udalosti a Elminsterovo vysvetlenie, nie o nezávislé overenie rozsahu alebo účinnosti Mythalu. Neskôr Chronepsis zhodil na arénu obrovský balvan, ktorý Vajra zastavila Spektrálnou stenou. [Sedenie 087](../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 - **Stav:** Tvrdenie; informácie podľa Elminstera
 - **Popis:** Podľa Elminstera Agairon vytvoril nad Hlbinou Mythal, ktorý má mesto chrániť pred drakmi a zabrániť im priblížiť sa na menej ako míľu od mestských hradieb. Elminster pochyboval, či Mythal pokrýva aj celé územie, o ktoré sa Hlbina rozrástla od Agaironových čias, a či dokáže zastaviť greatwyrma, akým je Chronepsis. Jeho súčasný stav, rozsah a účinnosť nie sú potvrdené. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
