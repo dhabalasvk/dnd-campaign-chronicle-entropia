@@ -8,7 +8,7 @@
 
 ## Opis
 
-V dostupných zápisoch nie je uvedený jeho vzhľad ani bližší opis.
+V starších dostupných zápisoch nebol jeho vzhľad bližšie opísaný.
 Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlastných slov teraz vidí omnoho lepšie v tme než vo svetle.
 
 ## Známe informácie
@@ -39,7 +39,7 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 ## Otvorené otázky
 
 - O akú entitu ide a čo presne Vran videl?
-- Čo sa stalo s Vranom po odchode do Jantárového chrámu?
+- Aký bol presný priebeh Vranovej cesty po odchode smerom k Jantárovému chrámu?
 - Aký je skutočný rozsah Vranových zmien po pobyte v ríši Entropie?
 - Aké presné podmienky má jeho dohoda so Shar?
 - Čo sa stalo s Mordenkainenom po ich rozdelení?
