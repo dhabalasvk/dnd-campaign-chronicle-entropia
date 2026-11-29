@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Hovorca biednych a prehliadaných
 - **Prvý známy výskyt:** Sedenie 063
-- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa zúčastnil stretnutia U Trollej lebky prostredníctvom hlasu vychádzajúceho z drevenej komunikačnej sošky. Jeho fyzická poloha a ďalší stav nie sú známe.
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR komunikoval s družinou prostredníctvom komunikačnej sošky. Družina mu oznámila, že cesta k hradu by jej pri priaznivom postupe mala trvať ešte 3 – 4 hodiny; Xanathar požiadal o ďalšiu správu, keď bude družinu od hradu deliť približne hodina. Odoslanie tejto následnej správy ani začatie jeho diverzných akcií nie sú potvrdené. Jeho fyzická poloha a ďalší stav nie sú známe.
 
 ## Opis
 
@@ -26,6 +26,8 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 
 - **Marpenoth 3rd, 1499 DR:** Zúčastnil sa rokovania U Trollej lebky prostredníctvom komunikačnej sošky. S družinou a ostatnými prítomnými diskutoval o možnostiach odporu proti Thannovmu režimu a o príprave preniknutia do Hlbinského hradu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
+- **Marpenoth 5th, 1499 DR:** Družina ho počas postupu tunelmi kontaktovala komunikačnou soškou a oznámila mu odhadovaný čas príchodu k hradu. Požiadal, aby mu poslala ďalšiu správu, keď bude približne hodinu od hradu. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+
 ## Vzťahy a väzby
 
 - **Zlodejský cech:** Predstavil sa ako jeho hlava.
@@ -40,6 +42,8 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 - **Marpenoth 3rd, 1499 DR:** Prostredníctvom komunikačnej sošky sa zúčastnil stretnutia U Trollej lebky a rokoval o spoločnom postupe proti Thannovmu režimu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 - **Marpenoth 3rd, 1499 DR:** Počas úniku družiny zo stretnutia U Trollej lebky Gorim vzal komunikačnú sošku. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 
+- **Marpenoth 5th, 1499 DR:** Počas cesty družiny k Hlbinskému hradu prijal správu o jej postupe a požiadal o ďalšie hlásenie približne hodinu pred príchodom. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+
 ## Otvorené otázky
 
 - Kde sa Xanathar fyzicky nachádzal počas stretnutia?
@@ -51,3 +55,4 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 ## Zdroje
 
 - [Sedenie 063 – Porada v Trollej lebke](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)

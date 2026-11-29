@@ -290,10 +290,10 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 ### Kruthikovia
 
-- **Stav:** Tvrdenie; informácie sprostredkované Kansaldim Ohnivým okom
-- **Popis:** Kansaldi uviedol, že jeho prieskumná skupina v podzemí Hlbinskej hory narazila na hniezdo Kruthikov, ktorých opísal ako hmyzákov. Tvrdil, že pri strete prišli o dvoch druhov. Družina Kruthikov nevidela a hniezdo nepreskúmala; jeho presná poloha, počet a ďalšie vlastnosti nie sú známe.
+- **Stav:** Tvrdenie a domnienka; Kansaldiho výpoveď a Gorimova interpretácia stôp
+- **Popis:** Kansaldi uviedol, že jeho prieskumná skupina v podzemí Hlbinskej hory narazila na hniezdo Kruthikov, ktorých opísal ako hmyzákov. Tvrdil, že pri strete prišli o dvoch druhov. Družina Kruthikov vtedy nevidela a hniezdo nepreskúmala. V sedení 073 Tristan našiel stopy hmyzu veľkého ako človek a Gorim na podlahe a stenách drobné otvory; Gorim usúdil, že sa nachádzajú nad hniezdom Kruthikov, a družina zvolila inú cestu. Ani v tomto prípade Kruthikov priamo nevidela, preto ich prítomnosť a poloha hniezda zostávajú nepotvrdené.
 - **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Kansaldi Ohnivé oko](../03-characters/minor/npc-032-billeas.md)
-- **Zdroje:** [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)
+- **Zdroje:** [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [073](../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
 
 ### Neznáme pavúčie tvory v Hlbinskej hore
 
@@ -304,10 +304,10 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 ### Pavúkoidi v Hlbinskej hore
 
-- **Stav:** Tvrdenie; opis sprostredkovaný Keptolom
-- **Popis:** Keptolo tvrdil, že pavúkoidi vznikli párením Arasty Davidovich s tvormi, ktoré žili v podzemí, a že ich sú v Hlbinskej hore tisíce. Družina sa s nimi v sedení 072 nestretla. Nie je potvrdené, či ide o tie isté tvory, ktoré v sedení 070 opísal Kansaldi ako krížencov človeka, pavúka a mravca.
+- **Stav:** Tvrdenie; pôvod a opis podľa Keptola; pozorované arachnidné tvory v sedení 073 zatiaľ nemožno spojiť s jeho tvrdením
+- **Popis:** Keptolo tvrdil, že pavúkoidi vznikli párením Arasty Davidovich s tvormi, ktoré žili v podzemí, a že ich sú v Hlbinskej hore tisíce. Družina sa s nimi v sedení 072 nestretla. V sedení 073 našla telá humanoidných arachnidov a neskôr bojovala s arachnidmi rôznych tvarov a veľkostí vrátane Driderov. Nie je potvrdené, či tieto tvory patria k pavúkoidom z Keptolovho rozprávania, k neznámym pavúčím tvorom z Kansaldiho výpovede, alebo ide o odlišné skupiny.
 - **Súvisiace záznamy:** [Arasta Davidovich](../03-characters/important/npc-059-arasta-davidovich.md); [Neznáme pavúčie tvory v Hlbinskej hore](#neznáme-pavúčie-tvory-v-hlbinskej-hore); [Hlbinská hora](locations.md#hlbinská-hora)
-- **Zdroje:** [072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
+- **Zdroje:** [072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [073](../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
 
 ### Skittering Horror
 
