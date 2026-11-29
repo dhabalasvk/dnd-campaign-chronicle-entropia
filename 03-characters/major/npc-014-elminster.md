@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. Na verejnom zhromaždení na Kolbišti triumfu sa objavil po boku Laeral a Vajry; Gorimovi pripadal silnejší a istejší než pri oslobodení. Zhromaždenie sa na konci sedenia iba začínalo. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. Na verejnom zhromaždení na Kolbišti triumfu vystúpil s Laeral a Vajrou. Vo svojom prejave opísal nedávnu krízu a predstavil družinu; Gorim považoval jeho podanie za účelovo skreslené. Počas útoku nemal dostatok mágie, aby družine pomohol, a pokúšal sa prebudiť Vajru. Po tom, čo Kalten poskytol antitoxín, ho Elminster podal Vajre a tá sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Opis
 
@@ -31,6 +31,7 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 - V sedení 083 zostal po Agralakovej mentálnej manipulácii veľmi slabý. Uviedol, že Agralak sa pokúšal preniknúť do jeho tajomstiev aj do tajomstiev Mystry. Družine vysvetlil, čo vie o Ashardalonovi a greatwyrmoch, o Aurinaxovi, Hlbinskej pokladnici, Agaironovej palici a ochrane Mythalu. Všetky tieto informácie sú Elminsterovým podaním; legendárne a historické udalosti neboli družinou nezávisle overené. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
 - Na začiatku verejného zhromaždenia na Kolbišti triumfu vystúpil na balkón spolu s družinou, Laeral a Vajrou. Gorim pozoroval, že pôsobí silnejšie a istejšie než pri oslobodení z Agralakovej veže. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- Na zhromaždení predniesol verejný prejav, v ktorom rekapituloval udalosti posledných týždňov, označil Zlodejský cech za kolaborantov a Corylusa Thanna za hlavného spiklenca; následne predstavil družinu a vyzval ju, aby predniesla svoj príbeh. Gorim považoval jeho podanie za účelovo skreslené a za vynechanie Entropie a Agralaka. Počas útoku na balkón nemal dostatok mágie, aby pomohol v boji; pokúšal sa prebudiť Vajru a po podaní Kaltenovho antitoxínu jej podal liek. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Interakcie s družinou
 
