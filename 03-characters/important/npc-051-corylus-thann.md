@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 020 (spomenutý)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Dragomira unikol z Hlbinského hradu spolu so svojou osobnou strážou, keď zistil, že do hradu vstúpili Dragomirovi vojaci. Jeho aktuálne miesto pobytu nie je známe.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Dragomira unikol z Hlbinského hradu spolu so svojou osobnou strážou, keď zistil, že do hradu vstúpili Dragomirovi vojaci. Laeral v sedení 084 uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. Vajra sa rozhodla osobne viesť zásah proti nemu; jeho aktuálne miesto pobytu a výsledok zásahu nie sú známe. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Opis
 
@@ -26,6 +26,8 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 - Beatry uviedla, že Corylus dal do jej hlavy vložiť tvora, ktorý jej bránil prezrádzať tajomstvá. Podľa jej výpovede Corylus výslovne zakázal, aby ju tvor ovládol, pretože chcel, aby za údajnú zradu trpela. Beatry zároveň uviedla, že Corylus sa nachádzal v jednej z veží Hlbinského hradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 
 - Dragomir v sedení 083 uviedol, že Corylus po zistení prítomnosti jeho vojakov v hrade okamžite utiekol aj so svojou osobnou strážou. Ide o Dragomirovu správu; družina Corylusov útek priamo nevidela. Elminster zároveň uviedol, že Corylus má titul Ochranca Hlbiny a môže mať právomoc požiadať Aurinaxa o vydanie Agaironovej palice; nie je potvrdené, že tak urobil alebo že palicu získal. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
+
+- Laeral v sedení 084 uviedla, že počas jej mentálneho väzenia považovala Corylusa za jediného spoľahlivého radcu, ktorý pri nej zostal. Jej výpoveď opisuje jej vtedajšie presvedčenie; okolnosti Corylusovej úlohy v tomto období nie sú nezávisle overené. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Interakcie s družinou
 
@@ -50,6 +52,8 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 - **Marpenoth 2nd, 1499 DR:** Victoro Cassalanter uviedol, že s Corylusom spolupracoval dobrovoľne a Vajru uniesol na jeho pokyn. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - **Marpenoth 3rd, 1499 DR:** Podľa Astris s ňou Thann spolupracoval už mesiace a poveril ju získaním dôvery družiny. Astris priznala, že mu oznámila miesto stretnutia U Trollej lebky. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 - **Marpenoth 5th, 1499 DR:** Beatry uviedla, že Corylus dal do jej hlavy vložiť tvora a zakázal mu ovládnuť ju, aby mohla trpieť za údajnú zradu. Podľa Beatry sa Corylus nachádzal v jednej z veží Hlbinského hradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+- **Marpenoth 5th, 1499 DR:** Laeral uviedla, že počas jej mentálneho väzenia bol Corylus jediným radcom, ktorému dôverovala. Vajra sa po návrate do paláca rozhodla osobne viesť zásah proti nemu; jeho výsledok nie je známy. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+
 ## Otvorené otázky
 
 - Aké je Thannovo skutočné postavenie v Hlbine?
@@ -66,3 +70,4 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)

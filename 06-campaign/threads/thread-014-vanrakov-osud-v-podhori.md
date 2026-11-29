@@ -2,7 +2,7 @@
 
 - **ID:** thread-014
 - **Stav:** Aktívna
-- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania, na ktorom Kalten predstavil plán vydať sa po stabilizovaní situácie na povrchu do Chrámu temnoty, teda do Chrámu noci na osemnástom obzore Podhoria. Alathene sa domnieva, že avatarom Shar, Rytierom noci, je Vanrak; jeho totožnosť s avatarom nie je potvrdená.
+- **Posledný známy stav:** Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania, na ktorom Kalten predstavil plán vydať sa po stabilizovaní situácie na povrchu do Chrámu temnoty, teda do Chrámu noci na osemnástom obzore Podhoria. Alathene sa domnieva, že avatarom Shar, Rytierom noci, je Vanrak; jeho totožnosť s avatarom nie je potvrdená. V sedení 084 družina zvažovala Vanraka ako možného spojenca pre nadchádzajúci stret, no jeho totožnosť so šampiónom Shar zostáva len domnienkou a družina sa nerozhodla vyhľadať ho.
 
 - **Potvrdené udalosti a poznatky:**
   - V sedení 052 Alathene požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Družina s požiadavkou súhlasila. [Sedenie 052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
@@ -26,12 +26,12 @@
 
   - Keptolo v sedení 072 uviedol, že z tunelov pod Hlbinskou horou vedú spojenia do Podtemna a pripustil, že môžu existovať aj prepojenia na Podhorie. Akúkoľvek spoluprácu drowov so Shar odmietol. Ide o Keptolovu výpoveď; konkrétna cesta na Podhorie ani jej súvislosť s Vanrakom nie sú potvrdené. [Sedenie 072](../../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 
-- **Možné stopy / ďalšie kroky:** Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
+- **Možné stopy / ďalšie kroky:** Družina v sedení 084 zvažovala Vanraka ako možného spojenca, ale nerozhodla sa pre cestu do Podhoria ani pre nadviazanie kontaktu. Naďalej platí plán preveriť jeho skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar. Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
 
 - **Otvorené otázky:** Aký bol Vanrakov skutočný osud? Kde sa nachádza alebo čo sa s ním stalo? Čo sa stalo s jeho nasledovníkmi a chrámom Shar?
 
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vanrak](../../03-characters/minor/npc-013-vanrak.md); [Vila mesačný svit](../../04-world/locations.md#vila-mesačný-svit); [Hlbinský hrad](../../04-world/locations.md#hlbinský-hrad); [Temný úsvit](../../04-world/factions.md#temný-úsvit)
 
-- **Zdroje:** [061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)
+- **Zdroje:** [061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 - [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
