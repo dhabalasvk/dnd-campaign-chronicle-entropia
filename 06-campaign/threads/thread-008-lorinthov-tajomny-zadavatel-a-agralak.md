@@ -2,7 +2,7 @@
 
 - **ID:** thread-008
 - **Stav:** Otvorená
-- **Posledný známy stav:** V sedení 083 družina preskúmala Agralakovu knižnicu a grimoár, ktorý obsahuje množstvo kúziel, z ktorých mnohé sú čiernou mágiou. V Agralakovej róbe našla aj magickú tetovaciu ihlicu s tetovaním Krvavá zúrivosť; jej držiteľ po náleze nie je známy. Elminster už v sedení 082 vyjadril presvedčenie, že Agralakova pani ho môže vzkriesiť; nie je potvrdené, že sa Agralak vráti. Lorinthov zadávateľ zostáva neznámy.
+- **Posledný známy stav:** V sedení 084 Laeral uviedla, že Agralak ju vlákal do svojej mysle, uväznil ju a otrávil jej myšlienky. Podľa jej výpovede jej pri pokuse ovládnuť ju prezradil, že Entropia hľadá cestu z Materiálnej sféry cez oslabenú matériu pod Hlbinou v Chráme Lolth. Ide o Laeralino sprostredkovanie Agralakových slov; ich pravdivosť nebola nezávisle overená. Agralakovo možné vzkriesenie ani totožnosť Lorinthovho zadávateľa nie sú potvrdené.
 - **Potvrdené udalosti a poznatky:**
   - Družina zničila Prizmatickú stenu, porazila Agralaka a oslobodila Elminstera. Agralakovo telo sa rozpadlo; zostali po ňom hábit a kniha, ktorú získal Gorim. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
   - Elminster po prebudení uviedol, že Agralak sa ho pokúšal ovládnuť a získať jeho znalosti. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
@@ -19,6 +19,7 @@
   - V sedení 083 družina našla v Agralakovej róbe magickú tetovaciu ihlicu, ktorá po hodine zlaďovania vytvorí tetovanie Krvavá zúrivosť. Gorim zaznamenal jej účinky; družina sa nerozhodla, kto ju bude používať. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
   - Agralakova kniha, ktorú Gorim získal v sedení 082, je jeho magickým grimoárom a obsahuje množstvo kúziel, z ktorých mnohé sú čiernou mágiou. Gorim uvažoval, že ich prepisom by rozšíril svoju zbierku kúziel, no nemal na to čas. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 - **Tvrdenia a domnienky:**
+  - Laeral v sedení 084 uviedla, že Agralak ju vlákal do svojej mysle, uväznil a otrávil jej myšlienky. Zároveň tvrdila, že jej prezradil Entropiin zámer dostať sa z Materiálnej sféry cez oslabenú matériu pod Hlbinou v Chráme Lolth. Ide o Laeralinu výpoveď o Agralakových slovách; družina tieto informácie nezávisle neoverila. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
   - Elminster vyjadril presvedčenie, že Agralak nie je definitívne mŕtvy a jeho pani ho môže vzkriesiť. Agralakova pani je Entropia; samotné vzkriesenie zatiaľ nenastalo a nie je potvrdené. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
   - Patrina Velikovna počas vypočúvania uviedla, že o Agralakovi nič nevie. Ide o jej vyjadrenie, nie o dôkaz o Agralakovej nevine alebo neprítomnosti v meste. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
   - Astris v sedení 050 uviedla, že nemá informácie o Agralakovej účasti na komplotch v Hlbine a nič tomu podľa nej nenasvedčuje. Ide o jej stanovisko, nie o nezávislé potvrdenie Agralakovej neúčasti. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
