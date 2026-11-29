@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 069 (meno na podstavci sochy)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: Po tom, čo pred príchodom Patriny zabila viacerých zajatých gardistov, sa zapojila do boja proti jej skupine. Patrina ju uväznila v Silovej klietke. Na konci sedenia zostávala uväznená; jej ďalší osud nie je známy.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: Po boji s Patrinou zostala v Silovej klietke. Družina ju neskôr našla stále uväznenú, zvnútra obalenú pavučinovým kokónom. Potvrdila, že dodrží dohodu a umožní družine aj vojakom bezpečne odísť; zároveň sa vyhrážala každému, kto znovu vstúpi na jej územie. Družina chrám opustila a Arastu tam zanechala. Jej ďalší stav nie je známy.
 
 ## Opis
 
@@ -21,6 +21,8 @@ Keptolo ju opísal ako veľkňažku Lolth, ktorú bohyňa premenila na obrovskú
 - **Pozorovanie družiny v sedení 076:** Pred príchodom Patriny Arasta začala zabíjať zajatých gardistov; družina nezasiahla. Neskôr sa zapojila do boja proti Patrininej skupine a zaútočila na jednu z eladriniek. Patrina ju následne uväznila v Silovej klietke. Na konci sedenia nebolo známe, či a ako sa z klietky dostane.
 - **Potvrdené konanie v sedení 075:** Arasta súhlasila s Kaltenovou požiadavkou, aby zastavila útoky svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup; obrancovia to krátko nato oslavovali.
 - **Neznáme:** Nie je známe, či Keptolovo rozprávanie presne opisuje Arastinu minulosť ani pôvod pavúkoidov. Skutočný pôvod a vlastnosti trhliny neboli nezávisle overené.
+
+- **Pozorovanie družiny v sedení 078:** Družina Arastu našla stále uväznenú v Silovej klietke, ktorú zvnútra obalila pavučinovým kokónom. Arasta potvrdila, že dodrží dohodu a nechá družinu aj hlbinských vojakov odísť; zároveň pohrozila smrťou každému, kto sa vráti na jej územie. Družina ju v klietke zanechala. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 
 ## Interakcie s družinou
 
@@ -46,6 +48,8 @@ Družina sa v sedení 072 dozvedela o Araste z Keptolovho rozprávania a rozhodl
 - **Marpenoth 5th, 1499 DR:** Arasta zasiahla proti Šedým rukám a ich spojencom. Po boji vysvetlila družine, že musí udržiavať zatvorenú trhlinu do medzipriestoru, a súhlasila so zastavením útokov svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup. [Sedenie 075](../../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)
 - **Marpenoth 5th, 1499 DR:** Pred príchodom Patriny zabila viacerých zajatých gardistov, potom zaútočila na eladrinku v Patrininej skupine. Patrina ju uväznila v Silovej klietke; jej ďalší osud nie je známy. [Sedenie 076](../../01-source-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)
 
+- **Marpenoth 5th, 1499 DR:** Družina ju našla stále v Silovej klietke. Potvrdila dohodu o bezpečnom odchode družiny a vojakov a pohrozila budúcim návštevníkom svojho územia. Družina ju zanechala v klietke. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+
 ## Otvorené otázky
 
 - Aký je Arastin skutočný pôvod a čo sa stalo v drowskom sídle?
@@ -62,3 +66,4 @@ Družina sa v sedení 072 dozvedela o Araste z Keptolovho rozprávania a rozhodl
 - [Sedenie 074 – Dohoda s Dragomirom](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
 - [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)
 - [Sedenie 076 – Proti Patrine v chráme Lolth – časť prvá](../../01-source-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)
+- [Sedenie 078 – Xanatharove machinácie](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)

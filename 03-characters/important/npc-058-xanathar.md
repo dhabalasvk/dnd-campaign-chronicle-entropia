@@ -22,6 +22,8 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 - Počas úniku zo stretnutia U Trollej lebky Gorim vzal komunikačnú sošku so sebou. Nie je známe, či Xanathar vie, že ju družina má. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 - Naznačil možnosť materiálnej podpory v podobe zvitkov a lektvarov. Konkrétne dodanie ani rozsah pomoci neboli dohodnuté.
 
+- V sedení 078 potvrdil, že Solomon Bleskavec pracuje preňho. Priznal, že v podhubí prebieha informačný boj a že družine hovorí len to, čo podľa neho potrebuje počuť; zároveň ju označil za ľahko manipulovateľnú. Uviedol, že jeho ľudia bojovali v stokách o teritórium s Tieňovými dýkami, ktoré označil za uctievačov Shar. Tvrdil, že o Sedmokráske nič nevie, čo Kalten považoval za nedôveryhodné. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+
 ## Interakcie s družinou
 
 - **Marpenoth 3rd, 1499 DR:** Zúčastnil sa rokovania U Trollej lebky prostredníctvom komunikačnej sošky. S družinou a ostatnými prítomnými diskutoval o možnostiach odporu proti Thannovmu režimu a o príprave preniknutia do Hlbinského hradu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
@@ -44,6 +46,8 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 
 - **Marpenoth 5th, 1499 DR:** Počas cesty družiny k Hlbinskému hradu prijal správu o jej postupe a požiadal o ďalšie hlásenie približne hodinu pred príchodom. [Sedenie 073](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
 
+- **Marpenoth 5th, 1499 DR:** Počas komunikácie so družinou potvrdil, že Solomon Bleskavec pracuje preňho. Priznal, že družine poskytuje selektívne informácie a že v podhubí prebieha informačný boj. Uviedol, že jeho ľudia bojujú v stokách s Tieňovými dýkami; o Sedmokráske tvrdil, že nič nevie. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+
 ## Otvorené otázky
 
 - Kde sa Xanathar fyzicky nachádzal počas stretnutia?
@@ -56,3 +60,4 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 
 - [Sedenie 063 – Porada v Trollej lebke](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 - [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+- [Sedenie 078 – Xanatharove machinácie](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
