@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Tristanovho prieskumu sa Elminster nachádzal v magickej kopule na najvyššom podlaží veže Hlbinského hradu. Agralak nad ním vykonával neznámy rituál; jeho stav ani ďalší osud nie sú známe.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina zničila bariéru, porazila Agralaka a oslobodila Elminstera. Elminster sa prebral, s Kaltenovou pomocou vstal a dokázal komunikovať. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ## Opis
 
@@ -23,17 +23,21 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 - Gorim si všimol jeho familiárny vzťah s Vajrou a špekuloval, či sú priatelia alebo milenci. Povaha ich vzťahu nie je potvrdená.
 - Patrina Velikovna počas vypočúvania v sedení 049 uviedla, že Elminstera už dlhšie nikto nevidel a má sa za to, že sa venuje problému na východe. Ide o sprostredkovanú informáciu; jeho miesto pobytu nie je potvrdené.
 
-- Vajra v sedení 055 uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Podľa informácií, ktoré mala k dispozícii, ho v kobkách vypočúva lich alebo už môže byť mŕtvy. Ide o protichodné sprostredkované informácie; jeho osud nie je potvrdený. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- Vajra v sedení 055 uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Podľa informácií, ktoré mala k dispozícii, ho v kobkách vypočúva lich alebo už môže byť mŕtvy. Ide o protichodné sprostredkované informácie; jeho osud nebol vtedy potvrdený. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- Elminster po prebudení uviedol, že Agralak sa ho pokúšal ovládnuť a získať všetky jeho znalosti. Podľa Elminstera ho Agralak v minulosti premohol až vďaka lsti a mocnému spojencovi Laeral Striebrorukej. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- Elminster označil Chronepsisa za ďalšieho zo štyroch jazdcov Entropie, greatwyrma a ničivú zbraň v jej službách. O Agaironovom Mythale nad Hlbinou uviedol, že má chrániť mesto pred drakmi a nepustiť ich bližšie ako na míľu od hradieb; pochyboval však o ochrane celej súčasnej Hlbiny a o účinnosti proti greatwyrmovi. Ide o Elminsterove tvrdenia. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- Elminster odporučil ako prioritu zosadenie Laeral a prevzatie kontroly nad mestom. Možnosť, že Laeral už zomrela, uviedol ako neistú. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ## Interakcie s družinou
 
-Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu Oghmy, pátrať po informáciách o nepriateľovi.
+Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení sa s Kaltenovou pomocou postavil a rozprával sa s družinou o Agralakovi, Laeral a hrozbe Chronepsisa. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ## Vzťahy a väzby
 
 - **Vajra Safahr:** Družina si všimla ich familiárny vzťah; jeho povaha nie je potvrdená.
 - **Laeral Striebroruká:** Elminster je v zápisoch označený za Ochrancu Hlbiny; presný rozsah jeho vzťahu s Laeral nie je uvedený.
 - **Tasha/Iggwilv:** Podľa Elminstera autorka *Demonomiconu* a osoba, ktorá spútala démona.
+- **Laeral Striebroruká:** Elminster uviedol, že mu v minulosti pomohla poraziť Agralaka; podľa jeho slov Agralak otrávil jej myseľ. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ## Postoj k družine
 
@@ -50,12 +54,14 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - **Marpenoth 2nd, 1499 DR:** Patrina Velikovna uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Sprostredkovala protichodné správy o jeho možnom vypočúvaní lichom alebo smrti. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
-- **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Elminstera v magickej kopule spolu s Agralakom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; účel rituálu ani Elminsterov stav nie sú známe. Kopula čerpala energiu z naružovelého prášku. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Elminstera v magickej kopule spolu s Agralakom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; kopula čerpala energiu z naružovelého prášku. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- **Marpenoth 5th, 1499 DR:** Družina zničila bariéru a oslobodila Elminstera. Po prebudení sa s Kaltenovou pomocou postavil a poskytol družine informácie o Agralakovi, Chronepsisovi a Agaironovom Mythale. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ## Otvorené otázky
 
 - Čo sa Elminsterovi podarilo zistiť o nepriateľovi?
-- Aký bol účel rituálu, ktorý podľa Tristanovho hlásenia Agralak vykonával nad Elminsterom?
+- Aký bol účel rituálu, ktorý Agralak vykonával nad Elminsterom?
+- Aká je skutočná účinnosť Agaironovho Mythalu proti Chronepsisovi?
 - Na základe čoho určil súvis Tashy/Iggwilv s démonovou schránkou a aké sú ďalšie podrobnosti jej vzťahu s Uriasom?
 - Prečo sa mu nepodarilo spojiť s Mordenkainenom?
 - Aký je jeho skutočný vzťah s Vajrou?
@@ -68,3 +74,4 @@ Po stretnutí vo veži sa Elminster vydal s Gorimom do Zdroja znalostí, chrámu
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+- [Sedenie 082 – Zúčtovanie s Agralakom](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)

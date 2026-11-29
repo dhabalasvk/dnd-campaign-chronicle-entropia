@@ -366,6 +366,35 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Linnormy v močiaroch Hádu](#linnormy-v-mo%C4%8Diaroch-h%C3%A1du); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [037](../01-source-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)
 
+
+### Chronepsis
+
+- **Stav:** Tvrdenie; identifikácia a opis podľa Elminstera
+- **Popis:** Po tom, čo sa na povrchu steny temnoty sformovala gigantická nahnevaná ženská tvár, sa z nej odtrhla temnota a odhalila obrovského draka letiaceho smerom k Hlbine. Elminster ho identifikoval ako Chronepsisa, ďalšieho zo štyroch jazdcov Entropie, greatwyrma a ultimátnu ničivú zbraň v jej službách. Jeho prirovnanie k ostatným drakom a historické porovnanie s Ashardalonom pochádzajú z Elminsterovho rozprávania. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Súvisiace záznamy:** [Entropia](#entropia); [Temnota postupujúca z východu](../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md)
+- **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+### Ženská tvár v stene temnoty
+
+- **Stav:** Potvrdené pozorovanie; totožnosť podľa súvislostí s Entropiou
+- **Popis:** Na povrchu steny temnoty sa sformovala gigantická nahnevaná ženská tvár, z ktorej sa odtrhla časť temnoty a odhalila Chronepsisa. Tvár patrila Entropii. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Súvisiace záznamy:** [Entropia](#entropia); [Chronepsis](#chronepsis)
+- **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+### Agaironov Mythal nad Hlbinou
+
+- **Stav:** Tvrdenie; informácie podľa Elminstera
+- **Popis:** Podľa Elminstera Agairon vytvoril nad Hlbinou Mythal, ktorý má mesto chrániť pred drakmi a zabrániť im priblížiť sa na menej ako míľu od mestských hradieb. Elminster pochyboval, či Mythal pokrýva aj celé územie, o ktoré sa Hlbina rozrástla od Agaironových čias, a či dokáže zastaviť greatwyrma, akým je Chronepsis. Jeho súčasný stav, rozsah a účinnosť nie sú potvrdené. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Súvisiace záznamy:** [Hlbina](locations.md#hlbina); [Chronepsis](#chronepsis)
+- **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+### Emisár splodencov hviezd
+
+- **Stav:** Domnienka; Gorimova identifikácia
+- **Popis:** Pred uzavretím portálov v Agralakovej veži sa cez jeden z nich dostal tvor, ktorého Gorim identifikoval ako emisára splodencov hviezd. Gorim si spomenul, že ide o nižšiu vývojovú fázu chápadlovitej masy, ktorú družina vypustila z väzenia v Háde. Opísal jeho kyselinové pazúry, psychický orb a bič, meniaci sa tvar, legendárne akcie a teleportáciu. Totožnosť s konkrétnou bytosťou z Hádu ani všeobecné vlastnosti neboli nezávisle overené. Družina emisára porazila. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Súvisiace záznamy:** [Výprava do Hádu a záchrana moci Čierneho prúta](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
+- **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)

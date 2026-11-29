@@ -4,13 +4,12 @@
 
 Každá línia je samostatný súbor v `06-campaign/threads/`. Najprv čítaj tento index, potom len súbory línií, ktorých sa úloha týka. Pregeneruj: `python scripts/build_indexes.py`.
 
-Línií: 16 (aktívnych 5, otvorených 10, uzavretých 1).
+Línií: 16 (aktívnych 4, otvorených 11, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 059 | 6.9 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
-| [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinthov tajomný zadávateľ a Agralak | Aktívna | 081 | 9.7 KiB | Lorinthov zadávateľ zostáva neznámy. V sedení 081 Tristan pri prieskume Agralakovej veže zazrel Agralaka s El… |
-| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 081 | 47.6 KiB | Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania U Trollej lebky s Vajrou a ďalšími predstaviteľmi od… |
+| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 082 | 49.6 KiB | Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania U Trollej lebky s Vajrou a ďalšími predstaviteľmi od… |
 | [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 061 | 5.3 KiB | Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania, na ktorom Kalten predstavil plán vydať sa po stabil… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom a záchrana Svenda | Aktívna | 062 | 4.0 KiB | Družina v sedení 061 odovzdala Bronwyninu zmluvu Naneathe Suaril, predstavenej Domu mesiaca, a požiadala ju, … |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Otvorená | 054 | 11.0 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
@@ -18,9 +17,10 @@ Línií: 16 (aktívnych 5, otvorených 10, uzavretých 1).
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Otvorená | 012 | 2.2 KiB | Po rozhovore s družinou muž uviedol, že pracuje v kováčskej dielni v severnej štvrti a pamätá si len to, že h… |
 | [thread-006](threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md) | Astris Všetečná a zmiznutia v Morskej štvrti | Otvorená | 064 | 3.3 KiB | Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleport… |
 | [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Pátranie v stokách pod domom sklárskeho majstra | Otvorená | 078 | 10.8 KiB | Družina sa spolu s pätnástimi oslobodenými väzňami dostala na povrch a následne ju zadržali Šedé ruky. Po vyp… |
-| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Otvorená | 062 | 49.3 KiB | Družina sa v sedení 048 rozlúčila s Iggwilv a po deviatich kalendárnych dňoch v Háde sa vrátila do Hlbiny. Ku… |
+| [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinthov tajomný zadávateľ a Agralak | Otvorená | 082 | 10.4 KiB | Lorinthov zadávateľ zostáva neznámy. V sedení 082 družina porazila Agralaka a oslobodila Elminstera. Agralako… |
+| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Otvorená | 082 | 49.8 KiB | Družina sa v sedení 048 rozlúčila s Iggwilv a po deviatich kalendárnych dňoch v Háde sa vrátila do Hlbiny. Ku… |
 | [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 0.7 KiB | Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina… |
-| [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Temnota postupujúca z východu | Otvorená | 060 | 2.9 KiB | Gorim v Marpenoth 3rd, 1499 DR pozoroval, že čierna stena za Hlbinou je omnoho bližšie než pri poslednom pozo… |
+| [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Temnota postupujúca z východu | Otvorená | 082 | 3.6 KiB | V sedení 082 družina z veže Hlbinského hradu pozorovala, že stena temnoty sa priblížila k predmestiu. Na jej … |
 | [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 056 | 5.1 KiB | Victoro v sedení 055 zahynul v rodinnej krypte po tom, čo na seba a družinu zoslal Plamenný úder. Družina zni… |
 | [thread-017](threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) | Sedmokráska a varovanie pred nebezpečenstvom | Otvorená | 080 | 6.3 KiB | V Marpenoth 5th, 1499 DR družina našla v Hlbinskom hrade Beatry, ktorú predtým spájala so Sedmokráskou. Po zo… |
 | [thread-011](threads/thread-011-unik-z-domu-dellovych-rodicov.md) | Únik z domu Dellových rodičov | Uzavretá | 014 | 0.9 KiB | Družina získala späť svoje vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Únik z bezprostredné… |

@@ -1,9 +1,11 @@
 # Lorinthov tajomný zadávateľ a Agralak
 
 - **ID:** thread-008
-- **Stav:** Aktívna
-- **Posledný známy stav:** Lorinthov zadávateľ zostáva neznámy. V sedení 081 Tristan pri prieskume Agralakovej veže zazrel Agralaka s Elminsterom v magickej kopule; podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy rituál a kopula čerpala energiu z naružovelého prášku. Družina sa pripravuje pokračovať k Agralakovi a pokúsiť sa zachrániť Elminstera; výsledok zatiaľ nie je známy.
+- **Stav:** Otvorená
+- **Posledný známy stav:** Lorinthov zadávateľ zostáva neznámy. V sedení 082 družina porazila Agralaka a oslobodila Elminstera. Agralakovo telo sa rozpadlo, no Elminster vyjadril presvedčenie, že jeho pani ho môže vzkriesiť. Nie je potvrdené, že sa Agralak vráti. Ďalšie pátranie po Lorinthovom zadávateľovi ani postup proti možnému Agralakovu vzkrieseniu nie sú v tomto sedení potvrdené.
 - **Potvrdené udalosti a poznatky:**
+  - Družina zničila Prizmatickú stenu, porazila Agralaka a oslobodila Elminstera. Agralakovo telo sa rozpadlo; zostali po ňom hábit a kniha, ktorú získal Gorim. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+  - Elminster po prebudení uviedol, že Agralak sa ho pokúšal ovládnuť a získať jeho znalosti. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
   - Lorinth sa predstavil ako Shadar-kai. Uviedol, že spolu so svojimi druhmi pripravili v tuneloch pascu na slaadov, ktorá nevyšla podľa plánu.
   - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
   - Lorinth mal na rukách tetovanie so symbolom bohyne Shar, rovnaké ako muž, ktorého družina predtým stretla a ktorý sa pokúsil preniesť portálom.
@@ -15,6 +17,7 @@
   - Družina v sedení 080 vstúpila do veže, v ktorej sa podľa Beatry ukrýva Agralak; s Agralakom sa však do konca sedenia nestretla. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
   - Tristan počas prieskumu najvyššieho podlažia veže uvidel Agralaka a Elminstera v magickej kopule. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál a kopula bola napájaná naružovelým práškom. Družina sa s Agralakom priamo nestretla a účel rituálu nepozná. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
 - **Tvrdenia a domnienky:**
+  - Elminster vyjadril presvedčenie, že Agralak nie je definitívne mŕtvy a jeho pani ho môže vzkriesiť. Agralakova pani je Entropia; samotné vzkriesenie zatiaľ nenastalo a nie je potvrdené. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
   - Patrina Velikovna počas vypočúvania uviedla, že o Agralakovi nič nevie. Ide o jej vyjadrenie, nie o dôkaz o Agralakovej nevine alebo neprítomnosti v meste. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
   - Astris v sedení 050 uviedla, že nemá informácie o Agralakovej účasti na komplotch v Hlbine a nič tomu podľa nej nenasvedčuje. Ide o jej stanovisko, nie o nezávislé potvrdenie Agralakovej neúčasti. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
   - V sedení 047 Tasha uviedla, že Entropia bola uväznená so štyrmi pobočníkmi. Gorim uvažoval, že Agralak by mohol byť jedným z nich. Ide o Gorimovu domnienku založenú na Tashinom rozprávaní; Agralakova totožnosť a prípadné spojenie s Entropiou nie sú potvrdené. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
@@ -30,7 +33,7 @@
 
 - V sedení 063 Xanathar uviedol, že podľa informácií svojich informátorov sa Agralak pravdepodobne zdržiava v Hlbinskom hrade. Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich Agralak môže premieňať na bezmyšlienkovitých služobníkov. Podľa tých istých sprostredkovaných informácií má byť v hrade väznený Elminster, ktorého sa Agralak zrejme pokúša zlomiť. Xanathar uviedol, že Methramar sa má nachádzať v Hlbinskom paláci so svojou suitou. Tieto správy neboli družinou nezávisle overené. Kalten vyslovil hypotézu o ďalšom generálovi Entropie pri koncentrácii pretvorencov; Xanathar prisľúbil, že to preverí. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
-- **Možné stopy / ďalšie kroky:** Pokračovať k Agralakovi, zistiť účel rituálu a pokúsiť sa zachrániť Elminstera. Zistiť, čo je naružovelý prášok a akú úlohu zohráva pri napájaní kopuly. Pokračovať v prieskume veže, v ktorej sa podľa Beatry ukrýva Agralak, a dostať sa k nemu. Overiť, či sa v hrade nachádza Elminster. Preveriť, či sú vojaci vo vstupnej hale skutočne ovládaní alebo pozmenení Agralakom. Zistiť, kde sa Agralak nachádza a či bol premiestnený medzi Hlbinským hradom a Hlbinským palácom; zistiť výsledok jeho vypočúvania a rozhodnúť, či a ako voči nemu zasiahnuť; pokúsiť sa nadviazať kontakt s Lorinthovým zadávateľom a preveriť ďalšie Lorinthove informácie.
+- **Možné stopy / ďalšie kroky:** Zistiť, či Entropia Agralaka skutočne vzkriesi a či sa objavia ďalšie dôsledky jeho porážky. Pokračovať v pátraní po Lorinthovom tajomnom zadávateľovi, ak sa k nemu družina vráti. Preveriť, či sú vojaci vo vstupnej hale skutočne ovládaní alebo pozmenení Agralakom. Zistiť, kde sa Agralak nachádza a či bol premiestnený medzi Hlbinským hradom a Hlbinským palácom; zistiť výsledok jeho vypočúvania a rozhodnúť, či a ako voči nemu zasiahnuť; pokúsiť sa nadviazať kontakt s Lorinthovým zadávateľom a preveriť ďalšie Lorinthove informácie.
 - **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kde sa nachádza – v Hlbinskom hrade alebo Hlbinskom paláci – a bol medzi týmito budovami premiestnený? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim? Aký bol účel Agralakovej rituálnej činnosti nad Elminsterom?
 - **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Agralak](../../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 - **Zdroje:** [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
@@ -41,4 +44,4 @@
 - [080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - [078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md); [079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
 
-- [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
