@@ -115,9 +115,9 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Chrám Lolth v Hlbinskej hore
 
 - **Stav:** Potvrdené; miesto navštívené družinou
-- **Popis:** Chrám sa nachádza v koridore Hlbinskej hory, v ktorom sa družina v sedení 074 pohybovala. Vstup tvorili kamenné dvere vytesané do skaly a zdobené pavúkmi a symbolmi Lolth. Za nimi sa nachádza veľká sála s obrovskou sochou pavúka znázorňujúcou Lolth. Družina v sále videla gardistov útočiacich na Arastu Davidovich, ktorá sa v znetvorenej pavúčej podobe držala vysoko na stene. Jej predĺžené vlasy obmotali gardistov, ktorí sa rozpustili. Šedé ruky v chráme dohliadali na priebeh útoku; sedem ich členov sa nachádzalo pri družine, ďalších desať strelcov stálo vzadu a ich príslušnosť k Šedým rukám nie je potvrdená.
+- **Popis:** Chrám sa nachádza v koridore Hlbinskej hory, v ktorom sa družina v sedení 074 pohybovala. Vstup tvorili kamenné dvere vytesané do skaly a zdobené pavúkmi a symbolmi Lolth. Za nimi sa nachádza veľká sála s obrovskou sochou pavúka znázorňujúcou Lolth. Družina v sále videla gardistov útočiacich na Arastu Davidovich, ktorá sa v znetvorenej pavúčej podobe držala vysoko na stene. Jej predĺžené vlasy obmotali gardistov, ktorí sa rozpustili. Šedé ruky v chráme dohliadali na priebeh útoku; medzi nimi bola aj kapitánka Kara. Po tom, čo družina zaútočila na Šedé ruky, sa v chráme odohral boj, v ktorom družina porazila väčšinu protivníkov. Niekoľko strelcov sa vzdalo a viacerí nepriatelia unikli; Arasta zničila ľadovú stenu, ktorou bol zatarasený východ. Po boji sa Arasta rozprávala s družinou a uviedla, že musí udržiavať zatvorenú trhlinu do medzipriestoru. Desať strelcov stálo vzadu a ich príslušnosť k Šedým rukám nie je potvrdená.
 - **Súvisiace záznamy:** [Hlbinská hora](#hlbinská-hora); [Arasta Davidovich](../03-characters/important/npc-059-arasta-davidovich.md); [Šedé ruky](factions.md#šedé-ruky)
-- **Zdroje:** [074](../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
+- **Zdroje:** [074](../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [075](../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)
 
 ## Stavba s obrazcom hríbu
 
