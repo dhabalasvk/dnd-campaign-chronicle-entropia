@@ -19,6 +19,8 @@ Starší muž so šedivejúcimi vlasmi a impozantnou postavou, oblečený v plne
 
 - V sedení 078 sa s družinou stretol po boji s Patrinou. Súhlasil so stiahnutím svojich vojakov z tunelov do hradu a navrhol presun do hradných pivníc a kobiek, kde sa družina aj vojaci môžu zotaviť. Prisľúbil zadržiavať poslov z povrchu, aby získali čas. Poskytol informácie o troch vežiach vojnového štábu a ich strážení. Po tom, čo sa dozvedel o Xanatharových informáciách o Elminsterovi, povedal, že Xanatharovi nemožno dôverovať, no napokon súhlasil, že bude dôverovať úsudku družiny. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 
+- V sedení 079 osobne preveril vraždu v hradných kobkách a vyhlásil, že zavraždenú vojačku ani Solomona nepozná a že nepatria k jeho mužom či ženám. Solomona si odviedol; družina ho odovzdala s požiadavkou, aby ho Dragomir zatkol a postavil pred súd. Dragomir sa následne dozvedel o Sedmokráske od jedného z vojakov a nariadil, aby sa na ňu vypytovali aj velitelia jednotiek. Uviedol, že neznámu ženu niekoľkokrát videl v prítomnosti Corylusa Thanna. Poskytol družine človeka, ktorý poznal hrad a pomáhal pri prieskume. Po uvoľnení vstupnej haly mal podľa dohody s družinou obsadiť čo najväčšiu časť hradu, zabezpečiť vstupnú bránu a zabrániť vstupu Agralakových ľudí. Výsledok týchto plánov nie je známy. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+
 ## Interakcie s družinou
 
 Kalten mu vysvetlil, prečo sa družina pokúša dostať do Hlbinského hradu a že podľa jej informácií sa tam nachádzajú Agralak a väznený Elminster. Dragomir ich po rozpoznaní Kaltena nezadržal, ale odviedol do súkromného stanu na rozhovor. Po vypočutí informácií o Araste a Šedých rukách sa rozhodol družine pomôcť. Priradil ju k dobrovoľníckej jednotke smerujúcej do Chrámu Lolth.
@@ -26,6 +28,7 @@ Kalten mu vysvetlil, prečo sa družina pokúša dostať do Hlbinského hradu a 
 ## Vzťahy a väzby
 
 - **Kansaldi Ohnivé oko:** Kansaldi ho poznal ako veliteľa Hlbinského hradu a predstavil ho družine.
+- **Corylus Thann:** Dragomir uviedol, že neznámu ženu, ktorú družina spája so Sedmokráskou, niekoľkokrát videl v Thannovej prítomnosti. Presný vzťah medzi nimi nepozná. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
 - **Šedé ruky:** Dragomir uviedol, že ich pravidelne posiela do Chrámu Lolth; podľa jeho dovtedajšieho presvedčenia mala operácia viesť k zabitiu Arasty.
 
 ## Postoj k družine
@@ -37,14 +40,18 @@ Kalten mu vysvetlil, prečo sa družina pokúša dostať do Hlbinského hradu a 
 - **Marpenoth 5th, 1499 DR:** Stretol sa s družinou na veliteľskom stanovišti, vypočul jej vysvetlenie a priradil ju k jednotke dobrovoľníkov smerujúcej do Chrámu Lolth. [Sedenie 074](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
 
 - **Marpenoth 5th, 1499 DR:** Po skončení boja s Patrinou sa stretol s družinou, súhlasil so stiahnutím vojakov do hradu a poskytol jej útočisko. Navrhol ďalší postup proti palácu a dočasné zadržiavanie poslov. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+- **Marpenoth 5th, 1499 DR:** Preveril incident v hradných kobkách, od družiny prevzal Solomona a nariadil vojakom pátrať po Sedmokráske. Uviedol, že ženu spájanú so Sedmokráskou viackrát videl s Corylusom Thannom. Dohodol sa s družinou na obsadení hradu po odchode vojakov zo vstupnej haly. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
 
 ## Otvorené otázky
 
 - Aké sú Dragomirove ďalšie kroky a aký je jeho skutočný vplyv na velenie v Hlbine?
 - Aké rozkazy dostáva a kto ich vydáva?
 - Čo vie o Patrine, Šedých rukách a skutočnom cieli operácie proti Araste?
+- Aký bol výsledok pátrania jeho vojakov po Sedmokráske a čo sa stalo so Solomonom?
+- Podarilo sa mu obsadiť Hlbinský hrad a zabezpečiť vstupnú bránu?
 
 ## Zdroje
 
 - [Sedenie 074 – Dohoda s Dragomirom](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
 - [Sedenie 078 – Xanatharove machinácie](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+- [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)

@@ -22,6 +22,7 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 
 - Victoro Cassalanter v sedení 055 priznal, že s Corylusom spolupracoval dobrovoľne a že Vajru uniesol na jeho pokyn. Tvrdil, že z nej chcel najprv získať spôsob, ako zachrániť svoje deti. Ide o Victoroovu výpoveď, nie o nezávislé potvrdenie okolností únosu. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - V sedení 064 Astris priznala, že s Thannom spolupracovala už mesiace a že ju požiadal, aby vyhľadala družinu a získala si jej dôveru. Podľa Astris jej Thannovi ľudia zinscenovali útok a zabili jej strážcov, aby posilnili dojem, že stojí na strane družiny. Priznala tiež, že Thannovi oznámila miesto stretnutia s Vajrou a Xanatharom. Ide o výpoveď Astris; Thannovo priame zapojenie ani jeho pokyny nie sú nezávisle potvrdené. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
+- V sedení 079 Dragomir uviedol, že neznámu ženu, ktorú družina spája so Sedmokráskou a neskôr rozpoznala ako Beatry, niekoľkokrát videl v Corylusovej prítomnosti. Dragomir neuviedol, že pozná jej identitu alebo vzťah k Thannovi; spojenie zostáva neobjasnené. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
 
 ## Interakcie s družinou
 
@@ -30,7 +31,7 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 ## Vzťahy a väzby
 
 - **Zajatý mních:** Podľa vlastnej výpovede mních pracuje pre Thanna.
-- **Beatry:** Družina v sedení 020 vyslovila podozrenie, že Thann bol jej predchádzajúcim zamestnávateľom; spojenie nie je potvrdené.
+- **Beatry:** Družina v sedení 020 vyslovila podozrenie, že Thann bol jej predchádzajúcim zamestnávateľom; spojenie nie je potvrdené. Dragomir v sedení 079 uviedol, že ženu, ktorú družina neskôr rozpoznala ako Beatry, viackrát videl v Thannovej prítomnosti; presný vzťah medzi nimi nie je známy.
 - **Elminster:** Podľa Astris má Thann zaujať jeho predchádzajúce miesto lorda veliteľa stráží a gardy. Toto tvrdenie nebolo nezávisle overené.
 
 ## Postoj k družine
@@ -51,7 +52,7 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 - Je skutočne novým lordom veliteľom stráží a gardy?
 - Aký je jeho vzťah k útoku na stretnutie Zlodejského cechu?
 - Je zajatý mních skutočne jeho služobníkom?
-- Aký bol Thannov vzťah k Beatry?
+- Aký bol Thannov vzťah k Beatry a k žene, ktorú družina označuje ako Sedmokrásku?
 
 ## Zdroje
 
@@ -59,4 +60,4 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
-- [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
+- [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
