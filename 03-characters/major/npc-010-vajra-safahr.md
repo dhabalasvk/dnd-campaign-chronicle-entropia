@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: zúčastnila sa rokovania U Trollej lebky s predstaviteľmi odporu proti Thannovmu režimu. Mala pri sebe fyzický Čierny prút. Ďalší priebeh stretnutia ani jej následný pobyt nie sú známe.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: dorazila do Hlbinského paláca so Šedými rukami a rozhodla sa osobne viesť zásah proti Corylusovi Thannovi. Aktivovala skrytý vstup do kobiek pod palácom a odišla tam so svojou skupinou. Výsledok zásahu a jej ďalší pobyt nie sú známe. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Opis
 
@@ -100,6 +100,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 3rd, 1499 DR:** Družina dostala list podpísaný jej menom s pozvaním na stretnutie U Trollej lebky; jeho autorstvo zostalo neoverené. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 
 - **Marpenoth 3rd, 1499 DR:** Družina sa s ňou stretla U Trollej lebky; mala pri sebe fyzický Čierny prút. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
+
+- **Marpenoth 5th, 1499 DR:** Vajra dorazila do Hlbinského paláca so Šedými rukami, vypočula si informácie o hrozbe Chronepsisa a Corylusovi a rozhodla sa vyraziť po Thannovi. Družina odmietla jej ponuku ponechať časť Šedých rúk na pomoc. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Otvorené otázky
 
