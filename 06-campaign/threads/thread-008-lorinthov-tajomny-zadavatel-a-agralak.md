@@ -48,3 +48,4 @@
 - [078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md); [079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
 
 - [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
