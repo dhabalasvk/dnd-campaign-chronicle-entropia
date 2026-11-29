@@ -217,10 +217,10 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 - **Stav:** U Maridov; družina ho po preskúmaní vrátila Yomodovi a Gazeebrimu
 - **Držiteľ / umiestnenie:** Maridi Yomodo a Gazeebri
-- **Známe účinky alebo vlastnosti:** Čierny orb s množstvom faziet, ktorý Gorim v sedení 067 identifikoval ako artefakt. Pri rituáli identifikácie Gorim zistil energiu umožňujúcu pritiahnuť tvora z inej sféry a účinok, ktorý by po naviazaní poskytol rezistenciu na nekrotické zranenia. Gorim počas skúmania zažil víziu tunelov, tvorov pohybujúcich sa po stenách a veľkej sály, do ktorej vbehli ozbrojenci. Maridi tvrdili, že orb odrádza neznáme tvory z útrob Hlbinskej hory od útokov a že má ďalšie, zatiaľ neodhalené schopnosti. Gorim usúdil, že orb má vlastné vedomie; ide o jeho interpretáciu.
-- **Pôvod a história:** Yomodo ho v sedení 067 krátko vytiahol z vaku. Maridi odmietli jeho predaj, no po dohode dovolili Gorimovi preskúmať ho rituálom identifikácie. Gorim im orb po skúmaní vrátil. Podľa Maridov pochádza z útrob Hlbinskej hory; jeho skutočný pôvod nie je potvrdený.
+- **Známe účinky alebo vlastnosti:** Čierny orb s množstvom faziet, ktorý Gorim v sedení 067 identifikoval ako artefakt. Pri rituáli identifikácie Gorim zistil energiu umožňujúcu pritiahnuť tvora z inej sféry a účinok, ktorý by po naviazaní poskytol rezistenciu na nekrotické zranenia. Gorim počas skúmania zažil víziu tunelov, tvorov pohybujúcich sa po stenách a veľkej sály, do ktorej vbehli ozbrojenci. Maridi tvrdili, že orb odrádza neznáme tvory z útrob Hlbinskej hory od útokov a že má ďalšie, zatiaľ neodhalené schopnosti. Gorim usúdil, že orb má vlastné vedomie; ide o jeho interpretáciu. Keptolo ho v sedení 072 podľa opisu identifikoval ako jedno z Arastiných očí; ide o jeho tvrdenie, ktoré družina neoverila.
+- **Pôvod a história:** Yomodo ho v sedení 067 krátko vytiahol z vaku. Maridi odmietli jeho predaj, no po dohode dovolili Gorimovi preskúmať ho rituálom identifikácie. Gorim im orb po skúmaní vrátil. Podľa Maridov pochádza z útrob Hlbinskej hory; jeho skutočný pôvod nie je potvrdený. Keptolo v sedení 072 tvrdil, že ide o oko odťaté Araste pred mnohými stáročiami a že sa cez rieku dostalo k Maridom. Totožnosť orbu ako Arastinho oka nie je nezávisle potvrdená.
 - **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
-- **Zdroje:** [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
+- **Zdroje:** [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md); [072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 
 ## Kaltenov meč – Asperius
 

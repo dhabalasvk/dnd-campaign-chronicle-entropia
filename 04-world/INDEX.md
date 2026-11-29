@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 249 riadkov, 35 záznamov
 - `factions.md` - 188 riadkov, 18 záznamov
 - `items.md` - 353 riadkov, 38 záznamov
-- `lore.md` - 352 riadkov, 10 záznamov
+- `lore.md` - 367 riadkov, 10 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -24,7 +24,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Dom mesiaca | locations.md | 193-199 | Potvrdené |
 | Dráp Revenancera | items.md | 189-196 | V sedení 046 ho družina odovzdala Iggwi… |
 | Dýka s esenciou Xanaria | items.md | 114-122 | Osud dýky neznámy |
-| Entropia, jej väzenie a Vojna krvi | lore.md | 205-211 | Tvrdenie; kozmologické informácie pochá… |
+| Entropia, jej väzenie a Vojna krvi | lore.md | 206-212 | Tvrdenie; kozmologické informácie pochá… |
 | Flakónik s esenciou Xanaria | items.md | 96-104 | Rozbitý |
 | Goristrov roh s neznámymi symbolmi | items.md | 197-206 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 128-134 | Potvrdené |
@@ -56,10 +56,10 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
 | Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
 | Neobvyklé javy | lore.md | 108-124 | Potvrdené; pozorované javy; pôvod a pov… |
-| Nepriateľské entity a hrozby | lore.md | 212-332 | Domnienka; Gorimova identifikácia tvoro… |
+| Nepriateľské entity a hrozby | lore.md | 213-347 | Domnienka; Gorimova identifikácia tvoro… |
 | Neznáma veža v Háde | locations.md | 163-169 | Potvrdené; miesto navštívené družinou; … |
 | Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Tvrdenie; spomenutá; informácia o absol… |
-| Náboženstvá a božstvá | lore.md | 149-204 | Tvrdenie Koritha Iskena |
+| Náboženstvá a božstvá | lore.md | 149-205 | Tvrdenie Koritha Iskena |
 | Obyvatelia a spoločenské pomery | hlbina.md | 14-19 |  |
 | Oceľový prsteň | items.md | 133-141 | Nájdený družinou; ďalší osud neznámy |
 | Okovaná kožená zbroj majstra prevlekov +1 | items.md | 289-297 | Družina ju našla u Victora; ďalší stav … |
@@ -85,7 +85,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 333-339 |  |
+| Súvisiace záznamy | lore.md | 348-354 |  |
 | Tajuplné tajomstvá | locations.md | 141-147 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 207-213 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 177-188 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -100,7 +100,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 340-352 |  |
+| Zdroje | lore.md | 355-367 |  |
 | Zlodejský cech | factions.md | 165-176 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
