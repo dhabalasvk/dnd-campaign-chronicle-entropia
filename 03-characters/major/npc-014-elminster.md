@@ -65,6 +65,7 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - **Marpenoth 5th, 1499 DR:** Po odpočinku v Hlbinskom paláci sa mu podarilo privolať svoju fajku a poslal Dragomirovi správu so žiadosťou, aby vyslal čo najviac vojakov na zabezpečenie hradu. S Laeral a družinou diskutoval o možných spojencoch a súhlasil s návrhom opätovne sa pokúsiť kontaktovať Mordenkainena. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 - Elminster plánoval na večer Marpenoth 5th, 1499 DR verejné zhromaždenie na Kolbišti triumfu a po ňom poradu predstaviteľov mestských mocenských skupín. S Laeral chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. Prisľúbil jej vojenskú eskortu a dekrét udeľujúci mu plnú moc; družina tieto dokumenty a sprievod dostala. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Marpenoth 5th, 1499 DR:** Po zhromaždení na Kolbišti triumfu viedol večernú poradu o obrane Hlbiny. Nariadil posilniť stráže v paláci a hrade po správe o prieniku neznámej bytosti do mesta. Koordinoval rokovania s cechmi a chrámami a navrhol získať Halastera na stranu obrancov. Družine odporučil obrátiť sa na Tashu, ak by plán na záchranu Kaltena zlyhal. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Otvorené otázky
 
@@ -85,3 +86,4 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - [Sedenie 082 – Zúčtovanie s Agralakom](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

@@ -54,6 +54,7 @@
 
 - **Marpenoth 5th, 1499 DR:** Prijala pozvanie na večernú poradu v paláci. Uviedla, že cíti rastúcu moc Rytiera temnoty, a sprostredkovala informáciu o agentoch Shar v Prístavnej štvrti. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Objasnila rozdiel medzi avatarom a šampiónom Selune a podporila Kaltenovu snahu získať Seluninu priazeň. Spolu s Naneathou naplánovala polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Marpenoth 5th, 1499 DR:** Zúčastnila sa večernej porady v Hlbinskom paláci. Pred prítomnými prejavila nepokoj z blížiacej sa hrozby a skolabovala pri prítomnosti neznámej temnej bytosti, ktorú označila za démona a služobníka Shar. Podporila zámer družiny vyhľadať pomoc v Chráme noci, no pripomenula jej prísahu zastaviť avatara Shar. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Otvorené otázky
 
@@ -74,3 +75,4 @@
 
 - [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

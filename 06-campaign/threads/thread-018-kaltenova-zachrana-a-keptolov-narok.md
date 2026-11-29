@@ -2,7 +2,7 @@
 
 - **ID:** thread-018
 - **Stav:** Aktívna
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR Naneatha Suaril a kňažky Domu mesiaca dospeli k záveru, že Kaltenov stav je následkom dotyku božstva. Naneatha vysvetlila, že podľa jej názoru si Keptolo robí na Kaltena nárok na základe dohody, v ktorej Kalten súhlasil s prijatím jeho pavúka do tela. Bez zásahu mu odhadla 12 až 16 hodín života; posilňujúce obrady by podľa nej mohli získať nanajvýš niekoľko dní, no šírenie nedokážu zastaviť ani zvrátiť. Kalten sa rozhodol usilovať o Seluninu priazeň. Polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit je naplánovaný, ale ešte sa neuskutočnil. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR Naneatha Suaril a kňažky Domu mesiaca dospeli k záveru, že Kaltenov stav je následkom dotyku božstva. Naneatha vysvetlila, že podľa jej názoru si Keptolo robí na Kaltena nárok na základe dohody, v ktorej Kalten súhlasil s prijatím jeho pavúka do tela. Bez zásahu mu odhadla 12 až 16 hodín života; posilňujúce obrady by podľa nej mohli získať nanajvýš niekoľko dní, no šírenie nedokážu zastaviť ani zvrátiť. Kalten sa rozhodol usilovať o Seluninu priazeň. Polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit je naplánovaný, ale ešte sa neuskutočnil. V sedení 088 Elminster, Laeral a Vajra vyjadrili podporu družinou navrhnutému postupu a odporučili obrátiť sa na Tashu, ktorá má rozsiahle znalosti o tejto oblasti, ak by plán zlyhal. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Potvrdené udalosti a poznatky
 
@@ -11,6 +11,7 @@
 - Kňažky uviedli Božskú intervenciu ako ďalšiu možnosť: rituál desiatej úrovne vykonávaný konkláve kňazov. Varovali, že zásah proti vôli božstva môže mať vážne následky pre boha aj zúčastnených kňazov a že rituál možno vykonať iba raz za určitý čas. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - Alathene vysvetlila, že jej predchádzajúci pokus v podzemnom chráme Selune smeroval k vytvoreniu avatara, nie šampióna. Uviedla, že šampión Selune po zemi nechodí, no podporila možnosť, aby sa Kalten usiloval o jej priazeň. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - Kalten po rozjímaní rozhodol, že sa pokúsi získať Seluninu priazeň. Verí, že Lamius pochopí vyšší zámer, ale istotu nemá. Naneatha, Alathene a kňažky naplánovali polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit. Výsledok obradu nie je známy. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- Družina počas súkromného rozhovoru v sedení 088 vysvetlila Elminsterovi, Laeral a Vajre Kaltenov stav a plánovaný polnočný obrad. Trojica vyjadrila podporu, no nevedela navrhnúť inú konkrétnu možnosť; odporučila vyhľadať radu u Tashi, ak by plán zlyhal. Obrad sa v tomto sedení ešte neuskutočnil. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Tvrdenia a domnienky
 
@@ -40,3 +41,4 @@
 ## Zdroje
 
 - [Sedenie 086 – Ako zachrániť Kaltena](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

@@ -44,6 +44,7 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 - **Marpenoth 2nd, 1499 DR:** Patrina Velikovna počas vypočúvania uviedla, že Ulkoriu odvolala. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
 - **Marpenoth 5th, 1499 DR:** Durnan uviedol, že je s ňou v kontakte a môže jej poslať správu s pozvaním do paláca po zotmení. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Marpenoth 5th, 1499 DR:** Zúčastnila sa večernej porady v Hlbinskom paláci. Uviedla, že v Hlbine pôsobí takmer dvetisíc používateľov mágie a že Bedlivý rád má mechanizmus, ktorým ich môže prinútiť zapojiť sa do obrany mesta. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Otvorené otázky
 
@@ -55,3 +56,4 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

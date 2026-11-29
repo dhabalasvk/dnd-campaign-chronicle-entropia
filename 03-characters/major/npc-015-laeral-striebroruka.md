@@ -46,6 +46,7 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - **Marpenoth 5th, 1499 DR:** Družina ju našla v Hlbinskom paláci v stave vážneho fyzického a psychického vyčerpania. Pomohla jej vymaniť sa z mentálneho väzenia; Laeral následne uviedla, že ju doň vlákal a jej myseľ otrávil Agralak. Rozhodla sa opäť čeliť hrozbám pre Hlbinu. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 - **Marpenoth 5th, 1499 DR:** Elminster a Laeral plánovali verejné zhromaždenie na Kolbišti triumfu a následnú poradu predstaviteľov mestských mocenských skupín. Elminster chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Marpenoth 5th, 1499 DR:** Zúčastnila sa súkromného rozhovoru s družinou a večernej porady o obrane Hlbiny. Spolu s Elminsterom a Vajrou vyjadrila podporu družinou navrhnutému postupu pri riešení Kaltenovho stavu. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Otvorené otázky
 
@@ -58,3 +59,4 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

@@ -32,7 +32,7 @@ Tento súbor je stručným registrom miest a inštitúcií. Podrobnejšie inform
 ## Hlbina
 
 - **Stav:** Potvrdené
-- **Popis:** Mesto, do ktorého družina dorazila z Myth Eithné. Spoločenské pomery, správa, obrana, pravidlá a významné inštitúcie sú sústredené v samostatnom zázname [Hlbina](hlbina.md).
+- **Popis:** Mesto, do ktorého družina dorazila z Myth Eithné. Spoločenské pomery, správa, obrana, pravidlá a významné inštitúcie sú sústredené v samostatnom zázname [Hlbina](hlbina.md). Neďaleko prístavu sa nachádza veľmi hlboká morská priekopa, ktorej dno podľa informácií, ktoré družina získala, nikto nedosiahol. Podľa rovnakého rozprávania sa miesto používa na zbavovanie sa tiel a pri starých pohrebných rituáloch. [Sedenie 088](../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 - **Súvisiace záznamy:** [Hlbina](hlbina.md)
 - **Zdroje:** [002](../01-source-sessions/002-03.01.2021-Myth_Eithne.md); [004](../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 

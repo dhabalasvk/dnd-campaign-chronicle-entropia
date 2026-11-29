@@ -107,6 +107,7 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 3rd, 1499 DR:** Družina sa s ňou stretla U Trollej lebky; mala pri sebe fyzický Čierny prút. [Sedenie 062](../../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
 
 - **Marpenoth 5th, 1499 DR:** Vajra dorazila do Hlbinského paláca so Šedými rukami, vypočula si informácie o hrozbe Chronepsisa a Corylusovi a rozhodla sa vyraziť po Thannovi. Družina odmietla jej ponuku ponechať časť Šedých rúk na pomoc. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- **Marpenoth 5th, 1499 DR:** Po prebudení z bezvedomia po útoku na Kolbišti triumfu zostávala omámená následkami otravy a nebola si istá, či dokáže bezpečne ovládať Kráčajúce sochy. Na večernej porade sa zúčastnila diskusie o obrane Hlbiny. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Otvorené otázky
 
@@ -139,3 +140,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 - [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

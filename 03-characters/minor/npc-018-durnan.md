@@ -37,6 +37,7 @@ Slávny dobrodruh a majiteľ Zívajúceho portálu v Hlbine. Podľa Gorimovho z�
 - **Marpenoth 3rd, 1499 DR:** Zúčastnil sa stretnutia U Trollej lebky ako zástupca Červených šatiek a odhalil svoju totožnosť. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - **Marpenoth 5th, 1499 DR:** Zúčastnil sa rozhovoru s družinou v zatvorenom Zívajúcom portáli a prijal pozvanie na večernú poradu v paláci. Uviedol, že je v kontakte s Ulkoriou a môže jej poslať správu. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Marpenoth 5th, 1499 DR:** Zúčastnil sa večernej porady v Hlbinskom paláci ako pozvaný hosť. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Otvorené otázky
 
@@ -47,3 +48,4 @@ Slávny dobrodruh a majiteľ Zívajúceho portálu v Hlbine. Podľa Gorimovho z�
 
 - [007](../../01-source-sessions/007-18.02.2021-Den_blystivych_mecov.md)
 - [063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
