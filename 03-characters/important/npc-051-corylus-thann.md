@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 020 (spomenutý)
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Dragomira unikol z Hlbinského hradu spolu so svojou osobnou strážou, keď zistil, že do hradu vstúpili Dragomirovi vojaci. Laeral v sedení 084 uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. Vajra sa rozhodla osobne viesť zásah proti nemu; jeho aktuálne miesto pobytu a výsledok zásahu nie sú známe. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Dragomira unikol z Hlbinského hradu spolu so svojou osobnou strážou, keď zistil, že do hradu vstúpili Dragomirovi vojaci. Laeral v sedení 084 uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. Vajra sa rozhodla osobne viesť zásah proti nemu; jeho aktuálne miesto pobytu a výsledok zásahu nie sú známe. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md) V sedení 086 Vajra oznámila, že ho Šedé ruky zajali živého; v čase jej hlásenia ešte nebol vypočúvaný. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Opis
 

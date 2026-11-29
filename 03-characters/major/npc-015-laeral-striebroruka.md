@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju našla v Hlbinskom paláci a pomohla jej vymaniť sa z mentálneho väzenia. Po návrate do reality bola stále fyzicky veľmi zoslabnutá, no rozhodla sa čeliť ďalším hrozbám. Zostala v paláci s družinou a Elminsterom; jej ďalší postup nie je známy. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju našla v Hlbinskom paláci a pomohla jej vymaniť sa z mentálneho väzenia. Po návrate do reality bola stále fyzicky veľmi zoslabnutá, no rozhodla sa čeliť ďalším hrozbám. Zostala v paláci s družinou a Elminsterom. Na verejnom zhromaždení na Kolbišti triumfu sa objavila po boku Elminstera a Vajry; sedenie sa skončilo na začiatku jej verejného prejavu a jeho obsah nie je zaznamenaný. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Opis
 
@@ -21,6 +21,8 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 
 - Methrammar pred smrťou tvrdil, že Laeral zachránil pred útočníkmi a že sa k nej nikto nedostal. Jeho slová zazneli v stave silnej straty krvi a blúznenia; jej skutočný stav tým nebol potvrdený. Družina ju po príchode do prijímacej siene zatiaľ neidentifikovala. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 - Laeral po návrate do reality uviedla, že Agralak prenikol do jej mysle, uväznil ju vo svojej mysli a otrávil jej myšlienky. Priznala, že sa ho pokúšala čítať a že ju do pasce vlákal. Ide o jej vlastné vysvetlenie; družina ho nezávisle neoverila. Po oslobodení vyjadrila ľútosť nad nevinnými obeťami a rozhodla sa čeliť ďalšiemu nebezpečenstvu. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+
+- Na verejnom zhromaždení na Kolbišti triumfu vystúpila na balkón spolu s Elminsterom, Vajrou a družinou. Sedenie sa skončilo na začiatku prejavu; jeho obsah ani následné rokovanie nie sú známe. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Interakcie s družinou
 
