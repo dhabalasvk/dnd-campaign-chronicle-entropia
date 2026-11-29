@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: jej aktuálny stav a miesto pobytu zostávajú neznáme. Methrammar pred smrťou tvrdil, že ju zachránil a že je v bezpečí; družina ju však nevidela.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju našla v Hlbinskom paláci a pomohla jej vymaniť sa z mentálneho väzenia. Po návrate do reality bola stále fyzicky veľmi zoslabnutá, no rozhodla sa čeliť ďalším hrozbám. Zostala v paláci s družinou a Elminsterom; jej ďalší postup nie je známy. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Opis
 
@@ -20,10 +20,11 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 - Gorim vnímal medzi Laeral a Vajrou napätie a nedôveru. Ide o jeho pozorovanie, nie potvrdené vysvetlenie ich vzťahu.
 
 - Methrammar pred smrťou tvrdil, že Laeral zachránil pred útočníkmi a že sa k nej nikto nedostal. Jeho slová zazneli v stave silnej straty krvi a blúznenia; jej skutočný stav tým nebol potvrdený. Družina ju po príchode do prijímacej siene zatiaľ neidentifikovala. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
+- Laeral po návrate do reality uviedla, že Agralak prenikol do jej mysle, uväznil ju vo svojej mysli a otrávil jej myšlienky. Priznala, že sa ho pokúšala čítať a že ju do pasce vlákal. Ide o jej vlastné vysvetlenie; družina ho nezávisle neoverila. Po oslobodení vyjadrila ľútosť nad nevinnými obeťami a rozhodla sa čeliť ďalšiemu nebezpečenstvu. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Interakcie s družinou
 
-Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokračovať v pátraní a sledovať Vajru.
+Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokračovať v pátraní a sledovať Vajru. V sedení 084 ju družina presvedčila, aby sa postavila na odpor voči hrozbám pre Hlbinu, a pomohla jej vymaniť sa z mentálneho väzenia. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Vzťahy a väzby
 
@@ -39,6 +40,7 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - **Eleint 20th, 1499 DR:** Prijala družinu na audiencii v Hlbinskom paláci, vypočúvala ju o vypustení tajomnej entity a jej minulosti a vyzvala ju pokračovať v pátraní. [Sedenie 006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
 
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Laeral sa vôbec neobjavuje na verejnosti. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
+- **Marpenoth 5th, 1499 DR:** Družina ju našla v Hlbinskom paláci v stave vážneho fyzického a psychického vyčerpania. Pomohla jej vymaniť sa z mentálneho väzenia; Laeral následne uviedla, že ju doň vlákal a jej myseľ otrávil Agralak. Rozhodla sa opäť čeliť hrozbám pre Hlbinu. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Otvorené otázky
 
