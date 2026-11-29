@@ -78,6 +78,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-060 | Dragomir Silmar | important | Sedenie 074 | [Profil](./important/npc-060-dragomir-silmar.md) |
 | npc-061 | Kara | important | Sedenie 075 | [Profil](./important/npc-061-kara.md) |
 | npc-062 | Solomon Bleskavec | minor | Sedenie 078 | [Profil](./minor/npc-062-solomon-bleskavec.md) |
+| npc-063 | Kelan | minor | Sedenie 079 | [Profil](./minor/npc-063-kelan.md) |
 
 ## Pravidlá registra
 
