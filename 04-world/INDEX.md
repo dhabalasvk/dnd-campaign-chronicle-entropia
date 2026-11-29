@@ -6,14 +6,14 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 267 riadkov, 37 záznamov
 - `factions.md` - 195 riadkov, 19 záznamov
-- `items.md` - 391 riadkov, 42 záznamov
+- `items.md` - 401 riadkov, 43 záznamov
 - `lore.md` - 444 riadkov, 16 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
 |---|---|---|---|
 | Agaironova palica a ochrana Mythalu | lore.md | 405-411 | Tvrdenie – informácie sprostredkoval El… |
-| Agralakova kniha | items.md | 383-391 | V držbe družiny; posledný známy držiteľ… |
+| Agralakova kniha | items.md | 383-392 | V držbe družiny; posledný známy držiteľ… |
 | Ashardalon a greatwyrmovia | lore.md | 419-424 | Tvrdenie – informácie sprostredkoval El… |
 | Aurinax a Hlbinská pokladnica | lore.md | 398-404 | Tvrdenie – informácie sprostredkoval El… |
 | Bedlivý rád strážcov a magikov | factions.md | 47-57 | Potvrdené; existencia; niektoré informá… |
@@ -75,6 +75,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Oceľový prsteň | items.md | 133-141 | Nájdený družinou; ďalší osud neznámy |
 | Okovaná kožená zbroj majstra prevlekov +1 | items.md | 289-297 | Družina ju našla u Victora; ďalší stav … |
 | Organizácia, ktorá vyslala Uriama | factions.md | 16-25 | Potvrdené; existencia; názov a identita… |
+| Plášť klamu | items.md | 393-401 | V držbe Kaltena ako záloha za Dravenov … |
 | Podhorie | locations.md | 204-210 | Potvrdené miesto; opis obzorov sprostre… |
 | Pravidlá používania mágie | hlbina.md | 29-32 |  |
 | Prekliata dýka od Cassalanterovcov | items.md | 262-270 | Odovzdaná Naneathe Suaril na zničenie; … |
