@@ -187,6 +187,13 @@ Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil S
 - **Súvisiace záznamy:** [Krvavé vtelenie Kiaransalee](../03-characters/important/npc-045-krvave-vtelenie-kiaransalee.md); [Ruago Alendar](../03-characters/important/npc-043-ruago-alendar.md); [Dráp Revenancera](items.md#dráp-revenancera); [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md)
 - **Zdroje:** [041](../01-source-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [042](../01-source-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)
 
+### Clangeddin Strieborbradý
+
+- **Stav:** Tvrdenie; Gorimove znalosti a identifikácia symbolu
+- **Popis:** Gorim identifikoval symbol skrížených bojových sekier na dlažbe starej strážnice v Hlbinskej hore ako symbol Clangeddina Strieborbradého. Uviedol, že ide o jedno z božstiev trpasličieho panteónu a boha bojovníkov, ktorý získal mnoho prezývok súvisiacich so zabíjaním nepriateľov trpaslíkov.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora)
+- **Zdroje:** [069](../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
+
 ## Entropia, jej väzenie a Vojna krvi
 
 - **Stav:** Tvrdenie; kozmologické informácie pochádzajú z rozprávania Tashy/Iggwilv
@@ -243,6 +250,13 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Popis:** V sedení 067 družina našla tri telá vojakov Gardy v podzemí Hlbinskej hory. Keď sa ich pokúsila vytiahnuť na breh, z tiel sa vyvalili klbká zubatých červov, ktoré družina porazila. Gorim ich identifikoval ako Hnilobné larvy. Podľa jeho znalostí sa larvy po kontakte s kožou zavŕtajú do tela a postupujú k vnútorným orgánom; na ich odstránenie je potrebné ich rýchlo vypáliť alebo použiť kúzla proti chorobe. Presný pôvod lariev ani príčina smrti vojakov nie sú známe.
 - **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
 - **Zdroje:** [067](../01-source-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)
+
+### Su monštrá
+
+- **Stav:** Domnienka; Gorimova identifikácia a opis
+- **Popis:** Za umelou stenou v starej drowskej strážnici sa družina stretla s opiciam podobnými tvormi, ktoré Gorim identifikoval ako Su monštrá. Podľa jeho znalostí ide o primátom podobných obyvateľov džunglí a jaskýň, ktorí používajú jednoduché nástroje, no uprednostňujú útoky drápmi a chvostom. Dospelé Su dokážu vytvárať psionické blasty, ktorými ochromujú obete. Gorim uviedol, že sú pomerne chytré, komunikujú gestami a pohybmi chvostov a zabíjajú viac, než dokážu zožrať. Družina tieto tvory porazila. Ich presná klasifikácia a Gorimove všeobecné poznatky neboli nezávisle overené.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [069](../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
 
 ### Klepetnatci a Hulklingovia
 

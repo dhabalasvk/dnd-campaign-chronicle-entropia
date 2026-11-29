@@ -40,6 +40,24 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md)
 - **Zdroje:** [005](../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
+## Zvitok kúzla Tvarovanie kameňa
+
+- **Stav:** Nájdený v skrytej schránke; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Zvitok obsahuje kúzlo Tvarovanie kameňa.
+- **Pôvod a história:** Družina ho našla v skrytej schránke v starej drowskej strážnici v Hlbinskej hore. Drowský vojenský pokyn pri zvitkoch uvádzal, že sa majú použiť na zabezpečenie vchodu v prípade napadnutia. Nie je známe, či si ich družina odniesla.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora)
+- **Zdroje:** [069](../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
+
+## Zvitok kúzla Kamenná stena
+
+- **Stav:** Nájdený v skrytej schránke; ďalší stav neznámy
+- **Držiteľ / umiestnenie:** Neznáme
+- **Známe účinky alebo vlastnosti:** Zvitok obsahuje kúzlo Kamenná stena.
+- **Pôvod a história:** Družina ho našla v skrytej schránke v starej drowskej strážnici v Hlbinskej hore. Drowský vojenský pokyn pri zvitkoch uvádzal, že sa majú použiť na zabezpečenie vchodu v prípade napadnutia. Nie je známe, či si ich družina odniesla.
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora)
+- **Zdroje:** [069](../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
+
 ## Lebka Balora
 
 - **Stav:** Podľa Uriamových slov sa nachádzala v Čiernoprútovej veži; vzťah k železnej lebke nie je úplne objasnený
