@@ -388,3 +388,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Agralak ju držal v rukách počas rituálu nad Elminsterom. Po Agralakovej porážke a rozpade jeho tela Gorim knihu zdvihol. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md) V sedení 083 si Gorim prezrel jej obsah a usúdil, že prepis kúziel by výrazne rozšíril jeho zbierku, no nemal na to čas. [Sedenie 083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
 - **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md)
 - **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+
+## Plášť klamu
+
+- **Stav:** V držbe Kaltena ako záloha za Dravenov dlh; nejde o potvrdené vyrovnanie dlhu.
+- **Držiteľ / umiestnenie:** Kalten.
+- **Známe účinky alebo vlastnosti:** V sedení 085 neboli opísané.
+- **Pôvod a história:** Draven v sedení 085 našiel Plášť klamu vo svojom obchode. Kalten si ho prevzal ako zálohu, pretože Draven nemal peniaze na refundáciu skonfiškovaných elixírov. Kalten a Draven podpísali písomný dokument o dlhu; jeho suma nie je uvedená.
+- **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md#kalten); [Draven](../03-characters/minor/npc-026-draven.md)
+- **Zdroje:** [085](../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)

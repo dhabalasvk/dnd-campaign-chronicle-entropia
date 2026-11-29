@@ -26,6 +26,8 @@
 
   - Keptolo v sedení 072 uviedol, že z tunelov pod Hlbinskou horou vedú spojenia do Podtemna a pripustil, že môžu existovať aj prepojenia na Podhorie. Akúkoľvek spoluprácu drowov so Shar odmietol. Ide o Keptolovu výpoveď; konkrétna cesta na Podhorie ani jej súvislosť s Vanrakom nie sú potvrdené. [Sedenie 072](../../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)
 
+- Alathene v sedení 085 uviedla, že cíti rastúcu moc Rytiera temnoty. Zároveň oznámila, že agentov Shar videli na Slimačej ulici v Prístavnej štvrti ešte pred rozruchom, ktorý družina spôsobila v meste. Zápis nepotvrdzuje, že Rytier temnoty je Vanrak ani že agenti Shar sú spojení s Vanrakom. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+
 - **Možné stopy / ďalšie kroky:** Družina v sedení 084 zvažovala Vanraka ako možného spojenca, ale nerozhodla sa pre cestu do Podhoria ani pre nadviazanie kontaktu. Naďalej platí plán preveriť jeho skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar. Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
 
 - **Otvorené otázky:** Aký bol Vanrakov skutočný osud? Kde sa nachádza alebo čo sa s ním stalo? Čo sa stalo s jeho nasledovníkmi a chrámom Shar?

@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 061
-- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: predstavená Domu mesiaca v Hlbine. Družine ponúkla neobmedzenú pomoc; ďalšie kroky chrámu nie sú známe.
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR prišla s Alathene do Vily mesačný svit a vyšetrila Kaltena. Uviedla, že parazity sa rozšírili mimo jeho ruky a chlad spomalil ich šírenie; liečba ani odstránenie parazitov nie sú potvrdené. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Opis
 
@@ -18,6 +18,8 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne. Je predstavenou Domu
 - Kalten jej odovzdal prekliatu dýku od Cassalanterovcov na zničenie. Výsledok nie je známy.
 - Naneatha uviedla, že chrám môže družine poskytnúť ochranné lektvary a pokúsi sa nájsť to, čo bude môcť. Zvitky kúziel chrám nevyrába.
 - Družina ju požiadala, aby medzi obyvateľmi zlepšovala mienku o nej.
+
+- V sedení 085 prišla spolu s Alathene do Vily mesačný svit, aby vyšetrila Kaltena. Uviedla, že parazity už nie sú obmedzené na jeho ruku, a ocenila, že pobyt v chlade spomalil ich šírenie. Bola prekvapená, že Kalten ešte žije; liečbu ani odstránenie parazitov zápis nepotvrdzuje. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Interakcie s družinou
 
@@ -35,6 +37,8 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne. Je predstavenou Domu
 ## Časová os
 
 - **Marpenoth 3rd, 1499 DR:** Prijala družinu v Dome mesiaca, overila Žezlo štyroch mesiacov a ponúkla jej neobmedzenú pomoc. Prevzala Bronwyninu zmluvu a prekliatu dýku určenú na zničenie. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
+
+- **Marpenoth 5th, 1499 DR:** Prišla s Alathene do Vily mesačný svit a vyšetrila Kaltena. Uviedla, že parazity sa rozšírili mimo jeho ruky a že chlad spomalil ich šírenie. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Otvorené otázky
 

@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 007 (spomenutý)
-- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa zúčastnil stretnutia U Trollej lebky ako zástupca Červených šatiek. Jeho ďalšie konanie nie je známe.
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa stretol s družinou v zatvorenom Zívajúcom portáli, prijal pozvanie na večernú poradu v paláci a uviedol, že je v kontakte s Ulkoriou. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Opis
 
@@ -14,10 +14,11 @@ Slávny dobrodruh a majiteľ Zívajúceho portálu v Hlbine. Podľa Gorimovho z�
 
 - Je človekom.
 - Jeho podnik je známy medzi dobrodruhmi a v jeho strede sa nachádza otvor vedúci do Podhoria.
-- Družina sa s ním v dostupnom zápise priamo nestretla.
 
 - V sedení 063 sa predstavil ako muž, ktorý sa predtým zúčastňoval stretnutia v prestrojení s tvárou zahalenou červenou šatkou. Družina ho spoznala podľa meča, ktorý býval zavesený za barovým pultom Zívajúceho portálu.
 - Na stretnutí uviedol, že Xanatharova doména nie je boj, a ponúkol pomocnú ruku. Zároveň povedal, že jeho Červené šatky si netrúfajú na mestskú gardu, ktorej počet podľa neho môže dosahovať desaťtisíce.
+
+- V sedení 085 Durnan súhlasil s účasťou na večernej porade v paláci. Uviedol, že nemá kontakty medzi Shadar-kai a podľa jeho názoru im osud Hlbiny nie je dôležitý. Zároveň povedal, že Zívajúci portál je zatvorený na príkaz magistrátu a že Dravenov obchod zostal otvorený, hoci mu skonfiškovali veľkú časť vybavenia a zásob. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Interakcie s družinou
 
@@ -34,6 +35,8 @@ Slávny dobrodruh a majiteľ Zívajúceho portálu v Hlbine. Podľa Gorimovho z�
 ## Časová os
 
 - **Marpenoth 3rd, 1499 DR:** Zúčastnil sa stretnutia U Trollej lebky ako zástupca Červených šatiek a odhalil svoju totožnosť. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+
+- **Marpenoth 5th, 1499 DR:** Zúčastnil sa rozhovoru s družinou v zatvorenom Zívajúcom portáli a prijal pozvanie na večernú poradu v paláci. Uviedol, že je v kontakte s Ulkoriou a môže jej poslať správu. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 ## Otvorené otázky
 
