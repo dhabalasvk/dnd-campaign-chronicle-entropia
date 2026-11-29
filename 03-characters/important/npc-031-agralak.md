@@ -22,6 +22,8 @@ Podľa Lorintha prastarý Illithid s veľkou mocou nad mysľou. Ďalší opis ni
 - Beatry družine oznámila, že Agralak sa ukrýva v najbližšej veži Hlbinského hradu. V ďalších dvoch vežiach sa podľa nej nachádza Corylus Thann a velenie s ďalšími ovládnutými. Beatry vysvetlila, že Agralak potrebuje na velenie armády ľudí schopných samostatne myslieť, pretože sám nie je taktik. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - Uriam v sedení 020 informoval družinu, že Šedé ruky v noci zaútočili na Illithidovo hniezdo a Agralaka zajali. Podľa Uriama kládol malý odpor a bol eskortovaný do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Ide o sprostredkovanú informáciu; družina sa útoku ani zajatia nezúčastnila. Bronwyn v sedení 048 potvrdila, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade.
 
+- Laeral v sedení 084 uviedla, že Agralak ju vlákal do svojej mysle, uväznil ju a otrávil jej myšlienky. Podľa jej vlastného podania jej počas pokusu o ovládnutie mysle prezradil aj Entropiin zámer dostať sa z Materiálnej sféry cez oslabenú matériu pod mestom v Chráme Lolth. Tieto informácie poznáme z Laeralinho rozprávania a neboli nezávisle overené. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+
 ## Interakcie s družinou
 
 Družina Agralaka napokon stretla v jeho veži a porazila ho. Gorim po jeho rozpade zdvihol jeho knihu a prezrel hábit. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
@@ -48,6 +50,8 @@ Družina Agralaka napokon stretla v jeho veži a porazila ho. Gorim po jeho rozp
 
 - **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Agralaka v magickej kopule spolu s Elminsterom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; kopula čerpala energiu z naružovelého prášku. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
 - **Marpenoth 5th, 1499 DR:** Družina zničila Prizmatickú stenu a porazila Agralaka. Jeho telo sa rozpadlo; zostali po ňom hábit a kniha, ktorú získal Gorim. Elminster uviedol, že Agralakova pani ho môže vzkriesiť. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+- **Marpenoth 5th, 1499 DR:** Laeral uviedla, že ju Agralak vlákal do svojej mysle, uväznil ju a otrávil jej myšlienky. Podľa jej výpovede jej vtedy prezradil Entropiin zámer dostať sa z Materiálnej sféry cez oslabenú matériu pod mestom v Chráme Lolth. Ide o Laeralino sprostredkovanie Agralakových slov, nie o nezávisle overené poznatky. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Otvorené otázky
 
