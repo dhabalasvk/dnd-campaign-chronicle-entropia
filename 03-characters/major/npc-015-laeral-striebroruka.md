@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju našla v Hlbinskom paláci a pomohla jej vymaniť sa z mentálneho väzenia. Po návrate do reality bola stále fyzicky veľmi zoslabnutá, no rozhodla sa čeliť ďalším hrozbám. Zostala v paláci s družinou a Elminsterom. Na verejnom zhromaždení na Kolbišti triumfu sa objavila po boku Elminstera a Vajry; sedenie sa skončilo na začiatku jej verejného prejavu a jeho obsah nie je zaznamenaný. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju našla v Hlbinskom paláci a pomohla jej vymaniť sa z mentálneho väzenia. Po návrate do reality bola stále fyzicky veľmi zoslabnutá, no rozhodla sa čeliť ďalším hrozbám. Zostala v paláci s družinou a Elminsterom. Na verejnom zhromaždení na Kolbišti triumfu vystúpila po boku Elminstera a Vajry. Počas útoku siedmich ozbrojencov bojovala na balkóne, paralyzovala trpasličieho útočníka svojimi vlasmi, neskôr vyradila Barda Mocným slovom a Asasína kúzlom Slabomyseľnosť. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Opis
 
@@ -23,6 +23,7 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 - Laeral po návrate do reality uviedla, že Agralak prenikol do jej mysle, uväznil ju vo svojej mysli a otrávil jej myšlienky. Priznala, že sa ho pokúšala čítať a že ju do pasce vlákal. Ide o jej vlastné vysvetlenie; družina ho nezávisle neoverila. Po oslobodení vyjadrila ľútosť nad nevinnými obeťami a rozhodla sa čeliť ďalšiemu nebezpečenstvu. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 - Na verejnom zhromaždení na Kolbišti triumfu vystúpila na balkón spolu s Elminsterom, Vajrou a družinou. Sedenie sa skončilo na začiatku prejavu; jeho obsah ani následné rokovanie nie sú známe. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- Počas útoku na balkón sa zapojila do obrany družiny: znehybnila trpasličieho útočníka svojimi vlasmi, vyradila Barda Mocným slovom a Asasína kúzlom Slabomyseľnosť. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
 
 ## Interakcie s družinou
 
