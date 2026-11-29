@@ -133,3 +133,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - [Sedenie 056 – Únik z Asmodeovej svätyne](../../01-source-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md)
 - [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
+- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
