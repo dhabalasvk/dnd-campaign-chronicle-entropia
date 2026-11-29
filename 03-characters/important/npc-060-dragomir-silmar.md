@@ -41,6 +41,7 @@ Kalten mu vysvetlil, prečo sa družina pokúša dostať do Hlbinského hradu a 
 
 - **Marpenoth 5th, 1499 DR:** Po skončení boja s Patrinou sa stretol s družinou, súhlasil so stiahnutím vojakov do hradu a poskytol jej útočisko. Navrhol ďalší postup proti palácu a dočasné zadržiavanie poslov. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 - **Marpenoth 5th, 1499 DR:** Preveril incident v hradných kobkách, od družiny prevzal Solomona a nariadil vojakom pátrať po Sedmokráske. Uviedol, že ženu spájanú so Sedmokráskou viackrát videl s Corylusom Thannom. Dohodol sa s družinou na obsadení hradu po odchode vojakov zo vstupnej haly. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+- **Marpenoth 5th, 1499 DR:** Začal dohodnutú operáciu proti Hlbinskému hradu. Družina počas prieskumu počula poplach a zvuky boja; neskôr usúdila, že Dragomirovi muži narazili na tvrdý odpor. Výsledok operácie zostal neznámy. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 
 ## Otvorené otázky
 
@@ -49,9 +50,11 @@ Kalten mu vysvetlil, prečo sa družina pokúša dostať do Hlbinského hradu a 
 - Čo vie o Patrine, Šedých rukách a skutočnom cieli operácie proti Araste?
 - Aký bol výsledok pátrania jeho vojakov po Sedmokráske a čo sa stalo so Solomonom?
 - Podarilo sa mu obsadiť Hlbinský hrad a zabezpečiť vstupnú bránu?
+- Aký bol výsledok operácie, ktorú začal počas sedenia 080?
 
 ## Zdroje
 
 - [Sedenie 074 – Dohoda s Dragomirom](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
 - [Sedenie 078 – Xanatharove machinácie](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 - [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+- [Sedenie 080 – Posledný rozhovor s Beatry](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)

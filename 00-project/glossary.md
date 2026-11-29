@@ -19,3 +19,4 @@ Kanonické tvary mien, názvov a predmetov, ktoré sa opakujú v kronike. Zázna
 | Haruman | | |
 | Zariel | | |
 | Simulacrum Tashy | | Označenia „falošná Tasha“ a „klon“ používa Gorim, resp. Marilith; identifikáciu ako Simulacrum uviedol Ssazaram (sedenie 026). |
+| Dunivá čepeľ (Booming Blade) | | Výrazy „Dunivé žezlo“, „Dunivá čepeľ“ a „Dunivka“ v Gorimových rozprávaniach označujú jeho útok zbraňou zosilnený cantripom Dunivá čepeľ (Booming Blade), nie samostatné kúzla ani rôzne predmety. |

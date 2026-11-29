@@ -310,9 +310,9 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Stav:** V držbe družiny; posledný známy držiteľ je Gorim.
 - **Držiteľ / umiestnenie:** Gorim.
 - **Známe účinky alebo vlastnosti:** Drevená soška zobrazujúca deformovaného človeka v handrách. Prostredníctvom sošky sa na stretnutí U Trollej lebky ozýval Xanatharov hlas.
-- **Pôvod a história:** Xanathar sa jej prostredníctvom zúčastnil rokovania U Trollej lebky. Počas úniku zo stretnutia ju Gorim vzal so sebou. Ďalšie vlastnosti a spôsob fungovania nie sú známe. V sedení 078 ju družina opäť použila na komunikáciu s Xanatharom; potvrdil cez ňu, že Solomon Bleskavec pracuje preňho, a priznal, že družine poskytuje selektívne informácie. [Sedenie 078](../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+- **Pôvod a história:** Xanathar sa jej prostredníctvom zúčastnil rokovania U Trollej lebky. Počas úniku zo stretnutia ju Gorim vzal so sebou. V sedení 080 ju družina zanechala v izbe Beatry v Hlbinskom hrade, pretože po odhalení Xanatharovej zrady usúdila, že cez sošku môže počúvať. Ďalšie vlastnosti a spôsob fungovania nie sú známe. V sedení 078 ju družina opäť použila na komunikáciu s Xanatharom; potvrdil cez ňu, že Solomon Bleskavec pracuje preňho, a priznal, že družine poskytuje selektívne informácie. [Sedenie 078](../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 - **Súvisiace záznamy:** [Xanathar](../03-characters/important/npc-058-xanathar.md); [Zlodejský cech](factions.md#zlodejský-cech)
-- **Zdroje:** [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [064](../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [078](../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+- **Zdroje:** [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [064](../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [078](../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md); [080](../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 
 ## Lampáš odhalenia
 

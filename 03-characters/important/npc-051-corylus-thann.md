@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 020 (spomenutý)
-- **Posledný známy stav:** Marpenoth 2nd, 1499 DR: podľa Astris má byť novým lordom veliteľom stráží a gardy. Jeho skutočné postavenie a aktuálna poloha nie sú potvrdené.
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: podľa Beatry sa nachádzal v jednej z veží Hlbinského hradu. Beatry uviedla, že dal do jej hlavy vložiť tvora a výslovne zakázal, aby ju ovládol, aby mohla trpieť za údajnú zradu.
 
 ## Opis
 
@@ -22,7 +22,8 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 
 - Victoro Cassalanter v sedení 055 priznal, že s Corylusom spolupracoval dobrovoľne a že Vajru uniesol na jeho pokyn. Tvrdil, že z nej chcel najprv získať spôsob, ako zachrániť svoje deti. Ide o Victoroovu výpoveď, nie o nezávislé potvrdenie okolností únosu. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - V sedení 064 Astris priznala, že s Thannom spolupracovala už mesiace a že ju požiadal, aby vyhľadala družinu a získala si jej dôveru. Podľa Astris jej Thannovi ľudia zinscenovali útok a zabili jej strážcov, aby posilnili dojem, že stojí na strane družiny. Priznala tiež, že Thannovi oznámila miesto stretnutia s Vajrou a Xanatharom. Ide o výpoveď Astris; Thannovo priame zapojenie ani jeho pokyny nie sú nezávisle potvrdené. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
-- V sedení 079 Dragomir uviedol, že neznámu ženu, ktorú družina spája so Sedmokráskou a neskôr rozpoznala ako Beatry, niekoľkokrát videl v Corylusovej prítomnosti. Dragomir neuviedol, že pozná jej identitu alebo vzťah k Thannovi; spojenie zostáva neobjasnené. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+- V sedení 079 Dragomir uviedol, že neznámu ženu, ktorú družina spája so Sedmokráskou a neskôr rozpoznala ako Beatry, niekoľkokrát videl v Corylusovej prítomnosti. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+- Beatry uviedla, že Corylus dal do jej hlavy vložiť tvora, ktorý jej bránil prezrádzať tajomstvá. Podľa jej výpovede Corylus výslovne zakázal, aby ju tvor ovládol, pretože chcel, aby za údajnú zradu trpela. Beatry zároveň uviedla, že Corylus sa nachádzal v jednej z veží Hlbinského hradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 
 ## Interakcie s družinou
 
@@ -31,7 +32,7 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 ## Vzťahy a väzby
 
 - **Zajatý mních:** Podľa vlastnej výpovede mních pracuje pre Thanna.
-- **Beatry:** Družina v sedení 020 vyslovila podozrenie, že Thann bol jej predchádzajúcim zamestnávateľom; spojenie nie je potvrdené. Dragomir v sedení 079 uviedol, že ženu, ktorú družina neskôr rozpoznala ako Beatry, viackrát videl v Thannovej prítomnosti; presný vzťah medzi nimi nie je známy.
+- **Beatry:** Družina v sedení 020 vyslovila podozrenie, že Thann bol jej predchádzajúcim zamestnávateľom. Dragomir v sedení 079 uviedol, že ju viackrát videl v Thannovej prítomnosti. Beatry v sedení 080 potvrdila, že jej dal do hlavy vložiť tvora a zakázal mu ovládnuť ju, aby mohla trpieť za údajnú zradu.
 - **Elminster:** Podľa Astris má Thann zaujať jeho predchádzajúce miesto lorda veliteľa stráží a gardy. Toto tvrdenie nebolo nezávisle overené.
 
 ## Postoj k družine
@@ -46,6 +47,7 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 
 - **Marpenoth 2nd, 1499 DR:** Victoro Cassalanter uviedol, že s Corylusom spolupracoval dobrovoľne a Vajru uniesol na jeho pokyn. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - **Marpenoth 3rd, 1499 DR:** Podľa Astris s ňou Thann spolupracoval už mesiace a poveril ju získaním dôvery družiny. Astris priznala, že mu oznámila miesto stretnutia U Trollej lebky. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
+- **Marpenoth 5th, 1499 DR:** Beatry uviedla, že Corylus dal do jej hlavy vložiť tvora a zakázal mu ovládnuť ju, aby mohla trpieť za údajnú zradu. Podľa Beatry sa Corylus nachádzal v jednej z veží Hlbinského hradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 ## Otvorené otázky
 
 - Aké je Thannovo skutočné postavenie v Hlbine?
@@ -53,6 +55,7 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 - Aký je jeho vzťah k útoku na stretnutie Zlodejského cechu?
 - Je zajatý mních skutočne jeho služobníkom?
 - Aký bol Thannov vzťah k Beatry a k žene, ktorú družina označuje ako Sedmokrásku?
+- Kto alebo čo bol tvor vložený do Beatryinej hlavy a aké ďalšie príkazy mu Corylus dal?
 
 ## Zdroje
 
@@ -60,4 +63,4 @@ Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňo
 - [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [054](../../01-source-sessions/054-06.07.2022-Victorove_bachorky.md)
 
 - [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
-- [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
+- [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
