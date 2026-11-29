@@ -185,3 +185,10 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 - **Otvorené otázky:** Kto skupinu vedie? Aké má ciele a aké sú jej skutočné plány týkajúce sa avatara Shar?
 - **Súvisiace záznamy:** [Vajra Safahr](../03-characters/major/npc-010-vajra-safahr.md); [Entropia, jej väzenie a Vojna krvi](lore.md#entropia-jej-väzenie-a-vojna-krvi); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
 - **Zdroje:** [055](../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
+
+## Tieňové dýky
+
+- **Stav:** Tvrdenie
+- **Popis:** Xanathar v sedení 078 označil Tieňové dýky za uctievačov Shar a uviedol, že jeho ľudia s nimi bojovali v stokách o teritórium. Rozsah skupiny, jej vedenie ani ďalšie pôsobenie nie sú známe. Nie je potvrdené, že zavraždená vojačka, ktorú Solomon označil za agentku Agralaka, patrila k Tieňovým dýkam; jej tetovanie Shar samo osebe takú príslušnosť nedokazuje.
+- **Súvisiace záznamy:** [Xanathar](../03-characters/important/npc-058-xanathar.md); [Pátranie v stokách](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
+- **Zdroje:** [078](../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
