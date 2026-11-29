@@ -5,7 +5,7 @@
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
 - `locations.md` - 257 riadkov, 36 záznamov
-- `factions.md` - 188 riadkov, 18 záznamov
+- `factions.md` - 195 riadkov, 19 záznamov
 - `items.md` - 353 riadkov, 38 záznamov
 - `lore.md` - 374 riadkov, 10 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
@@ -90,6 +90,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Tajuplné tajomstvá | locations.md | 149-155 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 215-221 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 177-188 | Tvrdenie; skupinu a jej označenie opísa… |
+| Tieňové dýky | factions.md | 189-195 | Tvrdenie |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
 | U Trollej lebky | locations.md | 251-257 | Potvrdené |
