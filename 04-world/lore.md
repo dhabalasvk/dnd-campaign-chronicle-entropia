@@ -212,6 +212,13 @@ Kaltenovým bohom je Lamius z panteónu Asterionu. V Hlbine Kalten navštívil S
 
 ## Nepriateľské entity a hrozby
 
+### Eladrini
+
+- **Stav:** Tvrdenie; Gorimova identifikácia a poznatky
+- **Popis:** V sedení 076 Gorim identifikoval elfov v Patrininej skupine ako eladrinov – príbuzných elfov, ktorí nikdy neopustili Víliu divočinu. Podľa jeho znalostí sa eladrini spájajú s určitými ročnými obdobiami, od ktorých získavajú zvláštne schopnosti. Letní a zimní eladrini sú podľa neho skôr bojovníci, jarní a jesenní skôr čarodejníci a lukostrelci. Gorim uviedol, že ovládajú Vílí krok, podobný Mlžnému kroku, a vrodené magické schopnosti. Ide o Gorimovu identifikáciu a výklad; všeobecné vlastnosti eladrinov neboli v tomto stretnutí nezávisle overené.
+- **Súvisiace záznamy:** [Chrám Lolth v Hlbinskej hore](locations.md#chrám-lolth-v-hlbinskej-hore); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
+- **Zdroje:** [076](../01-source-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)
+
 ### Tvory prázdnoty
 
 O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov pri teleportácii pozri [záznam frakcie](factions.md#tvory-prázdnoty) a vyššie uvedenú časť o teleportačných kúzlach.
