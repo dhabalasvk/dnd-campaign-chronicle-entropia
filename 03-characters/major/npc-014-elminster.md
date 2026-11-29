@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý; Kalten ho musel podopierať pri chôdzi. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
+- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. Ďalší vývoj jeho zdravotného stavu nie je známy. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Opis
 
@@ -32,7 +32,7 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 
 ## Interakcie s družinou
 
-Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení sa s Kaltenovou pomocou postavil a rozprával sa s družinou o Agralakovi, Laeral a hrozbe Chronepsisa. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení sa s Kaltenovou pomocou postavil a rozprával sa s družinou o Agralakovi, Laeral a hrozbe Chronepsisa. V sedení 084 odpočíval v Hlbinskom paláci s družinou a Laeral; podarilo sa mu privolať svoju fajku a prostredníctvom vojaka poslal Dragomirovi správu so žiadosťou o posily. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md) [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 ## Vzťahy a väzby
 
@@ -58,6 +58,8 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Sprostredkovala protichodné správy o jeho možnom vypočúvaní lichom alebo smrti. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
 - **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Elminstera v magickej kopule spolu s Agralakom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; kopula čerpala energiu z naružovelého prášku. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
 - **Marpenoth 5th, 1499 DR:** Družina zničila bariéru a oslobodila Elminstera. Po prebudení sa s Kaltenovou pomocou postavil a poskytol družine informácie o Agralakovi, Chronepsisovi a Agaironovom Mythale. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+- **Marpenoth 5th, 1499 DR:** Po odpočinku v Hlbinskom paláci sa mu podarilo privolať svoju fajku a poslal Dragomirovi správu so žiadosťou, aby vyslal čo najviac vojakov na zabezpečenie hradu. S Laeral a družinou diskutoval o možných spojencoch a súhlasil s návrhom opätovne sa pokúsiť kontaktovať Mordenkainena. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 
 ## Otvorené otázky
 
