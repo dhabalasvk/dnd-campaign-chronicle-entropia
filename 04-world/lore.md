@@ -255,7 +255,7 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 
 - **Stav:** Domnienka; Gorimova identifikácia a opis
 - **Popis:** Za umelou stenou v starej drowskej strážnici sa družina stretla s opiciam podobnými tvormi, ktoré Gorim identifikoval ako Su monštrá. Podľa jeho znalostí ide o primátom podobných obyvateľov džunglí a jaskýň, ktorí používajú jednoduché nástroje, no uprednostňujú útoky drápmi a chvostom. Dospelé Su dokážu vytvárať psionické blasty, ktorými ochromujú obete. Gorim uviedol, že sú pomerne chytré, komunikujú gestami a pohybmi chvostov a zabíjajú viac, než dokážu zožrať. Družina tieto tvory porazila. Ich presná klasifikácia a Gorimove všeobecné poznatky neboli nezávisle overené.
-- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hline.md)
+- **Súvisiace záznamy:** [Hlbinská hora](locations.md#hlbinská-hora); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
 - **Zdroje:** [069](../01-source-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)
 
 ### Klepetnatci a Hulklingovia
