@@ -354,9 +354,19 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Naružovelý prášok
 
-- **Stav:** V držbe družiny; posledný známy držiteľ a umiestnenie sú rozdelené medzi Gorima a Kaltenovo Vrece beztiaže.
-- **Držiteľ / umiestnenie:** Gorim vzal približne dve libry prášku. Ďalší plný mech s približne 50 kilogramami uložil Kalten do Vreca beztiaže.
+- **Stav:** Približne 50 kg z mechu bolo použitých pri zničení Prizmatickej steny; ďalší osud prášku a vreca nie je známy. Gorimova menšia zásoba z približne dvoch libier má posledný známy stav zo sedenia 081.
+- **Držiteľ / umiestnenie:** Gorim vzal približne dve libry prášku. Ďalší plný mech s približne 50 kilogramami uložil Kalten do Vreca beztiaže; v sedení 082 ho Tristan hodil proti Prizmatickej stene.
 - **Známe účinky alebo vlastnosti:** Podľa Gorimovho odhadu ide o koncentrovaný zdroj magickej energie, ktorý by sa dal použiť pri rozsiahlych rituáloch. Gorim usúdil, že prášok umiestnený v blízkosti aktívneho magického efektu môže tento efekt začať napájať, preťažiť a zmeniť jeho správanie. Ako príklad uviedol Silovú klietku. Tieto vlastnosti neboli experimentálne overené.
-- **Pôvod a história:** Prášok družina našla v alchymistickom laboratóriu a susednej miestnosti v Agralakovej veži. Podľa Gorimovho odhadu mal mech s približne 50 kilogramami hodnotu až 100 000 zlatých; nejde o overenú trhovú cenu. Presný pôvod, zloženie a bezpečný spôsob manipulácie nie sú známe.
+- **Pôvod a história:** Prášok družina našla v alchymistickom laboratóriu a susednej miestnosti v Agralakovej veži. Podľa Gorimovho odhadu mal mech s približne 50 kilogramami hodnotu až 100 000 zlatých; nejde o overenú trhovú cenu. V sedení 082 explózia po náraze vreca zničila Prizmatickú stenu a približne tretinu veže. Či sa prášok pri výbuchu spotreboval alebo aký bol ďalší osud vreca, nie je známe. Presný pôvod, zloženie a bezpečný spôsob manipulácie nie sú známe.
 - **Súvisiace záznamy:** [Hlbinský hrad](locations.md#hlbinský-hrad); [Agralak](../03-characters/important/npc-031-agralak.md)
-- **Zdroje:** [081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
+- **Zdroje:** [081](../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+
+
+## Agralakova kniha
+
+- **Stav:** V držbe družiny; posledný známy držiteľ Gorim.
+- **Držiteľ / umiestnenie:** Gorim ju zdvihol po Agralakovej porážke; ďalší stav nie je známy.
+- **Známe účinky alebo vlastnosti:** Agralakova magická kniha, jeho grimoár. Obsah, konkrétne kúzla a ďalšie vlastnosti nie sú známe.
+- **Pôvod a história:** Agralak ju držal v rukách počas rituálu nad Elminsterom. Po Agralakovej porážke a rozpade jeho tela Gorim knihu zdvihol. [Sedenie 082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
+- **Súvisiace záznamy:** [Agralak](../03-characters/important/npc-031-agralak.md)
+- **Zdroje:** [082](../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
