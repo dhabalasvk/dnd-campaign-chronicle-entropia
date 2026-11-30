@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 302 riadkov, 40 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 447 riadkov, 48 záznamov
-- `lore.md` - 497 riadkov, 22 záznamov
+- `lore.md` - 499 riadkov, 22 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -36,7 +36,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Goristrov roh s neznámymi symbolmi | items.md | 197-206 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 147-153 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
-| Halasterove miestnosti, čistiaca čata a kóje | lore.md | 463-471 | Tvrdenie; výpovede zajatých goblinov a … |
+| Halasterove miestnosti, čistiaca čata a kóje | lore.md | 463-473 | Tvrdenie; výpovede zajatých goblinov a … |
 | Helm of Brilliance | items.md | 16-24 | Zničená |
 | História a významné udalosti | lore.md | 125-141 | Tvrdenie; historické udalosti podľa roz… |
 | Hlbina | locations.md | 32-38 | Potvrdené |
@@ -109,7 +109,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 472-478 |  |
+| Súvisiace záznamy | lore.md | 474-480 |  |
 | Tajuplné tajomstvá | locations.md | 160-166 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 237-243 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 178-189 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -127,7 +127,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 479-497 | Potvrdené udalosti; konečný osud Keptol… |
+| Zdroje | lore.md | 481-499 | Potvrdené udalosti; konečný osud Keptol… |
 | Zlodejský cech | factions.md | 166-177 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
