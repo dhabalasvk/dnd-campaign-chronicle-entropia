@@ -54,6 +54,8 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - Prečo je medzi ňou a Vajrou napätie a nedôvera?
 - Aké ďalšie kroky očakáva od družiny?
 
+- Marpenoth 6th, 1499 DR: Odovzdala členom družiny okrem Vrana Odznaky hliadky Hlbiny a udelila im hodnosť kapitánov Hlbinskej stráže a garde. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Zdroje
 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
