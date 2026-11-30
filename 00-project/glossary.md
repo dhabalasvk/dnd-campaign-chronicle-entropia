@@ -12,7 +12,7 @@ Kanonické tvary mien, názvov a predmetov, ktoré sa opakujú v kronike. Zázna
 | Brechajúci démon | | Sedenie 027 hovorí „U Chechtajúceho démona“ ako o tvrdení Simulacra; totožnosť s hostincom z 031 zápis výslovne neuvádza. Neslučovať bez potvrdenia. |
 | Stocove krídla | | Názov kúzla presne ako v sedeniach 027 a 039 (aj v tvare „Stocových krídel“). Neopravovať. |
 | Svetlonoši | | |
-| Šedé ruky | Šedé Ruky | „Šedé plášte“ je synonymné označenie tej istej frakcie; kanonický názov v štruktúrovaných záznamoch je Šedé ruky. |
+| Šedé ruky | Šedé Ruky | |
 | Čiernoprútova veža | | |
 | Kubická brána | | |
 | Ssazaram | Ssazarám, Sazaram | |

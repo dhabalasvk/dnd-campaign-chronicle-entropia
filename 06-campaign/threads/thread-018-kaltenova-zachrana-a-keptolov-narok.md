@@ -19,5 +19,5 @@
   - Boli Keptolo a Kiaransalee definitívne zničení?
   - Prijala Selune Kaltena za šampióna a ako sa k tomu postaví Lamius?
   - Aké trvalé zmeny priniesol Kaltenov návrat?
-- **Súvisiace záznamy:** [Keptolo](../../04-world/lore.md#keptolo); [Naneatha Suaril](../../03-characters/important/npc-057-naneatha-suaril.md); [Alathene Mesačný svit](../../03-characters/important/npc-012-alathene-mesacny-svit.md); [Pokladnica hviezd](../../04-world/locations.md#mramorová-veža-v-mesačnom-labyrinte); [Kalten – prehľad družiny](../../03-characters/party.md#kalten)
+- **Súvisiace záznamy:** [Keptolo](../../04-world/lore.md#božstvá-a-mocnosti); [Naneatha Suaril](../../03-characters/important/npc-057-naneatha-suaril.md); [Alathene Mesačný svit](../../03-characters/important/npc-012-alathene-mesacny-svit.md); [Pokladnica hviezd](../../04-world/hlbina.md#vila-mesačný-svit-a-pokladnica-hviezd); [Kalten – prehľad družiny](../../03-characters/party.md#kalten)
 - **Zdroje:** sedenia 071–072, 085–086, 088–093 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

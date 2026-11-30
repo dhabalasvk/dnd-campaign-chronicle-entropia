@@ -92,15 +92,15 @@ Already-processed session (a corrected copy exists): compare the complete source
 | `01-source-sessions/` | immutable originals |
 | `02-corrected-sessions/` | language-corrected copies |
 | `03-characters/` | NPC profiles in `major/`, `important/`, `minor/`; register `README.md`; `TEMPLATE.md`; `party.md` (player characters) |
-| `04-world/` | `locations.md` (concise index of places), `hlbina.md`, `factions.md`, `items.md`, `lore.md` |
-| `05-timeline/` | `timeline.md` (index only) and `dates/` (one file per in-world day) |
+| `04-world/` | `hlbina.md` (everything about the city, incl. high-level development of events), `locations.md` (places outside Hlbina), `factions.md` (groups outside Hlbina), `items.md`, `lore.md`; `INDEX.md` (generated) |
+| `05-timeline/` | `timeline.md` (index), `dates/` (one file per in-world day, detailed), `timeline-short.md` (short story version), `SESSIONS.md` (generated session list) |
 | `06-campaign/` | `active-threads.md` (entry page, maintenance rules), `INDEX.md` (generated), `threads/thread-NNN-*.md` (one file per thread) |
 | `scripts/` | `validate.py`, `session_diff.py`, `build_indexes.py` |
 
-Boundaries: campaign chronology lives only in `05-timeline/dates/`. `hlbina.md` is a thematic, non-chronological city profile (government, society, security, laws, institutions, districts, notable places) with no dated events, visit histories or event summaries. Broader history, cosmology, magic, religions and threats go to `lore.md`. `factions.md` is for organizations and groups; do not assign an NPC to a faction or merge similarly named groups without evidence. Link between records instead of duplicating descriptions.
+Boundaries: campaign chronology lives only in `05-timeline/dates/` (the short version only summarizes it). `hlbina.md` is the single place for the city of Hlbina: its government, society, defence, rules, groups acting in the city, districts and buildings, the sewers and tunnels under it, and a high-level table of how events in the city developed (`Vývoj udalostí`, linked to the date documents; no detailed event narrative). `locations.md` and `factions.md` cover only what lies outside the city. Broader history, cosmology, magic, deities and creatures go to `lore.md`; do not assign an NPC to a faction or merge similarly named groups without evidence. Link between records instead of duplicating descriptions.
 
 ## R9. Links and source references
 
 - Use relative Markdown links within the repository. Check that the target exists before adding a link; never link to files that do not exist yet. `python scripts/validate.py` checks links.
-- Source references (see `format-world.md`) point to `01-source-sessions/`, never to corrected copies. A source reference shows where information appears; it does not make every statement in it objectively true.
-- Date documents are one directory deeper than the index: use `../../01-source-sessions/...`, `../../03-characters/...`, `../../04-world/...`.
+- Source references (see `format-world.md`): files in `05-timeline/` cite the corrected sessions in `02-corrected-sessions/` (checked by `validate.py`). Other folders still cite `01-source-sessions/`; citing `02-corrected-sessions/` is also accepted until a folder is migrated (`STRICT_CORRECTED` in `scripts/validate.py` lists the folders that must cite the corrected copies). A source reference shows where information appears; it does not make every statement in it objectively true.
+- Date documents are one directory deeper than the index; their format (source lines, no record links in bullets) is defined in `format-timeline.md`. Other deeper files use `../../03-characters/...`, `../../04-world/...`, `../../01-source-sessions/...` as before.

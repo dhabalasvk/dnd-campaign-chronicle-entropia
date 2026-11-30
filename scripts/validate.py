@@ -64,7 +64,7 @@ def check_links():
                     warn("%s:%d anchor not found: %s" % (rel(p), no, target))
 
 
-STRICT_CORRECTED = ("05-timeline", "06-campaign")   # folders whose source references must point to 02-corrected-sessions/
+STRICT_CORRECTED = ("04-world", "05-timeline", "06-campaign")   # folders whose source references must point to 02-corrected-sessions/
 # Other folders may cite either 01-source-sessions/ or 02-corrected-sessions/ until they are migrated;
 # add a folder name here when its records have been switched to 02-corrected-sessions/.
 
@@ -380,29 +380,58 @@ def check_short_timeline():
             warn("05-timeline/timeline-short.md: day '%s' cites session(s) %s that are not in dates/%s.md" % (day, ", ".join(extra), day))
 
 
+WORLD_TAG_RE = re.compile(r"^  <sub>Zdroj: (?:sedenia [\d, ]+ \(|\[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./02-corrected-sessions/)")
+WORLD_LABELS_ALL = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnienka", "Neznáme", "Rozpor")
+WORLD_FILES = ("hlbina", "locations", "factions", "lore", "items")
+
+
 def check_world_sources():
-    skip_titles = {"súvisiace záznamy", "zdroje", "súvisiace"}
-    for f in ("locations", "factions", "items", "lore", "hlbina"):
+    """04-world: every `###` entry has a **Stav:**, ends with one source line, and cites existing sessions."""
+    known = set()
+    for folder in ("02-corrected-sessions", "01-source-sessions"):
+        fd = ROOT / folder
+        if fd.exists():
+            known |= {p.name[:3] for p in fd.glob("*.md")}
+    for f in WORLD_FILES:
         p = ROOT / "04-world" / ("%s.md" % f)
         if not p.exists():
             continue
+        r = "04-world/%s.md" % f
         text = mask_fences(read(p))
-        if f == "hlbina":
-            # thematic profile: sections may share sources; require at least some source links in the file
-            if "01-source-sessions/" not in text:
-                warn("04-world/hlbina.md has no source-session link at all")
-            continue
-        for b in re.split(r"(?m)^(?=##\s)", text):
-            if not b.startswith("## "):
+        lines = text.split("\n")
+        if not lines[0].startswith("# "):
+            err("%s must start with a '# ' title" % r)
+        for no, l in enumerate(lines, 1):
+            if l.startswith("#### "):
+                warn("%s:%d level-4 heading (entries are '###', groups '##')" % (r, no))
+        for b in re.split(r"(?m)^(?=### )", text)[1:]:
+            title = b.split("\n", 1)[0][4:].strip()
+            if not re.search(r"(?m)^- \*\*Stav:\*\*\s*\S", b):
+                if f != "hlbina" or title in ("Správa a mocenské pomery",):
+                    err("%s: entry '%s' has no '- **Stav:**' line" % (r, title))
+            else:
+                st = re.search(r"(?m)^- \*\*Stav:\*\*\s*(.+)$", b).group(1).strip()
+                if f in ("locations", "factions", "lore", "hlbina") and not any(st.startswith(l) for l in WORLD_LABELS_ALL):
+                    warn("%s: entry '%s' - Stav does not start with an evidence label (%s)" % (r, title, " / ".join(WORLD_LABELS_ALL)))
+            tag = [l for l in b.split("\n") if l.startswith("  <sub>Zdroj:")]
+            if len(tag) != 1:
+                err("%s: entry '%s' must have exactly one source line '  <sub>Zdroj: ...</sub>' (has %d)" % (r, title, len(tag)))
                 continue
-            title = b.split("\n", 1)[0][3:].strip()
-            if title.lower() in skip_titles:
-                continue
-            if "01-source-sessions/" not in b:
-                warn("04-world/%s.md: entry '%s' has no source-session link" % (f, title))
+            nums = set(re.findall(r"Sedenie (\d{3}) –", tag[0]))
+            m = re.match(r"^  <sub>Zdroj: sedenia ([\d, ]+) \(", tag[0])
+            if m:
+                nums |= set(re.findall(r"\d{3}", m.group(1)))
+            if not nums:
+                err("%s: entry '%s' has a source line without session numbers" % (r, title))
+            for n in sorted(nums - known) if known else []:
+                err("%s: entry '%s' cites session %s which does not exist" % (r, title, n))
+            for no2, l in enumerate(b.split("\n")):
+                if "../01-source-sessions/" in l:
+                    err("%s: entry '%s' links 01-source-sessions/ (04-world cites 02-corrected-sessions/)" % (r, title))
+                    break
     hl = ROOT / "04-world" / "hlbina.md"
-    if hl.exists() and re.search(r"(?m)^\s*[-*]?\s*\**\d{1,2}\.\s?\d{1,2}\.\s?\d{4}", read(hl)):
-        warn("04-world/hlbina.md contains lines that look like dated events (hlbina must be non-chronological)")
+    if hl.exists() and "## Vývoj udalostí" not in read(hl):
+        warn("04-world/hlbina.md has no '## Vývoj udalostí' section")
 
 
 THREAD_THEMES = ("Hád, Tasha a Dráp", "Entropia a jej služobníci", "Shar, Selune a Podhorie",
@@ -607,7 +636,6 @@ def main():
     check_world_sources()
     check_threads()
     check_glossary()
-    check_world_labels()
     check_user_statements()
     check_line_endings()
     for m in warnings:

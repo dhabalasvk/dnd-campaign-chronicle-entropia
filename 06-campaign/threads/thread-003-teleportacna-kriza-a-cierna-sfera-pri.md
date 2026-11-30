@@ -22,5 +22,5 @@
   - Čo je čierna sféra a čo sa stalo s Jantárovým chrámom?
   - Prečo sa Elminster nedokázal spojiť s Mordenkainenom?
   - Súvisí explózia v Háde a telo bojovníka prázdnoty s teleportačnou krízou?
-- **Súvisiace záznamy:** [Elminster](../../03-characters/major/npc-014-elminster.md); [Vran](../../03-characters/important/npc-001-vran.md); [Jantárový chrám](../../04-world/locations.md#jantárový-chrám); [Tvory prázdnoty](../../04-world/factions.md#tvory-prázdnoty)
+- **Súvisiace záznamy:** [Elminster](../../03-characters/major/npc-014-elminster.md); [Vran](../../03-characters/important/npc-001-vran.md); [Jantárový chrám](../../04-world/locations.md#jantárový-chrám); [Tvory prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty)
 - **Zdroje:** sedenia 001–003, 020, 023, 030–032, 039, 088–089, 105 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
