@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 005 (spomenutý)
-- **Posledný známy stav:** Jeho osud zostáva neznámy. V sedení 093 družina zažila ďalšiu víziu postavy, ktorú Gorim považoval za možného Vanraka; muž vo vízii spomenul výpravu do Čiernych džunglí a oslovil niekoho menom Iskrivec. Totožnosť postavy ani povaha vízie nie sú potvrdené. Podľa zajatého kultistu Shar je Vanrak už dávno mŕtvy; kultista však nepoznal príčinu jeho smrti. Ide o tvrdenie kultistu, nie o potvrdený Vanrakov osud. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
+- **Posledný známy stav:** Jeho osud zostáva neznámy. V sedení 093 družina zažila ďalšiu víziu postavy, ktorú Gorim považoval za možného Vanraka; muž vo vízii spomenul výpravu do Čiernych džunglí a oslovil niekoho menom Iskrivec. Totožnosť postavy ani povaha vízie nie sú potvrdené. Podľa zajatého kultistu Shar je Vanrak už dávno mŕtvy; kultista však nepoznal príčinu jeho smrti. Keresta Delvingstone v sedení 094 uviedla, že Vanrak spáchal samovraždu vlastným Slnečným mečom. Aj toto je sprostredkované tvrdenie, nie nezávisle potvrdený Vanrakov osud. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
 
 ## Opis
 
@@ -29,6 +29,8 @@ V sedení 092 družina zažila víziu bojovníka v mithrilovej zbroji, ktorý dr
 
 V sedení 093 družina zažila ďalšiu víziu muža, ktorého Gorim považoval za postavu z predchádzajúcej vízie, zrejme Vanraka. Muž spomenul výpravu do Čiernych džunglí a meno Iskrivec. Totožnosť postavy ani význam vízie nie sú potvrdené. Zajatý kultista Shar tvrdil, že Vanrak je už dávno mŕtvy, ale nepoznal príčinu jeho smrti. [Sedenie 093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
 
+Keresta Delvingstone v sedení 094 tvrdila, že Vanrak sa zabil vlastným Slnečným mečom, ktorý si vrazil do úst. Podľa nej ho k samovražde dohnal smútok za otcom a pochybnosti o jeho rozhodnutiach. Keresta neuviedla, odkiaľ tieto informácie pozná; ide o jej výpoveď, nie o nezávisle potvrdený osud Vanraka. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
+
 Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvätený Selune. Jej lokalizácia chrámu v tejto časti Hlbiny bola chybná; Chrám noci sa nachádza v Podhorí (potvrdené používateľom 28. 11. 2026). [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Interakcie s družinou
@@ -51,6 +53,7 @@ Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie po
 
 - **Marpenoth 6th, 1499 DR:** Družina zažila víziu bojovníka v mithrilovej zbroji, ktorého Gorim považoval za možného Vanraka. Totožnosť postavy ani povaha vízie nie sú potvrdené. [Sedenie 092](../../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
 - **Marpenoth 6th, 1499 DR:** Družina zažila ďalšiu víziu muža, ktorého Gorim považoval za možného Vanraka. Muž spomenul Čierne džungle a meno Iskrivec; význam týchto slov zostal nejasný. Zajatý kultista Shar tvrdil, že Vanrak je už dávno mŕtvy, ale nepoznal príčinu jeho smrti. [Sedenie 093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
+- **Marpenoth 6th, 1499 DR:** Keresta Delvingstone tvrdila, že Vanrak spáchal samovraždu vlastným Slnečným mečom. Podľa nej ho k tomu dohnal smútok za otcom a pochybnosti o jeho minulých rozhodnutiach. Jej tvrdenie nie je nezávisle overené. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 
 ## Otvorené otázky
 
@@ -62,6 +65,7 @@ Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie po
 ## Zdroje
 
 - [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+- [094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
