@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 267 riadkov, 37 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 401 riadkov, 43 záznamov
-- `lore.md` - 446 riadkov, 16 záznamov
+- `lore.md` - 452 riadkov, 16 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -114,7 +114,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 434-446 |  |
+| Zdroje | lore.md | 434-452 | Potvrdené udalosti; konečný osud Keptol… |
 | Zlodejský cech | factions.md | 166-177 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
