@@ -48,6 +48,8 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - Čo sa stalo s Mordenkainenom po ich rozdelení?
 - Sú Vranove informácie o väzení Entropie a jej služobníkoch presné?
 
+- Marpenoth 6th, 1499 DR: Pripojil sa k družine na ceste do Podhoria a uzatváral skupinu pri zostupe do tajného vstupu v Hlbinskom hrade. Gorim voči nemu naďalej pociťuje nedôveru. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Zdroje
 
 - [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
