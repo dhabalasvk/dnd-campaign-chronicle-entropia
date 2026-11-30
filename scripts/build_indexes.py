@@ -63,6 +63,8 @@ def world_index() -> str:
 
 STATUS_FIELD = re.compile(r"\*\*Stav:\*\*\s*(Aktívn\w*|Otvoren\w*|Uzavret\w*)", re.I)
 STATE_FIELDS = ("Posledný známy stav", "Výsledok")
+THEME_ORDER = ["Hád, Tasha a Dráp", "Entropia a jej služobníci", "Shar, Selune a Podhorie",
+               "Vláda a spiklenci v Hlbine", "Staré záhady"]
 
 
 def _status(word: str) -> str:
@@ -75,29 +77,38 @@ def _plain(s: str) -> str:
     return re.sub(r"[*`]", "", s)
 
 
+def thread_sessions(text: str):
+    """Session numbers listed in the '- **Zdroje:**' line (also ranges like 009–012)."""
+    m = re.search(r"(?m)^- \*\*Zdroje:\*\*\s*(.*)$", text)
+    if not m:
+        return []
+    line = re.sub(r"\[[^\]]*\]\([^)]*\)", "", m.group(1))
+    nums = []
+    for a, b2 in re.findall(r"(\d{3})(?:\s*–\s*(\d{3}))?", line):
+        lo = int(a)
+        hi = int(b2) if b2 else lo
+        nums += list(range(lo, hi + 1))
+    return nums
+
+
 def thread_info(p: Path) -> dict:
     text = read(p)
     lines = text.split("\n")
     title = next((l[2:].strip() for l in lines if l.startswith("# ")), p.stem)
     idm = re.search(r"\*\*ID:\*\*\s*(thread-\d+)", text)
     sm = STATUS_FIELD.search(text)
-    z = text.rfind("Zdroje")
-    nums = [int(x) for x in SESSION_REF_RE.findall(text[z:] if z >= 0 else text)]
+    tm = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", text)
+    nums = thread_sessions(text)
     state = ""
     for f in STATE_FIELDS:
-        m = re.search(r"\*\*%s:\*\*\s*(.+)" % f, text)
+        m = re.search(r"(?m)^- \*\*%s:\*\*\s*(.+)$" % f, text)
         if m:
             state = m.group(1)
             break
-    if not state:  # prose thread without fields: first plain paragraph after the metadata
-        for l in lines[1:]:
-            l = l.strip()
-            if l and not l.startswith(("-", "#")):
-                state = l
-                break
     return {"id": idm.group(1) if idm else "?", "title": title, "file": p.name,
-            "status": _status(sm.group(1)) if sm else "?", "last": max(nums) if nums else None,
-            "kib": len(text.encode("utf-8")) / 1024.0, "state": clean(_plain(state), 110)}
+            "status": _status(sm.group(1)) if sm else "?", "theme": tm.group(1) if tm else "(bez témy)",
+            "last": max(nums) if nums else None, "kib": len(text.encode("utf-8")) / 1024.0,
+            "state": clean(_plain(state), 120)}
 
 
 def campaign_index() -> str:
@@ -107,20 +118,25 @@ def campaign_index() -> str:
            "ktorých sa úloha týka. Pregeneruj: `python scripts/build_indexes.py`.\n"]
     files = sorted(d.glob("thread-*.md")) if d.exists() else []
     if not files:
-        out.append("> V `06-campaign/threads/` nie sú súbory línií (migrácia cez `scripts/split_threads.py` ešte nebola vykonaná).")
+        out.append("> V `06-campaign/threads/` nie sú súbory línií.")
         return "\n".join(out) + "\n"
     infos = [thread_info(p) for p in files]
     order = {"Aktívna": 0, "Otvorená": 1, "Uzavretá": 2, "?": 3}
     cnt = {k: sum(1 for t in infos if t["status"] == k) for k in order}
     out.append("Línií: %d (aktívnych %d, otvorených %d, uzavretých %d).\n" % (
         len(infos), cnt["Aktívna"], cnt["Otvorená"], cnt["Uzavretá"]))
-    out.append("| ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |")
-    out.append("|---|---|---|---|---|---|")
-    for t in sorted(infos, key=lambda t: (order[t["status"]], t["id"])):
-        ls = "%03d" % t["last"] if t["last"] else "?"
-        out.append("| [%s](threads/%s) | %s | %s | %s | %.1f KiB | %s |" % (
-            t["id"], t["file"], clean(t["title"], 70), t["status"], ls, t["kib"], t["state"]))
-    return "\n".join(out) + "\n"
+    themes = [t for t in THEME_ORDER if any(x["theme"] == t for x in infos)]
+    themes += sorted({x["theme"] for x in infos} - set(THEME_ORDER))
+    for th in themes:
+        out.append("## %s\n" % th)
+        out.append("| ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |")
+        out.append("|---|---|---|---|---|---|")
+        for t in sorted([x for x in infos if x["theme"] == th], key=lambda t: (order[t["status"]], t["id"])):
+            ls = "%03d" % t["last"] if t["last"] else "?"
+            out.append("| [%s](threads/%s) | %s | %s | %s | %.1f KiB | %s |" % (
+                t["id"], t["file"], clean(t["title"], 70), t["status"], ls, t["kib"], t["state"]))
+        out.append("")
+    return "\n".join(out).rstrip("\n") + "\n"
 
 
 TAG = re.compile(r"^  <sub>Zdroj: \[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./\.\./02-corrected-sessions/((?:[^()\s]|\([^()]*\))+\.md)\)")

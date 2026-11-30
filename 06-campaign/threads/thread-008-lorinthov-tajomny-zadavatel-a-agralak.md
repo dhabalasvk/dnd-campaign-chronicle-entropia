@@ -1,58 +1,24 @@
-# Lorinthov tajomný zadávateľ a Agralak
+# Lorinth, Shadar-kai a tajomný zadávateľ
 
 - **ID:** thread-008
-- **Stav:** Otvorená
-- **Posledný známy stav:** V sedení 084 Laeral uviedla, že Agralak ju vlákal do svojej mysle, uväznil ju a otrávil jej myšlienky. Podľa jej výpovede jej pri pokuse ovládnuť ju prezradil, že Entropia hľadá cestu z Materiálnej sféry cez oslabenú matériu pod Hlbinou v Chráme Lolth. Ide o Laeralino sprostredkovanie Agralakových slov; ich pravdivosť nebola nezávisle overená. Agralakovo možné vzkriesenie ani totožnosť Lorinthovho zadávateľa nie sú potvrdené. V sedení 088 Gorim vyslovil domnienku, že neznáma bytosť, ktorá prenikla do Hlbiny, by mohla byť Agralak; zároveň Vran tvrdil, že Agralak mohol byť kedysi jedným zo strážcov uväznených s Entropiou. Ani jedna z týchto možností nie je potvrdená.
-- **Potvrdené udalosti a poznatky:**
-  - Družina zničila Prizmatickú stenu, porazila Agralaka a oslobodila Elminstera. Agralakovo telo sa rozpadlo; zostali po ňom hábit a kniha, ktorú získal Gorim. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-  - Elminster po prebudení uviedol, že Agralak sa ho pokúšal ovládnuť a získať jeho znalosti. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-  - Lorinth sa predstavil ako Shadar-kai. Uviedol, že spolu so svojimi druhmi pripravili v tuneloch pascu na slaadov, ktorá nevyšla podľa plánu.
-  - Družina požiadala Lorintha o sprostredkovanie stretnutia s jeho zadávateľom.
-  - Lorinth mal na rukách tetovanie so symbolom bohyne Shar, rovnaké ako muž, ktorého družina predtým stretla a ktorý sa pokúsil preniesť portálom.
-  - Bronwyn v sedení 048 informovala družinu, že Agralak bol odvedený na vypočúvanie do väzenia v Hlbinskom hrade. [Sedenie 048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
-  - V sedení 074 Kalten Dragomirovi oznámil, že sa družina pokúša dostať do Hlbinského hradu. Ide o potvrdený cieľ družiny, nie o nezávislé potvrdenie, že sa Agralak alebo Elminster v hrade skutočne nachádzajú. [Sedenie 074](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
-  - Solomon Bleskavec pri výsluchu tvrdil, že zavraždená vojačka bola agentkou Agralaka a sledovala družinu. Jeho tvrdenie nebolo nezávisle overené; Xanathar potvrdil iba to, že Solomon pracuje preňho. Družina našla na tele vojačky tetovanie Shar, čo samo osebe nepotvrdzuje jej príslušnosť k Agralakovi ani k Tieňovým dýkam. Gorim sa domnieva, že členovia vojnového štábu v Hlbinskom hrade môžu byť Agralakom pozmenení a navzájom sa inštinktívne rozpoznávať; ide o jeho hypotézu. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
-  - V sedení 079 Gorim usúdil, že vojaci vo vstupnej hale Hlbinského hradu môžu byť ovládnutí alebo pozmenení Agralakom. Vychádzal z ich nehybného, jednotného správania a z toho, že medzi nimi nedokázal identifikovať veliteľa. Ide o jeho domnienku; sedenie nepotvrdzuje, že vojaci skutočne podliehajú Agralakovi. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
-- Beatry v sedení 080 poskytla družine informácie o Agralakovi a rozmiestnení nepriateľského velenia v troch vežiach Hlbinského hradu. Uviedla, že Agralak potrebuje na velenie armády ľudí schopných samostatne myslieť, pretože sám nie je taktik. Družina jej výpoveď prijala ako dôveryhodnú. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
-  - Družina v sedení 080 vstúpila do veže, v ktorej sa podľa Beatry ukrýva Agralak; s Agralakom sa však do konca sedenia nestretla. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
-  - Tristan počas prieskumu najvyššieho podlažia veže uvidel Agralaka a Elminstera v magickej kopule. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál a kopula bola napájaná naružovelým práškom. Družina sa s Agralakom priamo nestretla a účel rituálu nepozná. [Sedenie 081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
-  - V sedení 083 družina našla v Agralakovej róbe magickú tetovaciu ihlicu, ktorá po hodine zlaďovania vytvorí tetovanie Krvavá zúrivosť. Gorim zaznamenal jej účinky; družina sa nerozhodla, kto ju bude používať. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
-  - Agralakova kniha, ktorú Gorim získal v sedení 082, je jeho magickým grimoárom a obsahuje množstvo kúziel, z ktorých mnohé sú čiernou mágiou. Gorim uvažoval, že ich prepisom by rozšíril svoju zbierku kúziel, no nemal na to čas. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
+- **Stav:** Aktívna
+- **Téma:** Shar, Selune a Podhorie
+- **Posledný známy stav:** Elminster oznámil (106), že Lorinth a jeho Shadar-kai sa stiahli; družina poverila Vrana, aby ich vyhľadal a požiadal o pomoc pri pátraní po Xanatharovi. Lorinthov zadávateľ ostáva neznámy.
+- **Priebeh:**
+  - 006–007: Špeh, ktorý družinu sledoval, zomrel, keď sa mu otvoril portál a odsekol mu nohy; mal tetovanie so symbolom Shar.
+  - 018: Lorinth sa predstavil ako Shadar-kai a mal rovnaké tetovanie. Družinu eskortoval k tajnému východu a požiadal ju o utajenie stretnutia. O zadávateľovi odmietol hovoriť.
+  - 055: Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách.
+  - 058–060: V laboratóriu shadar-kai uctievači Shar (aj Lorinth) tvrdili, že Rytier temnoty je avatar Shar; družina prisahala avatara zastaviť (pozri [thread-014](thread-014-vanrakov-osud-v-podhori.md)).
+  - 085: Alathene oznámila, že agentov Shar videli na Slimačej ulici; Durnan nemá kontakty medzi Shadar-kai.
+  - 106: Elminster uviedol, že Lorinth a jeho Shadar-kai sa stiahli; Vran bol poverený ich nájsť.
 - **Tvrdenia a domnienky:**
-  - Laeral v sedení 084 uviedla, že Agralak ju vlákal do svojej mysle, uväznil a otrávil jej myšlienky. Zároveň tvrdila, že jej prezradil Entropiin zámer dostať sa z Materiálnej sféry cez oslabenú matériu pod Hlbinou v Chráme Lolth. Ide o Laeralinu výpoveď o Agralakových slovách; družina tieto informácie nezávisle neoverila. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
-  - Elminster vyjadril presvedčenie, že Agralak nie je definitívne mŕtvy a jeho pani ho môže vzkriesiť. Agralakova pani je Entropia; samotné vzkriesenie zatiaľ nenastalo a nie je potvrdené. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-  - Patrina Velikovna počas vypočúvania uviedla, že o Agralakovi nič nevie. Ide o jej vyjadrenie, nie o dôkaz o Agralakovej nevine alebo neprítomnosti v meste. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
-  - Astris v sedení 050 uviedla, že nemá informácie o Agralakovej účasti na komplotch v Hlbine a nič tomu podľa nej nenasvedčuje. Ide o jej stanovisko, nie o nezávislé potvrdenie Agralakovej neúčasti. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
-  - V sedení 047 Tasha uviedla, že Entropia bola uväznená so štyrmi pobočníkmi. Gorim uvažoval, že Agralak by mohol byť jedným z nich. Ide o Gorimovu domnienku založenú na Tashinom rozprávaní; Agralakova totožnosť a prípadné spojenie s Entropiou nie sú potvrdené. [Sedenie 047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
-  - Lorinth tvrdil, že slaadi slúžia prastarému Illithidovi menom Agralak, ktorý má veľkú moc nad mysľou.
-  - Podľa Lorintha existujú aj ďalší podobní Illithidi, každý sa špecializuje na niečo iné, a spoločne majú nebezpečné plány so svetom.
-  - Lorinth tvrdil, že jeho tajomný zadávateľ mu prikázal bojovať proti Agralakovi a jeho stúpencom. Zadávateľ mal vedieť o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
-  - Podľa Lorintha sa zadávateľ pokúsil portálom preniesť svojho človeka k sebe; družina sa prenos pokúsila prekaziť a muž prišiel o nohy. Toto spojenie sprostredkoval Lorinth a družina ho nezávisle neoverila.
-  - Gorim predtým pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov. Nie je potvrdené, že ide o Agralaka.
-  - Uriam v sedení 020 informoval družinu, že Šedé ruky zaútočili na Illithidovo hniezdo, zajali Agralaka a odviedli ho do väzenia v Hlbinskom hrade spolu s Illinou Draslen. Bronwyn v sedení 048 potvrdila, že Agralak bol odvedený na vypočúvanie do väzenia; podrobnosti samotného zajatia a Illinino umiestnenie pochádzajú z Uriamovej správy.
-  - Vajra v sedení 055 uviedla, že zajatie Agralaka a jeho odvedenie do Hlbinského paláca časovo súviseli so zmenou Laeralinho správania. Táto informácia sa odlišuje od Bronwyninej správy o väzení v Hlbinskom hrade; nie je známe, či Agralak medzi budovami premiestnili alebo či ide o rozpor v správach. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
-
-- V sedení 061 Kalten navrhol požiadať Selune o audienciu u Laeral, pričom družina by bola súčasťou delegácie. Družina uvažovala, že by sa tak dostala do paláca a mohla vyhľadať Agralaka, ktorého podozrieva z ovplyvňovania Laeralinej mysle. Ide o plán a domnienku družiny; žiadosť o audienciu nebola potvrdená a Agralakovo pôsobenie na Laeral nie je preukázané. [Sedenie 061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
-
-- V sedení 063 Xanathar uviedol, že podľa informácií svojich informátorov sa Agralak pravdepodobne zdržiava v Hlbinskom hrade. Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich Agralak môže premieňať na bezmyšlienkovitých služobníkov. Podľa tých istých sprostredkovaných informácií má byť v hrade väznený Elminster, ktorého sa Agralak zrejme pokúša zlomiť. Xanathar uviedol, že Methramar sa má nachádzať v Hlbinskom paláci so svojou suitou. Tieto správy neboli družinou nezávisle overené. Kalten vyslovil hypotézu o ďalšom generálovi Entropie pri koncentrácii pretvorencov; Xanathar prisľúbil, že to preverí. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
-
-- Alathene v sedení 085 oznámila, že agentov Shar videli na Slimačej ulici v Prístavnej štvrti. Durnan uviedol, že nemá kontakty medzi Shadar-kai a podľa jeho názoru im osud Hlbiny nie je dôležitý. Tieto informácie nepotvrdzujú, že agenti Shar sú Shadar-kai, Lorinthovi ľudia alebo súvisia s Lorinthovým zadávateľom. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
-- Preveriť Gorimovu domnienku o možnej totožnosti neznámej bytosti, ktorá prenikla do Hlbiny, s Agralakom. Vranovo tvrdenie o Agralakovej možnej minulosti ako strážcu Entropie zatiaľ nie je nezávisle potvrdené. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
-- **Možné stopy / ďalšie kroky:** Zistiť, či Entropia Agralaka skutočne vzkriesi a či sa objavia ďalšie dôsledky jeho porážky. Pokračovať v pátraní po Lorinthovom tajomnom zadávateľovi, ak sa k nemu družina vráti. Preveriť, či sú vojaci vo vstupnej hale skutočne ovládaní alebo pozmenení Agralakom. Zistiť, kde sa Agralak nachádza a či bol premiestnený medzi Hlbinským hradom a Hlbinským palácom; zistiť výsledok jeho vypočúvania a rozhodnúť, či a ako voči nemu zasiahnuť; pokúsiť sa nadviazať kontakt s Lorinthovým zadávateľom a preveriť ďalšie Lorinthove informácie.
-- **Otvorené otázky:** Kto je Lorinthov zadávateľ? Aký je jeho vzťah k Shar a k mužovi, ktorý sledoval družinu? Je Agralak skutočne pánom slaadov? Kde sa nachádza – v Hlbinskom hrade alebo Hlbinskom paláci – a bol medzi týmito budovami premiestnený? Kto sú ďalší Illithidi, o ktorých Lorinth hovoril, a aké plány sledujú? Je Agralak totožný s prastarým Illithidom, ktorého videl Gorim? Aký bol účel Agralakovej rituálnej činnosti nad Elminsterom?
-- **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Agralak](../../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
-- Elminster v sedení 090 uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. Ide o Elminsterovo vlastné vysvetlenie. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
-
-- V sedení 106 Elminster uviedol, že Lorinth a jeho Shadar-kai sa stiahli a vedenie Hlbiny sa už nemohlo spoliehať na ich pomoc. Družina poverila Vrana, aby ich našiel a pokúsil sa získať ich pomoc pri pátraní po Xanatharovi. Dôvod stiahnutia ani miesto pobytu skupiny nie sú známe. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
-
-- **Zdroje:** [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
-- [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
-
-- [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
-- [074](../../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)
-- [080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
-- [078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md); [079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
-
-- [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-- [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
-- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+  - 018: Lorinth tvrdil, že ho proti Agralakovi a jeho stúpencom poveril tajomný zadávateľ, ktorý o družine vedel a poslal za ňou špeha.
+  - 055: Vajra sa obáva, že Temný úsvit plánuje privolať avatara Shar. Ide o jej obavu.
+  - 085: Že agenti Shar sú Shadar-kai alebo Lorinthovi ľudia, nie je potvrdené.
+- **Ďalšie kroky:** Vran má vyhľadať Lorintha a požiadať o pomoc pri pátraní po Xanatharovi.
+- **Otvorené otázky:**
+  - Kto je Lorinthov zadávateľ a aký je jeho vzťah k Shar?
+  - Čo plánuje Temný úsvit a kam sa Shadar-kai stiahli?
+  - Je zadávateľ spojený s Entropiou, alebo s Halasterom?
+- **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Temný úsvit](../../04-world/factions.md#temný-úsvit); [Vran](../../03-characters/important/npc-001-vran.md); [Agralak](../../03-characters/important/npc-031-agralak.md)
+- **Zdroje:** sedenia 006–007, 018, 055, 058–060, 085, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

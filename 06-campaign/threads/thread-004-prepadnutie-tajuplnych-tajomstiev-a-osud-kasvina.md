@@ -2,20 +2,18 @@
 
 - **ID:** thread-004
 - **Stav:** Otvorená
-
-- **Posledný známy stav:** Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je známe, kto obchod prepadol ani čo sa stalo s jeho ďalšími predmetmi.
-- **Potvrdené udalosti a poznatky:**
-  - Družina našla prázdne vitríny, krv, šípky z pasce, stopy po prehľadávaní a telo zavraždeného a predtým mučeného gnóma.
-  - Zaryx označil gnóma za Kasvina, majiteľa obchodu.
-  - Družina našla železnú Balorovu lebku, flakónik s esenciou Xanaria a stránku z *Manuálu golemov*.
-  - Zaryx uviedol, že útočníci niečo hľadali, ale nevedel opísať ich počet ani vzhľad.
-- **Tvrdenia a domnienky:** Xanarius tvrdil, že Kasvin z neho vyextrahoval esenciu z dýky pomocou vlastného zariadenia. Gorim spochybňoval jeho dôveryhodnosť. Kansaldi Ohnivé oko v sedení 071 kategoricky poprel svoju účasť aj účasť ostatných Šedých rúk na Kasvinovej vražde. Keďže účinok Zóny pravdy už v tom čase pominul, jeho výpoveď nie je overená a nevylučuje ani nepotvrdzuje účasť frakcie. [Sedenie 071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
-- **Možné stopy / ďalšie kroky:** Družina plánovala nastražiť pascu na útočníkov, ktorí by sa mohli pokúsiť získať Balorovu lebku.
+- **Téma:** Staré záhady
+- **Posledný známy stav:** Obchod bol vyplienený a majiteľ Kasvin Čiernoruký zavraždený a predtým mučený (009). Kto útok vykonal, nie je známe; Kansaldi Ohnivé oko v sedení 071 kategoricky poprel účasť Šedých rúk.
+- **Priebeh:**
+  - 009: Družina našla prázdne vitríny, krv, šípky z pasce, stopy po prehľadávaní a telo gnóma, ktorého Zaryx označil za Kasvina. Našla aj železnú Balorovu lebku, flakónik s esenciou Xanaria a stránku z Manuálu golemov. Zaryx povedal, že útočníci niečo hľadali.
+  - 010: Z Kasvinovho tela sa vynoril démon, ktorého družina porazila. V truhličke s runami a pekelnými rezíduami, ktorú našla, mohol byť podľa Gorima pôvodne uväznený; Kalten uviedol, že zničenie tela znemožnilo jeho oživenie.
+  - 071: Kansaldi poprel svoju aj účasť ostatných Šedých rúk na Kasvinovej smrti.
+- **Tvrdenia a domnienky:**
+  - 009–010: Xanarius tvrdil, že esenciu z dýky vyextrahoval Kasvin (009); podľa záznamu z 010 ju vyextrahoval Urias. Obe tvrdenia sú Xanariusove a rozpor nie je vysvetlený; Gorim spochybňoval jeho dôveryhodnosť.
 - **Otvorené otázky:**
   - Kto obchod prepadol a čo hľadal?
   - Kto zabil a mučil Kasvina?
-  - Kde je dýka, z ktorej bola vyextrahovaná Xanariova esencia?
-  - Čo znamená Xanariova zmienka o „niečom väčšom“?
+  - Kde je dýka, z ktorej bola esencia vyextrahovaná, a čo znamená Xanariova zmienka o „niečom väčšom“?
   - Čo sa stalo s ostatnými predmetmi z obchodu?
-- **Súvisiace záznamy:** [Kasvin Čiernoruký](../../03-characters/important/npc-021-kasvin-ciernoruky.md); [Zaryx](../../03-characters/minor/npc-022-zaryx.md); [Xanarius](../../03-characters/important/npc-023-xanarius.md); [Tajuplné tajomstvá](../../04-world/locations.md#tajuplné-tajomstvá); [Register predmetov](../../04-world/items.md)
-- **Zdroje:** [009](../../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [010](../../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [071](../../01-source-sessions/071-19.03.2023-Oslobodenie_Keptola.md)
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../../03-characters/important/npc-021-kasvin-ciernoruky.md); [Zaryx](../../03-characters/minor/npc-022-zaryx.md); [Xanarius](../../03-characters/important/npc-023-xanarius.md); [Tajuplné tajomstvá](../../04-world/locations.md#tajuplné-tajomstvá); [Kansaldi Ohnivé oko](../../03-characters/minor/npc-032-billeas.md)
+- **Zdroje:** sedenia 009–010, 071 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

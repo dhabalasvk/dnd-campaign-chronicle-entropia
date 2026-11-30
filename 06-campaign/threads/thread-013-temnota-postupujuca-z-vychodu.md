@@ -1,38 +1,29 @@
-# Temnota postupujúca z východu
+# Entropia, stena temnoty a obrana Hlbiny
 
 - **ID:** thread-013
-- **Stav:** Otvorená
-- **Posledný známy stav:** V sedení 082 družina z veže Hlbinského hradu pozorovala, že stena temnoty sa priblížila k predmestiu. Na jej povrchu sa sformovala gigantická nahnevaná ženská tvár, ktorá patrila Entropii; z odtrhnutej časti temnoty sa vynoril drak, ktorého Elminster identifikoval ako Chronepsisa. Jeho totožnosť a úloha sú zaznamenané ako Elminsterovo tvrdenie. V sedení 083 družina znovu pozorovala Chronepsisa vysoko nad mestom a stenu temnoty za ním. Gorim usúdil, že drak vyčkáva a že z mesta už nikto nemôže odísť; ide o jeho dojem a záver. V sedení 084 Laeral uviedla, že Entropia chce podľa Agralakových slov využiť oslabenú matériu pod mestom v Chráme Lolth, aby opustila Materiálnu sféru. Podľa hlásení jej zvedov stena temnoty usmrtila živé tvory, ktoré pred ňou neutiekli, no po niekoľkých dňoch sa na zasiahnutých miestach začal obnovovať rast. Ide o Laeralino sprostredkovanie Agralakových slov a správ zvedov. V sedení 086 Vajra predstavila plán oživiť Kráčajúce sochy a priviesť ich na Kolbište triumfu ako verejnú ukážku mestskej obrany a na posilnenie morálky; nejde o potvrdený bojový plán proti Chronepsisovi. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md) V sedení 087 Chronepsis zaútočil na zhromaždenie na Kolbišti triumfu oblakom temnoty, ktorý sa po Elminsterovom ubezpečení o Agaironovej ochrane zmenil na neškodnú hmlu. Neskôr zhodil na arénu obrovský balvan; Vajra ho zastavila Spektrálnou stenou. Tieto udalosti nepotvrdzujú, že Mythal dokáže Chronepsisa zastaviť ani že je hrozba zažehnaná. V sedení 088 kapitán stráží oznámil, že stena temnoty sa zastavila kus pred mestom, no niečo sa od nej oddelilo, prekonalo mestské hradby a zmizlo v Južnej štvrti. Totožnosť a cieľ bytosti nie sú známe. Vran následne tvrdil, že stena temnoty je iba okrajovým prejavom ríše Entropie a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Ide o jeho výpoveď, nie o nezávisle potvrdené fakty.
-
-- **Potvrdené udalosti a poznatky:**
-  - V sedení 087 Chronepsis vychrlil na Kolbište triumfu oblak temnoty, ktorý sa po Elminsterovom ubezpečení o Agaironovej ochrane zmenil na neškodnú hmlu. Neskôr zhodil na arénu obrovský balvan, ktorý Vajra zastavila Spektrálnou stenou. Výsledok udalostí nepotvrdzuje, že Mythal dokáže Chronepsisa zastaviť. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
-  - V sedení 082 družina z veže pozorovala, že stena temnoty sa priblížila k predmestiu Hlbiny. Na jej povrchu sa sformovala gigantická nahnevaná ženská tvár; následne sa z temnoty vynoril obrovský drak letiaci smerom k mestu. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-  - Ženská tvár patrila Entropii. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-  - Bronwyn v sedení 049 oznámila, že sa od východu blíži stena temnoty. Podľa jej správy sa nevrátili predsunuté prieskumné oddiely ani časť grifej kavalérie vyslanej na prieskum. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
-  - Gorim pozoroval na východe sivú clonu, ktorá tlmila slnečné svetlo napriek tomu, že slnko bolo vysoko, a sprevádzalo ju nezvyčajné ochladenie. [Sedenie 049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
-  - V Marpenoth 3rd, 1499 DR Gorim z okna Vily mesačný svit pozoroval čiernu stenu za mestom a všimol si, že je omnoho bližšie než pri poslednom pozorovaní. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
-  - V Marpenoth 4th, 1499 DR Gorim počas pohybu mestom pozoroval nezvyčajne chladné počasie a zachmúrených, nervóznych obyvateľov, ktorí sa medzi sebou hádali a nadávali si. V okolí Hlbinskej hory videl, že zvedavci smerujú k vrcholu, odkiaľ je dobrý výhľad na približujúcu sa stenu temnoty. [Sedenie 065](../../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)
-
-- Vajra v sedení 086 uviedla, že plánuje oživiť Kráčajúce sochy, okrem tých obostavaných budovami, a priviesť ich ku Kolbišťu triumfu. Výslovne to predstavila ako verejnú ukážku sily mesta, potvrdenie svojej legitimity ako Čierneho prúta a spôsob, ako povzbudiť obyvateľov. Nie je potvrdené, že sochy už oživila, ani že ide o konkrétny bojový plán proti Chronepsisovi. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
-- Vran v sedení 088 uviedol, že za stenou temnoty prežil výpravu do ríše Entropie a že sa tam nachádzajú tisíce splodencov hviezd. Tvrdil, že Entropia sa pripravuje na útok a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Jeho výpoveď zatiaľ nebola nezávisle overená. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- **Stav:** Aktívna
+- **Téma:** Entropia a jej služobníci
+- **Posledný známy stav:** Hlbinu zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala Halasterov plán: falošná trhlina pri Zívajúcom portáli a maskovanie auru skutočnej trhliny. Mythal sa nedarí stabilizovať dlhšie než pár sekúnd. Družine bolo povolené oslovenie Tashy a Zariel. Útok Entropie sa očakáva, jeho načasovanie nie je známe.
+- **Priebeh:**
+  - 047: Tasha predstavila svoj výklad: Entropia je uväznená Shar a Selune so štyrmi pobočníkmi a väzenie sa rúca; odporučila vyhľadať uctievačov Shar a Selune a prisľúbila informácie o prázdnote.
+  - 049: Bronwyn hlásila postupujúcu stenu temnoty z východu; družina videla sivú clonu.
+  - 075–077: Arasta tvrdila, že drží zatvorenú trhlinu do medzipriestoru, kde je Entropiina armáda. Patrinu pohltila trhlina v realite.
+  - 082–083: Zo steny temnoty sa objavila tvár Entropie a drak Chronepsis, ktorého Elminster označil za jazdca Entropie.
+  - 084: Laeral: podľa Agralaka chce Entropia opustiť Materiálnu sféru cez oslabenú matériu pod Chrámom Lolth.
+  - 086–088: Vajra pripravila verejnú ukážku Kráčajúcich sôch (od nej upustila). Chronepsis zaútočil na Kolbište triumfu; Vajra zastavila balvan. Stena sa zastavila pred mestom, no niečo sa oddelilo a zmizlo v Južnej štvrti.
+  - 104–105: Halaster najprv odmietol pomoc a zaútočil; po boji vystúpil z jeho tela duch. Neskôr uviedol, že je aktívnych viac jeho klonov, a prisľúbil pomoc proti Entropii.
+  - 106: Rada prijala Halasterov plán; Elminster, Vajra a Ulkoria pracujú na Mythale; Kalten obnovuje podporu chrámov, Tristan organizuje civilnú obranu.
 - **Tvrdenia a domnienky:**
-  - Laeral v sedení 084 uviedla, že Agralak jej prezradil Entropiin zámer dostať sa z Materiálnej sféry cez oslabenú matériu pod Hlbinou v Chráme Lolth. Podľa správ jej zvedov stena temnoty usmrtila všetko živé, čo pred ňou neutieklo, no po niekoľkých dňoch sa na zasiahnutých miestach objavili prvé výhonky rastlín a stromov. Jedno nemenované mestečko sa nepodarilo včas evakuovať. Ide o Laeralino sprostredkovanie Agralakových slov a správ zvedov, nie o nezávisle overené skutočnosti. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
-  - Elminster identifikoval draka ako Chronepsisa, ďalšieho zo štyroch jazdcov Entropie, greatwyrma a ničivú zbraň v jej službách. [Sedenie 082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
-  - Zajatý mních v sedení 050 tvrdil, že Corylus Thann si nerobí starosti s čiernou stenou blížiacou sa k mestu. Jeho vyjadrenie neobjasňuje pôvod ani povahu javu. Nie je potvrdené, či označenie „čierna stena“ označuje presne ten istý jav, o ktorom hovorila Bronwyn. [Sedenie 050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)
-
-  - V sedení 083 Elminster uviedol, že proti Chronepsisovi by mohli byť použiteľné aj konvenčné zbrane a že Kráčajúce sochy Hlbiny by naňho mohli vrhať veľké predmety. Hovoril aj o možnej pomoci šampiónov Shar a Selûne; zapojenie samotných bohýň by podľa neho mohlo privolať zásah Aoa. Išlo o úvahy o možných spôsoboch obrany, nie o dohodnutý plán. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
-
-- Halaster v sedení 105 uviedol, že Entropia sa podľa jeho výkladu usiluje dostať k trhline stráženej Arastou, ktorá má byť bránou z tohto sveta. Jeho plán počíta s vytvorením falošnej trhliny pri Zívajúcom portáli, zamaskovaním aury skutočnej trhliny a prilákaním Entropie do Halasterovej domény. Obrana má pokrývať aj ostatné časti mesta, aby Zívajúci portál neostal bez posíl a civilné oblasti bez ochrany. Ide o Halasterov návrh a výklad cieľa Entropie; plán ešte nebol uskutočnený a Halaster neuviedol, ako ju presne porazí a spúta. [Sedenie 105](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
-
-- **Možné stopy / ďalšie kroky:** Zistiť, čo je Chronepsis schopný urobiť a či Agaironov Mythal dokáže ochrániť Hlbinu.
-
-- **Otvorené otázky:** Aký je pôvod a účel steny temnoty? Čo sa stalo s prieskumníkmi a grifej kavalériou? Aký je rozsah a súčasný stav Agaironovho Mythalu? Dokáže Mythal zastaviť Chronepsisa? Čo presne je trhlina strážená Arastou a ako súvisí s Entropiiným cieľom? Podarí sa uskutočniť Halasterov plán a akým spôsobom chce Entropiu poraziť a spútať?
-
-- **Súvisiace záznamy:** [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
-
-- V Marpenoth 6th, 1499 DR Gorim pozoroval, že stena temnoty sa k mestu nepribližovala a zdalo sa mu, že Hlbinu čoraz viac obkolesuje. Laeral potvrdila, že magické sondy nedokázali určiť jej charakter. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
-
-- V sedení 106 družina pozorovala, že stena temnoty alebo ničoty obklopuje Hlbinu zo všetkých strán vrátane mora a že temnota pohlcuje svetlo lampášov. Elminster uviedol, že má indície o prípravách za bariérou, no nedokáže ich preskúmať. Spolu s Vajrou a Ulkoriou pracoval na Mythale, ktorý mal temnotu zapudiť, ale jeho moc nedokázali stabilizovať na dlhšie než niekoľko sekúnd. Družina plánovala dokončiť Mythal a pripraviť obranu mesta; úspech týchto opatrení zatiaľ nie je potvrdený. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
-
-- **Zdroje:** [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [083](../../01-source-sessions/083-27.07.2023-Smer_palac.md); [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md); [086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md); [087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
-- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+  - 047: Tashin výklad (uväznenie, štyria pobočníci, riziko zásahu Aoa) nie je nezávisle potvrdený.
+  - 083: Elminster: proti Chronepsisovi môžu pomôcť konvenčné zbrane a Kráčajúce sochy; úvaha, nie overený postup.
+  - 088: Vran tvrdí, že stena temnoty je okrajový prejav ríše Entropie a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Gorim sa domnieva, že neznáma bytosť v Južnej štvrti môže byť Agralak ([thread-007](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)).
+  - 105: Halaster tvrdí, že Entropia sa usiluje o trhlinu stráženú Arastou a že skaza mesta je pre ňu prekážka. Jeho výklad nie je overený a nevie, ako Entropiu poraziť a spútať.
+- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k Zívajúcemu portálu, presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([thread-019](thread-019-zariel-kociar-a-haruman.md)).
+- **Otvorené otázky:**
+  - Aký je pôvod a účel steny temnoty a čo je za ňou?
+  - Dokáže Mythal zastaviť Chronepsisa?
+  - Čo je trhlina strážená Arastou a bude Halasterov plán fungovať?
+  - Kto je neznáma bytosť v Južnej štvrti?
+  - Čo sa stalo s Arastou v Silovej klietke a s Patrinou?
+- **Súvisiace záznamy:** [Elminster](../../03-characters/major/npc-014-elminster.md); [Vajra Safahr](../../03-characters/major/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/locations.md#hlbinský-hrad)
+- **Zdroje:** sedenia 047, 049, 075–077, 082–084, 086–088, 104–106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
