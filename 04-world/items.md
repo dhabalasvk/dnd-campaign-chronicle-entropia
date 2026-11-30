@@ -444,3 +444,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Tristan ju našiel na striebornej retiazke v jaskyni Vorvolakov, zavesenej na kostre. Následne ju odovzdal Gorimovi.
 - **Súvisiace záznamy:** [Miestnosť s katafalkmi](locations.md#miestnosť-s-katafalkmi)
 - **Zdroje:** [100](../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
+
+
+## Plátová zbroj s citrínmi
+
+- **Stav:** V držbe Gorima.
+- **Držiteľ / umiestnenie:** Gorim.
+- **Známe účinky alebo vlastnosti:** Podľa Gorimovho preskúmania kúzlom *Určenie* je zbroj magicky zodolnená, zvyšuje výdrž nositeľa v boji a raz denne umožňuje zoslať kúzlo *Maják nádeje*. Presné číselné účinky zápis neuvádza.
+- **Pôvod a história:** Servilius ju v sedení 103 vybral zo svojej truhlice spolu so starou prilbou a ďalšími časťami plátovej zbroje. Podľa zápisu sa tieto časti dedili po generácie a uchovávali ako vzácnosť; Servilius nepoznal ich magické vlastnosti. Družina zbroj odniesla do riadiacej miestnosti, kde ju Gorim preskúmal. Kalten ju odmietol, pretože bol spokojný so svojou zbrojou, a Gorim si ju ponechal namiesto svojej adamantiovej zbroje.
+- **Súvisiace záznamy:** [Gorim – prehľad družiny](../03-characters/party.md#gorim); [Servilius](../03-characters/important/npc-070-servilius.md)
+- **Zdroje:** [103](../01-source-sessions/103-19.10.2026-Tvorca.md)
