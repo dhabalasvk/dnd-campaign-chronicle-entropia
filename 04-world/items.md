@@ -398,3 +398,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Draven v sedení 085 našiel Plášť klamu vo svojom obchode. Kalten si ho prevzal ako zálohu, pretože Draven nemal peniaze na refundáciu skonfiškovaných elixírov. Kalten a Draven podpísali písomný dokument o dlhu; jeho suma nie je uvedená.
 - **Súvisiace záznamy:** [Kalten – prehľad družiny](../03-characters/party.md#kalten); [Draven](../03-characters/minor/npc-026-draven.md)
 - **Zdroje:** [085](../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md); [086](../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+
+
+## Odznak hliadky Hlbiny
+
+- **Stav:** Odovzdané členom družiny okrem Vrana; posledný známy stav u členov družiny.
+- **Držiteľ / umiestnenie:** Gorim, Kalten a Tristan.
+- **Známe účinky alebo vlastnosti:** Podľa Laeralinho vysvetlenia umožňuje Laeral vždy vedieť, kde sa nositeľ nachádza. Ak nositeľ zomrie, odznak sa opäť objaví pri Laeral.
+- **Pôvod a história:** Laeral odovzdala odznaky družine z vďačnosti za pomoc jej a Hlbine. Spolu s nimi udelila členom družiny okrem Vrana hodnosť kapitánov Hlbinskej stráže a garde. Kalten sa na odznak naviazal a zrušil naviazanie na Plášť klamu.
+- **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Kalten – prehľad družiny](../03-characters/party.md#kalten)
+- **Zdroje:** [090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
