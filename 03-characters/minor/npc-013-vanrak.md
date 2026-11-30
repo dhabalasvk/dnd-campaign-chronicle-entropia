@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 005 (spomenutý)
-- **Posledný známy stav:** Jeho osud zostáva neznámy. V sedení 093 družina zažila ďalšiu víziu postavy, ktorú Gorim považoval za možného Vanraka; muž vo vízii spomenul výpravu do Čiernych džunglí a oslovil niekoho menom Iskrivec. Totožnosť postavy ani povaha vízie nie sú potvrdené. Podľa zajatého kultistu Shar je Vanrak už dávno mŕtvy; kultista však nepoznal príčinu jeho smrti. Keresta Delvingstone v sedení 094 uviedla, že Vanrak spáchal samovraždu vlastným Slnečným mečom. Aj toto je sprostredkované tvrdenie, nie nezávisle potvrdený Vanrakov osud. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
+- **Posledný známy stav:** Jeho osud zostáva neznámy. V sedení 096 družina zistila, že tieňový drak Umbraxakar bol po smrti odhalený ako bronzový drak Iskrivec. Gorim ho považoval za Vanrakovho verného druha a najlepšieho priateľa; táto väzba vychádza z Gorimovej interpretácie predchádzajúcich vízií a rozhovoru s Umbraxakarom. Smrť Iskrivca neobjasnila Vanrakov vlastný osud. Podľa zajatého kultistu Shar je Vanrak už dávno mŕtvy; kultista však nepoznal príčinu jeho smrti. Keresta Delvingstone v sedení 094 uviedla, že Vanrak spáchal samovraždu vlastným Slnečným mečom. Aj toto je sprostredkované tvrdenie, nie nezávisle potvrdený Vanrakov osud. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
 
 ## Opis
 
@@ -33,6 +33,7 @@ Keresta Delvingstone v sedení 094 tvrdila, že Vanrak sa zabil vlastným Slneč
 
 Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvätený Selune. Jej lokalizácia chrámu v tejto časti Hlbiny bola chybná; Chrám noci sa nachádza v Podhorí (potvrdené používateľom 28. 11. 2026). [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
+- V sedení 096 družina porazila Umbraxakara, ktorého po smrti odhalila ako bronzového draka Iskrivca. Gorim ho považoval za Vanrakovho verného druha a najlepšieho priateľa; Vanrakov vlastný osud zostal neznámy. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Interakcie s družinou
 
 Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie postáv, ktoré Gorim považoval za možného Vanraka; ich totožnosť ani povaha vízií nie sú potvrdené.
@@ -45,6 +46,7 @@ Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie po
 
 **Neznámy** — Družina sa s Vanrakom nestretla; pozná ho iba z Uriamovho rozprávania.
 
+- **Marpenoth 6th, 1499 DR:** Družina porazila tieňového draka Umbraxakara, ktorý sa po smrti ukázal ako bronzový drak Iskrivec. Gorim ho považoval za Vanrakovho verného druha a najlepšieho priateľa; samotný Vanrakov osud tým nebol objasnený. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Časová os
 
 - **Približne pred 300 rokmi (presný dátum neznámy):** Podľa Uriamovho rozprávania Vanrak opakovane útočil na Hlbinu, pričom pri jednom útoku zničil chrám Selune. Neskôr útoky ustali a jeho osud zostal neznámy. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
@@ -65,6 +67,7 @@ Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie po
 ## Zdroje
 
 - [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+- [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - [094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)

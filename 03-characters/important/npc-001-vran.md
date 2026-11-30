@@ -4,12 +4,14 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** V Marpenoth 6th, 1499 DR družina Vrana uzavrela do Silovej klietky na ôsmom stupni. Vran tvrdil, že sa napriek tomu dostane von a Shar vďaka nemu získa veľkú moc; následne sa pomocou Tieňového kroku pokúsil uniknúť, no pri poslednom pozorovaní bol stále uväznený a jeho pokus nebol úspešný. Jeho ďalší osud nie je známy. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+- **Posledný známy stav:** V Marpenoth 6th, 1499 DR sa po zničení onyxového trónu oslobodil spod nutkania, ktoré ho poháňalo k trónu. Vran si nepamätal svoje konanie od vstupu do tunelov v Hlbinskom hrade. Kalten z neho naďalej cítil dotyk božstva a tieň, no prepojenie s Chrámom noci považoval za ukončené. Vran sa ospravedlnil a prejavil záujem preskúmať chrám; družina sa rozhodla najprv odpočinúť. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Opis
 
 V starších dostupných zápisoch nebol jeho vzhľad bližšie opísaný.
 Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlastných slov teraz vidí omnoho lepšie v tme než vo svetle.
+
+- V sedení 096 Vran dosiahol onyxový trón v temnej kupole a po tom, čo si naň sadol, sa trón roztrieštil a temnota zmizla. Vran sa opäť zhmotnil, ospravedlnil sa a uviedol, že si nepamätá nič od vstupu do tunelov v Hlbinskom hrade. Kalten z neho naďalej cítil dotyk božstva a tieň, no usúdil, že prepojenie s týmto miestom sa skončilo. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Známe informácie
 
@@ -26,6 +28,7 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - Tvrdil, že Agralak aj Chronepsis mohli byť kedysi strážcami dobrovoľne uväznenými s Entropiou; ide o jeho domnienku.
 - Podľa jeho odhadu sa v ríši Entropie nachádzajú tisíce splodencov hviezd a Entropia sa pripravuje na blížiaci sa útok.
 
+- V sedení 096 sa Vran po zničení trónu vrátil do svojho obvyklého stavu, ospravedlnil sa družine a uviedol, že si nepamätá svoje konanie od vstupu do tunelov Hlbinského hradu. Neskôr prejavil záujem preskúmať chrám; družina mu prisľúbila, že tak urobí po odpočinku. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Interakcie s družinou
 
 - V sedení 095 sa dostal do ostrého sporu s družinou, ktorá mu odmietla dovoliť vstup do Chrámu noci. Gorim ho následne uzavrel do Silovej klietky na ôsmom stupni; Vran sa pokúsil uniknúť Tieňovým krokom. Pri poslednom pozorovaní bol stále v klietke. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -40,12 +43,13 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 ## Postoj k družine
 
-**Nedôverčivý** — V sedení 095 odmietal prijať obavy družiny, naliehal na vstup do chrámu a jeho presvedčenie, že ho tam čaká osud, vyvolalo konflikt. Hodnotenie vyjadruje jeho posledný doložený postoj, nie definitívne nepriateľstvo. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+**Neutrálny** — Po zničení trónu sa Vran vrátil do svojho obvyklého správania, ospravedlnil sa za svoje konanie a prejavil záujem spolupracovať pri ďalšom prieskume chrámu. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Časová os
 
 - Marpenoth 6th, 1499 DR: Pripojil sa k družine na ceste do Podhoria a uzatváral skupinu pri zostupe do tajného vstupu v Hlbinskom hrade. Gorim voči nemu naďalej pociťuje nedôveru. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
-- Marpenoth 6th, 1499 DR: Družina ho uzavrela do Silovej klietky na ôsmom stupni, keď sa pokúšal dostať do Chrámu noci. Vran sa pokúsil uniknúť Tieňovým krokom; pri poslednom pozorovaní zostával uväznený. Ďalší osud nie je známy. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+- Marpenoth 6th, 1499 DR: Družina ho uzavrela do Silovej klietky na ôsmom stupni, keď sa pokúšal dostať do Chrámu noci. Vran sa pokúsil uniknúť Tieňovým krokom. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+- Marpenoth 6th, 1499 DR: Po dosadnutí na onyxový trón sa trón roztrieštil a Vran sa oslobodil spod predchádzajúceho nutkania. Na svoje konanie od vstupu do tunelov Hlbinského hradu si nepamätal; Kalten z neho naďalej cítil dotyk božstva a tieň, no prepojenie s chrámom považoval za ukončené. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Otvorené otázky
 - Či sa Vran skutočne stretol so Shar, alebo sa za ňu vydávala Entropia, zostáva nejasné. Gorim vyslovil podozrenie na Entropiu; Alathene však na Vranovi cítila silný vplyv Shar. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
@@ -61,4 +65,5 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 - [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)

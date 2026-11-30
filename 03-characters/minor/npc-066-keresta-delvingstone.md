@@ -4,8 +4,9 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 093 (spomenutá)
-- **Posledný známy stav:** V sedení 095 ju družina po boji uzavrela do Silovej klietky. Po rozhovore ju prepustila výmenou za pomoc pri vstupe do ďalšej časti Chrámu noci. Keresta družinu zaviedla do siene, kde sa nachádzal tieňový drak Umbraxakar. Jej ďalší postoj a konanie nie sú známe.
+- **Posledný známy stav:** V sedení 096 sa Keresta obrátila proti Shar a pomohla družine v boji proti Umbraxakarovi. Po jeho smrti nad ním smútila; keď Kalten použil slnečné svetlo, utiekla zo siene. Jej ďalšie miesto pobytu ani postoj k družine nie sú známe.
 
+- V sedení 096 sa Keresta obrátila proti Shar a pomohla družine v boji proti Umbraxakarovi. Jej žiarivá vlna zničila sedem slabších tieňov a zranila ďalšie štyri; neskôr poskytla ochranu Kaltenovi a Gorimovi. Po Umbraxakarovej smrti nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. Keď Kalten použil slnečné svetlo, Keresta utiekla; jej ďalšie miesto pobytu nie je známe. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Známe informácie
 
 - V sedení 095 sa Keresta zapojila do boja proti družine spolu s deviatimi nižšími upírmi a upírom premeneným Yetim. Družina ju počas boja uzavrela do Silovej klietky; po porážke jej družiny s ňou vyjednávala. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -18,6 +19,7 @@
 - Keresta tvrdila, že Shar neplánuje opustiť materiálnu sféru a chce v nej svoju moc ďalej rozširovať. Zároveň poprela existenciu avatara Shar, hoci priznala, že cítila príchod Rytiera noci. Podľa nej by Shar mohla potrebovať nádobu na vytvorenie avatara. Tieto informácie sú jej výpoveďou; v kronike zostávajú v rozpore s Lorinthovým skorším tvrdením, ako si ho Gorim pamätá. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 - Keresta uviedla, že Umbraxakar je stále strážcom Chrámu noci. Podľa nej boli pri rituáli využité jeho spomienky. Družina Umbraxakara v tomto sedení nevidela a jeho podoba ani skutočný stav nie sú známe. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 
+- V sedení 096 sa Keresta postavila na stranu družiny proti Umbraxakarovi, pomohla jej v boji a poskytla ochranné kúzla Kaltenovi a Gorimovi. Po smrti Umbraxakara nad ním smútila, no po Kaltenovom použití slnečného svetla utiekla. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Interakcie s družinou
 
 Družina sa s Kerestou stretla v hlavnej sieni Chrámu noci a vyjednávala s ňou o jej pláne a o možnosti spojenectva proti Entropii. V sedení 095 ju družina po boji uzavrela do Silovej klietky. Po rozhovore ju prepustila a Keresta ju zaviedla do ďalšej siene. [Sedenia 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md), [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -25,17 +27,18 @@ Družina sa s Kerestou stretla v hlavnej sieni Chrámu noci a vyjednávala s ňo
 ## Vzťahy a väzby
 
 - **Shar:** Keresta sa označila za jej veľkňažku, ktorá sa dostala do „dočasnej nemilosti“. Jej vlastné vysvetlenie konfliktu so Shar nie je nezávisle overené.
-- **Umbraxakar:** Keresta ho označila za strážcu Chrámu noci a uviedla, že pri rituáli využívala jeho spomienky. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
+- **Umbraxakar / Iskrivec:** Keresta ho označila za strážcu Chrámu noci a uviedla, že pri rituáli využívala jeho spomienky. V sedení 096 nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. [Sedenia 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md), [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - Podľa zajatého kultistu Shar viedla miestnych kultistov; rozsah jej právomocí nie je nezávisle overený. [Sedenie 093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
 
 ## Postoj k družine
 
-**Nedôverčivý** — V sedení 095 bojovala proti družine a až po porážke svojich nasledovníkov súhlasila s dočasnou spoluprácou. Jej ochota pomôcť bola podmienená a neznamená potvrdené spojenectvo. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+**Naklonený** — V sedení 096 sa obrátila proti Shar a pomohla družine v boji vrátane poskytnutia ochranných kúziel. Ide o posledné doložené konanie; jej ďalší postoj a ochota pokračovať v spolupráci nie sú známe. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Časová os
 
 - **Marpenoth 6th, 1499 DR:** Družina sa s Kerestou osobne stretla v Chráme noci. Predstavila sa ako upírka a veľkňažka Shar a vysvetlila svoj plán preniesť chrám do Tieňopádu. Jej tvrdenia o Shar, Vanrakovi, Umbraxakarovi a rituáli neboli nezávisle overené. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 - **Marpenoth 6th, 1499 DR:** Družina Kerestu porazila a uzavrela do Silovej klietky. Po vyjednávaní ju prepustila; Keresta následne zaviedla družinu do siene s Umbraxakarom. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+- **Marpenoth 6th, 1499 DR:** Keresta sa obrátila proti Shar a pomohla družine poraziť Umbraxakara. Po jeho smrti nad ním smútila a následne utiekla pred Kaltenovým slnečným svetlom. Jej ďalší osud nie je známy. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Otvorené otázky
 
@@ -49,4 +52,5 @@ Družina sa s Kerestou stretla v hlavnej sieni Chrámu noci a vyjednávala s ňo
 
 - [Sedenie 093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
 - [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
+- [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
