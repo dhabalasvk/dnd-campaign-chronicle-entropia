@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 018
-- **Posledný známy stav:** V Marpenoth 3rd, 1499 DR sa objavil medzi shadar-kai uctievačmi Shar v laboratóriu Alathene. Po zničení laboratória odišiel; jeho ďalší pohyb a miesto pobytu nie sú známe.
+- **Posledný známy stav:** Podľa Elminstera sa v Marpenoth 7th, 1499 DR Lorinth a jeho Shadar-kai stiahli a prestali pomáhať vedeniu Hlbiny. Ich dôvod, miesto pobytu a ďalší postup nie sú známe.
 
 ## Opis
 
@@ -22,6 +22,8 @@ Shadar-kai. Na rukách má tetovanie so symbolom bohyne Shar.
 - Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k Illithidovmu brlohu. Požiadal ju, aby o ich stretnutí nikomu nehovorila.
 
 - V Marpenoth 3rd, 1499 DR uviedol, že Rytier temnoty je vyvoleným bojovníkom a avatarom Shar. Keď mu družina vysvetlila hrozbu Entropie, sľúbil, že preverí, či na jej tvrdeniach niečo je. Jeho skutočné presvedčenie a ďalšie kroky nie sú známe. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
+- Elminster v sedení 106 uviedol, že Lorinth a jeho Shadar-kai sa stiahli a vedenie Hlbiny sa už nemohlo spoliehať na ich pomoc. Dôvod stiahnutia ani ich miesto pobytu nie sú známe. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -46,6 +48,8 @@ Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho pre
 
 - **Marpenoth 3rd, 1499 DR:** Objavil sa medzi shadar-kai uctievačmi Shar v laboratóriu Alathene, nariadil zničenie laboratória a po rozhovore s družinou odišiel s prísľubom preveriť hrozbu Entropie. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
+- **Marpenoth 7th, 1499 DR:** Podľa Elminstera sa Lorinth a jeho Shadar-kai stiahli a prestali pomáhať vedeniu Hlbiny. Ich miesto pobytu nie je známe. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 
 - Kto je jeho tajomný zadávateľ a aké má ciele?
@@ -58,3 +62,4 @@ Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho pre
 - [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

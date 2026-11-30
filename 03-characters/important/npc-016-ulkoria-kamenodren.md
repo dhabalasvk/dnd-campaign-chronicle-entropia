@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006 (spomenutá)
-- **Posledný známy stav:** Marpenoth 3rd, 1499 DR: po odvolaní z vedenia Bedlivého rádu sa zúčastnila rokovania U Trollej lebky a ponúkla, že zvolá mágov ochotných podporiť odpor proti Thannovmu režimu. Ďalší vývoj nie je známy.
+- **Posledný známy stav:** V Marpenoth 7th, 1499 DR spolu s Elminsterom a Vajrou pracovala na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu. Jeho moc sa im zatiaľ nedarilo stabilizovať na dlhšie než niekoľko sekúnd.
 
 ## Opis
 
@@ -21,6 +21,8 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 - Na rokovaní U Trollej lebky uviedla, že ju Bronwyn nedávno kontaktovala a požiadala o stretnutie. Ulkoria prisľúbila, že Bronwyn osobne vyhľadá a bude od nej žiadať vysvetlenie jej paktovania s diablami. Vyhľadanie ani konfrontácia zatiaľ nie sú potvrdené. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - Durnan v sedení 085 uviedol, že je s Ulkoriou v kontakte a môže jej poslať správu, aby sa po zotmení dostavila do Hlbinského paláca. Nie je potvrdené, či správu odoslal alebo či Ulkoria prišla. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+
+- V Marpenoth 7th, 1499 DR spolu s Elminsterom a Vajrou pracovala na Mythale, ktorý mal z Hlbiny zapudiť neprirodzenú temnotu. Stabilizovať jeho moc na dlhšie než niekoľko sekúnd sa im zatiaľ nedarilo. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -46,6 +48,8 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 - **Marpenoth 5th, 1499 DR:** Durnan uviedol, že je s ňou v kontakte a môže jej poslať správu s pozvaním do paláca po zotmení. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Zúčastnila sa večernej porady v Hlbinskom paláci. Uviedla, že v Hlbine pôsobí takmer dvetisíc používateľov mágie a že Bedlivý rád má mechanizmus, ktorým ich môže prinútiť zapojiť sa do obrany mesta. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
+- **Marpenoth 7th, 1499 DR:** Spolu s Elminsterom a Vajrou pracovala na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu; jeho moc sa im zatiaľ nedarilo stabilizovať na dlhšie než niekoľko sekúnd. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 
 - Aké sú jej presné právomoci v Bedlivom ráde?
@@ -57,3 +61,4 @@ Podľa Bronwyn je trpaslica a šéfka Bedlivého rádu strážcov a magikov. Je 
 - [008](../../01-source-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)
 - [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

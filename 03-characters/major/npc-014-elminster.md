@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po oslobodení z Agralakovej veže zostal výrazne zoslabnutý a bledý. V Hlbinskom paláci si odpočinul a následne poslal Dragomirovi správu so žiadosťou o posily na zabezpečenie hradu. Na verejnom zhromaždení na Kolbišti triumfu vystúpil s Laeral a Vajrou. Vo svojom prejave opísal nedávnu krízu a predstavil družinu; Gorim považoval jeho podanie za účelovo skreslené. Počas útoku nemal dostatok mágie, aby družine pomohol, a pokúšal sa prebudiť Vajru. Po tom, čo Kalten poskytol antitoxín, ho Elminster podal Vajre a tá sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+- **Posledný známy stav:** V Marpenoth 7th, 1499 DR spolu s Vajrou a Ulkoriou pracoval na stabilizácii Mythalu, ktorý mal zapudiť temnotu obklopujúcu Hlbinu. Uviedol, že má indície o prípravách za bariérou, no spôsob, ako ich preskúmať, nemá.
 
 ## Opis
 
@@ -32,6 +32,8 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 
 - Na začiatku verejného zhromaždenia na Kolbišti triumfu vystúpil na balkón spolu s družinou, Laeral a Vajrou. Gorim pozoroval, že pôsobí silnejšie a istejšie než pri oslobodení z Agralakovej veže. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - Na zhromaždení predniesol verejný prejav, v ktorom rekapituloval udalosti posledných týždňov, označil Zlodejský cech za kolaborantov a Corylusa Thanna za hlavného spiklenca; následne predstavil družinu a vyzval ju, aby predniesla svoj príbeh. Gorim považoval jeho podanie za účelovo skreslené a za vynechanie Entropie a Agralaka. Počas útoku na balkón nemal dostatok mágie, aby pomohol v boji; pokúšal sa prebudiť Vajru a po podaní Kaltenovho antitoxínu jej podal liek. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+
+- V Marpenoth 7th, 1499 DR Elminster uviedol, že spolu s Vajrou a Ulkoriou pracuje na Mythale, ktorý by z Hlbiny zapudil neprirodzenú temnotu. Nedokázali však jeho moc stabilizovať na dlhšie než niekoľko sekúnd. Zároveň povedal, že majú indície, že sa za bariérou niečo chystá, no nemajú spôsob, ako to preskúmať. Ide o Elminsterovo hlásenie. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -69,6 +71,8 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 
 - Marpenoth 6th, 1499 DR: Odovzdal družine zásoby lektvarov a zabezpečil pochodeň s Večným plameňom. Uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
+- **Marpenoth 7th, 1499 DR:** Spolu s Vajrou a Ulkoriou pracoval na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu; jeho moc sa im zatiaľ nedarilo stabilizovať na dlhšie než niekoľko sekúnd. Uviedol tiež, že majú indície o prípravách za bariérou, ktoré nedokážu preskúmať. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 
 - Čo sa Elminsterovi podarilo zistiť o nepriateľovi?
@@ -89,3 +93,4 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - [Sedenie 082 – Zúčtovanie s Agralakom](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 003
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: po zásahu proti Corylusovi Thannovi sa zúčastnila verejného zhromaždenia na Kolbišti triumfu. Počas útoku siedmich ozbrojencov ochránila družinu Spektrálnou stenou pred padajúcim balvanom; následne bola zasiahnutá strelou a upadla do bezvedomia. Po podaní antitoxínu, ktorý poskytol Kalten, sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+- **Posledný známy stav:** V Marpenoth 7th, 1499 DR spolu s Elminsterom a Ulkoriou pracovala na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu. Družina zároveň pozorovala pohyblivé sochy; Gorim usúdil, že sa ich Vajre podarilo rozhýbať.
 
 ## Opis
 
@@ -45,6 +45,8 @@ Velemág a majsterka Čiernoprútovej veže. Držiteľka Čierneho prúta, ktor�
 
 - V sedení 086 na verejnom zhromaždení oznámila, že Šedé ruky zajali Corylusa Thanna živého. Podľa jej hlásenia väčšinu pascí v podzemí aktivovala už Thannova skupina a Corylus sa dostal takmer až k Aurinaxovi; Vajra a jej čarodeji jeho únikové kúzla zrušili protizaklínadlami. Uviedla, že Corylus ešte nebol vypočúvaný. Zároveň oznámila plán oživiť Kráčajúce sochy, okrem tých obostavaných budovami, a priviesť ich ku Kolbišťu triumfu ako verejnú ukážku moci mesta a potvrdenie jej legitimity ako Čierneho prúta. Ide o Vajrino hlásenie a plán; družina výsledok zásahu ani oživenie sôch priamo nevidela. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - Počas útoku na Kolbišti triumfu zastavila Spektrálnou stenou padajúci balvan, ktorý Chronepsis zhodil na arénu. V následnom boji bola zasiahnutá strelou z ručnej kuše a upadla do bezvedomia. Elminster usúdil, že išlo o jed; po podaní Kaltenovho antitoxínu sa prebrala. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+
+- V Marpenoth 7th, 1499 DR spolu s Elminsterom a Ulkoriou pracovala na Mythale, ktorý mal z Hlbiny zapudiť neprirodzenú temnotu. Stabilizovať jeho moc na dlhšie než niekoľko sekúnd sa im zatiaľ nedarilo. Družina pri návrate pozorovala pohyblivé sochy; Gorim usúdil, že Vajre sa ich podarilo rozhýbať. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -109,6 +111,8 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - **Marpenoth 5th, 1499 DR:** Vajra dorazila do Hlbinského paláca so Šedými rukami, vypočula si informácie o hrozbe Chronepsisa a Corylusovi a rozhodla sa vyraziť po Thannovi. Družina odmietla jej ponuku ponechať časť Šedých rúk na pomoc. [Sedenie 084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 - **Marpenoth 5th, 1499 DR:** Po prebudení z bezvedomia po útoku na Kolbišti triumfu zostávala omámená následkami otravy a nebola si istá, či dokáže bezpečne ovládať Kráčajúce sochy. Na večernej porade sa zúčastnila diskusie o obrane Hlbiny. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
+- **Marpenoth 7th, 1499 DR:** Spolu s Elminsterom a Ulkoriou pracovala na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu. Družina pri návrate pozorovala pohyblivé sochy; Gorim usúdil, že ich oživila Vajra. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 
 - Čo išla Vajra v noci zariadiť a kedy sa vráti do Vily mesačný svit?
@@ -141,3 +145,4 @@ Zasiahla v prospech družiny počas boja a zachránila Gorima pred účinkom moz
 - [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

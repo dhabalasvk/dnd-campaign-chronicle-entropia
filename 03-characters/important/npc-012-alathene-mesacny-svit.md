@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR spolu s Naneathou pripravila polnočný obrad v Pokladnici hviezd. Počas obradu bola svedkom Kaltenovej smrti a následného návratu k životu; po udalosti ho prezrela spolu s ostatnými kňažkami. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
+- **Posledný známy stav:** Podľa informácií oznámených na porade v Marpenoth 7th, 1499 DR Alathene, Seluniti a ďalšie chrámy stiahli podporu vedeniu mesta po masakre v paláci. Kalten dostal úlohu pokúsiť sa ich podporu obnoviť; stretnutie s Alathene zatiaľ nie je potvrdené.
 
 ## Opis
 
@@ -28,6 +28,8 @@
 - V sedení 085 Alathene prijala pozvanie na večernú poradu v Hlbinskom paláci. Uviedla, že cíti rastúcu moc Rytiera temnoty, a oznámila, že agentov Shar videli na Slimačej ulici v Prístavnej štvrti ešte pred rozruchom, ktorý družina spôsobila v meste. Totožnosť agentov ani ich spojenie so Shadar-kai či Lorinthom nie sú potvrdené. Neskôr priviedla Naneathu Suaril, aby vyšetrila Kaltenov stav. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 
 - V sedení 086 vysvetlila, že jej niekdajší pokus v podzemnom chráme Selune smeroval k stvoreniu avatara — schránky pre bohyňu na tomto svete — nie k vytvoreniu jej šampióna. Uviedla, že šampión Selune po zemi nechodí. Napriek tomu podporila možnosť, aby sa Kalten usiloval o Seluninu priazeň, a spolu s Naneathou a kňažkami pripravila polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit. Obrad je naplánovaný; jeho výsledok nie je známy. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+
+- Na porade v Marpenoth 7th, 1499 DR sa družina dozvedela, že Alathene, Seluniti a ostatné chrámy stiahli podporu vedeniu mesta po masakre v paláci a boli medzi sebou rozhádaní. Kalten dostal úlohu pokúsiť sa obnoviť ich podporu; k jeho stretnutiu s Alathene zatiaľ nedošlo. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -84,3 +86,4 @@
 - [004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)
 - [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
