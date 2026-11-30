@@ -299,3 +299,25 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 - **Popis:** Družina sa prebrala v tmavej, zanedbanej miestnosti bez dverí, s rozkladajúcimi sa telami, hromadami kostí, kamennými katafalkmi, krbom a sochou, ktorú Gorim považoval za Halastera. V strope a podlahe boli otvory, ktorými prechádzala železná reťaz. Pri päte sochy sa nachádzala ploška s dvoma tlačidlami a mriežka 5 × 5 neznámych rún. Po stlačení horného tlačidla sa zo sochy ozval hlas v obecnej reči. Po stlačení dolného tlačidla sa runy rozžiarili bledomodrým svetlom; Gorim zistil, že ich slabé pasívne magické toky smerujú k valcovitému otvoru, v ktorom chýbal kovový striebristý valec. Podľa Gorima by mal valec otvor úplne vyplniť. Reťaz sa neskôr dala do pohybu smerom nadol a na úrovni miestnosti sa v nej zastavil kovový ovál, z ktorého vystúpili postavy čistiacej čaty. Na južnej stene bolo vyblednuté číslo 68. Koberec zobrazoval pevnosť s vežou na pozadí hory; Gorim sa domnieval, že ide o dávnu Halasterovu pevnosť, no totožnosť miesta nie je potvrdená. Jedinými zjavnými východmi zostali otvory v strope a podlahe. Zajatí goblini tvrdili, že miestnosti sú súčasťou sústavy 242 miestností nad sebou a že riadiaca miestnosť sa nachádza úplne hore; toto tvrdenie nebolo nezávisle overené. [Sedenia 099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md), [100](../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
 - **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Servilius](../03-characters/important/npc-070-servilius.md); [Záhrada za zrkadlovým portálom](#záhrada-za-zrkadlovým-portálom)
 - **Zdroje:** [099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md); [100](../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
+
+
+## Uvítacia sieň za portálom Tvorcu
+
+- **Stav:** Potvrdené pozorovanie; presná poloha neznáma
+- **Popis:** Družina sa po prechode portálom označeným „Tvorca“ objavila uprostred teleportačného kruhu v sieni s vysokým stropom. Nad kruhom sa týčila obrovská onyxová socha bradatého mága. Miestnosť bola čistá a bez viditeľných známok prachu či skazy. Jediné drevené dvere mali vyrytú veľkú Halasterovu runu. Socha menila mimiku podľa slov družiny; po Gorimovej otázke na prechod dverami pohľadom naznačila ich smer. Družina však nepotvrdila, či socha predstavuje Halastera alebo s ním komunikuje.
+- **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [103](../01-source-sessions/103-19.10.2026-Tvorca.md)
+
+## Nekonečná chodba s obrazmi
+
+- **Stav:** Potvrdené pozorovanie; presná poloha a povaha priestoru neznáme
+- **Popis:** Za dverami z uvítacej siene sa nachádzala široká kamenná chodba s červeným kobercom, ktorá sa podľa pozorovania družiny tiahla do nekonečnej slučky. Po stranách sa v pravidelných rozostupoch striedali drevené dvere s Halasterovými runami a obrazy Hlbinskej hory. Obrazy zachytávali horu a Hlbinu v rôznych podobách a obdobiach, od malej rybárskej osady až po väčšie mesto či samotnú pevnosť. Družina uvažovala, či dvere nevedú do rôznych okamihov v čase, no túto možnosť nepotvrdila.
+- **Súvisiace záznamy:** [Uvítacia sieň za portálom Tvorcu](#uvítacia-sieň-za-portálom-tvorcu); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [103](../01-source-sessions/103-19.10.2026-Tvorca.md)
+
+## Laboratórium so strieborným orbom
+
+- **Stav:** Potvrdené pozorovanie; presná poloha neznáma
+- **Popis:** Za jednými z dverí v nekonečnej chodbe sa nachádzala obrovská sieň s kovovo-kamennou konštrukciou, ktorú obopínali rúry, reťaze a pomaly sa otáčajúce kruhy rún. V jej jadre sa vznášal veľký strieborný orb, okolo ktorého sa podľa pozorovania krivil vzduch a podlaha sa chvela v rytme jeho hučania. V miestnosti sa nachádzali staré aj čerstvo popísané zvitky, rozbité nádoby, prevrátené stoly a opustené aparatúry. Pred konštrukciou stál starý mág v plášti pokrytom očami, ktorý nereagoval na oslovenia družiny. Jeho totožnosť ani účel zariadenia nie sú známe. Gorim sa domnieval, že zariadenie stláča hmotu pomocou transmutačnej mágie a telekinézy; ide o jeho interpretáciu. Vran našiel kameň s jednou polovicou premenenou na zlato a popraskanú sklenenú nádobu s vodou v troch skupenstvách naraz.
+- **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [103](../01-source-sessions/103-19.10.2026-Tvorca.md)
