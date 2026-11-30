@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 097
-- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci pokračovala s družinou. V sedení 098 vstúpila cez zrkadlový portál do záhrady; sprevádzal ju malý goblin s rovnakou runou na čele, ktorý sa jej opakovane pýtal na priania. Ráno mala bolesti brucha a jej správanie sa zmenilo na hysterické. Jej skutočná telesná poloha po odhalení ilúzie nie je známa. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci pokračovala s družinou. V sedení 098 vstúpila cez zrkadlový portál do záhrady; sprevádzal ju malý goblin s rovnakou runou na čele, ktorý sa jej opakovane pýtal na priania. Ráno mala bolesti brucha a jej správanie sa zmenilo na hysterické. V sedení 104 počas boja s Halasterom utiekla zo sály; jej ďalšia poloha a osud nie sú známe. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
 
 ## Opis
 
@@ -27,6 +27,8 @@
 - Počas ďalšieho prieskumu sa pripojila k družine a bojovala proti štyrom pláštnikom; Gorim zaznamenal, že napriek oslabeniu si s obojručným mečom počínala dobre.
 - Družina jej porozprávala o Iskrivcovi a o udalostiach, ktoré viedli k jeho smrti.
 
+- V sedení 104 ju počas boja s Halasterom premohol strach a utiekla zo sály. Jej ďalší pohyb ani aktuálna poloha nie sú známe. [Sedenie 104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
+
 ## Vzťahy a väzby
 
 - **Alathene Mesačný svit:** Podľa Portie ju najala na výpravu do Podhoria a sľúbila odmenu za zistenie osudu Iskrivca.
@@ -44,6 +46,8 @@
 - Čo znamená runa, ktorú Portia dostala pri prechode portálom, a aká je povaha goblina, ktorý ju sprevádzal? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 - Kde sa nachádza Portiino skutočné telo? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
+- **Marpenoth 7th, 1499 DR:** Počas boja družiny s Halasterom ju premohol strach a utiekla zo sály. Jej ďalšia poloha a osud nie sú známe. [Sedenie 104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
+
 ## Otvorené otázky
 
 - Dostala sa Portia bezpečne na povrch?
@@ -52,6 +56,8 @@
 - Aké boli mená a ďalšie osudy členov jej výpravy?
 
 ## Zdroje
+
+- [Sedenie 104 – Pád Pána jaskyne](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
 
 - [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 - [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
