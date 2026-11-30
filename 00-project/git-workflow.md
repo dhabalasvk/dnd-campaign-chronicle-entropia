@@ -19,14 +19,15 @@ Before any state-changing operation verify the repository root, the current bran
 - Make reviewable commits on the working branch.
 - Before opening the PR run `python scripts/validate.py` and inspect the final diff (do not rely only on exit codes). Confirm that all changes are in scope.
 - Open the PR from the working branch to `main`. Description: concise summary plus this checklist:
-  - [ ] Approved corrected session copy is included, when applicable.
-  - [ ] All related character and world records, timeline entries and campaign-thread updates are included.
+  - [ ] Approved corrected session copy is included, when applicable (heading and in-world date lines identical to the source).
+  - [ ] All related records are included: date documents and `timeline-short.md`, NPC profiles and register, `party.md`, `04-world/` files, campaign threads.
   - [ ] Every new or changed structured fact has a source-session reference.
   - [ ] Relative links and cross-references have been checked (`validate.py`).
-  - [ ] Original files in `01-source-sessions/` remain unchanged (`validate.py`).
+  - [ ] `01-source-sessions/` and `source-manifest.sha256` are unchanged by this PR (`validate.py`; the user adds sessions in a separate PR).
   - [ ] Corrected-session files contain only permitted language corrections (`session_diff.py`).
   - [ ] No unrelated files or records were changed.
-  - [ ] Indexes regenerated (`build_indexes.py`).
+  - [ ] Indexes regenerated (`build_indexes.py`, includes `05-timeline/SESSIONS.md`).
+  - [ ] Date document and `timeline-short.md` updated (the session is covered in both; `validate.py`).
 - The PR is the review and approval boundary. Do not merge until the user explicitly approves the merge.
 
 ## Merge

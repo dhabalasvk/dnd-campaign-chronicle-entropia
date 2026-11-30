@@ -8,6 +8,14 @@ Read together with `03-characters/README.md` (register) and `03-characters/TEMPL
 - The register `03-characters/README.md` lists every NPC grouped by `Skupina` (one row: ID, name linked to the profile, category, status, role) and in an alphabetical list. Register and profile must agree in ID, category, status, role and group (`scripts/validate.py` checks it).
 - Before creating a profile search the register (names and aliases). Do not create a separate record for an uncertain duplicate; flag the possible identity instead. Gorim, Kalten and Tristan are never in the register (see `party.md`).
 
+## New NPC, step by step
+
+1. Search the register (names, aliases, `Iné mená`) and the glossary; no duplicates.
+2. New ID = highest existing + 1; file `03-characters/npc/npc-NNN-slug.md` from `TEMPLATE.md`.
+3. Fill the header (category by the criteria below, one group, status, role, aliases only if real) and the sections; cite sessions as described under Sources.
+4. Add the register row to its group table **and** to the alphabetical list in `03-characters/README.md` (ID, linked name, category, status, role must equal the profile).
+5. Gorim, Kalten and Tristan are updated only in `party.md`.
+
 ## Category (importance)
 
 Cumulative importance for the campaign, not power, title or one dramatic scene. Reassess when a session is processed.

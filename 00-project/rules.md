@@ -1,6 +1,6 @@
 # Rules - Entropia chronicle
 
-Applies to all work in this repository. The hard rules are summarized in `AGENTS.md`. Record formats are in `format-npc.md`, `format-world.md` and `format-timeline.md`; Git workflow is in `git-workflow.md`.
+Applies to all work in this repository. The hard rules are summarized in `AGENTS.md`. Formats: sessions `format-session.md`, NPCs `format-npc.md`, world `format-world.md`, timeline and threads `format-timeline.md`. Git workflow: `git-workflow.md`. Spelling of recurring names: `glossary.md`.
 
 ## R1. Role and source of truth
 
@@ -44,11 +44,12 @@ Conflicts and contradictions: never resolve silently. Preserve both versions wit
 ## R4. Source sessions and dates
 
 - Files in `01-source-sessions/` are the primary evidence. Never change their contents, delete them or replace them with corrected text. Report a source file that is empty, unreadable, incomplete or apparently duplicated instead of reconstructing it.
-- Filenames: `NNN-DD.MM.YYYY-title.md` (three-digit session number, real-world session date, existing descriptive title), e.g. `001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md`. The corrected copy uses the same filename.
+- Filenames: `NNN-DD.MM.YYYY-Title_in_ASCII.md` (three-digit consecutive session number, real-world session date, ASCII title), e.g. `107-12.12.2026-Tvorca_a_jeho_dielo.md`; the corrected copy uses the same filename. Content format of sessions 107+ (heading `# Title`, in-world dates as fully bold lines) and the intake of a new session: `format-session.md`. Sessions 001-106 are legacy files in the old format and stay as they are.
 - Renaming a source file to apply the filename convention requires explicit user approval; preserve the original content (Git blob) and update all cross-references in the same change.
-- Corrected copies preserve every in-world and Gregorian date exactly as in the source, including parenthetical ones such as `(23.9.1499)`. Never convert, standardize, add, remove or infer a date. Compare dates directly in both files (`session_diff.py` lists date differences). Do not call a date missing just because the other file uses a different form; when unsure, quote both excerpts.
-- Structured world records and the timeline use the Forgotten Realms calendar format for in-world dates where the project has established it. Never calculate or invent a missing in-world date. Real-world session dates stay in filenames and source references.
-- `python scripts/validate.py` verifies source immutability against `00-project/source-manifest.sha256`. Update the manifest (`--write-manifest`) only when the user has approved adding or renaming source files.
+- Corrected copies preserve every in-world and Gregorian date exactly as in the source, including parenthetical ones such as `(23.9.1499)`. Never convert, standardize, add, remove or infer a date. For sessions 107+ the heading line and every bold in-world date line are copied byte for byte. Compare dates directly in both files (`session_diff.py` lists date differences). Do not call a date missing just because the other file uses a different form; when unsure, quote both excerpts.
+- Structured records and the timeline use the in-world date exactly as written in the session's bold date line (`Eleint 25th, 1499 DR`); the day file name derives from it (`format-timeline.md`). Never calculate or invent a missing in-world date. Real-world session dates stay in file names and `SESSIONS.md`.
+- The session title is the heading line of the session file and is used unchanged everywhere (`SESSIONS.md`, source lines, records). Report a suspected typo in a title to the user; never fix it silently.
+- `python scripts/validate.py` verifies source immutability against `00-project/source-manifest.sha256`. **Only the user** adds or edits files in `01-source-sessions/` and updates the manifest (`--write-manifest`). An agent that sees a changed or missing manifest entry stops and reports it.
 - One-time exception (2026, approved by the user): the line endings of files in 01-source-sessions/ were normalized from CRLF to LF. The text content was not changed. The manifest stores hashes of content with normalized line endings, so this change does not affect it.
 
 ## R5. Text correction policy
@@ -62,7 +63,7 @@ Do not:
 - summarize, restructure, make the text more literary or rewrite it into a different narrative;
 - neutralize profanity, humour, irony, colloquialisms or intentional stylistic choices;
 - blur the line between direct speech and narrator's account;
-- add headings, dates, scene descriptions or context, or normalize dates.
+- add headings, dates, scene descriptions or context, or normalize dates. The existing heading and date lines of the source stay exactly as they are.
 
 If a sentence is ambiguous and a fix needs guessing, leave it unchanged and list it under ambiguities. If a stylistic change could shift emphasis, tone, characterization or meaning, keep the original wording. The corrected copy is the complete session (not an excerpt) and must stay recognizably the author's text. Any change beyond language correction needs the user's explicit approval.
 
@@ -73,7 +74,7 @@ Already-processed session (a corrected copy exists): compare the complete source
 - Preserve names and spelling as in the source unless there is clear evidence of a typo or a confirmed canonical spelling elsewhere in the project. Canonical spellings of recurring names are listed in `00-project/glossary.md`; records use the canonical form, source sessions keep theirs.
 - Do not merge characters, places, factions or items just because names are similar. If identity is uncertain, keep entries separate and flag it.
 - Search existing files before adding any new character, place, faction, item or lore entry. Do not create duplicate records.
-- One stable file and one stable ID per NPC (`npc-001`, ...). IDs are never changed or reused, even if the category changes or the character leaves the register.
+- One stable file and one stable ID per NPC (`npc-001`, ...) and per thread (`thread-001`, ...). A new ID is the highest existing + 1; IDs are never changed or reused, even if the category changes or the character leaves the register.
 
 ## R7. Change management
 
@@ -82,25 +83,26 @@ Already-processed session (a corrected copy exists): compare the complete source
 - Change the smallest reasonable set of files. Update only files affected by the current session; do not regenerate or reformat the knowledge base or rewrite unrelated records.
 - Keep the corrected copy and all structured updates for one session in one branch and one pull request.
 - Process sessions in small, reviewable batches. Start with a pilot batch and wait for approval of the correction style and extraction approach. Approval of one session does not authorize changing source-file contents. After each batch check cross-session consistency and report unresolved conflicts.
+- The order and the complete list of records a session touches are in the skill `process-entropia-session` (Phase B); nothing from that list may be skipped silently: write it, or state why it is unaffected.
 - Summarize created and modified files after each batch. Report every operation that could not be completed. Never claim a change was made unless the write succeeded and you verified the result.
 
 ## R8. Repository layout and boundaries
 
 | Path | Purpose |
 |---|---|
-| `00-project/` | instructions, rules, formats |
-| `01-source-sessions/` | immutable originals |
+| `00-project/` | `rules.md`, `format-session.md`, `format-npc.md`, `format-world.md`, `format-timeline.md`, `git-workflow.md`, `glossary.md` (recurring names), `runbook.md` (for the human; agents do not read it), `source-manifest.sha256` (hashes of the sources; only the user updates it) |
+| `01-source-sessions/` | immutable originals (added by the user) |
 | `02-corrected-sessions/` | language-corrected copies |
 | `03-characters/` | NPC profiles in `npc/` (category is a field), register `README.md` (grouped by theme), `TEMPLATE.md`, `party.md` (player characters) |
 | `04-world/` | `hlbina.md` (everything about the city, incl. high-level development of events), `locations.md` (places outside Hlbina), `factions.md` (groups outside Hlbina), `items.md`, `lore.md`; `INDEX.md` (generated) |
 | `05-timeline/` | `timeline.md` (index), `dates/` (one file per in-world day, detailed), `timeline-short.md` (short story version), `SESSIONS.md` (generated session list) |
 | `06-campaign/` | `active-threads.md` (entry page, maintenance rules), `INDEX.md` (generated), `threads/thread-NNN-*.md` (one file per thread) |
-| `scripts/` | `validate.py`, `session_diff.py`, `build_indexes.py` |
+| `scripts/` | `validate.py`, `session_diff.py`, `build_indexes.py`, `ci_check.py` (CI report); CI workflow in `.github/workflows/validate.yml` |
 
 Boundaries: campaign chronology lives only in `05-timeline/dates/` (the short version only summarizes it). `hlbina.md` is the single place for the city of Hlbina: its government, society, defence, rules, groups acting in the city, districts and buildings, the sewers and tunnels under it, and a high-level table of how events in the city developed (`Vývoj udalostí`, linked to the date documents; no detailed event narrative). `locations.md` and `factions.md` cover only what lies outside the city. Broader history, cosmology, magic, deities and creatures go to `lore.md`; do not assign an NPC to a faction or merge similarly named groups without evidence. Link between records instead of duplicating descriptions.
 
 ## R9. Links and source references
 
 - Use relative Markdown links within the repository. Check that the target exists before adding a link; never link to files that do not exist yet. `python scripts/validate.py` checks links.
-- Source references (see `format-world.md`): files in `05-timeline/` cite the corrected sessions in `02-corrected-sessions/` (checked by `validate.py`). Other folders still cite `01-source-sessions/`; citing `02-corrected-sessions/` is also accepted until a folder is migrated (`STRICT_CORRECTED` in `scripts/validate.py` lists the folders that must cite the corrected copies). A source reference shows where information appears; it does not make every statement in it objectively true.
-- Date documents are one directory deeper than the index; their format (source lines, no record links in bullets) is defined in `format-timeline.md`. Other deeper files use `../../03-characters/...`, `../../04-world/...`, `../../01-source-sessions/...` as before.
+- **All records cite the corrected sessions** (`02-corrected-sessions/`), never `01-source-sessions/` (`STRICT_CORRECTED` in `scripts/validate.py` lists the folders where this is enforced: `03-` to `06-`). Format per folder: date documents and NPC profiles / world entries use one source line `<sub>Zdroj: [Sedenie NNN – Title](...)</sub>` and session numbers in parentheses in the text; threads list session numbers in `Zdroje`; see the `format-*.md` files. A source reference shows where information appears; it does not make every statement in it objectively true.
+- Files in `05-timeline/dates/`, `03-characters/npc/` and `06-campaign/threads/` are one directory deeper than their index: use `../../`. Date documents contain no links to records in bullets (`format-timeline.md`).

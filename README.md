@@ -23,17 +23,18 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 
 ## Zápisy zo sedení
 
-- `01-source-sessions/` – pôvodné zápisy; ich obsah je nemenný.
-- `02-corrected-sessions/` – jazykovo opravené kópie pôvodných zápisov.
+- `01-source-sessions/` – pôvodné zápisy; ich obsah je nemenný a nové sedenia pridáva len používateľ. Nové zápisy (od sedenia 107) majú nadpis `# Názov` a herné dátumy ako samostatné tučné riadky `**Eleint 25th, 1499 DR (25.9.1499)**` ([formát](00-project/format-session.md)).
+- `02-corrected-sessions/` – jazykovo opravené kópie pôvodných zápisov (nadpis a dátumové riadky sú identické so zdrojom). Všetky záznamy citujú tieto kópie.
 
 ## Pravidlá projektu a nástroje
 
-Vstupný bod pre AI agentov je [AGENTS.md](AGENTS.md) (tvrdé pravidlá a smerovacia tabuľka). Podrobnosti: [pravidlá](00-project/rules.md), formáty záznamov ([NPC](00-project/format-npc.md), [svet](00-project/format-world.md), [časová os a línie](00-project/format-timeline.md)) a [Git workflow](00-project/git-workflow.md).
+Vstupný bod pre AI agentov je [AGENTS.md](AGENTS.md) (tvrdé pravidlá a smerovacia tabuľka). Podrobnosti: [pravidlá](00-project/rules.md), formáty ([sedenia](00-project/format-session.md), [NPC](00-project/format-npc.md), [svet](00-project/format-world.md), [časová os a línie](00-project/format-timeline.md)), [slovník názvov](00-project/glossary.md) a [Git workflow](00-project/git-workflow.md). Pre človeka: [runbook](00-project/runbook.md).
 
 Kontrolné skripty (Python 3.9+, bez závislostí):
 
 ```bash
-python scripts/validate.py          # odkazy, ID NPC, časová os, zdroje, nemennosť 01-source-sessions
+python scripts/validate.py          # odkazy, formát sedení a záznamov, register NPC, časová os, línie, zdroje, nemennosť 01-source-sessions
+python scripts/validate.py --write-manifest   # po pridaní/úprave zdrojov (len používateľ)
 python scripts/session_diff.py 026  # rozdiely medzi pôvodným a opraveným zápisom
 python scripts/build_indexes.py     # pregeneruje 04-world/INDEX.md, 06-campaign/INDEX.md a 05-timeline/SESSIONS.md
 ```

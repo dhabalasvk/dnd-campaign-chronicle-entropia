@@ -97,6 +97,29 @@ def main():
     else:
         print("numbers  : identical")
 
+    # heading line and in-world date lines (new format: '# Title' + bold date lines, copied exactly)
+    core_re = re.compile(r"^[^\W\d_]+(?: [^\W\d_]+)*(?: \d{1,2}(?:st|nd|rd|th))?, \d{4} DR(?: \([^)]*\))?$")
+    def head_dates(lines):
+        h = lines[0].strip() if lines and lines[0].startswith("# ") else None
+        ds = [l.strip() for l in lines if l.strip() and core_re.match(l.strip().replace("*", ""))]
+        return h, ds
+    (hs_, ds_), (hc_, dc_) = head_dates(sl), head_dates(cl)
+    new_format = int(num) >= 107
+    if hs_ != hc_ or ds_ != dc_:
+        what = []
+        if hs_ != hc_: what.append("heading line ('%s' vs '%s')" % (hs_, hc_))
+        if ds_ != dc_: what.append("in-world date lines (%d in source, %d in corrected)" % (len(ds_), len(dc_)))
+        if new_format:
+            problems += 1
+            print("HEADING / IN-WORLD DATE LINES DIFFER (they must be copied exactly): " + "; ".join(what))
+        else:
+            print("note (legacy session): " + "; ".join(what))
+    elif hs_ or ds_:
+        print("heading/date lines: identical (%s, %d date line(s))" % ("heading present" if hs_ else "no heading", len(ds_)))
+    if new_format and (not hs_ or not ds_):
+        problems += 1
+        print("NEW-FORMAT SESSION WITHOUT HEADING OR DATE LINES (needs '# Title' and bold in-world date lines)")
+
     sh = [l.strip() for l in sl if l.lstrip().startswith("#")]
     ch = [l.strip() for l in cl if l.lstrip().startswith("#")]
     if len(sh) != len(ch):

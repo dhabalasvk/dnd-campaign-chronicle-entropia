@@ -10,7 +10,7 @@ Jedno sedenie = jeden cyklus = jeden PR. Ďalšie sedenie začni až po merge pr
 
 | Krok | Kto | Čo |
 |---|---|---|
-| 1. Príprava | ty | Zdrojové sedenie musí byť v `01-source-sessions/` na `main`. Nové sedenie (107 a ďalšie) pridaj sám v samostatnom malom PR a spusti `python scripts/validate.py --write-manifest`. Agent manifest nemení. |
+| 1. Príprava | ty | Nové sedenie (107 a ďalšie) pridaj sám do `01-source-sessions/` v samostatnom malom PR so súborom `NNN-DD.MM.YYYY-Nazov_ASCII.md`: riadok 1 je nadpis `# Názov`, každý herný dátum je samostatný tučný riadok `**Eleint 25th, 1499 DR (25.9.1499)**` ([formát](format-session.md)). Potom spusti `python scripts/validate.py` (musí byť bez chýb pri tomto súbore) a `python scripts/validate.py --write-manifest`. Agent zdroje ani manifest nemení. |
 | 2. Návrh (Phase A) | agent | Nový chat, krátke zadanie nižšie, nič sa nezapisuje. |
 | 3. Kontrola návrhu | ty | Kontrolný zoznam v časti 4. Agentovi pošli len opravy. |
 | 4. Zápis | agent | Po schválení: vetva `session/NNN-...`, jeden PR, bez merge. |
@@ -65,6 +65,7 @@ text, bez prepisu celku. Nič nezapisuj.
 ## 4. Kontrola návrhu (Phase A)
 
 - [ ] Agent vypísal prečítané súbory a nečítal celé priečinky (`01-`, `02-`, všetky línie).
+- [ ] Názov sedenia je **presne nadpis súboru** a herné dni v návrhu zodpovedajú tučným dátumovým riadkom.
 - [ ] **Dátumy a nadpisy** v opravenom texte sú presne ako v origináli a nič sa nedopočítalo (napr. "26th" musí byť v zdroji).
 - [ ] **Opravený text** má len jazykové opravy: žiadne delenie viet, preškolenie slovies ani reštrukturalizácia.
 - [ ] **Tvrdenia NPC a Gorimove závery** nie sú Potvrdené. Čítaj slovesá: "podľa Gorima sa zdalo" nie je to isté ako "dokázal".
@@ -77,8 +78,8 @@ text, bez prepisu celku. Nič nezapisuj.
 
 ## 5. Kontrola PR
 
-1. V zozname súborov **nie je zmena v `01-source-sessions/`** (okrem schváleného pridania nového sedenia).
-2. Komentár CI nehlási chyby. Varovania si prečítaj, nie všetky sú problém.
+1. V zozname súborov **nie je zmena v `01-source-sessions/` ani v `source-manifest.sha256`**. Nové sedenie pridávaš ty v samostatnom PR (krok 1), nie agent.
+2. Komentár CI nehlási chyby. Varovania si prečítaj, nie všetky sú problém. CI kontroluje aj formát nového sedenia (nadpis, tučné dátumy, zhoda opravenej kópie).
 3. Opravená kópia sa od zdroja líši len jazykovo. CI kontroluje dátumy, čísla a štruktúru, zvyšok posúdiš ty. V GitHub diffe pridaj `?w=1`.
 4. Nezmenilo sa nič nesúvisiace.
 5. Index (`INDEX.md`) je aktuálny: CI ho buď opravila commitom, alebo ho pregeneruj lokálne (`python scripts/build_indexes.py`).
@@ -101,28 +102,14 @@ Po merge: ak je PR chybný, vráť ho príkazom `git revert -m 1 <merge-commit>`
 |---|---|
 | Agent číta príliš veľa súborov | Pripomeň v zadaní "riaď sa smerovacou tabuľkou v AGENTS.md" a pozri, či sa pravidlo nemá doplniť do `AGENTS.md`. |
 | Agent tvrdí, že skripty spustil | Nevery výstupu bez textu. Skripty beží CI; porovnaj s jej komentárom. |
-| Agent zmenil `01-source-sessions/` | PR nemerguj. `python scripts/validate.py --git-base main` nahlási rozdiel. Zdroje sa menia len s tvojím súhlasom. |
+| Agent zmenil `01-source-sessions/` alebo manifest | PR nemerguj. `python scripts/validate.py --git-base main` nahlási rozdiel. Zdroje a manifest mení len používateľ. |
+| Nové sedenie nemá správny formát (chýba `# Nadpis`, dátum nie je celý tučný, zlý názov súboru) | `validate.py` ohlási chybu pri súbore. Oprav zdroj ty (agent ho nesmie meniť), potom `--write-manifest`. |
 | Agent upravil `INDEX.md` ručne | Zahoď zmenu a pregeneruj: `python scripts/build_indexes.py`. |
 | Dva PR naraz a konflikt | Zlúč starší, druhý aktualizuj z `main` a nechaj ho opraviť, potom skontroluj línie a časovú os. |
 | CI nespúšťa sa na commite od CI | Správanie GitHub Actions. Ak máš povinné kontroly, nastav `AUTO_FIX_INDEXES: "false"` vo workflowe. |
 
 ## 8. Čakajúce úpravy pravidiel
 
-Odškrtni po zapracovaní.
+Všetko z pôvodného zoznamu je zapracované (pozri `AGENTS.md`, `rules.md`, `SKILL.md`). Nové požiadavky pridaj sem a po zapracovaní odškrtni.
 
-- [x] `AGENTS.md`, sekcia "Read selectively": pridať vetu
-
-  ```text
-  - If you cannot run the scripts in `scripts/`, do not simulate their output and do not edit `INDEX.md` files by hand. State this in the PR description; CI runs `validate.py`, `session_diff.py` and regenerates the indexes on every pull request.
-  ```
-
-- [x] `SKILL.md`, Phase A, bod 4: pridať ôsmu časť
-
-  ```text
-  8. process report: files read; threads opened; each unaffected thread with a one-line reason; files for which "no change" is claimed (must have been read or covered by an INDEX entry); whether the scripts could be run.
-  ```
-
-- [x] `SKILL.md`, Phase C: pridať vetu `If scripts cannot be run, rely on the CI report and say so.`
-- [x] `rules.md` R3: doplniť "A character's own conclusion ("it turned out", "it seemed") is not a confirmed fact; keep the wording that shows whose conclusion it is."
-- [x] `rules.md` R4: poznámka o jednorazovej výnimke z normalizácie koncov riadkov (ak ešte nie je).
-- [x] Zapnutá ochrana vetvy `main` (zákaz priameho pushu, PR povinný). Over v nastaveniach GitHubu.
+- [ ] (zatiaľ nič)
