@@ -2,7 +2,7 @@
 
 - **ID:** thread-018
 - **Stav:** Otvorená
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa uskutočnil polnočný obrad v Pokladnici hviezd. Keptolo a nehmotná postava rozpoznaná družinou ako Kiaransalee napadli Kaltena, ktorý počas obradu zomrel. Po zásahu svetelného lúča výkriky oboch bytostí ustali a Kalten sa vrátil k životu; jeho telo bolo zhojené a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo a Kiaransalee boli zničení, ale ich definitívny osud nie je potvrdený. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa uskutočnil polnočný obrad v Pokladnici hviezd. Keptolo a nehmotná postava rozpoznaná družinou ako Kiaransalee napadli Kaltena, ktorý počas obradu zomrel. Po zásahu svetelného lúča výkriky oboch bytostí ustali a Kalten sa vrátil k životu; jeho telo bolo zhojené a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo a Kiaransalee boli zničení, ale ich definitívny osud nie je potvrdený. V sedení 093 sa pri liečení družiny v Podhorí objavil krátky nevysvetlený jav temnoty, zápachu smrti a rozkladu; Kaltena zachvátil strach. Jeho súvislosť s Keptolom alebo Kaltenovým predchádzajúcim stavom nie je potvrdená. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Potvrdené udalosti a poznatky
 

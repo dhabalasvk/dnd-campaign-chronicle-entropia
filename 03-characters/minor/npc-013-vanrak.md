@@ -33,7 +33,7 @@ Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvät
 
 ## Interakcie s družinou
 
-Družina sa s Vanrakom osobne nestretla. V sedení 092 zažila víziu postavy, ktorú Gorim považoval za možného Vanraka; jej totožnosť nie je potvrdená.
+Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie postáv, ktoré Gorim považoval za možného Vanraka; ich totožnosť ani povaha vízií nie sú potvrdené.
 
 ## Vzťahy a väzby
 
