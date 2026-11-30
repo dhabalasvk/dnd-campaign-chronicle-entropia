@@ -196,10 +196,10 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 
 ## Chrám noci
 
-- **Stav:** Potvrdené používateľom 28. 11. 2026; poloha Chrámu noci je v Podhorí. Družina v sedení 093 našla možný vstup, ale do vnútorných priestorov chrámu ešte nevstúpila.
-- **Popis:** Chrám noci sa nachádza v Podhorí, na osemnástom obzore. V sedení 093 družina dospela k masívnej kamennej bráne za magickým závojom medzi dvoma sochami zahalených žien. Na základe nápisu „Tieň je kľúč“ otvorila bránu pomocou tieňa strieborného kľúčika. Družina považovala miesto za vstup do Chrámu noci, ale priestory za bránou zatiaľ nepreskúmala.
-- **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Keresta Delvingstone](../03-characters/minor/npc-066-keresta-delvingstone.md); [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
-- **Zdroje:** [057](../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [093](../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
+- **Stav:** Potvrdené používateľom 28. 11. 2026; poloha Chrámu noci je v Podhorí. Družina v sedení 094 vstúpila do priestorov za bránou a preskúmala ich časť.
+- **Popis:** Chrám noci sa nachádza v Podhorí, na osemnástom obzore. V sedení 093 družina dospela k masívnej kamennej bráne za magickým závojom medzi dvoma sochami zahalených žien a otvorila ju pomocou tieňa strieborného kľúčika podľa nápisu „Tieň je kľúč“. V sedení 094 vstúpila do chrámu a preskúmala časť jeho priestorov: nerovné kamenné chodby, miestnosti so zničeným zariadením, výklenky s ľudskými kosťami a rozsiahlu sieň s kamennými piliermi a prízemnou hmlou. V tejto sieni sa stretla s Kerestou Delvingstone. Družina nepreskúmala celý chrám.
+- **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Keresta Delvingstone](../03-characters/minor/npc-066-keresta-delvingstone.md); [Umbraxakar](../03-characters/minor/npc-067-umbraxakar.md); [Alathene Mesačný svit](../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [057](../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md); [060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [093](../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md); [094](../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 
 
 - **Stav:** Potvrdené používateľom 28. 11. 2026; poloha Chrámu noci je v Podhorí

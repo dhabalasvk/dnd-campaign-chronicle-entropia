@@ -424,6 +424,13 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Popis:** Podľa Elminstera bol Ashardalon posadnutý mocou a pohlcoval esencie, aby ju zväčšoval. Po utrpení fatálnych zranení prežil vďaka splynutiu s Balorom. Neskôr opustil Faerûn; podľa legiend je stále nažive a zhromažďuje moc a poklady. Elminster uviedol, že existovali aj ďalší greatwyrmovia, z ktorých niektorých sa podarilo zabiť, a že nie všetci sú zlí alebo túžia po moci; spomenul aj metalické greatwyrmy. Družina tieto informácie nezávisle neoverila.
 - **Zdroje:** [083](../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
+## Rituál prenesenia Chrámu noci do Tieňopádu
+
+- **Stav:** Tvrdenie; informácie pochádzajú z výpovede Keresty Delvingstone
+- **Popis:** Keresta Delvingstone v sedení 094 uviedla, že pripravuje rituál, ktorým chce preniesť celý Chrám noci do Tieňopádu. Podľa jej vysvetlenia sa pri obrade využívali spomienky Umbraxakara. Tvrdila, že prenesenie chrámu by Shar umožnilo uniknúť pred hrozbou Entropie a oslabilo by dosah Entropie v materiálnej sfére. Zároveň uviedla, že Shar nechce materiálnu sféru opustiť a plánuje v nej ďalej rozširovať svoju moc. Keresta tiež tvrdila, že Shar odmieta racionálne uvažovať a že jej vlastné konanie viedlo k dočasnej nemilosti. Účel, mechanizmus a možné dôsledky rituálu, ako aj Kerestine tvrdenia o zámeroch Shar, družina nezávisle neoverila.
+- **Súvisiace záznamy:** [Chrám noci](locations.md#chrám-noci); [Keresta Delvingstone](../03-characters/minor/npc-066-keresta-delvingstone.md); [Umbraxakar](../03-characters/minor/npc-067-umbraxakar.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [094](../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)
