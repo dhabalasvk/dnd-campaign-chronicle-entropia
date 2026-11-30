@@ -435,3 +435,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Kalten ju našiel pri prehľadávaní kultistov Shar. Tristan ju neskôr hodil Kaltenovi cez magický závoj. Družina ju použila pri otváraní kamennej brány pred možným vstupom do Chrámu noci.
 - **Súvisiace záznamy:** [Chrám noci](locations.md#chrám-noci); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
 - **Zdroje:** [093](../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
+
+## Píšťalka v tvare orlej hlavy
+
+- **Stav:** V držbe družiny; posledným známym držiteľom je Gorim.
+- **Držiteľ / umiestnenie:** Gorim si ju po nájdení zavesil na krk; ďalší stav nie je známy.
+- **Známe účinky alebo vlastnosti:** Pri fúknutí vydáva zvuk pripomínajúci orlí krik a šum vetra v perí. Gorim počas fúkania cítil, že ho píšťalka nadnáša; neskôr ju použil pri lete a dokázal sa pohybovať dvojnásobnou rýchlosťou. Presná povaha ani ďalšie účinky predmetu neboli identifikované.
+- **Pôvod a história:** Tristan ju našiel na striebornej retiazke v jaskyni Vorvolakov, zavesenej na kostre. Následne ju odovzdal Gorimovi.
+- **Súvisiace záznamy:** [Miestnosť s katafalkmi](locations.md#miestnosť-s-katafalkmi)
+- **Zdroje:** [100](../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
