@@ -4,13 +4,14 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 004
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR podporila plán požiadať Selune, aby si Kaltena vyvolila za svojho šampióna, a spolu s Naneathou pripravila polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR spolu s Naneathou pripravila polnočný obrad v Pokladnici hviezd. Počas obradu bola svedkom Kaltenovej smrti a následného návratu k životu; po udalosti ho prezrela spolu s ostatnými kňažkami. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Opis
 
 Žije vo vile v Hlbine a pochádza zo starého a významného rodu. Ďalšie informácie o jej vzhľade, postavení alebo rodine nie sú uvedené.
 
 ## Známe informácie
+- V sedení 089 odmietla Vranovu účasť na Kaltenovom rituáli, pretože sa obávala, že by Shar mohla prostredníctvom neho obrad sabotovať. Počas obradu bola svedkom Keptolovho a Kiaransaleinho útoku na Kaltena, jeho smrti a následného návratu k životu. Po obrade zdôraznila význam odpustenia a Kaltenovu radu, aby nebojoval proti zlu zlom. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - Pred jej vilou sa zhromaždil nespokojný dav s pochodňami.
 - Dav ju obviňoval z paktovania sa so zlom, no Gorim nezaznamenal žiadne konkrétne dôkazy ani podrobnosti obvinenia. Samotné obvinenie preto nie je potvrdením jej konania.
@@ -46,6 +47,7 @@
 **Spojenecký** — Súhlasila, že poskytne družine a prípadne aj Vajre dočasný úkryt, a podporu podmienila spoločným cieľom: preveriť osud jej predka Vanraka. Ide o postoj vyvodený z jej aktívnej spolupráce.
 
 ## Časová os
+
 - **Marpenoth 3rd, 1499 DR:** Zúčastnila sa rokovania U Trollej lebky a ponúkla, že bude pôsobiť na šľachtické rody v prospech odporu proti Thannovmu režimu. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
 
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. [Sedenie 004](../../01-source-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
@@ -55,6 +57,8 @@
 - **Marpenoth 5th, 1499 DR:** Prijala pozvanie na večernú poradu v paláci. Uviedla, že cíti rastúcu moc Rytiera temnoty, a sprostredkovala informáciu o agentoch Shar v Prístavnej štvrti. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Objasnila rozdiel medzi avatarom a šampiónom Selune a podporila Kaltenovu snahu získať Seluninu priazeň. Spolu s Naneathou naplánovala polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - **Marpenoth 5th, 1499 DR:** Zúčastnila sa večernej porady v Hlbinskom paláci. Pred prítomnými prejavila nepokoj z blížiacej sa hrozby a skolabovala pri prítomnosti neznámej temnej bytosti, ktorú označila za démona a služobníka Shar. Podporila zámer družiny vyhľadať pomoc v Chráme noci, no pripomenula jej prísahu zastaviť avatara Shar. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+
+- **Marpenoth 5th, 1499 DR:** Počas polnočného obradu v Pokladnici hviezd bola svedkom Kaltenovej smrti a jeho následného návratu k životu. Po obrade mu pripomenula Seluninu radu o odpustení a nebojovaní proti zlu zlom. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Otvorené otázky
 

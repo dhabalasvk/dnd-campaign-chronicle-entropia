@@ -2,7 +2,7 @@
 
 - **ID:** thread-018
 - **Stav:** Aktívna
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR Naneatha Suaril a kňažky Domu mesiaca dospeli k záveru, že Kaltenov stav je následkom dotyku božstva. Naneatha vysvetlila, že podľa jej názoru si Keptolo robí na Kaltena nárok na základe dohody, v ktorej Kalten súhlasil s prijatím jeho pavúka do tela. Bez zásahu mu odhadla 12 až 16 hodín života; posilňujúce obrady by podľa nej mohli získať nanajvýš niekoľko dní, no šírenie nedokážu zastaviť ani zvrátiť. Kalten sa rozhodol usilovať o Seluninu priazeň. Polnočný obrad v Pokladnici hviezd pod Vilou mesačný svit je naplánovaný, ale ešte sa neuskutočnil. V sedení 088 Elminster, Laeral a Vajra vyjadrili podporu družinou navrhnutému postupu a odporučili obrátiť sa na Tashu, ktorá má rozsiahle znalosti o tejto oblasti, ak by plán zlyhal. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa uskutočnil polnočný obrad v Pokladnici hviezd. Keptolo a nehmotná postava rozpoznaná družinou ako Kiaransalee napadli Kaltena, ktorý počas obradu zomrel. Po zásahu svetelného lúča výkriky oboch bytostí ustali a Kalten sa vrátil k životu; jeho telo bolo zhojené a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo a Kiaransalee boli zničení, ale ich definitívny osud nie je potvrdený. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Potvrdené udalosti a poznatky
 
@@ -14,16 +14,24 @@
 - Družina počas súkromného rozhovoru v sedení 088 vysvetlila Elminsterovi, Laeral a Vajre Kaltenov stav a plánovaný polnočný obrad. Trojica vyjadrila podporu, no nevedela navrhnúť inú konkrétnu možnosť; odporučila vyhľadať radu u Tashi, ak by plán zlyhal. Obrad sa v tomto sedení ešte neuskutočnil. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Tvrdenia a domnienky
+- Počas rituálu Keptolo tvrdil, že Kalten je jeho a že ho chce získať ako svoj nástroj. Kalten po návrate k životu uviedol, že ho oslovila Selune a poradila mu nebojovať proti zlu zlom a odpúšťať. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
+
 
 - Kňažky predpokladali, že Keptolo sa môže pokúsiť Kaltena zabiť alebo sa môže neškodne stiahnuť; výsledok prípadného stretu s jeho vôľou nie je známy. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - Gorim uvažoval, že Selune by mohla Kaltenovi prepožičať svoju moc iba dočasne a po odvrátení hrozby ho prepustiť späť k Lamiusovi. Ide o Gorimov návrh, nie o potvrdený zámer Selune. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 
 ## Možné stopy / ďalšie kroky
+- Preveriť, aké trvalé zmeny priniesol Kaltenovi rituál a či ho Selune prijala za svojho šampióna.
+- Zistiť, či Keptolo a Kiaransalee boli svetelným zásahom definitívne zničení.
+
 
 - Zúčastniť sa plánovaného polnočného obradu a zistiť, či Selune Kaltena prijme za svojho šampióna a či sa tým podarí zastaviť Keptolov vplyv.
 - Zistiť, či sa Keptolo pokúsi zasiahnuť a aký bude jeho postoj k obradu.
 
 ## Otvorené otázky
+- Aké trvalé zmeny prinieslo Kaltenovo znovuzrodenie?
+- Boli Keptolo a Kiaransalee svetelným zásahom definitívne zničení?
+
 
 - Prijme Selune Kaltena za svojho šampióna?
 - Zastaví alebo zvráti jej zásah šírenie parazitov?

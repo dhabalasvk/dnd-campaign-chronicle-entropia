@@ -443,3 +443,9 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - [009](../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md)
 - [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)
 - [011](../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+
+### Udalosti polnočného obradu v Marpenoth 5th, 1499 DR
+
+- **Stav:** Potvrdené udalosti; konečný osud Keptola a Kiaransalee neznámy
+- **Popis:** Počas obradu v Pokladnici hviezd sa Keptolo zjavil z Kaltena a zaútočil naňho. Následne sa objavila nehmotná postava, ktorú družina rozpoznala ako Kiaransalee. Po Kaltenovej smrti zasiahol kocku mohutný svetelný lúč; výkriky oboch bytostí ustali a v kocke zostal popol. Gorim usúdil, že Keptolo a Kiaransalee boli zničení, no ich definitívny osud nie je nezávisle potvrdený. [Sedenie 089](../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
+- **Súvisiace záznamy:** [Keptolo](../03-characters/important/npc-064-keptolo.md); [Kiaransalee](../03-characters/important/npc-065-kiaransalee.md); [Krvavé vtelenie Kiaransalee](../03-characters/important/npc-045-krvave-vtelenie-kiaransalee.md)
