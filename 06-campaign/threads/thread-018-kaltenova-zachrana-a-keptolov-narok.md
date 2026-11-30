@@ -2,7 +2,7 @@
 
 - **ID:** thread-018
 - **Stav:** Otvorená
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa uskutočnil polnočný obrad v Pokladnici hviezd. Keptolo a nehmotná postava rozpoznaná družinou ako Kiaransalee napadli Kaltena, ktorý počas obradu zomrel. Po zásahu svetelného lúča výkriky oboch bytostí ustali a Kalten sa vrátil k životu; jeho telo bolo zhojené a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo a Kiaransalee boli zničení, ale ich definitívny osud nie je potvrdený. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa uskutočnil polnočný obrad v Pokladnici hviezd. Keptolo a nehmotná postava rozpoznaná družinou ako Kiaransalee napadli Kaltena, ktorý počas obradu zomrel. Po zásahu svetelného lúča výkriky oboch bytostí ustali a Kalten sa vrátil k životu; jeho telo bolo zhojené a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo a Kiaransalee boli zničení, ale ich definitívny osud nie je potvrdený. V sedení 093 sa pri liečení družiny v Podhorí objavil krátky nevysvetlený jav temnoty, zápachu smrti a rozkladu; Kaltena zachvátil strach. Jeho súvislosť s Keptolom alebo Kaltenovým predchádzajúcim stavom nie je potvrdená. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Potvrdené udalosti a poznatky
 
@@ -14,6 +14,7 @@
 - Družina počas súkromného rozhovoru v sedení 088 vysvetlila Elminsterovi, Laeral a Vajre Kaltenov stav a plánovaný polnočný obrad. Trojica vyjadrila podporu, no nevedela navrhnúť inú konkrétnu možnosť; odporučila vyhľadať radu u Tashi, ak by plán zlyhal. Obrad sa v tomto sedení ešte neuskutočnil. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 ## Tvrdenia a domnienky
+- Počas liečenia pri bráne v Podhorí sa na družinu na krátky čas začala tlačiť temnota, objavil sa zápach smrti a rozkladu a na stenách a strope sa ukázali pukliny. Kaltena zachvátil strach. Gorim uvažoval, či okolo nich neprešla mocná entita, napríklad starší upír, alebo či Kaltena neprenasledujú jeho démoni. Príčina javu ani jeho súvislosť s Keptolom či Kaltenovým predchádzajúcim stavom nie sú známe. [Sedenie 093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
 - Počas rituálu Keptolo tvrdil, že Kalten je jeho a že ho chce získať ako svoj nástroj. Kalten po návrate k životu uviedol, že ho oslovila Selune a poradila mu nebojovať proti zlu zlom a odpúšťať. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 
@@ -31,6 +32,7 @@
 - V noci pred Marpenoth 6th, 1499 DR Kalten pociťoval úzkosť a strach z tvorov noci a tieňov. Alathene mu odporučila zdôveriť sa najbližším druhom. Príčina jeho pocitov nie je známa; Gorimova nedôvera voči Vranovi je jeho osobný názor. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
 ## Otvorené otázky
+- Súvisel krátky jav temnoty, zápachu smrti a rozkladu pri bráne v Podhorí s Kaltenovým predchádzajúcim stavom alebo s Keptolom? Zápis 093 to nepotvrdzuje.
 - Aké trvalé zmeny prinieslo Kaltenovo znovuzrodenie?
 - Boli Keptolo a Kiaransalee svetelným zásahom definitívne zničení?
 
@@ -51,4 +53,4 @@
 ## Zdroje
 
 - [Sedenie 086 – Ako zachrániť Kaltena](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
-- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md); [093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)

@@ -417,3 +417,13 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Družina našla bronzovú rukoväť bez čepele v malej miestnosti za tajnými dverami v oblasti, ktorú Gorim označil ako Vanrakovu skazu. Záštitu tvorili roztiahnuté dračie krídla. Gorim usúdil, že ide o Vanrakovu zbraň, známu aj ako Hnev slnka a Sharina skaza, ktorej skutočné meno má byť Sintilmorn. Totožnosť zbrane a informácie o jej pôvode vychádzajú z vízie a záveru družiny.
 - **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
 - **Zdroje:** [092](../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
+
+
+## Strieborná tyč s kľúčikom
+
+- **Stav:** Družina ju našla a použila pri pokuse otvoriť kamennú bránu; ďalší stav nie je známy.
+- **Držiteľ / umiestnenie:** Kalten si ju vzal od kultistu; po prechode cez magický závoj ju mal pri sebe Kalten. Neskorší držiteľ nie je uvedený.
+- **Známe účinky alebo vlastnosti:** Tyč je približne stopu dlhá a zakončená predmetom pripomínajúcim kľúč. Fyzický kľúč sa v kľúčovej dierke voľne otáčal a neotvoril ju. Bránu napokon otvoril tieň kľúčika podľa nápisu „Tieň je kľúč“. Nie je potvrdené, že tyč alebo kľúčik majú vlastnú magickú moc.
+- **Pôvod a história:** Kalten ju našiel pri prehľadávaní kultistov Shar. Tristan ju neskôr hodil Kaltenovi cez magický závoj. Družina ju použila pri otváraní kamennej brány pred možným vstupom do Chrámu noci.
+- **Súvisiace záznamy:** [Chrám noci](locations.md#chrám-noci); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [093](../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
