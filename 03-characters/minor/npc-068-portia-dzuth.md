@@ -1,0 +1,51 @@
+# Portia Dzuth
+
+- **ID:** npc-068
+- **Kategória:** minor
+- **Iné mená:** Neznáme
+- **Prvý známy výskyt:** Sedenie 097
+- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci sa posilnila, našla svoju plátovú zbroj, obojručný meč a luk a pokračovala v prieskume s družinou. Jej ďalšie miesto pobytu ani to, či sa bezpečne dostala na povrch, nie sú známe. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
+## Opis
+
+Žena z Rashemen, podľa Gorimovho opisu južanského typu a zľahka domorodého vzhľadu. Ostrieľaná dobrodružka, vo veku pred štyridsiatkou. Po niekoľkotýždňovom väznení bola bledá, výrazne oslabená a mala početné uhryznutia od upírov.
+
+## Známe informácie
+
+- Portia uviedla, že ona a jej ôsmi spoločníci prišli do Hlbiny hľadať prácu dobrodruhov. Alathene ich najala na výpravu do Podhoria a zisťovanie osudu Iskrivca; za informácie sľúbila kráľovskú odmenu. Ide o Portiino svedectvo, ktoré družina zatiaľ neoverila u Alathene.
+- Výprava vstúpila do Podhoria cez Zívajúci portál. Na nižších obzoroch prišla o dvoch členov. Sedem dobrodruhov sa napokon dostalo pred nekrotický závoj pri Chráme noci, kde ich napadli Keresta a nižší upíri. Portia uviedla, že ich zajali, odobrali im magické vybavenie a postupne ich predhadzovali Umbraxakarovi. Ostatní museli sledovať, ako drak požiera ich spoločníkov.
+- Portia bola poslednou preživšou. Podľa jej výpovede ju Keresta ponechala pri živote ako zdroj krvi a nedovolila ostatným upírom, aby sa na nej kŕmili.
+- Portia najprv považovala Kerestu za priateľku a dobrovoľne jej poskytovala krv. Keď Kalten rozšíril svoju auru ochrany proti zmámeniu, Portia si uvedomila, že bola očarená. Následne začala preklínať rod Mesačný svit a Alathene, ktorá ich výpravu najala.
+- Portia počula strážcov hovoriť, že Umbraxakar bol zakliaty a zmenilo ho zúfalstvo; ak by z neho spadol „plášť zúfalstva“, mal by sa prebudiť tvor pod ním. Ide o sprostredkované tvrdenie strážcov, nie o potvrdené vysvetlenie drakovej premeny.
+- Keď sa dozvedela, že Umbraxakar bol Iskrivec, spočiatku sa nahnevala. Po vysvetlení jeho príbehu uviedla, že chce použiť Alatheneinu odmenu na vybudovanie pietneho miesta pre svojich padlých spoločníkov.
+
+## Interakcie s družinou
+
+- Družina ju našla v bezvedomí, pripútanú v miestnosti Chrámu noci. Kalten ju prebral, vyslobodil z okov a poskytol jej jedlo, vodu a liečenie.
+- Počas ďalšieho prieskumu sa pripojila k družine a bojovala proti štyrom pláštnikom; Gorim zaznamenal, že napriek oslabeniu si s obojručným mečom počínala dobre.
+- Družina jej porozprávala o Iskrivcovi a o udalostiach, ktoré viedli k jeho smrti.
+
+## Vzťahy a väzby
+
+- **Alathene Mesačný svit:** Podľa Portie ju najala na výpravu do Podhoria a sľúbila odmenu za zistenie osudu Iskrivca.
+- **Keresta Delvingstone:** Portia ju pôvodne považovala za priateľku, no po pôsobení Kaltenovej aury si uvedomila, že bola očarená. Podľa Portie ju Keresta väznila a kŕmila sa jej krvou.
+- **Členovia Portiinej výpravy:** Osem spoločníkov; dvaja zahynuli počas postupu nižšími obzormi a ďalších šesť podľa Portie zožral Umbraxakar. Mená nie sú uvedené.
+
+## Postoj k družine
+
+**Naklonený** — Po vyslobodení prijala pomoc družiny, pokračovala s ňou v prieskume a počas boja proti pláštnikom sa zapojila do boja. Hodnotenie je interpretáciou jej správania. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
+## Časová os
+
+- **Marpenoth 6th, 1499 DR:** Družina ju našla pripútanú a v bezvedomí v Chráme noci, vyslobodila ju a vypočula si jej svedectvo o výprave, zajatí a Umbraxakarovi. Následne pokračovala s družinou v prieskume chrámu a pomohla v boji proti pláštnikom. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
+## Otvorené otázky
+
+- Dostala sa Portia bezpečne na povrch?
+- Vyplatila jej Alathene sľúbenú odmenu?
+- Podarilo sa jej postaviť pietne miesto pre padlých spoločníkov?
+- Aké boli mená a ďalšie osudy členov jej výpravy?
+
+## Zdroje
+
+- [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)

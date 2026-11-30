@@ -9,6 +9,9 @@
 - V sedení 096 sa Keresta obrátila proti Shar a pomohla družine v boji proti Umbraxakarovi. Jej žiarivá vlna zničila sedem slabších tieňov a zranila ďalšie štyri; neskôr poskytla ochranu Kaltenovi a Gorimovi. Po Umbraxakarovej smrti nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. Keď Kalten použil slnečné svetlo, Keresta utiekla; jej ďalšie miesto pobytu nie je známe. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Známe informácie
 
+- Portia Dzuth v sedení 097 uviedla, že ju Keresta držala pripútanú v miestnosti Chrámu noci niekoľko týždňov. Podľa Portie jej Keresta dovolila dávať krv a Portia ju považovala za priateľku; po tom, čo Kaltenova aura ochrany proti zmámeniu potlačila očarenie, Portia si uvedomila, že jej vzťah ku Kereste bol magicky ovplyvnený. Ide o Portiino svedectvo. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- V sedení 097 družina na soche Keresty našla jej plášť, ktorý Gorim identifikoval ako Plášť netopiera. Družina si ho odniesla; vyžaduje zladenie. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
 - V sedení 095 sa Keresta zapojila do boja proti družine spolu s deviatimi nižšími upírmi a upírom premeneným Yetim. Družina ju počas boja uzavrela do Silovej klietky; po porážke jej družiny s ňou vyjednávala. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - Po rozhovore súhlasila, že družine skúsi pomôcť v Chráme noci, no za výsledok neručila. Po prepustení z klietky ju zaviedla do ďalšej siene, kde sa nachádzal Umbraxakar. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - Keresta uviedla, že Vran dostal priame poverenie od Shar a že by o situácii v chráme mohol vedieť viac. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -49,6 +52,8 @@ Družina sa s Kerestou stretla v hlavnej sieni Chrámu noci a vyjednávala s ňo
 - Je výpoveď zajatého kultistu z 093 pravdivá?
 
 ## Zdroje
+
+- [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 - [Sedenie 093](../../01-source-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)
 - [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)

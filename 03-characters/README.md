@@ -83,6 +83,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-065 | Kiaransalee | important | Sedenie 089 | [Profil](./important/npc-065-kiaransalee.md) |
 | npc-066 | Keresta Delvingstone | minor | Sedenie 093 (spomenutá) | [Profil](./minor/npc-066-keresta-delvingstone.md) |
 | npc-067 | Umbraxakar | minor | Sedenie 094 (spomenutý) | [Profil](./minor/npc-067-umbraxakar.md) |
+| npc-068 | Portia Dzuth | minor | Sedenie 097 | [Profil](./minor/npc-068-portia-dzuth.md) |
 
 ## Pravidlá registra
 

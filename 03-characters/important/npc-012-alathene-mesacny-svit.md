@@ -11,6 +11,8 @@
 Žije vo vile v Hlbine a pochádza zo starého a významného rodu. Ďalšie informácie o jej vzhľade, postavení alebo rodine nie sú uvedené.
 
 ## Známe informácie
+
+- Portia Dzuth v sedení 097 uviedla, že Alathene najala jej deväťčlennú výpravu, aby preskúmala Podhorie a zistila osud Iskrivca; za informácie sľúbila kráľovskú odmenu. Ide o Portiino svedectvo, družina sa s Alathene o tejto dohode zatiaľ nerozprávala. Portia chce odmenu použiť na vybudovanie pietneho miesta pre svojich padlých druhov. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 - V sedení 089 odmietla Vranovu účasť na Kaltenovom rituáli, pretože sa obávala, že by Shar mohla prostredníctvom neho obrad sabotovať. Počas obradu bola svedkom Keptolovho a Kiaransaleinho útoku na Kaltena, jeho smrti a následného návratu k životu. Po obrade zdôraznila význam odpustenia a Kaltenovu radu, aby nebojoval proti zlu zlom. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - Pred jej vilou sa zhromaždil nespokojný dav s pochodňami.
@@ -69,6 +71,8 @@
 - Aký je skutočný rozsah a povaha rodinnej histórie spojenej s Vanrakom?
 
 ## Zdroje
+
+- [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 - [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)
 

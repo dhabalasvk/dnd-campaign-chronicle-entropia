@@ -28,7 +28,6 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - Tvrdil, že Agralak aj Chronepsis mohli byť kedysi strážcami dobrovoľne uväznenými s Entropiou; ide o jeho domnienku.
 - Podľa jeho odhadu sa v ríši Entropie nachádzajú tisíce splodencov hviezd a Entropia sa pripravuje na blížiaci sa útok.
 
-- V sedení 096 sa Vran po zničení trónu vrátil do svojho obvyklého stavu, ospravedlnil sa družine a uviedol, že si nepamätá svoje konanie od vstupu do tunelov Hlbinského hradu. Neskôr prejavil záujem preskúmať chrám; družina mu prisľúbila, že tak urobí po odpočinku. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Interakcie s družinou
 
 - V sedení 095 sa dostal do ostrého sporu s družinou, ktorá mu odmietla dovoliť vstup do Chrámu noci. Gorim ho následne uzavrel do Silovej klietky na ôsmom stupni; Vran sa pokúsil uniknúť Tieňovým krokom. Pri poslednom pozorovaní bol stále v klietke. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -61,9 +60,12 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - Čo sa stalo s Mordenkainenom po ich rozdelení?
 - Sú Vranove informácie o väzení Entropie a jej služobníkoch presné?
 
+- V sedení 097 sa mu začali vracať spomienky z obdobia, keď bola jeho myseľ pod vplyvom Shar. Považoval ich za cudzie a potreboval si ich utriediť; po hodine sa vrátil k obvyklému správaniu, no spomienky mu zostali neúplné. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
 ## Zdroje
 
 - [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 - [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
+- [097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 - [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)

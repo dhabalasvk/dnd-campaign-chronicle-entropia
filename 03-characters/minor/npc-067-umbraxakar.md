@@ -6,8 +6,10 @@
 - **Prvý známy výskyt:** Sedenie 094 (spomenutý); Sedenie 095 (spozorovaný)
 - **Posledný známy stav:** Družina ho v sedení 095 spozorovala v sieni Chrámu noci. Išlo o tieňového draka ležiaceho na vyvýšenom stupienku. Keď družinu zazrel, postavil sa a roztiahol krídla. Za ním sa nachádzal ovál ešte hlbšej temnoty. Družina usúdila, že ho drak stráži, no táto domnienka nebola potvrdená. K boju nedošlo.
 
-- V sedení 096 Umbraxakar zaútočil na družinu spolu s pätnástimi tieňmi. Keresta sa obrátila proti Shar a pomohla družine; Umbraxakar bol napokon porazený a zomrel. Po jeho smrti tiene opadli a družina uvidela bronzového draka Iskrivca. Gorim usúdil, že Umbraxakar bol Iskrivec, ktorého predtým považoval za Vanrakovho verného druha a najlepšieho priateľa. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Známe informácie
+
+- Portia Dzuth v sedení 097 uviedla, že Keresta predhadzovala jej zajatých spoločníkov Umbraxakarovi ako potravu a Portia musela sledovať, ako ich požiera. Podľa Portiinho svedectva bola poslednou preživšou a Keresta ju následne držala ako zdroj krvi. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- Portia tiež sprostredkovala rozhovor strážcov, podľa ktorých bol drak zakliaty a zmenilo ho zúfalstvo; ak by z neho spadol „plášť zúfalstva“, mal by sa prebudiť tvor pod ním. Ide o nepriame tvrdenie, ktoré družina nemá potvrdené.
 
 - Umbraxakar bol tieňovým drakom a strážcom v sieni Chrámu noci. V sedení 096 na družinu zaútočil; družina ho porazila. Po jeho smrti tiene opadli a pod nimi sa ukázal majestátny bronzový drak Iskrivec. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - Za Umbraxakarom sa nachádzal ovál ešte hlbšej temnoty. Družina mala dojem, že ho drak stráži, ale účel oválu ani vzťah draka k nemu neboli potvrdené. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -40,6 +42,8 @@ Družina ho v sedení 096 porazila v boji. Po jeho smrti opadli tiene a ukázala
 - Ako Keresta získala prístup k jeho spomienkam a akú úlohu zohral pri rituáli?
 
 ## Zdroje
+
+- [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 - [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 - [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)

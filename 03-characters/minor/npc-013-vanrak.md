@@ -12,6 +12,8 @@ Historická postava a predok Alathene Mesačného svitu. Fyzický opis nie je zn
 
 ## Známe informácie
 
+- V sedení 097 družina v Chráme noci našla otvorený ametystový sarkofág naplnený hlinou, z ktorej bola v jednom rohu časť odhrabaná. Na východnej stene bola maľba kostlivého rytiera v mithrilovej zbroji na chrbte Umbraxakara. Gorim sa domnieval, že by mohlo ísť o Vanrakov sarkofág a upírske odpočívadlo; totožnosť hrobky ani jej používateľ nie sú potvrdené. V ďalšej sieni družina našla šesť identických drevených sôch, ktoré podľa mithrilovej košele a rukoväti Sintilmornu identifikovala ako Vanraka. Ich pôvodné umiestnenie ani dôvod, prečo sú identické, nie sú známe. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
 - Alathene v sedení 060 uviedla, že Shar si za svojho avatara, Rytiera noci, vybrala práve Vanraka. Ide o jej presvedčenie; totožnosť Vanraka s avatarom Shar nie je potvrdená. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 Nasledujúce informácie o Vanrakovej minulosti pochádzajú z Uriamovho rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
@@ -65,6 +67,8 @@ Družina sa s Vanrakom osobne nestretla. V sedeniach 092 a 093 zažila vízie po
 - Prečo rodina Alathene posiela výpravy do Podhoria a aké výsledky priniesli?
 
 ## Zdroje
+
+- [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 - [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 - [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
