@@ -2,6 +2,10 @@
 
 Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrdenia postáv a zdroje sú v [podrobnej časovej osi](timeline.md); odkaz v nadpise každého dňa vedie na dátumový dokument. Čísla v zátvorke sú sedenia, z ktorých odrážka vychádza (súbory v `02-corrected-sessions/`). Tvrdenia postáv a NPC sú označené ako tvrdenia; Gorimove závery nie sú potvrdené fakty.
 
+## [Dátum neznámy](dates/unknown.md) – pred začiatkom kampane
+
+- **Gorim** bol približne tisíc rokov väznený v Halagare kúzlom *Uväznenie*. Družina ho vyslobodila a porazila **Uriasa**, otca **Uriama**, ktorý unikol (údaje od používateľa). Teleportácia z Halagaru zlyhala; postavy sa ocitli na neznámom mieste, napadli ich nepriateľské tvory. (001)
+
 ## [Eleint 18th, 1499 DR](dates/1499-eleint-18.md) – Myth Eithné
 
 - Po boji s tvormi prázdnoty družina (**Gorim**, **Kalten**, **Tristan**) objavila elfské mesto Myth Eithné. Jeho strážca, baelnorn **Korith Isken**, ju požiadal o pomoc s človekom **Kraganom**, ktorý odmietal mesto opustiť. Družina ho opila a ilúziou prinútila odísť bránou. (002)
@@ -49,7 +53,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 - **Uriam** oznámil (sprostredkovane), že Šedé ruky zajali **Agralaka**. Družina cez Kubickú bránu vstúpila do Hádu a ocitla sa v cele **Tashinej** veže. (020)
 - V mučiarni zachránila elfa **Sorikina**; v sedení 024 priznal, že je inkubus a príbeh o sebe vymyslel. Tri väzenské cely obsahovali **Solara** (**Adimusa**), licha **Ssazarama** a mäsovitú bytosť. Lich dostal voľnosť odísť, **Solara** na vrchole veže zabili strážcovia **Iggwilv**. (021–025)
 - Za závesom našla družina staré Simulacrum **Tashy** (podľa **Ssazarama**), nie skutočnú **Iggwilv**. Démonka **Marilith**, ktorá sa označila za **Aštarot**, tvrdila, že **Tasha** je preč a veži vládne jej klon; môže byť v skrytom sídle Masku. Družina ju prepustila. (026)
-- **Marilith** napadla **Tristana** a podľa **Gorima** priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní **Uriasa** výmenou za získanie Dráp (nazvaný Pazúr) Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona, a to do dvoch dní. Družina prenocovala v Leomundovej chatke. (027)
+- **Marilith** napadla **Tristana** a podľa **Gorima** priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní **Uriasa** výmenou za získanie Drápu Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona, a to do dvoch dní. Družina prenocovala v Leomundovej chatke. (027)
 
 ## [Eleint 26th, 1499 DR](dates/1499-eleint-26.md) – zostup z hôr
 
@@ -128,7 +132,3 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 - Záhrada bola ilúzia; družina sa prebudila v skutočných telách na katafalkoch, porazila Vorvolaky a po boji s čistiacou čatou **Servilia** vstúpila do jej portálu. (098–101)
 - Po boji so **Serviliovými** protokolmi družina prešla na úroveň „Tvorca“. **Halaster** v boji padol, no podľa neho sú aktívne viaceré jeho klony. Prisľúbil pomoc proti Entropii: falošnú trhlinu pri Zívajúcom portáli a maskovanie skutočnej. (102–105)
 - Hlbina bola obkľúčená stenou temnoty. Rada (**Laeral**, **Elminster**, **Vajra**, zahalení lordi) povolila družine osloviť **Tashu** a **Zariel**; **Xanathar** zmizol a Mythal sa nedarilo stabilizovať. (106)
-
-## [Dátum neznámy](dates/unknown.md) – pred začiatkom kampane
-
-- **Gorim** bol približne tisíc rokov väznený v Halagare kúzlom *Uväznenie*. Družina ho vyslobodila a porazila **Uriasa**, otca **Uriama**, ktorý unikol (údaje od používateľa). Teleportácia z Halagaru zlyhala; postavy sa ocitli na neznámom mieste, napadli ich nepriateľské tvory. (001)

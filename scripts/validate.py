@@ -64,7 +64,7 @@ def check_links():
                     warn("%s:%d anchor not found: %s" % (rel(p), no, target))
 
 
-STRICT_CORRECTED = ("05-timeline",)   # folders whose source references must point to 02-corrected-sessions/
+STRICT_CORRECTED = ("05-timeline", "06-campaign")   # folders whose source references must point to 02-corrected-sessions/
 # Other folders may cite either 01-source-sessions/ or 02-corrected-sessions/ until they are migrated;
 # add a folder name here when its records have been switched to 02-corrected-sessions/.
 
@@ -405,29 +405,75 @@ def check_world_sources():
         warn("04-world/hlbina.md contains lines that look like dated events (hlbina must be non-chronological)")
 
 
+THREAD_THEMES = ("Hád, Tasha a Dráp", "Entropia a jej služobníci", "Shar, Selune a Podhorie",
+                 "Vláda a spiklenci v Hlbine", "Staré záhady")
+THREAD_MAX_KIB = 8.0
+THREAD_WARN_KIB = 6.0
+
+
 def check_threads():
     d = ROOT / "06-campaign" / "threads"
     if not d.exists():
         return
     seen = {}
+    sessions_known = set()
+    for folder in ("02-corrected-sessions", "01-source-sessions"):
+        fd = ROOT / folder
+        if fd.exists():
+            sessions_known |= {p.name[:3] for p in fd.glob("*.md")}
     for p in sorted(d.glob("*.md")):
+        r = rel(p)
         m = re.match(r"^(thread-(\d{3,}))-.+\.md$", p.name)
         if not m:
-            warn("%s does not match thread-NNN-slug.md" % rel(p))
+            warn("%s does not match thread-NNN-slug.md" % r)
             continue
         text = read(p)
-        idm = re.search(r"\*\*ID:\*\*\s*(thread-\d+)", text)
+        idm = re.search(r"(?m)^- \*\*ID:\*\*\s*(thread-\d+)\s*$", text)
         if not idm:
-            err("%s has no '- **ID:** thread-NNN' line" % rel(p))
+            err("%s has no '- **ID:** thread-NNN' line" % r)
         elif idm.group(1) != m.group(1):
-            err("%s: ID field %s does not match the filename" % (rel(p), idm.group(1)))
+            err("%s: ID field %s does not match the filename" % (r, idm.group(1)))
         if m.group(1) in seen:
-            err("duplicate thread id %s: %s and %s" % (m.group(1), seen[m.group(1)], rel(p)))
-        seen[m.group(1)] = rel(p)
-        if not re.search(r"\*\*Stav:\*\*\s*(Aktívn|Otvoren|Uzavret)", text):
-            err("%s has no valid '- **Stav:**' (Aktívna / Otvorená / Uzavretá)" % rel(p))
-        if "01-source-sessions/" not in text:
-            warn("%s has no source-session link" % rel(p))
+            err("duplicate thread id %s: %s and %s" % (m.group(1), seen[m.group(1)], r))
+        seen[m.group(1)] = r
+        sm = re.search(r"(?m)^- \*\*Stav:\*\*\s*(Aktívna|Otvorená|Uzavretá)\s*$", text)
+        if not sm:
+            err("%s has no valid '- **Stav:**' (exactly Aktívna / Otvorená / Uzavretá)" % r)
+        tm = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", text)
+        if not tm:
+            err("%s has no '- **Téma:**' line" % r)
+        elif tm.group(1) not in THREAD_THEMES:
+            warn("%s: theme '%s' is not one of the known themes (%s)" % (r, tm.group(1), "; ".join(THREAD_THEMES)))
+        closed = bool(sm and sm.group(1) == "Uzavretá")
+        need = "Výsledok" if closed else "Posledný známy stav"
+        if not re.search(r"(?m)^- \*\*%s:\*\*\s*\S" % need, text):
+            err("%s has no '- **%s:**' (required for status %s)" % (r, need, sm.group(1) if sm else "?"))
+        for field in ("Priebeh", "Otvorené otázky", "Nevyriešené", "Zdroje"):
+            pass
+        if not re.search(r"(?m)^- \*\*Priebeh:\*\*", text):
+            warn("%s has no '- **Priebeh:**' block" % r)
+        if not re.search(r"(?m)^- \*\*(Otvorené otázky|Nevyriešené):\*\*", text):
+            warn("%s has no open-questions block" % r)
+        zm = re.search(r"(?m)^- \*\*Zdroje:\*\*\s*(.*)$", text)
+        if not zm:
+            err("%s has no '- **Zdroje:**' line" % r)
+        else:
+            body = re.sub(r"\[[^\]]*\]\([^)]*\)", "", zm.group(1))
+            nums = set()
+            for a, b2 in re.findall(r"(\d{3})(?:\s*–\s*(\d{3}))?", body):
+                nums.update("%03d" % x for x in range(int(a), int(b2 or a) + 1))
+            if not nums:
+                err("%s: the Zdroje line lists no session numbers" % r)
+            elif sessions_known:
+                for n in sorted(nums - sessions_known):
+                    err("%s: Zdroje cites session %s which does not exist" % (r, n))
+        kib = len(text.encode("utf-8")) / 1024.0
+        if kib > THREAD_MAX_KIB:
+            err("%s is %.1f KiB (limit %.0f KiB): split off a sub-thread into its own file" % (r, kib, THREAD_MAX_KIB))
+        elif kib > THREAD_WARN_KIB:
+            warn("%s is %.1f KiB (over %.0f KiB): consider splitting off a sub-thread or shortening Priebeh" % (r, kib, THREAD_WARN_KIB))
+        if re.search(r"\]\((?:\.\./)+0[12]-", text):
+            err("%s links a source/corrected session; cite session numbers in Zdroje instead" % r)
     idx = ROOT / "06-campaign" / "INDEX.md"
     if not idx.exists():
         warn("06-campaign/INDEX.md missing - run `python scripts/build_indexes.py`")

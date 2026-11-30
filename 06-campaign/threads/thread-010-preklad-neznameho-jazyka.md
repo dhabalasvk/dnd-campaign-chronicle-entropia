@@ -2,7 +2,16 @@
 
 - **ID:** thread-010
 - **Stav:** Otvorená
-
-Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina si ich vyložila ako hrozbu ponížením a zajatím, ale význam posledného slova a zámer odosielateľov zostali nejasné.
-
-Súvisiaci záznam: [Cech prekladateľov a tlmočníkov](../../04-world/factions.md#cech-prekladateľov-a-tlmočníkov). Zdroje: [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md); [009](../../01-source-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)
+- **Téma:** Staré záhady
+- **Posledný známy stav:** Cech prekladateľov odovzdal družine preklad so slovami „koleno“, „prach“, „lízať“ a „entropia“. Odosielateľ prekladu ani zámer nie sú známe.
+- **Priebeh:**
+  - 006: Družina odovzdala cechu prepis cudzej reči.
+  - 009: Cech prekladateľov odovzdal preklad.
+  - 011: Družina si slová vyložila ako hrozbu ponížením a zajatím.
+- **Tvrdenia a domnienky:**
+  - 011: Výklad hrozby je interpretácia družiny; význam slova „entropia“ a zámer odosielateľov zostali nejasné.
+- **Otvorené otázky:**
+  - Kto text poslal a prečo?
+  - Súvisí slovo „entropia“ s entitou Entropia z neskorších sedení? Zápisy to nespájajú.
+- **Súvisiace záznamy:** [Cech prekladateľov a tlmočníkov](../../04-world/factions.md#cech-prekladateľov-a-tlmočníkov)
+- **Zdroje:** sedenia 006, 009, 011 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

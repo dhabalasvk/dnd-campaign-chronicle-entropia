@@ -1,12 +1,20 @@
 # Astris Všetečná a zmiznutia v Morskej štvrti
 
 - **ID:** thread-006
-- **Stav:** Otvorená
-
-Astris sa predstavila ako novinárka, ktorá chce písať o družine. Podozrievala ju zo zodpovednosti za teleportačnú krízu a zmiznutia ľudí v Morskej štvrti. Zápis neuvádza dôkazy ani potvrdenie samotných zmiznutí. V sedení 012 sa s družinou dohodla, že nebude nič publikovať o prípade Uriasa, kým ho družina nevyrieši. Družina jej dovolila sprevádzať ju na vlastné riziko a priebežne ju informovať; Astris na oplátku ponúkla pomoc so získavaním informácií, keď bude vedieť. Správy jej majú nechávať v Seldarinskom chráme. Neskôr sa stratila z dohľadu. V sedení 049 sa s družinou opäť stretla pri Seldarinskom chráme, kde čakala s dvoma spoločníkmi. Dohodla sa, že nastúpi do povozu družiny na bezpečnom mieste. Počas presunu ich sledovali ďalšie osoby a napokon došlo k prepadu. V sedení 050 družina útočníkov porazila; obaja Astrisini spoločníci zahynuli a Astris prežila. Následne družine vysvetlila, že dohodla stretnutie Zlodejského cechu s Vajrou. Po nájdení miesta útoku sa vydala varovať cech pred tým, čo sa stalo, a pred možným donášačom v jeho radoch. Kalten ju požiadal, aby podľa možnosti varovala aj Bronwyn. Astris uviedla, že sa s družinou spojí ona alebo Zlodejský cech. Táto dohoda sama osebe nepotvrdzuje, že družina začala vyšetrovať zmiznutia v Morskej štvrti.
-
-V sedení 063 sa Astris zúčastnila rokovania U Trollej lebky, no počas neho neprehovorila. Keď ju Kalten konfrontoval po tom, čo družina zistila prítomnosť armády v okolitých uličkách, roztriasla sa. Gorim usúdil, že ju nepriatelia zlomili a zradila družinu; priznanie ani dôkazy o zrade však zaznamenané nie sú. [Sedenie 063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
-
-V sedení 064 Astris počas výsluchu v Zóne pravdy priznala, že už mesiace spolupracovala s Corylusom Thannom. Podľa jej výpovede ju Thann požiadal, aby vyhľadala družinu a získala si jej dôveru. Priznala, že sprostredkovala stretnutie Xanathara s Vajrou a následne Thannovi oznámila miesto schôdzky U Trollej lebky. Uviedla tiež, že Thannovi ľudia na ňu zaútočili a zabili jej strážcov, aby posilnili dojem, že je na strane družiny; dôvod útoku nepoznala s istotou. Astris poprela účasť na predchádzajúcom útoku, pri ktorom bola unesená Vajra. Družina ju po výsluchu odovzdala Zlodejskému cechu. Jej výpoveď o Thannových motívoch a o útoku na ňu nie je nezávisle potvrdená. [Sedenie 064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
-
-Súvisiace záznamy: [Astris Všetečná](../../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../../04-world/locations.md#morská-štvrť). Zdroje: [011](../../01-source-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [012](../../01-source-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [063](../../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [064](../../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
+- **Stav:** Uzavretá
+- **Téma:** Vláda a spiklenci v Hlbine
+- **Výsledok:** Astris v Zóne pravdy (064) priznala, že už mesiace spolupracovala s Corylusom Thannom; družina ju po výsluchu odovzdala Zlodejskému cechu. Jej ďalší osud nie je známy.
+- **Priebeh:**
+  - 011–012: Astris sa predstavila ako novinárka, ktorá chce písať o družine. Dohodla sa s družinou, že nič nepublikuje o prípade Uriasa, kým ho družina nevyrieši; správy jej majú družina nechávať v Seldarinskom chráme.
+  - 049–050: Astris sa stretla s družinou pri Seldarinskom chráme s dvoma spoločníkmi; pri presune povozom došlo k prepadu. Družina útočníkov porazila, Astrisini spoločníci zahynuli. Astris povedala, že dohodla stretnutie Zlodejského cechu s Vajrou, a išla varovať cech pred donášačom.
+  - 063: Astris sa zúčastnila rokovania U Trollej lebky a nehovorila; keď ju Kalten konfrontoval, roztriasla sa.
+  - 064: Astris po výsluchu v Zóne pravdy priznala spoluprácu s Thannom a že prezradila miesto stretnutia U Trollej lebky. Družina ju odovzdala Zlodejskému cechu.
+- **Tvrdenia a domnienky:**
+  - 011: Astris podozrievala družinu zo zodpovednosti za teleportačnú krízu a zmiznutia ľudí v Morskej štvrti; zápis dôkazy ani potvrdenie zmiznutí neuvádza.
+  - 063: Gorim usúdil, že Astris zlomili nepriatelia a zradila družinu; priznanie vtedy zaznamenané nebolo.
+  - 064: Podľa výpovede ju Thann požiadal, aby si získala dôveru družiny, a jeho ľudia na ňu zaútočili, aby posilnili dojem, že je na strane družiny. Poprela účasť na únose Vajry. Výpoveď nie je nezávisle potvrdená.
+- **Nevyriešené:**
+  - Čo sa stalo s Astris po odovzdaní Zlodejskému cechu?
+  - Došlo k zmiznutiam v Morskej štvrti, o ktorých hovorila?
+- **Súvisiace záznamy:** [Astris Všetečná](../../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../../04-world/locations.md#morská-štvrť); [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Zlodejský cech](../../04-world/factions.md#zlodejský-cech)
+- **Zdroje:** sedenia 011–012, 049–050, 063–064 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

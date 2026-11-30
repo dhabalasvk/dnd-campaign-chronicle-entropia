@@ -1,34 +1,69 @@
 # Format - timeline and active threads
 
-General rules: `rules.md`. Files: `05-timeline/timeline.md` (index only), `05-timeline/dates/*.md`, `06-campaign/` (threads).
+General rules: `rules.md`. Files: `05-timeline/`, `06-campaign/` (threads).
 
 ## Timeline
 
-- `timeline.md` is a navigation index. The events live in `05-timeline/dates/`, **exactly one file per known in-world day**, with a stable name such as `1499-eleint-25.md`. Undated events go to `dates/unknown.md`.
-- If several sessions cover the same in-world day, append to the existing file under its existing date heading. Create a new date file only for a genuinely new in-world day and add it to the index in the same change. Never create session-specific date files or subheadings, or duplicate date files.
-- A date document is a readable chronological narrative, not a session index, database or metadata table. Write consecutive, concise bullets that read naturally, without repeated labels such as "Udalosť", "Stav", "Zúčastnené postavy", "Miesto", "Zdroj".
-- Mention characters and places naturally and link to their records where useful (from `dates/`: `../../03-characters/...`, `../../04-world/...`).
-- Put source links discreetly at the end of a bullet or group of bullets; every event must trace to `01-source-sessions/`.
-- Preserve uncertainty in the wording: attribute claims, interpretations and suspicions to who expressed them.
-- Use in-world dates exactly as given; never calculate or invent a missing one. Keep real-world session dates separate from in-world dates.
-- Keep the known order of events; do not imply precise order the source does not establish.
-- No detailed combat sequences, tactics or individual attacks: record the outcome and consequences only (applies retroactively).
+Files: `05-timeline/timeline.md` (navigation index), `05-timeline/dates/*.md` (detailed record, one file per in-world day), `05-timeline/timeline-short.md` (short story version), `05-timeline/SESSIONS.md` (generated list session -> in-world day).
+
+### Detailed record (`dates/`)
+
+- **Exactly one file per known in-world day**, with a stable name such as `1499-eleint-25.md`. Undated events go to `dates/unknown.md`. If several sessions cover the same day, append to the existing file; create a new file only for a genuinely new day and add it to `timeline.md` in the same change. Never create session-specific files or duplicate date files.
+- **Format** (checked by `scripts/validate.py`):
+  - one heading, `## <date>, <year> DR - <subtitle>`, identical to the entry in `timeline.md` (heading level `##`, no other headings in the file);
+  - the bullets of one session follow each other, then one blank line and one source line:
+    `  <sub>Zdroj: [Sedenie NNN - Názov](../../02-corrected-sessions/NNN-DD.MM.YYYY-nazov.md)</sub>` (two leading spaces; the title exactly as in the session list; the en dash `–` as in the existing files);
+  - sessions in ascending order, each session only once per day; bullets of different sessions are never mixed under one source line;
+  - a source line may carry a user note after a semicolon (`; doplňujúce údaje ... poskytol používateľ DD. MM. YYYY`).
+- **Style:** consecutive, concise bullets that read naturally; no labels such as "Udalosť" or "Zdroj" inside bullets. Character names in **bold** (also inflected forms), spell and book names in *italics*, no other bold. No links to character, world or source records inside bullets. Use a plain en dash `–`, single spaces, LF line endings.
+- **Sources** of the date documents are the corrected sessions in `02-corrected-sessions/` (not `01-source-sessions/`).
+- Preserve uncertainty: attribute claims, interpretations and suspicions to who expressed them. Use in-world dates exactly as given and never calculate a missing one. Keep the known order of events and do not imply an order the source does not establish.
+- No detailed combat sequences, tactics or individual attacks: outcome and consequences only (applies retroactively).
+
+### Short version (`timeline-short.md`)
+
+- Only information important for the story: turning points, arrival, death or change of status of key characters, goals, alliances and agreements, major outcomes and open consequences. No fight sequences, shopping, travel details, minor items or minor NPCs.
+- Structure: `## [Date, year DR](dates/<file>.md) - subtitle`, then bullets, each ending with the session(s) it summarizes in parentheses: `(NNN)` or `(NNN–NNN)`. No source links (they are in the detailed record).
+- **Every session of a date document must be covered by at least one bullet** of the same day (validate.py checks this). When a session is processed: add its important points to the matching day (new day = new section in the same order as `timeline.md`), keep the claim/interpretation attribution.
+- Character names in **bold**; claims by NPCs and Gorim's conclusions are written as such, never as confirmed facts.
+
+### Generated list (`SESSIONS.md`)
+
+Generated by `python scripts/build_indexes.py` from the source lines of the date documents (session, title, session date, in-world day). Never edit by hand; use `grep NNN 05-timeline/SESSIONS.md` to find the day of a session.
 
 ## Active threads (`06-campaign/`)
 
-A concise snapshot of significant ongoing objectives, investigations, leads and unresolved questions - not an event-by-event narrative.
+A concise status snapshot of the significant story lines (objectives, investigations, leads, open questions) - not an event-by-event narrative.
 
 Layout:
-- `06-campaign/active-threads.md` - short entry page with the maintenance rules. Do not put threads there.
+- `06-campaign/active-threads.md` - short entry page with the maintenance rules and the list of themes. Do not put threads there.
 - `06-campaign/threads/thread-NNN-slug.md` - **one file per thread**, stable ID `thread-NNN` (never changed, never reused, gaps are fine).
-- `06-campaign/INDEX.md` - generated by `python scripts/build_indexes.py` (ID, title, status, last session cited, size, start of the current state). Never edit by hand; regenerate after every change in `threads/`.
+- `06-campaign/INDEX.md` - generated by `python scripts/build_indexes.py`, grouped by theme (ID, title, status, last session cited, size, start of the current state). Never edit by hand.
 
-Thread file structure: `# Title`, `- **ID:** thread-NNN`, `- **Stav:**` (`Aktívna` / `Otvorená` / `Uzavretá`), `- **Posledný známy stav:**`, `- **Potvrdené udalosti a poznatky:**`, `- **Tvrdenia a domnienky:**`, `- **Možné stopy / ďalšie kroky:**`, `- **Otvorené otázky:**`, `- **Súvisiace záznamy:**`, `- **Zdroje:**`. Short threads may be prose under the metadata lines. Closed threads keep their file: `- **Stav:** Uzavretá`, `- **Výsledok:**`, sources.
+Thread file (checked by `scripts/validate.py`):
+
+```markdown
+# Title
+
+- **ID:** thread-NNN
+- **Stav:** Aktívna | Otvorená | Uzavretá
+- **Téma:** one of the themes listed in active-threads.md
+- **Posledný známy stav:** 2-4 sentences (for a closed thread: **Výsledok:** instead)
+- **Priebeh:**
+  - 046: one short bullet per important step, starting with the session number(s)
+- **Tvrdenia a domnienky:**
+  - 094: claims of NPCs and conclusions of Gorim/the party, attributed; never confirmed facts
+- **Ďalšie kroky:** one short paragraph (optional)
+- **Otvorené otázky:** (closed thread: **Nevyriešené:**)
+  - one question per bullet
+- **Súvisiace záznamy:** links to character/world records and to other threads
+- **Zdroje:** sedenia 009–012, 046 (numbers only; titles and links are in 05-timeline/SESSIONS.md)
+```
 
 Rules:
-- For each thread distinguish confirmed events, NPC claims, party theories and unknowns. Include the last known state and links to relevant character, location, faction, item, lore and source-session records (links from `threads/` start with `../../`).
-- Statuses: **Aktívna** only when the notes confirm the party is pursuing it; **Otvorená** for unresolved matters with no confirmed current activity; **Uzavretá** when later evidence resolves the core question.
-- After every processed session every thread must be reviewed, but not every file must be opened: read `06-campaign/INDEX.md`, decide for each thread whether the session touches it (people, places, items, goals; use `grep -l` with the session's key names over `06-campaign/threads/`), open and update the touched threads, and list in the report the threads checked and found unaffected. Update the last known state, new evidence, claims, theories, leads and answers.
-- Resolved threads are never deleted or moved: set the status to Uzavretá and add the result and sources.
-- A new thread gets the next free ID (see INDEX.md).
-- Do not assume an unresolved thread is still pursued unless the notes say so. Do not duplicate the timeline; link to the relevant date documents.
+- **Size:** a thread should stay under about 6 KiB (warning) and must not exceed 8 KiB (error). Details belong to `05-timeline/`, not here. A thread that grows because it contains a sub-line with its own goal gets that sub-line split into a new thread file, and the original links to it (`[thread-NNN](thread-NNN-slug.md)`). Never copy events between threads.
+- **Status:** **Aktívna** only when the notes confirm the party is pursuing it; **Otvorená** for unresolved matters with no confirmed current activity; **Uzavretá** when later evidence resolved the core question (keep the file, set `Výsledok`).
+- **Attribution:** confirmed events go into `Priebeh`; claims, rumours and conclusions of characters go into `Tvrdenia a domnienky` with the speaker named; Gorim's conclusions are never stated as facts.
+- **Sources** are session numbers in `Zdroje`; do not link the session files themselves from a thread.
+- After every processed session review every thread, but not every file must be opened: read `06-campaign/INDEX.md`, decide per thread whether the session touches it (use `grep -l` with key names over `06-campaign/threads/`), update the touched threads, and report the threads checked and found unaffected with a one-line reason. Add a new thread (next free ID, one of the themes) when the session opens a new line with its own goal.
+- Do not assume an unresolved thread is still pursued unless the notes say so. Do not duplicate the timeline.

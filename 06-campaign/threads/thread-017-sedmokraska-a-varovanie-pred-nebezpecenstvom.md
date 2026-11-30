@@ -2,25 +2,19 @@
 
 - **ID:** thread-017
 - **Stav:** Otvorená
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR družina našla v Hlbinskom hrade Beatry, ktorú predtým spájala so Sedmokráskou. Po zoslaní Väčšej obnovy jej myseľ opäť jasne fungovala a poskytla družine dôveryhodné informácie o Corylusovi, Agralakovi a pasci pripravenej na družinu. Beatry následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila. Jej skutočná identita v súvislosti so Sedmokráskou a pôvod tvora zostávajú neobjasnené.
-- **Potvrdené udalosti a poznatky:**
-  - Neznáma vojačka prišla za družinou s tým, že jej musí odovzdať dôležitú správu. Pred smrťou stihla povedať: „Ste v smrteľnom nebezpečenstve. Sedmokráska, hľadajte sedmokrásku. Je to…“ [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
-  - Solomon Bleskavec vojačku zavraždil a družina ho následne zadržala. Tvrdil, že vojačka bola agentkou Agralaka; toto tvrdenie nie je potvrdené. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
-  - Xanathar prostredníctvom komunikačnej sošky potvrdil, že Solomon pracuje preňho. Na otázku o Sedmokráske tvrdil, že nevie, čo alebo kto to je. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
-  - V sedení 079 Kelan, seržant, ktorý pred povolaním do podzemia slúžil na bráne Hlbinského hradu, opísal ženu s kvetom na šatách. Podľa jeho svedectva mala dekrét umožňujúci jej voľný vstup do hradu vrátane zakázaných častí a navštevovala jednu z troch veží. V hrade prespávala v úradníckej časti. Kelan jej skutočné meno nepoznal. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
-  - Dragomir uviedol, že ženu niekoľkokrát videl v prítomnosti Corylusa Thanna. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
-  - Družina prostredníctvom Trebbeho oka našla v izbe pre návštevníkov Hlbinského hradu pokrivenú ženu s kvetom na šatách. Kalten upozornil Gorima na jej podobnosť s Beatry a Gorim ju rozpoznal ako svoju starú známu. Žena sedela na posteli, držala si hlavu a občas sa trhala od bolesti. [Sedenie 079](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md)
-  - V sedení 080 družina navštívila Beatry v jej izbe. Po zoslaní Väčšej obnovy sa jej vyjasnila myseľ a prestala opakovať, že Corylus je dobrý pán. Beatry uviedla, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá, a že Corylus zakázal, aby ju ovládol, aby mohla trpieť za údajnú zradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
-  - Beatry oznámila družine, že Agralak sa ukrýva v najbližšej veži, Corylus v jednej z ďalších veží a velenie s ďalšími ovládnutými v poslednej. Uviedla tiež, že Corylus dostal od Oka informáciu o príchode družiny a pripravil na ňu pascu. Gorim identifikoval Oko ako Xanathara a jeho zradu považoval za potvrdenú. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
-  - Beatry následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorý družina zabila. Gorim usúdil, že môže ísť o neznámu illithidskú bytosť. Jej pôvod a presná povaha zostávajú neznáme. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+- **Téma:** Vláda a spiklenci v Hlbine
+- **Posledný známy stav:** Beatry zomrela (080) a z jej tela vyšiel chápadlovitý tvor. Kto alebo čo je „Sedmokráska“, nie je známe.
+- **Priebeh:**
+  - 078: Neznáma vojačka sa pokúsila družine odovzdať správu: „Ste v smrteľnom nebezpečenstve. Sedmokráska, hľadajte sedmokrásku. Je to…“ a zomrela. Solomon Bleskavec ju zavraždil; družina ho zadržala ([thread-020](thread-020-xanathar-a-zlodejsky-cech.md)).
+  - 079: Seržant Kelan opísal ženu s kvetom na šatách s dekrétom na vstup do hradu; Dragomir ju videl v spoločnosti Thanna. Družina cez Trebbeho oko našla v hrade pokrivenú ženu s kvetom, v ktorej Gorim rozpoznal Beatry.
+  - 080: Po Väčšej obnove Beatry hovorila jasne, povedala, kde sa ukrývajú Agralak a Corylus, a zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
 - **Tvrdenia a domnienky:**
-  - Solomon tvrdil, že vojačka sledovala družinu a chcela ju zviesť na zlé chodníčky. Jeho motív vraždy ani pravdivosť tohto vysvetlenia nie sú známe.
-  - Tetovanie Shar na tele vojačky je pozorovanie družiny; samo osebe nepotvrdzuje jej príslušnosť k Tieňovým dýkam ani k Agralakovi.
-  - Xanatharovo tvrdenie, že o Sedmokráske nič nevie, družina považovala za nedôveryhodné, no nemá dôkaz, že klamal.
-  - Kelanovo svedectvo o dekréte, návštevách a prístupe ženy do veží nie je nezávisle overené.
-  - Spojenie ženy s Corylusom Thannom vychádza z Dragomirovej spomienky; jeho povaha nie je známa. Nie je potvrdené, že Thann spôsobil jej premenu alebo že pozná jej totožnosť.
-  - Označenie „Sedmokráska“ môže byť prezývka, označenie podľa kvetu alebo iný odkaz; jej skutočné meno nie je známe.
-- **Možné stopy / ďalšie kroky:** Zistiť pôvod tvora, ktorý bol vložený do Beatryinej hlavy, a objasniť jej skutočnú identitu v súvislosti so Sedmokráskou. Preveriť Kelanovo svedectvo o dekréte a návštevách veží, zistiť povahu jej vzťahu k Corylusovi Thannovi a objasniť, čo mala zavraždená vojačka na mysli varovaním pred Sedmokráskou.
-- **Otvorené otázky:** Čo alebo kto je Sedmokráska? Je Sedmokráska Beatry alebo označuje niekoho či niečo iné? Čo mala vojačka povedať po slovách „Je to…“? Kto ju vyslal a komu slúžila? Bola skutočne agentkou Agralaka? Prečo ju Solomon zavraždil? Vedel Xanathar o jej správe alebo o Sedmokráske viac, než priznal? Čo spôsobilo Beatryinu premenu? Aký bol pôvod a účel tvora vloženého do jej hlavy? Prečo sa nachádzala v Hlbinskom hrade? Aký je jej vzťah k Corylusovi Thannovi a prečo ju Dragomir vídal v jeho prítomnosti?
-- **Súvisiace záznamy:** [Beatry](../../03-characters/minor/npc-004-beatry.md); [Kelan](../../03-characters/minor/npc-063-kelan.md); [Solomon Bleskavec](../../03-characters/minor/npc-062-solomon-bleskavec.md); [Xanathar](../../03-characters/important/npc-058-xanathar.md); [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Hlbinský hrad](../../04-world/locations.md#hlbinský-hrad); [Lorinthov tajomný zadávateľ a Agralak](thread-008-lorinthov-tajomny-zadavatel-a-agralak.md); [Nezvestná Vajra a mocenský prevrat v Hlbine](thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
-- **Zdroje:** [Sedenie 078 – Xanatharove machinácie](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md); [Sedenie 079 – Sedmokráskina identita a plán útoku na hrad](../../01-source-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+  - 078: Solomon tvrdil, že vojačka bola Agralakova agentka; Xanathar tvrdil, že o Sedmokráske nič nevie. Ani jedno nie je potvrdené; tetovanie Shar na tele vojačky nepreukazuje jej príslušnosť.
+  - 079–080: Označenie „Sedmokráska“ môže byť prezývka alebo odkaz na kvet; spojenie ženy s Beatry a Thannom nie je potvrdené. Gorim usúdil, že tvor z Beatry môže byť neznáma illithidská bytosť.
+- **Otvorené otázky:**
+  - Čo alebo kto je Sedmokráska a je ňou Beatry?
+  - Čo chcela vojačka povedať a kto ju poslal?
+  - Prečo ju Solomon zavraždil?
+  - Aký je pôvod tvora vloženého do Beatry a kto to urobil?
+- **Súvisiace záznamy:** [Beatry](../../03-characters/minor/npc-004-beatry.md); [Kelan](../../03-characters/minor/npc-063-kelan.md); [Solomon Bleskavec](../../03-characters/minor/npc-062-solomon-bleskavec.md); [Xanathar](../../03-characters/important/npc-058-xanathar.md); [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Hlbinský hrad](../../04-world/locations.md#hlbinský-hrad)
+- **Zdroje:** sedenia 078–080 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

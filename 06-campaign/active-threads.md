@@ -1,22 +1,34 @@
-# Aktívne a otvorené dejové línie
+# Dejové línie
 
-Tento dokument je stručným prehľadom aktuálne známych cieľov družiny, rozpracovaných vyšetrovaní, stôp a nevyriešených otázok. Nie je druhou časovou osou ani náhradou za úplné zápisy sedení či tematické záznamy postáv a sveta. Pri každej línii zachovaj rozdiel medzi potvrdenými udalosťami, tvrdeniami a domnienkami, ale podrobný chronologický opis nechaj v príslušnom dokumente `05-timeline/dates/` a odkazuj naň.
+Stručný prehľad aktuálne známych cieľov družiny, rozpracovaných vyšetrovaní, stôp a nevyriešených otázok. Nie je druhou časovou osou ani náhradou za zápisy sedení či záznamy postáv a sveta: podrobný chronologický opis je v `05-timeline/`, tu je len stav a súvislosti jednotlivých línií.
 
-Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že družina sa naďalej aktívne venuje každej veci. Po ďalších sedeniach sa má aktualizovať.
+Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že družina sa línii práve venuje.
 
 ## Navigácia
 
-- [Index línií](INDEX.md) – jeden riadok na líniu (ID, stav, posledný zdroj, začiatok aktuálneho stavu). Generovaný súbor.
-- Jednotlivé línie sú samostatné súbory v [threads/](threads/) (`thread-NNN-nazov.md`). Čítaj len tie, ktorých sa úloha týka.
+- [Index línií](INDEX.md): jeden riadok na líniu zoskupený podľa témy (ID, stav, posledné sedenie, začiatok aktuálneho stavu). Generovaný súbor.
+- Línie sú samostatné súbory v [threads/](threads/) (`thread-NNN-nazov.md`). Čítaj len tie, ktorých sa úloha týka.
 
-## Pravidlá priebežnej údržby
+## Témy
 
-- Po každom novom spracovanom sedení skontroluj všetky existujúce línie a aktualizuj posledný známy stav, nové dôkazy, tvrdenia, domnienky, stopy a odpovede na otvorené otázky.
-- Udržuj každý súbor línie ako stručný stavový prehľad. Neopakuj celé sledy udalostí, ktoré sú už zachytené v časovej osi; ponechaj len kontext potrebný na pochopenie línie, jej aktuálny stav a ďalšie kroky. Odkazuj na konkrétne dátumové dokumenty časovej osi.
-- Označ líniu ako **Aktívna** iba vtedy, keď zápis potvrdzuje, že sa jej družina venuje; ako **Otvorená**, ak zostáva nevyriešená, ale aktuálne konanie družiny nie je potvrdené; a ako **Uzavretá**, ak neskoršie dôkazy vyriešili jej jadro.
-- Vyriešenú líniu nemaž ani nepresúvaj: v jej súbore nastav `- **Stav:** Uzavretá`, doplň `- **Výsledok:**` (stručne) a zdroje. Súbor ostáva v `threads/`, ID sa nikdy nemení ani nepoužije znova.
-- Pri nových zisteniach zachovaj rozdiel medzi potvrdenou udalosťou, tvrdením NPC a domnienkou družiny. Nevymazávaj skoršie omyly ani rozpory; vysvetli zmenu poznania.
-- Aktualizuj súvisiace profily NPC, predmety, miesta a časovú os. Súbory línií majú byť stručný aktuálny prehľad, nie druhá kópia zápisov.
-- Každá zmena musí mať odkaz na pôvodné zdrojové sedenie.
-- Po každej zmene v `threads/` spusti `python scripts/build_indexes.py`, aby sa pregeneroval `06-campaign/INDEX.md` (generovaný súbor, neupravuj ručne).
-- Novej línii pridel nasledujúce voľné ID `thread-NNN` (pozri `INDEX.md`), súbor pomenuj `thread-NNN-kratky-nazov.md`, štruktúra podľa existujúcich súborov (ID, Stav, Posledný známy stav, Potvrdené udalosti a poznatky, Tvrdenia a domnienky, Možné stopy, Otvorené otázky, Súvisiace záznamy, Zdroje).
+Línie sú zoskupené do piatich tém (pole `Téma` v každom súbore):
+
+| Téma | Čo sem patrí |
+|---|---|
+| Hád, Tasha a Dráp | výprava do Tashinej veže, Dráp Revenancera, Urias a Čierny prút, Zariel a Haruman |
+| Entropia a jej služobníci | Entropia, stena temnoty, Agralak a Illithidi, teleportačná kríza |
+| Shar, Selune a Podhorie | Vanrak a Chrám noci, Lorinth a Shadar-kai, Kaltenova záchrana a Selune |
+| Vláda a spiklenci v Hlbine | Thann a prevrat, Cassalanterovci, Bronwyn, Xanathar, Sedmokráska, Astris |
+| Staré záhady | menšie línie z prvých sedení, ktoré zatiaľ nikam nevedú |
+
+## Pravidlá údržby
+
+- **Stav** (pole `Stav`): **Aktívna** len keď zápis potvrdzuje, že sa jej družina venuje; **Otvorená**, keď je nevyriešená a konanie družiny nie je potvrdené; **Uzavretá**, keď neskoršie dôkazy vyriešili jej jadro (v poli `Výsledok` je stručný výsledok; súbor ostáva, ID sa nemení ani nepoužije znova).
+- **Štruktúra** súboru je pevná (pozri `00-project/format-timeline.md`): ID, Stav, Téma, Posledný známy stav (alebo Výsledok), Priebeh, Tvrdenia a domnienky, Ďalšie kroky, Otvorené otázky, Súvisiace záznamy, Zdroje.
+- **Priebeh** je stručný chronologický zoznam dôležitých bodov línie s číslom sedenia na začiatku odrážky. Detaily patria do časovej osi, nie sem. Súbor línie by nemal prekročiť zhruba 6 KiB; ak ho prekračuje, línia obsahuje podlíniu, ktorú treba vyčleniť do vlastného súboru.
+- **Jedna vec, jedno miesto.** Podlíniu s vlastným cieľom daj do samostatnej línie a v pôvodnej na ňu odkáž (`[thread-NNN](...)`). Nekopíruj udalosti medzi línie.
+- Rozlišuj potvrdenú udalosť, tvrdenie NPC a domnienku družiny; Gorimove závery a výpovede NPC patria do `Tvrdenia a domnienky`, nie do `Priebehu`. Nevymazávaj omyly ani rozpory, vysvetli zmenu poznania.
+- Po každom spracovanom sedení skontroluj línie cez `INDEX.md`, otvor len dotknuté a v správe uveď skontrolované a nedotknuté línie s jednoriadkovým dôvodom.
+- Novú líniu pridel nasledujúce voľné ID (pozri `INDEX.md`), súbor pomenuj `thread-NNN-kratky-nazov.md`, zaraď ju do témy.
+- Zdroje: číslo sedenia stačí; názvy a odkazy na zápisy sú v `05-timeline/SESSIONS.md`.
+- Po každej zmene v `threads/` spusti `python scripts/build_indexes.py` (alebo nechaj CI) a nič v `INDEX.md` neupravuj ručne.

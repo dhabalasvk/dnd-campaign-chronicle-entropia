@@ -8,7 +8,7 @@ Kanonické tvary mien, názvov a predmetov, ktoré sa opakujú v kronike. Zázna
 |---|---|---|
 | Iggwilv | Iggwylv, Iggwilw | Súbor `npc-025-tasha-iggwylv.md` sa nepremenúva (stabilný odkaz). V sedeniach sa vyskytujú obe podoby. |
 | Aštarot | Astarot | „Astarot“ je len v názvoch súborov sedení (bez diakritiky). |
-| Dráp Revenancera | | Sedenie 027 hovorí „Pazúr Revenancera“ ako o tvrdení Simulacra Tashy; že ide o ten istý predmet, zápis výslovne neuvádza. Neslučovať bez potvrdenia. |
+| Dráp Revenancera | Pazúr, Pazúra, Pazúru, Pazúrom | V sedení 027 sa predmet nazýva „Pazúr Revenancera“. Že ide o ten istý predmet ako Dráp, potvrdil používateľ 30. 11. 2026; v záznamoch sa používa len „Dráp“ (sedenia v `02-corrected-sessions/` si názov ponechávajú). |
 | Brechajúci démon | | Sedenie 027 hovorí „U Chechtajúceho démona“ ako o tvrdení Simulacra; totožnosť s hostincom z 031 zápis výslovne neuvádza. Neslučovať bez potvrdenia. |
 | Stocove krídla | | Názov kúzla presne ako v sedeniach 027 a 039 (aj v tvare „Stocových krídel“). Neopravovať. |
 | Svetlonoši | | |
