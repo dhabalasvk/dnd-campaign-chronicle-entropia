@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** 
 - **Prvý známy výskyt:** Sedenie 100 (spomenutý zajatými goblinmi a hobgoblinmi)
-- **Posledný známy stav:** Družina sa s ním stretla v riadiacej miestnosti. Počas vyjednávania odmietal otvoriť silovú bariéru a trval na tom, aby družina čakala na audienciu v čakárni. Keď Gorim začal skúmať ovládaciu konzolu, Servilius vyzval operátora na plný výkon systému; následne sám prevzal ovládanie. Po zániku bariéry a spustení bezpečnostných protokolov sa družina k nemu vybrala, no jeho ďalší stav nie je známy. [Sedenie 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
+- **Posledný známy stav:** Po aktivácii bezpečnostných protokolov sa Servilius spolu s troma operátormi a troma gobliními čističmi ocitol v riadiacej miestnosti s družinou. Po zničení mechanických konštruktov sa vzdal bez odporu a odpovedal na otázky družiny. Tvrdil, že reštarty systému sú v poslednom čase časté, že po reštarte sa obnovujú monitory, silová klietka a teleporty a že jedna z úrovní vedie k jeho pánovi a bohu. Uviedol, že Halastera nikdy osobne nevidel a nemá k nemu priamy prístup. Následne zaviedol družinu do svojich komnát, kde sa začal prehrabávať vo svojich veciach. Jeho ďalší stav nie je známy. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
 
 ## Opis
 
@@ -15,9 +15,11 @@ Podľa zajatých goblinov je Servilius mocný čarodej a ich vodca. Tvrdili, že
 - Zajatí goblini uviedli, že Servilius vedie ich skupinu z riadiacej miestnosti už desiatky rokov a stará sa o kóje. Podľa nich nemá nad sebou nikoho okrem Halastera, s ktorým však goblini nekomunikovali celé generácie. Servilius má byť jediný, kto by mohol Halastera osloviť. [Sedenie 100](../../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
 - Podľa ich výpovede Servilius riadi portál na reťazi, kóje a uskladňovanie výbavy návštevníkov. V riadiacej miestnosti by okrem neho mali byť ešte traja operátori. [Sedenie 100](../../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
 
+- Servilius uviedol, že reštarty systému sú v poslednom čase časté; po ich dokončení sa podľa neho obnovujú monitory, silová klietka a teleporty. Tvrdil, že mechanické konštrukty v akcii predtým nevidel, k Halasterovi nemá priamy prístup a nikdy ho osobne nevidel. Podľa Serviliusa možno po reštarte otvárať portály na iné úrovne a jedna z nich vedie k jeho pánovi a bohu. O úrovniach povedal, že sú nebezpečné a málokto sa z nich vráti. Tvrdil tiež, že mágia kójí zlyháva a väznené bytosti sú nebezpečné. Ide o jeho výpoveď, nie o nezávisle overené skutočnosti. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
+
 ## Interakcie s družinou
 
-Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servilius ju držal za silovou bariérou, odmietal ju prepustiť a opakovane trval na čakaní v čakárni. Po tom, čo Gorim začal manipulovať s ovládacou konzolou, Servilius vyzval operátora na plný výkon systému a následne sa sám pokúšal ovládanie prevziať. Po zániku bariéry a spustení bezpečnostných protokolov sa družina vybrala k Serviliovi; výsledok ďalšieho rozhovoru nie je známy. [Sedenie 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
+Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servilius ju držal za silovou bariérou, odmietal ju prepustiť a opakovane trval na čakaní v čakárni. Po tom, čo Gorim začal manipulovať s ovládacou konzolou, Servilius vyzval operátora na plný výkon systému a následne sa sám pokúšal ovládanie prevziať. Po zániku bariéry a spustení bezpečnostných protokolov sa družina vybrala k Serviliovi. Po porážke mechanických konštruktov sa vzdal bez odporu a odpovedal na otázky družiny. Následne ju zaviedol do svojich komnát, kde sa začal prehrabávať vo svojich veciach. [Sedenia 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md), [102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
 
 ## Vzťahy a väzby
 
@@ -32,13 +34,18 @@ Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servi
 - **Marpenoth 7th, 1499 DR:** Zajatí goblini a hobgoblini opísali Serviliusa ako svojho vodcu a správcu riadiacej miestnosti, kójí a portálu na reťazi. [Sedenie 100](../../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
 - **Marpenoth 7th, 1499 DR:** Družina sa so Serviliom prvýkrát stretla osobne v riadiacej miestnosti. Odmietol ju prepustiť, no po Gorimovom zásahu do konzoly vyzval operátora na plný výkon systému a následne sám prevzal ovládanie. Po zániku bariéry a spustení bezpečnostných protokolov sa družina vybrala k nemu; ďalší priebeh nie je známy. [Sedenie 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
 
+- **Marpenoth 7th, 1499 DR:** Po aktivácii bezpečnostných protokolov a porážke mechanických konštruktov sa vzdal družine bez odporu. Pri výsluchu opísal reštarty systému, prístupové portály a stav kójí; následne družinu zaviedol do svojich komnát. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
+
 ## Otvorené otázky
 
 - Kto alebo čo je Servilius a aký je jeho pôvod?
 - Je skutočne jedinou osobou, ktorá dokáže nadviazať kontakt s Halasterom?
 - Aké sú jeho skutočné právomoci a vzťah k Halasterovi?
 - Aký je presný účel riadiacej miestnosti a aké následky malo spustenie bezpečnostných protokolov?
+- Čo sa nachádza v Serviliových komnatách a aké predmety vlastní?
 
 ## Zdroje
 
 - [Sedenie 100 – Čistiaca čata](../../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
+- [Sedenie 101 – Vyjednávanie so Serviliom](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
+- [Sedenie 102 – Bezpečnostné protokoly spustené](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
