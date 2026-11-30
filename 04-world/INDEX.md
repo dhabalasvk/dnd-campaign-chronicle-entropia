@@ -6,8 +6,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 295 riadkov, 39 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
-- `items.md` - 438 riadkov, 47 záznamov
-- `lore.md` - 488 riadkov, 21 záznamov
+- `items.md` - 447 riadkov, 48 záznamov
+- `lore.md` - 495 riadkov, 22 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -36,6 +36,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Goristrov roh s neznámymi symbolmi | items.md | 197-206 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 147-153 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
+| Halasterove miestnosti, čistiaca čata a kóje | lore.md | 463-469 | Tvrdenie; výpovede zajatých goblinov a … |
 | Helm of Brilliance | items.md | 16-24 | Zničená |
 | História a významné udalosti | lore.md | 125-141 | Tvrdenie; historické udalosti podľa roz… |
 | Hlbina | locations.md | 32-38 | Potvrdené |
@@ -85,6 +86,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Pravidlá používania mágie | hlbina.md | 29-32 |  |
 | Prekliata dýka od Cassalanterovcov | items.md | 262-270 | Odovzdaná Naneathe Suaril na zničenie; … |
 | Prsteň ochrany | items.md | 280-288 | Družina ho našla u Victora; ďalší stav … |
+| Píšťalka v tvare orlej hlavy | items.md | 439-447 | V držbe družiny; posledným známym držit… |
 | Rajin plášť | items.md | 335-344 | V držbe Gorima. |
 | Rituál prenesenia Chrámu noci do Tieňopádu | lore.md | 427-433 | Tvrdenie; informácie pochádzajú z výpov… |
 | Rod Cassalanterovcov a historické väzby na rod Thannovcov | lore.md | 142-148 | Tvrdenie a Gorimove spomienky; časť inf… |
@@ -106,7 +108,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 463-469 |  |
+| Súvisiace záznamy | lore.md | 470-476 |  |
 | Tajuplné tajomstvá | locations.md | 160-166 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 237-243 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 178-189 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -124,7 +126,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 470-488 | Potvrdené udalosti; konečný osud Keptol… |
+| Zdroje | lore.md | 477-495 | Potvrdené udalosti; konečný osud Keptol… |
 | Zlodejský cech | factions.md | 166-177 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
