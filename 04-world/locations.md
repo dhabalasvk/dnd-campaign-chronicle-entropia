@@ -286,6 +286,13 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 - **Zdroje:** [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
 
+## Riadiaca miestnosť (velín)
+
+- **Stav:** Potvrdené; miestnosť navštívená družinou
+- **Popis:** Rozľahlá, zanedbaná kamenná sieň, v ktorej sa nachádza riadiace pracovisko. Na severnej stene je rad obrazoviek, z ktorých väčšina nefunguje; niektoré blikajú, zobrazujú šum alebo neznáme symboly. Pod nimi sú pulty s tlačidlami, páčkami a magickými glyfmi. V miestnosti sa nachádzajú aj rozbité zariadenia, kovový šrot, rozpadnuté police a rôzne odložené predmety. Na južnej strane je kamenná konzola s otvorom na aktivačný kameň a ovládacími runami. Družina sem vstúpila portálom a objavila sa v silovej klietke tvorenej piatimi stenami a podlahou. Počas stretnutia so Serviliom Gorim manipuloval s konzolou a presmeroval energiu systému; bariéra klietky zanikla, obrazovky zhasli a ozval sa hlas oznamujúci narušenie bezpečnosti a spustenie bezpečnostných protokolov. Ich povaha a následky nie sú známe. [Sedenie 101](../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
+- **Súvisiace záznamy:** [Servilius](../03-characters/important/npc-070-servilius.md); [Halasterove miestnosti, čistiaca čata a kóje](lore.md#halasterove-miestnosti-čistiaca-čata-a-kóje); [Miestnosť s katafalkmi](#miestnosť-s-katafalkmi)
+- **Zdroje:** [101](../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
+
 ## Miestnosť s katafalkmi
 
 - **Stav:** Potvrdené pozorovanie; presná poloha neznáma
