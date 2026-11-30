@@ -58,18 +58,9 @@ def main():
     L.append("| `validate.py` | %d chýb, %d varovaní |" % (len(errors), len(warns)))
     idx = {"ok": "aktuálne", "fixed": "boli zastarané, CI ich pregenerovala a pridala do PR ako commit",
            "stale": "❌ zastarané, spusti `python scripts/build_indexes.py` a commitni"}[a.index_state]
-    L.append("| Indexy (`04-world/INDEX.md`, `06-campaign/INDEX.md`) | %s |" % idx)
+    L.append("| Indexy (`04-world/INDEX.md`, `06-campaign/INDEX.md`, `05-timeline/SESSIONS.md`) | %s |" % idx)
     if a.base:
         L.append("| Zdrojové sedenia oproti `main` | skontrolované (`--git-base`) |")
-    sess_rows = []
-    for n in sessions:
-        rc2, o2 = run("scripts/session_diff.py", n)
-        res = next((l[8:] for l in o2.splitlines() if l.startswith("Result:")), "")
-        if "(none)" in o2 and "corrected:" in o2:
-            res = "opravená kópia zatiaľ neexistuje"
-        sess_rows.append((n, res or "bez výsledku", "REVIEW NEEDED" in res))
-    for n, res, flag in sess_rows:
-        L.append("| Sedenie %s (`session_diff.py`) | %s%s |" % (n, "⚠️ " if flag else "", res))
     if errors:
         L += ["", "### Chyby", ""] + ["- " + e for e in errors]
     if warns:
