@@ -460,6 +460,13 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Miestnosť s katafalkmi](locations.md#miestnosť-s-katafalkmi)
 - **Zdroje:** [099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
 
+## Halasterove miestnosti, čistiaca čata a kóje
+
+- **Stav:** Tvrdenie; výpovede zajatých goblinov a hobgoblinov
+- **Popis:** Podľa zajatých goblinov a hobgoblinov má Halasterova sústava pozostávať z 242 miestností umiestnených nad sebou. Návštevníci sa v nich môžu objaviť prostredníctvom portálov; ak prežijú nebezpečenstvá v miestnostiach, čistiaca čata ich odvedie do kójí alebo na „zužitkovanie“. Kóje mali byť kobky, v ktorých Halaster skladuje trofeje a príšery, ktoré môže podľa potreby vypustiť do Podhoria; podľa zajatcov sa to stáva zriedka. Zajatci tvrdili, že miestnosti spravuje skupina goblinov pod vedením čarodeja Serviliusa z riadiacej miestnosti, ktorá sa má nachádzať úplne hore. Servilius má podľa nich na starosti aj kóje, portál na reťazi a uskladňovanie výbavy návštevníkov. Goblini uviedli, že Halaster ich osobne stvoril a že s ním nekomunikovali celé generácie. Všetky tieto informácie pochádzajú z výpovedí zajatcov a neboli nezávisle overené. [Sedenie 100](../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
+- **Súvisiace záznamy:** [Miestnosť s katafalkmi](locations.md#miestnosť-s-katafalkmi); [Halaster](../03-characters/important/npc-069-halaster.md); [Servilius](../03-characters/important/npc-070-servilius.md)
+- **Zdroje:** [100](../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)
