@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 005 (spomenutý)
-- **Posledný známy stav:** Jeho osud zostáva neznámy. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
+- **Posledný známy stav:** Jeho osud zostáva neznámy. V sedení 092 družina zažila víziu postavy, ktorú Gorim považoval za možného Vanraka; jej totožnosť ani povaha vízie nie sú potvrdené. Podľa Uriamovho rozprávania jeho útoky na Hlbinu pred približne 300 rokmi ustali a odvtedy sa ho nepodarilo nájsť.
 
 ## Opis
 
@@ -25,11 +25,13 @@ Nasledujúce informácie o Vanrakovej minulosti pochádzajú z Uriamovho rozprá
 - Podľa Uriama sa to odohralo približne pred 300 rokmi. Rodina Alathene dodnes posiela výpravy do Podhoria, aby hľadali správy o Vanrakovom osude.
 - Uriam uviedol aj rodinnú zvláštnosť: majetok rodu vraj vždy dedí niekto, kto žije mimo Hlbiny.
 
+V sedení 092 družina zažila víziu bojovníka v mithrilovej zbroji, ktorý držal rukoväť meča a hovoril o Mesačnom svite a Podhorí. Vran uviedol, že podobnú víziu videl už pri vstupe do miestnosti. Gorim sa domnieval, že postava môže byť Vanrak; jej totožnosť ani povaha vízie nie sú potvrdené. Družina našla bronzovú rukoväť bez čepele, ktorú Gorim považoval za Vanrakovu zbraň Sintilmorn. [Sedenie 092](../../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
+
 Vajra si v sedení 057 spomenula, že Vanrak vypálil starý Chrám noci zasvätený Selune. Jej lokalizácia chrámu v tejto časti Hlbiny bola chybná; Chrám noci sa nachádza v Podhorí (potvrdené používateľom 28. 11. 2026). [Sedenie 057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)
 
 ## Interakcie s družinou
 
-Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
+Družina sa s Vanrakom osobne nestretla. V sedení 092 zažila víziu postavy, ktorú Gorim považoval za možného Vanraka; jej totožnosť nie je potvrdená.
 
 ## Vzťahy a väzby
 
@@ -44,6 +46,8 @@ Družina sa s Vanrakom nestretla. Pozná ho iba z Uriamovho rozprávania.
 - **Približne pred 300 rokmi (presný dátum neznámy):** Podľa Uriamovho rozprávania Vanrak opakovane útočil na Hlbinu, pričom pri jednom útoku zničil chrám Selune. Neskôr útoky ustali a jeho osud zostal neznámy. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 - **Marpenoth 3rd, 1499 DR:** Alathene sa domnievala, že Vanrak je Sharinho avatara, Rytierom noci. Ide o jej presvedčenie, nie potvrdenú totožnosť. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
+- **Marpenoth 6th, 1499 DR:** Družina zažila víziu bojovníka v mithrilovej zbroji, ktorého Gorim považoval za možného Vanraka. Totožnosť postavy ani povaha vízie nie sú potvrdené. [Sedenie 092](../../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
 
 ## Otvorené otázky
 

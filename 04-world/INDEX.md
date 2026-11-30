@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `locations.md` - 268 riadkov, 37 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
-- `items.md` - 411 riadkov, 44 záznamov
+- `items.md` - 420 riadkov, 45 záznamov
 - `lore.md` - 452 riadkov, 16 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
@@ -86,6 +86,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
 | Seldarinský chrám | locations.md | 154-159 | Potvrdené |
 | Sieň spravodlivosti | locations.md | 46-52 | Potvrdené |
+| Sintilmorn | items.md | 412-420 | Družina našla bronzovú rukoväť bez čepe… |
 | Skupina z Podtemna | factions.md | 146-155 | Potvrdené; existencia a stretnutia; pôv… |
 | Služobníci prázdnoty | factions.md | 37-46 | Potvrdené; existencia a stretnutia; ich… |
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 109-115 |  |

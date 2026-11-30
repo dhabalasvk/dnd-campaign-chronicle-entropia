@@ -408,3 +408,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Pôvod a história:** Laeral odovzdala odznaky družine z vďačnosti za pomoc jej a Hlbine. Spolu s nimi udelila členom družiny okrem Vrana hodnosť kapitánov Hlbinskej stráže a garde. Kalten sa na odznak naviazal a zrušil naviazanie na Plášť klamu; v sedení 091 naviazanie na odznak ukončil a namiesto neho sa naviazal na Svätý symbol havranieho ľudu. Odznak mu zostal v držbe.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Kalten – prehľad družiny](../03-characters/party.md#kalten)
 - **Zdroje:** [090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md); [091](../01-source-sessions/091-09.11.2023-Po_schodoch_po_schodoch.md)
+
+## Sintilmorn
+
+- **Stav:** Družina našla bronzovú rukoväť bez čepele; ďalší stav nie je známy.
+- **Držiteľ / umiestnenie:** Družina po nájdení; konkrétny držiteľ neskôr nie je uvedený.
+- **Známe účinky alebo vlastnosti:** Počas vízie sa z rukoväti tvorilo svetlo v podobe čepele. Podľa slov postavy vo vízii má ísť o elfský meč určený na ničenie upírov a iných tvorov noci; toto tvrdenie nebolo nezávisle overené.
+- **Pôvod a história:** Družina našla bronzovú rukoväť bez čepele v malej miestnosti za tajnými dverami v oblasti, ktorú Gorim označil ako Vanrakovu skazu. Záštitu tvorili roztiahnuté dračie krídla. Gorim usúdil, že ide o Vanrakovu zbraň, známu aj ako Hnev slnka a Sharina skaza, ktorej skutočné meno má byť Sintilmorn. Totožnosť zbrane a informácie o jej pôvode vychádzajú z vízie a záveru družiny.
+- **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
+- **Zdroje:** [092](../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
