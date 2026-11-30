@@ -1,0 +1,5 @@
+# Marpenoth 7th, 1499 DR
+
+- Družina sa prebudila v záhrade s bolesťami brucha. Tristanovi sa vrátili aj vysaté životy; Vran mal bolesti napriek tomu, že počas predchádzajúcej noci nejedol ani nepil. Kalten vypil protijed. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- Tristan po odlomení vetvičky spozoroval, že z rastliny vyteká červená miazga. Družina si všimla neprítomnosť bežných zvierat a hmyzu; v jazierku zostali prítomné iba neznáme ryby. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- Tristan nadobudol pocit, že telo, ktoré vníma, nie je jeho skutočným telom a že bolesť brucha nepochádza z neho. Gorim vyslovil domnienku, že družina môže vnímať iluzórne projekcie, zatiaľ čo jej skutočné telá sú oddelené. Kalten sa ako prvý dokázal opätovne spojiť so svojím telom; vnímal, že leží na drsnej zemi a má v ústach zavedenú hadičku vedúcu do žalúdka. Použitím Pravdivého videnia rozptýlil ilúziu a uvidel miesta, kde ležia bezvládne telá družiny. Ďalší priebeh udalostí zápis neobsahuje. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)

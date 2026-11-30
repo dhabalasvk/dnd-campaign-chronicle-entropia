@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 097
-- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci sa posilnila, našla svoju plátovú zbroj, obojručný meč a luk a pokračovala v prieskume s družinou. Jej ďalšie miesto pobytu ani to, či sa bezpečne dostala na povrch, nie sú známe. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci pokračovala s družinou. V sedení 098 vstúpila cez zrkadlový portál do záhrady; sprevádzal ju malý goblin s rovnakou runou na čele, ktorý sa jej opakovane pýtal na priania. Ráno mala bolesti brucha a jej správanie sa zmenilo na hysterické. Jej skutočná telesná poloha po odhalení ilúzie nie je známa. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
 ## Opis
 
@@ -18,6 +18,8 @@
 - Portia najprv považovala Kerestu za priateľku a dobrovoľne jej poskytovala krv. Keď Kalten rozšíril svoju auru ochrany proti zmámeniu, Portia si uvedomila, že bola očarená. Následne začala preklínať rod Mesačný svit a Alathene, ktorá ich výpravu najala.
 - Portia počula strážcov hovoriť, že Umbraxakar bol zakliaty a zmenilo ho zúfalstvo; ak by z neho spadol „plášť zúfalstva“, mal by sa prebudiť tvor pod ním. Ide o sprostredkované tvrdenie strážcov, nie o potvrdené vysvetlenie drakovej premeny.
 - Keď sa dozvedela, že Umbraxakar bol Iskrivec, spočiatku sa nahnevala. Po vysvetlení jeho príbehu uviedla, že chce použiť Alatheneinu odmenu na vybudovanie pietneho miesta pre svojich padlých spoločníkov.
+
+- V sedení 098 vstúpila s družinou cez zrkadlový portál do záhrady. Objavil sa pri nej malý goblin s rovnakou runou na čele, ktorý jej opakovane ponúkal splnenie prianí. Portia bola z jeho prítomnosti nervózna; ráno mala bolesti brucha a neskôr upadla do hysterického stavu. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
 ## Interakcie s družinou
 
@@ -39,6 +41,9 @@
 
 - **Marpenoth 6th, 1499 DR:** Družina ju našla pripútanú a v bezvedomí v Chráme noci, vyslobodila ju a vypočula si jej svedectvo o výprave, zajatí a Umbraxakarovi. Následne pokračovala s družinou v prieskume chrámu a pomohla v boji proti pláštnikom. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
+- Čo znamená runa, ktorú Portia dostala pri prechode portálom, a aká je povaha goblina, ktorý ju sprevádzal? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- Kde sa nachádza Portiino skutočné telo? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
 ## Otvorené otázky
 
 - Dostala sa Portia bezpečne na povrch?
@@ -49,3 +54,4 @@
 ## Zdroje
 
 - [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
