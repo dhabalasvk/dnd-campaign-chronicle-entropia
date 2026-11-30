@@ -413,11 +413,19 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 - **Stav:** Družina našla bronzovú rukoväť bez čepele; ďalší stav nie je známy.
 - **Držiteľ / umiestnenie:** Družina po nájdení; konkrétny držiteľ neskôr nie je uvedený.
-- **Známe účinky alebo vlastnosti:** Počas vízie sa z rukoväti tvorilo svetlo v podobe čepele. Podľa slov postavy vo vízii má ísť o elfský meč určený na ničenie upírov a iných tvorov noci; toto tvrdenie nebolo nezávisle overené.
+- **Známe účinky alebo vlastnosti:** Počas vízie sa z rukoväti tvorilo svetlo v podobe čepele. Podľa slov postavy vo vízii má ísť o elfský meč určený na ničenie upírov a iných tvorov noci; toto tvrdenie nebolo nezávisle overené. V sedení 097 Tristan pri skúmaní zistil, že meč má vlastnosti bežnej Slnečnej čepele; konkrétne vlastnosti ani ďalšie mechanické podrobnosti zápis neuvádza.
 - **Pôvod a história:** Družina našla bronzovú rukoväť bez čepele v malej miestnosti za tajnými dverami v oblasti, ktorú Gorim označil ako Vanrakovu skazu. Záštitu tvorili roztiahnuté dračie krídla. Gorim usúdil, že ide o Vanrakovu zbraň, známu aj ako Hnev slnka a Sharina skaza, ktorej skutočné meno má byť Sintilmorn. Totožnosť zbrane a informácie o jej pôvode vychádzajú z vízie a záveru družiny.
 - **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
-- **Zdroje:** [092](../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
+- **Zdroje:** [092](../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [097](../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
+## Plášť netopiera
+
+- **Stav:** Družina ho odniesla z Chrámu noci; ďalší držiteľ ani neskorší stav nie sú známe.
+- **Držiteľ / umiestnenie:** Družina po nájdení na soche Keresty Delvingstone.
+- **Známe účinky alebo vlastnosti:** Gorim ho rituálne identifikoval ako Plášť netopiera. Vyžaduje zladenie. Ďalšie vlastnosti nie sú v zápise uvedené.
+- **Pôvod a história:** Plášť bol prehodený cez sochu Keresty v miestnosti s čiernym oltárom a trhlinou v realite. Kaltenova palička detekcie mágie potvrdila, že je magický; Gorim ho následne identifikoval.
+- **Súvisiace záznamy:** [Keresta Delvingstone](../03-characters/minor/npc-066-keresta-delvingstone.md); [Chrám noci](locations.md#chrám-noci)
+- **Zdroje:** [097](../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 ## Strieborná tyč s kľúčikom
 

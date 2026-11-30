@@ -4,16 +4,18 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** V Marpenoth 6th, 1499 DR sa po zničení onyxového trónu oslobodil spod nutkania, ktoré ho poháňalo k trónu. Vran si nepamätal svoje konanie od vstupu do tunelov v Hlbinskom hrade. Kalten z neho naďalej cítil dotyk božstva a tieň, no prepojenie s Chrámom noci považoval za ukončené. Vran sa ospravedlnil a prejavil záujem preskúmať chrám; družina sa rozhodla najprv odpočinúť. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
+- **Posledný známy stav:** V Marpenoth 6th, 1499 DR sa po zničení onyxového trónu oslobodil spod nutkania spojeného s Chrámom noci. Počas odpočinku sa mu začali vracať spomienky na obdobie, keď bola jeho myseľ zastrená vôľou Shar; vnímal ich ako cudzie a potreboval si ich utriediť. Po približne hodine sa vrátil k obvyklému správaniu, hoci mnohé spomienky mu zostali nejasné. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 ## Opis
 
 V starších dostupných zápisoch nebol jeho vzhľad bližšie opísaný.
 Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlastných slov teraz vidí omnoho lepšie v tme než vo svetle.
 
-- V sedení 096 Vran dosiahol onyxový trón v temnej kupole a po tom, čo si naň sadol, sa trón roztrieštil a temnota zmizla. Vran sa opäť zhmotnil, ospravedlnil sa a uviedol, že si nepamätá nič od vstupu do tunelov v Hlbinskom hrade. Kalten z neho naďalej cítil dotyk božstva a tieň, no usúdil, že prepojenie s týmto miestom sa skončilo. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Známe informácie
+
+- V sedení 096 Vran dosiahol onyxový trón v temnej kupole; po tom, čo si naň sadol, sa trón roztrieštil a temnota zmizla. Vran sa ospravedlnil a uviedol, že si nepamätá nič od vstupu do tunelov v Hlbinskom hrade. Kalten z neho naďalej cítil dotyk božstva a tieň, no usúdil, že prepojenie s týmto miestom sa skončilo. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
+- V sedení 097 sa mu začali vracať spomienky z obdobia, keď bola jeho myseľ zastrená vôľou Shar. Považoval ich za cudzie a potreboval si ich utriediť; po hodine sa vrátil k obvyklému správaniu, no spomienky mu zostali neúplné. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 
 - V sedení 095 sa Vran dôrazne dožadoval vstupu do Chrámu noci. Tvrdil, že musí zničiť Kerestinu odpadlícku činnosť a že za chrámovými bránami sa nachádza moc, ktorá definitívne zničí Entropiu. Kategoricky poprel, že by bol Rytierom noci, no jeho správanie a Kaltenovo Vnímanie božstva viedli družinu k obave, že ho Shar môže použiť ako nádobu pre svojho avatara. Ide o obavy a interpretácie družiny, nie potvrdenú identitu alebo zámer Shar. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - V sedení 089 tvrdil, že Shar ho po záchrane v ríši Entropie požiadala, aby vstúpil do Chrámu noci a „vyčistil ho od skazenosti“. Uviedol, že pri porušení ochrán Jantárového chrámu Mordenkainen hľadal materiály na stabilizáciu orbu a Vran podozrieval Patrinu zo zodpovednosti za zlyhanie ochrán. Od rozdelenia Mordenkainena nevidel. Ide o Vranove tvrdenia, nie o nezávisle potvrdené skutočnosti. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
@@ -28,7 +30,6 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - Tvrdil, že Agralak aj Chronepsis mohli byť kedysi strážcami dobrovoľne uväznenými s Entropiou; ide o jeho domnienku.
 - Podľa jeho odhadu sa v ríši Entropie nachádzajú tisíce splodencov hviezd a Entropia sa pripravuje na blížiaci sa útok.
 
-- V sedení 096 sa Vran po zničení trónu vrátil do svojho obvyklého stavu, ospravedlnil sa družine a uviedol, že si nepamätá svoje konanie od vstupu do tunelov Hlbinského hradu. Neskôr prejavil záujem preskúmať chrám; družina mu prisľúbila, že tak urobí po odpočinku. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Interakcie s družinou
 
 - V sedení 095 sa dostal do ostrého sporu s družinou, ktorá mu odmietla dovoliť vstup do Chrámu noci. Gorim ho následne uzavrel do Silovej klietky na ôsmom stupni; Vran sa pokúsil uniknúť Tieňovým krokom. Pri poslednom pozorovaní bol stále v klietke. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -47,6 +48,8 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 ## Časová os
 
+- Marpenoth 6th, 1499 DR: Počas odpočinku sa mu začali vracať spomienky z obdobia, keď bola jeho myseľ zastrená vôľou Shar. Po hodine sa vrátil k obvyklému správaniu, hoci spomienky zostali neúplné. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
 - Marpenoth 6th, 1499 DR: Pripojil sa k družine na ceste do Podhoria a uzatváral skupinu pri zostupe do tajného vstupu v Hlbinskom hrade. Gorim voči nemu naďalej pociťuje nedôveru. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 - Marpenoth 6th, 1499 DR: Družina ho uzavrela do Silovej klietky na ôsmom stupni, keď sa pokúšal dostať do Chrámu noci. Vran sa pokúsil uniknúť Tieňovým krokom. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - Marpenoth 6th, 1499 DR: Po dosadnutí na onyxový trón sa trón roztrieštil a Vran sa oslobodil spod predchádzajúceho nutkania. Na svoje konanie od vstupu do tunelov Hlbinského hradu si nepamätal; Kalten z neho naďalej cítil dotyk božstva a tieň, no prepojenie s chrámom považoval za ukončené. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
@@ -61,9 +64,12 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - Čo sa stalo s Mordenkainenom po ich rozdelení?
 - Sú Vranove informácie o väzení Entropie a jej služobníkoch presné?
 
+- V sedení 097 sa mu začali vracať spomienky z obdobia, keď bola jeho myseľ pod vplyvom Shar. Považoval ich za cudzie a potreboval si ich utriediť; po hodine sa vrátil k obvyklému správaniu, no spomienky mu zostali neúplné. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+
 ## Zdroje
 
 - [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 - [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
+- [097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 - [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)

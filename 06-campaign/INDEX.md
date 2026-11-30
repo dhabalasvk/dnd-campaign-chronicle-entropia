@@ -4,13 +4,12 @@
 
 Každá línia je samostatný súbor v `06-campaign/threads/`. Najprv čítaj tento index, potom len súbory línií, ktorých sa úloha týka. Pregeneruj: `python scripts/build_indexes.py`.
 
-Línií: 17 (aktívnych 4, otvorených 12, uzavretých 1).
+Línií: 17 (aktívnych 3, otvorených 13, uzavretých 1).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Aktívna | 088 | 8.0 KiB | Elminster Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná. Na mieste Jantár… |
 | [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Nezvestná Vajra a mocenský prevrat v Hlbine | Aktívna | 088 | 57.2 KiB | Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania U Trollej lebky s Vajrou a ďalšími predstaviteľmi od… |
-| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Aktívna | 088 | 17.5 KiB | Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania, na ktorom Kalten predstavil plán vydať sa po stabil… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom a záchrana Svenda | Aktívna | 062 | 4.4 KiB | Družina v sedení 061 odovzdala Bronwyninu zmluvu Naneathe Suaril, predstavenej Domu mesiaca, a požiadala ju, … |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a možné oslabenie obrany Hlbiny | Otvorená | 054 | 11.4 KiB | Družina v sedení 046 našla Uriasa v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odvi… |
 | [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 071 | 2.2 KiB | Družina našla obchod vyplienený a jeho majiteľa Kasvina Čiernorukého mŕtveho. Telo odovzdala chrámu. Nie je z… |
@@ -21,6 +20,7 @@ Línií: 17 (aktívnych 4, otvorených 12, uzavretých 1).
 | [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a záchrana moci Čierneho prúta | Otvorená | 082 | 49.8 KiB | Družina sa v sedení 048 rozlúčila s Iggwilv a po deviatich kalendárnych dňoch v Háde sa vrátila do Hlbiny. Ku… |
 | [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 0.7 KiB | Cech prekladateľov odovzdal družine preklad obsahujúci slová „koleno“, „prach“, „lízať“ a „entropia“. Družina… |
 | [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Temnota postupujúca z východu | Otvorená | 088 | 8.2 KiB | V sedení 082 družina z veže Hlbinského hradu pozorovala, že stena temnoty sa priblížila k predmestiu. Na jej … |
+| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrakov osud v Podhorí | Otvorená | 088 | 19.4 KiB | Družina sa v Marpenoth 3rd, 1499 DR zúčastnila rokovania, na ktorom Kalten predstavil plán vydať sa po stabil… |
 | [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 056 | 5.1 KiB | Victoro v sedení 055 zahynul v rodinnej krypte po tom, čo na seba a družinu zoslal Plamenný úder. Družina zni… |
 | [thread-017](threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) | Sedmokráska a varovanie pred nebezpečenstvom | Otvorená | 080 | 6.3 KiB | V Marpenoth 5th, 1499 DR družina našla v Hlbinskom hrade Beatry, ktorú predtým spájala so Sedmokráskou. Po zo… |
 | [thread-018](threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) | Kaltenova záchrana a Keptolov nárok | Otvorená | 093 | 6.3 KiB | V Marpenoth 5th, 1499 DR sa uskutočnil polnočný obrad v Pokladnici hviezd. Keptolo a nehmotná postava rozpozn… |
