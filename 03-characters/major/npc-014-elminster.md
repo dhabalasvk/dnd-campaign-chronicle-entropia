@@ -76,6 +76,8 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - Prečo sa mu nepodarilo spojiť s Mordenkainenom?
 - Aký je jeho skutočný vzťah s Vajrou?
 
+- Marpenoth 6th, 1499 DR: Odovzdal družine zásoby lektvarov a zabezpečil pochodeň s Večným plameňom. Uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Zdroje
 
 - [006](../../01-source-sessions/006-10.02.2021-Mnohe_stretnutia.md)
