@@ -87,3 +87,11 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [048-14.05.2022-Vrele_uvitanie_v_Hlbine.md](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.
+
+
+## Aktualizácie – Marpenoth 6th, 1499 DR
+
+- **Gorim:** Pripravil si kúzla Synaptický šum a Jedovatá guľa; Vitaleho oživlé predmety vymenil za Oberonovu telekinézu.
+- **Kalten:** Počas predchádzajúcej noci pociťoval úzkosť a strach z tvorov noci a tieňov. Príčina nie je známa. Naviazal sa na Odznak hliadky Hlbiny a zrušil naviazanie na Plášť klamu.
+- **Tristan:** Rituálom si privolal Sovičku.
+- **Družina:** Členovia okrem Vrana dostali Odznaky hliadky Hlbiny. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
