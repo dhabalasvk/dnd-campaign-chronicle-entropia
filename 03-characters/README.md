@@ -82,6 +82,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-064 | Keptolo | important | Sedenie 071 | [Profil](./important/npc-064-keptolo.md) |
 | npc-065 | Kiaransalee | important | Sedenie 089 | [Profil](./important/npc-065-kiaransalee.md) |
 | npc-066 | Keresta Delvingstone | minor | Sedenie 093 (spomenutá) | [Profil](./minor/npc-066-keresta-delvingstone.md) |
+| npc-067 | Umbraxakar | minor | Sedenie 094 (spomenutý) | [Profil](./minor/npc-067-umbraxakar.md) |
 
 ## Pravidlá registra
 
