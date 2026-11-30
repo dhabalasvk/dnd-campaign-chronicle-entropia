@@ -4,10 +4,10 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 295 riadkov, 39 záznamov
+- `locations.md` - 302 riadkov, 40 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 447 riadkov, 48 záznamov
-- `lore.md` - 495 riadkov, 22 záznamov
+- `lore.md` - 497 riadkov, 22 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -36,7 +36,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Goristrov roh s neznámymi symbolmi | items.md | 197-206 | Odnesený družinou; ďalší stav neznámy |
 | Gunárova taverna | locations.md | 147-153 | Potvrdené |
 | Halagar | locations.md | 5-11 | Potvrdené |
-| Halasterove miestnosti, čistiaca čata a kóje | lore.md | 463-469 | Tvrdenie; výpovede zajatých goblinov a … |
+| Halasterove miestnosti, čistiaca čata a kóje | lore.md | 463-471 | Tvrdenie; výpovede zajatých goblinov a … |
 | Helm of Brilliance | items.md | 16-24 | Zničená |
 | História a významné udalosti | lore.md | 125-141 | Tvrdenie; historické udalosti podľa roz… |
 | Hlbina | locations.md | 32-38 | Potvrdené |
@@ -61,7 +61,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Lebka Balora | items.md | 61-69 | Podľa Uriamových slov sa nachádzala v Č… |
 | Lintirová tyč | items.md | 207-215 | Bez čarovnej moci; odovzdaná Maridom, p… |
 | Mapa Hlbinskej pokladnice | items.md | 374-382 | V držbe družiny; posledný známy stav po… |
-| Miestnosť s katafalkmi | locations.md | 289-295 | Potvrdené pozorovanie; presná poloha ne… |
+| Miestnosť s katafalkmi | locations.md | 296-302 | Potvrdené pozorovanie; presná poloha ne… |
 | Morská štvrť | locations.md | 174-181 | Potvrdené; existencia štvrte spomenutá;… |
 | Mramorová veža v mesačnom labyrinte | locations.md | 266-272 | Potvrdené; Pokladnica hviezd |
 | Myth Drannor | locations.md | 60-65 | Potvrdené ako miesto Gorimovej spomienky |
@@ -88,6 +88,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Prsteň ochrany | items.md | 280-288 | Družina ho našla u Victora; ďalší stav … |
 | Píšťalka v tvare orlej hlavy | items.md | 439-447 | V držbe družiny; posledným známym držit… |
 | Rajin plášť | items.md | 335-344 | V držbe Gorima. |
+| Riadiaca miestnosť (velín) | locations.md | 289-295 | Potvrdené; miestnosť navštívená družinou |
 | Rituál prenesenia Chrámu noci do Tieňopádu | lore.md | 427-433 | Tvrdenie; informácie pochádzajú z výpov… |
 | Rod Cassalanterovcov a historické väzby na rod Thannovcov | lore.md | 142-148 | Tvrdenie a Gorimove spomienky; časť inf… |
 | Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
@@ -108,7 +109,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 470-476 |  |
+| Súvisiace záznamy | lore.md | 472-478 |  |
 | Tajuplné tajomstvá | locations.md | 160-166 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 237-243 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 178-189 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -126,7 +127,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 477-495 | Potvrdené udalosti; konečný osud Keptol… |
+| Zdroje | lore.md | 479-497 | Potvrdené udalosti; konečný osud Keptol… |
 | Zlodejský cech | factions.md | 166-177 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
