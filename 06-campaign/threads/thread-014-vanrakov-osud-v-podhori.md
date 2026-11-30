@@ -36,6 +36,8 @@
 
 - **Súvisiace záznamy:** [Alathene Mesačný svit](../../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vanrak](../../03-characters/minor/npc-013-vanrak.md); [Vila mesačný svit](../../04-world/locations.md#vila-mesačný-svit); [Hlbinský hrad](../../04-world/locations.md#hlbinský-hrad); [Temný úsvit](../../04-world/factions.md#temný-úsvit)
 
+- V Marpenoth 6th, 1499 DR sa družina vypravila do Podhoria. V kobkách Hlbinského hradu našla ilúziou skryté kamenné dvere a začala zostup po schodisku za nimi. Cieľom výpravy zostáva Chrám noci, Vanrak a Halaster; zatiaľ sa s nimi nestretla. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 - **Zdroje:** [061](../../01-source-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [052](../../01-source-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md); [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
 - [055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [057](../../01-source-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)

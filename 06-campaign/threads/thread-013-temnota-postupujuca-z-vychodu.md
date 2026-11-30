@@ -28,4 +28,6 @@
 
 - **Súvisiace záznamy:** [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 
+- V Marpenoth 6th, 1499 DR Gorim pozoroval, že stena temnoty sa k mestu nepribližovala a zdalo sa mu, že Hlbinu čoraz viac obkolesuje. Laeral potvrdila, že magické sondy nedokázali určiť jej charakter. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 - **Zdroje:** [060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [050](../../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [083](../../01-source-sessions/083-27.07.2023-Smer_palac.md); [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md); [086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md); [087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)

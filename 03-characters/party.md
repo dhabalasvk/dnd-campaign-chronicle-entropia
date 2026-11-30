@@ -14,6 +14,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Klan:** Podľa sedenia 027 Gorim po odchode z veže v Háde myslel na svoj mŕtvy klan; zápis neuvádza podrobnosti.
 - **Démonická podoba:** Gorim sa pomocou kúzla *True Polymorph* premieňa na démonickú bytosť označovanú ako „Marilith“. V tejto podobe bojoval v sedení 034 a v sedení 035 využil jej vrodenú schopnosť teleportácie.
 - **Poznámka k perspektíve:** Vety v prvej osobe sa vzťahujú na Gorimove činy, pozorovania, myšlienky a názory. Jeho domnienky sa nesmú zamieňať za potvrdené fakty.
+- **Kúzla – Marpenoth 6th, 1499 DR:** Pripravil si Synaptický šum a Jedovatú guľu; Vitaleho oživlé predmety vymenil za Oberonovu telekinézu. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
 ## Kalten
 - **Marpenoth 5th, 1499 DR – zmeny po rituáli:** Po rituáli mu zostala chladná pokožka a nevrátil sa mu tieň, ktorý stratil v Barovii. Staré zranenia a jazvy zmizli; na mieste, kde doňho prvýkrát vošiel pavúk, zostalo malé materské znamienko. [Sedenie 089](../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
@@ -31,6 +32,7 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Zmeny vzhľadu:** Po neúspešnom pokuse otvoriť bránu veže v sedení 058 mal tvár neprirodzene bledú a zjazvenú krátermi, pripomínajúcu povrch mesiaca. Zápis zároveň uvádza, že nevrhá tieň a jeho pokožka je chladná ako mŕtvola. Trvalosť zmeny tváre nie je známa. [Sedenie 058](../01-source-sessions/058-29.09.2022-Vo_vezi_Selune.md)
 
 - **Pavúčí sprievodca:** Po udalostiach v Keptolovom chráme sa Kaltenovi zavŕtal pod kožu na predlaktí malý pavúk, ktorého Keptolo ponúkol ako sprievodcu k povrchu. Kalten s ním dokáže mentálne komunikovať; v sedení 073 ho pavúk navigoval tunelmi a varoval pred pocitom akútneho nebezpečenstva. Keptolo tvrdil, že pavúk bude vnímať okolie Kaltenovými zmyslami; toto sa zatiaľ priamo nepotvrdilo. [Sedenia 072](../01-source-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md), [073](../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
+- **Marpenoth 6th, 1499 DR:** V predchádzajúcej noci pociťoval úzkosť a strach z tvorov noci a tieňov; príčina nie je známa. Naviazal sa na Odznak hliadky Hlbiny a zrušil naviazanie na Plášť klamu. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
 ## Gorim – prísaha proti Entropii
 
@@ -47,12 +49,14 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Sovička:** Tristan používal sovičku na prieskum a pozeral sa jej očami (sedenia 005, 017, 020, 038). V sedení 076 neviditeľný tiefling zabil sovičku magickým výbojom; Tristan sa o tom dozvedel prostredníctvom ich mentálneho spojenia.
 - **Spojenie s prírodou:** V sedení 031 splietol rituál Spojenie s prírodou, aby našiel budovy v okolí a správny smer.
 - **Kniha posilovania:** V sedení 027 si vypýtal od Simulacra Tashy povolenie vziať si knihu posilovania; pozri [register predmetov](../04-world/items.md#kniha-posilovania).
+- **Marpenoth 6th, 1499 DR:** Rituálom si privolal Sovičku. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
 ## Spoločné informácie
 
 - Gorim, Kalten a Tristan tvoria hráčsku družinu.
 - Kalten a Tristan pochádzajú z Asterionu, sveta s odlišným panteónom bohov.
 - Podrobnejšie osobné príbehy, ciele, schopnosti, vzťahy a inventár sa doplnia, keď ich zachytia ďalšie zápisy alebo ich používateľ výslovne potvrdí.
+- **Marpenoth 6th, 1499 DR:** Laeral odovzdala Gorimovi, Kaltenovi a Tristanovi Odznaky hliadky Hlbiny a udelila im hodnosť kapitánov Hlbinskej stráže a garde. Vran odznak nedostal. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
 ## Požehnania a neobvyklé dary
 

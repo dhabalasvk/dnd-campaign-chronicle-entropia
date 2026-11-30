@@ -67,6 +67,8 @@ Družina Elminstera vyslobodila z Agralakovej Prizmatickej steny. Po prebudení 
 - Elminster plánoval na večer Marpenoth 5th, 1499 DR verejné zhromaždenie na Kolbišti triumfu a po ňom poradu predstaviteľov mestských mocenských skupín. S Laeral chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. Prisľúbil jej vojenskú eskortu a dekrét udeľujúci mu plnú moc; družina tieto dokumenty a sprievod dostala. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Po zhromaždení na Kolbišti triumfu viedol večernú poradu o obrane Hlbiny. Nariadil posilniť stráže v paláci a hrade po správe o prieniku neznámej bytosti do mesta. Koordinoval rokovania s cechmi a chrámami a navrhol získať Halastera na stranu obrancov. Družine odporučil obrátiť sa na Tashu, ak by plán na záchranu Kaltena zlyhal. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
+- Marpenoth 6th, 1499 DR: Odovzdal družine zásoby lektvarov a zabezpečil pochodeň s Večným plameňom. Uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Otvorené otázky
 
 - Čo sa Elminsterovi podarilo zistiť o nepriateľovi?

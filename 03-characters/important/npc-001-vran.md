@@ -38,6 +38,10 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 **Neznámy** — V dostupných zápisoch nie je doložený priamy postoj; Vran sa s družinou rozlúčil.
 
+## Časová os
+
+- Marpenoth 6th, 1499 DR: Pripojil sa k družine na ceste do Podhoria a uzatváral skupinu pri zostupe do tajného vstupu v Hlbinskom hrade. Gorim voči nemu naďalej pociťuje nedôveru. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Otvorené otázky
 - Či sa Vran skutočne stretol so Shar, alebo sa za ňu vydávala Entropia, zostáva nejasné. Gorim vyslovil podozrenie na Entropiu; Alathene však na Vranovi cítila silný vplyv Shar. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 

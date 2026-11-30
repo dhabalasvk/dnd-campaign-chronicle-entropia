@@ -48,6 +48,8 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - **Marpenoth 5th, 1499 DR:** Elminster a Laeral plánovali verejné zhromaždenie na Kolbišti triumfu a následnú poradu predstaviteľov mestských mocenských skupín. Elminster chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Zúčastnila sa súkromného rozhovoru s družinou a večernej porady o obrane Hlbiny. Spolu s Elminsterom a Vajrou vyjadrila podporu družinou navrhnutému postupu pri riešení Kaltenovho stavu. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 
+- Marpenoth 6th, 1499 DR: Odovzdala členom družiny okrem Vrana Odznaky hliadky Hlbiny a udelila im hodnosť kapitánov Hlbinskej stráže a garde. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Otvorené otázky
 
 - Čo presne Laeral vie o vypustenej entite?

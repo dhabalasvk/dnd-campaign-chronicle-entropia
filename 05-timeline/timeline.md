@@ -28,6 +28,8 @@ Chronologický index udalostí vo svete Entropie. Časová os je rozdelená do s
 - [Marpenoth 4th, 1499 DR – vstup do podvodných tunelov Hlbinskej hory](dates/1499-marpenoth-04.md)
 - [Marpenoth 5th, 1499 DR – priechod cez barikádu, stretnutie s Dragomirom a Chrám Lolth](dates/1499-marpenoth-05.md)
 
+- [Marpenoth 6th, 1499 DR – príprava výpravy do Podhoria](dates/1499-marpenoth-06.md)
+
 ## Pravidlá
 
 - Každý dokument v `dates/` obsahuje udalosti jedného herného dátumu; všetky sedenia z toho dňa patria do rovnakého dokumentu.
