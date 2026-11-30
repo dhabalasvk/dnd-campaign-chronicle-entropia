@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa vrátil z výpravy za stenu temnoty. V sedení 089 družine vysvetlil, ako sa podľa vlastných slov dostal do kontaktu so Shar a akú úlohu mu zadala v Chráme noci. Počas polnočného obradu sa nezúčastnil; po jeho skončení sa pripojil k družine a uviedol, že počas rituálu na chvíľu pocítil slabosť. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
+- **Posledný známy stav:** V Marpenoth 6th, 1499 DR družina Vrana uzavrela do Silovej klietky na ôsmom stupni. Vran tvrdil, že sa napriek tomu dostane von a Shar vďaka nemu získa veľkú moc; následne sa pomocou Tieňového kroku pokúsil uniknúť, no pri poslednom pozorovaní bol stále uväznený a jeho pokus nebol úspešný. Jeho ďalší osud nie je známy. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 
 ## Opis
 
@@ -12,6 +12,8 @@ V starších dostupných zápisoch nebol jeho vzhľad bližšie opísaný.
 Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlastných slov teraz vidí omnoho lepšie v tme než vo svetle.
 
 ## Známe informácie
+
+- V sedení 095 sa Vran dôrazne dožadoval vstupu do Chrámu noci. Tvrdil, že musí zničiť Kerestinu odpadlícku činnosť a že za chrámovými bránami sa nachádza moc, ktorá definitívne zničí Entropiu. Kategoricky poprel, že by bol Rytierom noci, no jeho správanie a Kaltenovo Vnímanie božstva viedli družinu k obave, že ho Shar môže použiť ako nádobu pre svojho avatara. Ide o obavy a interpretácie družiny, nie potvrdenú identitu alebo zámer Shar. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - V sedení 089 tvrdil, že Shar ho po záchrane v ríši Entropie požiadala, aby vstúpil do Chrámu noci a „vyčistil ho od skazenosti“. Uviedol, že pri porušení ochrán Jantárového chrámu Mordenkainen hľadal materiály na stabilizáciu orbu a Vran podozrieval Patrinu zo zodpovednosti za zlyhanie ochrán. Od rozdelenia Mordenkainena nevidel. Ide o Vranove tvrdenia, nie o nezávisle potvrdené skutočnosti. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - V Halagare sa rozlúčil s družinou.
@@ -25,6 +27,8 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - Podľa jeho odhadu sa v ríši Entropie nachádzajú tisíce splodencov hviezd a Entropia sa pripravuje na blížiaci sa útok.
 
 ## Interakcie s družinou
+
+- V sedení 095 sa dostal do ostrého sporu s družinou, ktorá mu odmietla dovoliť vstup do Chrámu noci. Gorim ho následne uzavrel do Silovej klietky na ôsmom stupni; Vran sa pokúsil uniknúť Tieňovým krokom. Pri poslednom pozorovaní bol stále v klietke. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - V sedení 089 ponúkol pomoc pri Kaltenovom rituáli; jeho plán spočíval v tom, že by Keptola v prípade potreby fyzicky napadol. Alathene s jeho účasťou nesúhlasila pre obavu, že by Shar mohla prostredníctvom Vrana rituál sabotovať. Vran sa obradu nezúčastnil. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 Rozlúčil sa s družinou v Halagare.
@@ -36,11 +40,12 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 ## Postoj k družine
 
-**Neznámy** — V dostupných zápisoch nie je doložený priamy postoj; Vran sa s družinou rozlúčil.
+**Nedôverčivý** — V sedení 095 odmietal prijať obavy družiny, naliehal na vstup do chrámu a jeho presvedčenie, že ho tam čaká osud, vyvolalo konflikt. Hodnotenie vyjadruje jeho posledný doložený postoj, nie definitívne nepriateľstvo. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 
 ## Časová os
 
 - Marpenoth 6th, 1499 DR: Pripojil sa k družine na ceste do Podhoria a uzatváral skupinu pri zostupe do tajného vstupu v Hlbinskom hrade. Gorim voči nemu naďalej pociťuje nedôveru. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+- Marpenoth 6th, 1499 DR: Družina ho uzavrela do Silovej klietky na ôsmom stupni, keď sa pokúšal dostať do Chrámu noci. Vran sa pokúsil uniknúť Tieňovým krokom; pri poslednom pozorovaní zostával uväznený. Ďalší osud nie je známy. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 
 ## Otvorené otázky
 - Či sa Vran skutočne stretol so Shar, alebo sa za ňu vydávala Entropia, zostáva nejasné. Gorim vyslovil podozrenie na Entropiu; Alathene však na Vranovi cítila silný vplyv Shar. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
@@ -56,3 +61,4 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 
 - [001](../../01-source-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
