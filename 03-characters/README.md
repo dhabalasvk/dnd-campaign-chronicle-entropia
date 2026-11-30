@@ -79,6 +79,8 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-061 | Kara | important | Sedenie 075 | [Profil](./important/npc-061-kara.md) |
 | npc-062 | Solomon Bleskavec | minor | Sedenie 078 | [Profil](./minor/npc-062-solomon-bleskavec.md) |
 | npc-063 | Kelan | minor | Sedenie 079 | [Profil](./minor/npc-063-kelan.md) |
+| npc-064 | Keptolo | important | Sedenie 071 | [Profil](./important/npc-064-keptolo.md) |
+| npc-065 | Kiaransalee | important | Sedenie 089 | [Profil](./important/npc-065-kiaransalee.md) |
 
 ## Pravidlá registra
 
