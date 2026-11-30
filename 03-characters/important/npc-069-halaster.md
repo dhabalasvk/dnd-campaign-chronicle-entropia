@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Čiernoplášť (označenie použité v zápise)
 - **Prvý známy výskyt:** Sedenie 096 (socha)
-- **Posledný známy stav:** Družina zatiaľ Halastera osobne nestretla. V miestnosti s katafalkmi socha, ktorú Gorim považoval za Halasterovu, oznámila, že sa s ním družina stretne po príchode sluhov; skutočná prítomnosť Halastera ani totožnosť miesta nie sú potvrdené. [Sedenia 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+- **Posledný známy stav:** Družina zatiaľ Halastera osobne nestretla. V miestnosti s katafalkmi socha, ktorú Gorim považoval za Halasterovu, oznámila, že sa s ním družina stretne po príchode sluhov. V ďalšom kontakte hlas vychádzajúci zo sochy odpovedal na aktiváciu tlačidla a uviedol, že Kaltenova žiadosť o audienciu bude spracovaná; skutočná prítomnosť Halastera ani totožnosť hlasu nie sú potvrdené. [Sedenia 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
 
 ## Opis
 
