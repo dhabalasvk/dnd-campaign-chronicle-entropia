@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa vrátil z výpravy za stenu temnoty. Má bledú tvár a úplne čierne oči; tvrdí, že lepšie vidí v tme než na svetle. O svojom pobyte v ríši Entropie a dohode so Shar informoval družinu. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa vrátil z výpravy za stenu temnoty. V sedení 089 družine vysvetlil, ako sa podľa vlastných slov dostal do kontaktu so Shar a akú úlohu mu zadala v Chráme noci. Počas polnočného obradu sa nezúčastnil; po jeho skončení sa pripojil k družine a uviedol, že počas rituálu na chvíľu pocítil slabosť. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Opis
 
@@ -12,6 +12,7 @@ V starších dostupných zápisoch nebol jeho vzhľad bližšie opísaný.
 Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlastných slov teraz vidí omnoho lepšie v tme než vo svetle.
 
 ## Známe informácie
+- V sedení 089 tvrdil, že Shar ho po záchrane v ríši Entropie požiadala, aby vstúpil do Chrámu noci a „vyčistil ho od skazenosti“. Uviedol, že pri porušení ochrán Jantárového chrámu Mordenkainen hľadal materiály na stabilizáciu orbu a Vran podozrieval Patrinu zo zodpovednosti za zlyhanie ochrán. Od rozdelenia Mordenkainena nevidel. Ide o Vranove tvrdenia, nie o nezávisle potvrdené skutočnosti. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - V Halagare sa rozlúčil s družinou.
 - Rozhodol sa vydať po svojich do Jantárového chrámu.
@@ -24,6 +25,7 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - Podľa jeho odhadu sa v ríši Entropie nachádzajú tisíce splodencov hviezd a Entropia sa pripravuje na blížiaci sa útok.
 
 ## Interakcie s družinou
+- V sedení 089 ponúkol pomoc pri Kaltenovom rituáli; jeho plán spočíval v tom, že by Keptola v prípade potreby fyzicky napadol. Alathene s jeho účasťou nesúhlasila pre obavu, že by Shar mohla prostredníctvom Vrana rituál sabotovať. Vran sa obradu nezúčastnil. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 Rozlúčil sa s družinou v Halagare.
 V Marpenoth 5th, 1499 DR sa znovu stretol s Kaltenom a Tristanom, ktorí ho spoznali podľa hlasu. Družine rozpovedal o svojej výprave za stenu temnoty a o dohode so Shar. Družina sa dozvedela, že aj Vran chce zastaviť Entropiu a potrebuje sa dostať do Chrámu noci.
@@ -37,6 +39,7 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 **Neznámy** — V dostupných zápisoch nie je doložený priamy postoj; Vran sa s družinou rozlúčil.
 
 ## Otvorené otázky
+- Či sa Vran skutočne stretol so Shar, alebo sa za ňu vydávala Entropia, zostáva nejasné. Gorim vyslovil podozrenie na Entropiu; Alathene však na Vranovi cítila silný vplyv Shar. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - O akú entitu ide a čo presne Vran videl?
 - Aký bol presný priebeh Vranovej cesty po odchode smerom k Jantárovému chrámu?

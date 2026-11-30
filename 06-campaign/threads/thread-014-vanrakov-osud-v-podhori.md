@@ -12,6 +12,7 @@
   - Družina prisahala, že urobí všetko pre zastavenie avatara Shar, a plánuje cestu do Chrámu noci v Podhorí. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - **Tvrdenia a domnienky:**
+- Vran v sedení 089 uviedol, že Shar ho požiadala, aby vstúpil do Chrámu noci a očistil ho od skazenosti. Ide o jeho tvrdenie; Gorim má podozrenie, že sa za Shar mohla vydávať Entropia, no Alathene na Vranovi cítila silný vplyv Shar. Vran sa potrebuje dostať do Chrámu noci, no jeho skutočné poslanie a totožnosť bytosti, ktorá ho oslovila, zostávajú nejasné. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
   - Podľa Uriamovho rozprávania Vanrak, predok Alathene, pred približne 300 rokmi uctieval Shar a opakovane útočil na Hlbinu. Ide o Uriamovo podanie rodinnej histórie, nie o nezávisle overené skutočnosti. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
   Vajra v sedení 055 uviedla, že od Temného úsvitu zachytila informáciu o Plameni temnoty, údajnom dávno stratenom arcikňazovi Shar pôsobiacom v Hlbine. Gorim uvažoval, či by ním nemohol byť Vanrak; ide o jeho domnienku. [Sedenie 055](../../01-source-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)
@@ -28,7 +29,8 @@
 
 - Alathene v sedení 085 uviedla, že cíti rastúcu moc Rytiera temnoty. Zároveň oznámila, že agentov Shar videli na Slimačej ulici v Prístavnej štvrti ešte pred rozruchom, ktorý družina spôsobila v meste. Zápis nepotvrdzuje, že Rytier temnoty je Vanrak ani že agenti Shar sú spojení s Vanrakom. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - Po vyriešení Kaltenovho stavu sa vydať do Podhoria a pokúsiť sa nájsť Halastera; zároveň preveriť možnosť získať pomoc v Chráme noci. Družina zatiaľ neurčila, ako sa postaví k Alatheninej obave zo Shar. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
-- **Možné stopy / ďalšie kroky:** Družina v sedení 084 zvažovala Vanraka ako možného spojenca, ale nerozhodla sa pre cestu do Podhoria ani pre nadviazanie kontaktu. Naďalej platí plán preveriť jeho skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar. Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
+- **Možné stopy / ďalšie kroky:**
+ Družina v sedení 084 zvažovala Vanraka ako možného spojenca, ale nerozhodla sa pre cestu do Podhoria ani pre nadviazanie kontaktu. Naďalej platí plán preveriť jeho skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar. Vydať sa cez Hlbinský hrad do Podhoria a pokračovať k Chrámu noci na osemnástom obzore; preveriť Vanrakov skutočný osud a Alatheninu domnienku o jeho totožnosti s avatarom Shar.
 
 - **Otvorené otázky:** Aký bol Vanrakov skutočný osud? Kde sa nachádza alebo čo sa s ním stalo? Čo sa stalo s jeho nasledovníkmi a chrámom Shar?
 

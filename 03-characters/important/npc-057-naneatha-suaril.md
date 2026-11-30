@@ -4,13 +4,14 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 061
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR vyšetrila Kaltena a spolu s kňažkami Domu mesiaca dospela k záveru, že jeho stav súvisí s dotykom božstva. Podľa jej výkladu si Keptolo robí na Kaltena nárok na základe dohody o prijatí pavúka do tela. Odhadla, že bez zásahu mu zostáva 12 až 16 hodín; posilňujúce obrady by mohli získať najviac niekoľko dní, no šírenie nedokážu zastaviť ani zvrátiť. Podieľa sa na príprave polnočného obradu, ktorým sa Kalten pokúsi získať Seluninu priazeň. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR pripravila spolu s Alathene polnočný obrad v Pokladnici hviezd. Bola svedkom Kaltenovej smrti a jeho následného návratu k životu; po obrade sa podieľala na kontrole jeho tela. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Opis
 
 Staršia ľudská žena, ktorá pôsobila pevne a rozhodne. Je predstavenou Domu mesiaca v Hlbine.
 
 ## Známe informácie
+- V sedení 089 sa zúčastnila polnočného obradu, počas ktorého Kalten zomrel a následne sa vrátil k životu. Po obrade spolu s ostatnými kňažkami prezrela jeho telo; nenašla známky pavúčej nákazy, iba malé materské znamienko na mieste, kde doňho prvýkrát vošiel pavúk. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - Po tom, čo Gorim predstavil Žezlo štyroch mesiacov, Naneatha ho položila na oltár a predniesla modlitbu k Selune. Žezlo zažiarilo jasným modrým svetlom. Naneatha ho vrátila Gorimovi, pokľakla pred ním, označila ho za svojho pána a požiadala ho o príkazy. Dôvod jej konania nie je známy.
 - Naneatha družine ponúkla neobmedzenú pomoc. Družina ju informovala o Entropii a potrebe spojiť sily so Shar.
@@ -42,6 +43,8 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne. Je predstavenou Domu
 
 - **Marpenoth 5th, 1499 DR:** Prišla s Alathene do Vily mesačný svit a vyšetrila Kaltena. Uviedla, že parazity sa rozšírili mimo jeho ruky a že chlad spomalil ich šírenie. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Po ďalšom vyšetrení označila Kaltenov stav za následok dotyku božstva a vysvetlila svoj názor, že Keptolo si naňho robí nárok. Odhadla 12 až 16 hodín bez zásahu a najviac niekoľko dní pri posilňujúcich obradoch. Podieľa sa na príprave polnočného obradu so Selune. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
+
+- **Marpenoth 5th, 1499 DR:** Zúčastnila sa polnočného obradu, počas ktorého Kalten zomrel a následne sa vrátil k životu. Po obrade prezrela jeho telo a nezistila známky pavúčej nákazy; na mieste prvého vstupu pavúka zostalo malé materské znamienko. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Otvorené otázky
 

@@ -4,13 +4,14 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 007 (spomenutý)
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa stretol s družinou v zatvorenom Zívajúcom portáli, prijal pozvanie na večernú poradu v paláci a uviedol, že je v kontakte s Ulkoriou. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
+- **Posledný známy stav:** V Marpenoth 5th, 1499 DR sa zúčastnil večernej porady v Hlbinskom paláci. Odmietol spoločné akcie s vojskom a uviedol, že Červené šatky budú konať samostatne; súhlasil však, že bude sledovať možné sabotážne akcie Zlodejského cechu. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Opis
 
 Slávny dobrodruh a majiteľ Zívajúceho portálu v Hlbine. Podľa Gorimovho zápisu sa z Podhoria vrátil so značným majetkom a krčmu prevádzkuje už dvesto rokov.
 
 ## Známe informácie
+- Na porade v sedení 089 odmietol spoločné akcie Červených šatiek s vojskom a vyhlásil, že jeho skupina bude konať samostatne. Na žiadosť družiny súhlasil, že bude dávať pozor na možné sabotáže zo strany Zlodejského cechu. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 - Je človekom.
 - Jeho podnik je známy medzi dobrodruhmi a v jeho strede sa nachádza otvor vedúci do Podhoria.
@@ -38,6 +39,8 @@ Slávny dobrodruh a majiteľ Zívajúceho portálu v Hlbine. Podľa Gorimovho z�
 
 - **Marpenoth 5th, 1499 DR:** Zúčastnil sa rozhovoru s družinou v zatvorenom Zívajúcom portáli a prijal pozvanie na večernú poradu v paláci. Uviedol, že je v kontakte s Ulkoriou a môže jej poslať správu. [Sedenie 085](../../01-source-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md)
 - **Marpenoth 5th, 1499 DR:** Zúčastnil sa večernej porady v Hlbinskom paláci ako pozvaný hosť. [Sedenie 088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+
+- **Marpenoth 5th, 1499 DR:** Na porade odmietol spoločné operácie s vojskom; Červené šatky budú konať samostatne. Súhlasil so sledovaním možnej sabotáže zo strany Zlodejského cechu. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
 ## Otvorené otázky
 
