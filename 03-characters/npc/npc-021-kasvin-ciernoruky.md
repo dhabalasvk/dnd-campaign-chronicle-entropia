@@ -1,0 +1,34 @@
+# Kasvin Čiernoruký
+
+- **ID:** npc-021
+- **Kategória:** minor
+- **Skupina:** Staré záhady a jednorazové postavy
+- **Stav:** mŕtvy
+- **Rola:** Majiteľ Tajuplných tajomstiev, zavraždený gnóm
+- **Prvý výskyt:** Sedenie 010
+
+## Súhrn
+
+Mŕtvy; telo našla družina v sklade Tajuplných tajomstiev.
+
+## Opis
+
+Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafúknuté; všetky telesné otvory mal zapchaté.
+
+## Čo vieme
+
+- Podľa Zaryxa bol majiteľom obchodu Tajuplné tajomstvá.
+- Podľa Zaryxovho svedectva útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
+- Podľa Xanariovho tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval Xanariovu esenciu z dýky. Xanarius uviedol, že to bol test pred niečím väčším.
+- V jeho pracovni družina našla stránku, ktorú Gorim identifikoval ako súčasť Manuálu golemov.
+- Družina našla jeho telo v sklade obchodu a odniesla ho do Čiernoprútovej veže. S Kasvinom sa osobne nestretla.
+
+## Postoj k družine
+
+**Neznámy** – Kasvin zomrel predtým, ako ho družina spoznala.
+
+## Otvorené otázky
+
+- Kto ho zavraždil a čo útočníci hľadali (pozri [thread-004](../../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md))?
+
+  <sub>Zdroj: [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)</sub>

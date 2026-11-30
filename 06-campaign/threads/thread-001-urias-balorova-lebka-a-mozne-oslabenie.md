@@ -23,5 +23,5 @@
   - Kam démoni Uriasa odviedli a aký je jeho osud?
   - Aký bol vzťah Uriasa a Tashy a prečo sa rozišli?
   - Kto a prečo vybral ampulku z Balorovej lebky?
-- **Súvisiace záznamy:** [Urias](../../03-characters/major/npc-011-urias.md); [Uriam](../../03-characters/important/npc-003-uriam.md); [Vajra Safahr](../../03-characters/major/npc-010-vajra-safahr.md); [Tasha/Iggwilv](../../03-characters/major/npc-025-tasha-iggwylv.md); [Čierny prút](../../04-world/items.md#čierny-prút); [Kasvin Čiernoruký](../../03-characters/important/npc-021-kasvin-ciernoruky.md)
+- **Súvisiace záznamy:** [Urias](../../03-characters/npc/npc-011-urias.md); [Uriam](../../03-characters/npc/npc-003-uriam.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Tasha/Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md); [Čierny prút](../../04-world/items.md#čierny-prút); [Kasvin Čiernoruký](../../03-characters/npc/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** sedenia 009–012, 019–020, 027, 046–047, 052–054, 062, 067 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

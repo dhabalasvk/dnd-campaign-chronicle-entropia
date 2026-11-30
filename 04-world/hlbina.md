@@ -244,6 +244,6 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Podhorie
 
 - **Stav:** Tvrdenie; opis obzorov podľa Alathene
-- **Popis:** Rozsiahle podzemie pod Hlbinou. Vedie doň otvor v Zívajúcom portáli a tajná cesta z hradu. Podľa Alathene (061) sa na osemnástom obzore nachádzajú Vanrakova skaza a Chrám noci (údaj o 18. obzore potvrdil používateľ 28. 11. 2026). Pozri [Chrám noci](locations.md#chrám-noci).
+- **Popis:** Rozsiahle podzemie pod Hlbinou. Vedie doň otvor v Zívajúcom portáli a tajná cesta z hradu. Podľa Alathene (061) sa na osemnástom obzore nachádzajú Vanrakova skaza a Chrám noci. Pozri [Chrám noci](locations.md#chrám-noci).
 
   <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>

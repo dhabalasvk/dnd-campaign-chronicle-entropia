@@ -2,38 +2,34 @@
 
 - **ID:** npc-XXX
 - **Kategória:** major / important / minor
-- **Iné mená:**
-- **Prvý známy výskyt:**
-- **Posledný známy stav:**
+- **Skupina:** (jedna zo skupín v README.md)
+- **Stav:** živý / mŕtvy / zajatý / nezvestný / neznámy
+- **Rola:** niekoľko slov o tom, kto to je
+- **Iné mená:** (voliteľné; len skutočné alias)
+- **Prvý výskyt:** Sedenie NNN
+
+## Súhrn
+
+2 až 4 vety: posledný známy stav postavy a jej význam. (NNN)
 
 ## Opis
 
-Vzhľad, povaha a ďalšie charakteristiky výslovne uvedené v zápisoch.
+Vzhľad a povaha, len čo je výslovne v zápisoch. (NNN)
 
-## Známe informácie
+## Čo vieme
 
-Informácie dostupné hráčom alebo postavám. Tvrdenia NPC musia byť pripísané ich zdroju; domnienky postáv sa označujú ako domnienky.
+- Zistenia, ktoré nie sú v súhrne ani v priebehu. Tvrdenia NPC a domnienky postáv pripísať ich autorovi. (NNN)
 
-## Interakcie s družinou
+## Priebeh
 
-Dôležité stretnutia, rozhovory, konflikty a spolupráca.
-
-## Vzťahy a väzby
-
-Len vzťahy a prepojenia výslovne uvedené v zápisoch. Pri neistých väzbách uveď, kto ich predpokladá alebo tvrdí.
+- **Eleint 23rd, 1499 DR:** Stručná udalosť, v ktorej postava vystupuje (bez bojových detailov). (NNN)
 
 ## Postoj k družine
 
-Zaznamenaj aktuálny, zo zápisov doložený postoj NPC voči družine. Použi škálu: Spojenecký / Naklonený / Neutrálny / Nedôverčivý / Nepriateľský / Neznámy. Stručne uveď dôvod a zdroj; ak je postoj iba odhadom alebo je nejednoznačný, výslovne to označ. Pri zmene postoja aktualizuj záznam podľa posledného známeho stavu a zachovaj významný predchádzajúci vývoj v časovej osi.
-
-## Časová os
-
-Významné udalosti spojené s postavou v chronologickom poradí. Každá položka má dátum (alebo „Dátum neznámy“) a odkaz na zdrojové sedenie. Podrobné bojové sekvencie ani taktiky sa sem nezapisujú.
+**Neznámy** – dôvod a zdroj; ak ide o odhad, napíš to. (NNN)
 
 ## Otvorené otázky
 
-Nejasnosti, rozpory a informácie, ktoré zatiaľ nepoznáme.
+- Len otázky, ktoré sú po poslednom spracovanom sedení stále otvorené.
 
-## Zdroje
-
-- [Názov zdrojového sedenia](../../01-source-sessions/nazov-suboru.md)
+  <sub>Zdroj: [Sedenie NNN – Názov](../../02-corrected-sessions/NNN-DD.MM.YYYY-nazov.md)</sub>

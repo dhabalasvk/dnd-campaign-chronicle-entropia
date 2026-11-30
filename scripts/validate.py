@@ -64,7 +64,7 @@ def check_links():
                     warn("%s:%d anchor not found: %s" % (rel(p), no, target))
 
 
-STRICT_CORRECTED = ("04-world", "05-timeline", "06-campaign")   # folders whose source references must point to 02-corrected-sessions/
+STRICT_CORRECTED = ("03-characters", "04-world", "05-timeline", "06-campaign")   # folders whose source references must point to 02-corrected-sessions/
 # Other folders may cite either 01-source-sessions/ or 02-corrected-sessions/ until they are migrated;
 # add a folder name here when its records have been switched to 02-corrected-sessions/.
 
@@ -220,53 +220,136 @@ def check_git_base(base: str):
              % (len(eol_only), base, ", ".join(eol_only[:3])))
 
 
+NPC_TIERS = ("major", "important", "minor")
+NPC_STAV_MAX = 40
+
+
 def check_npcs():
+    """03-characters: profiles in npc/, register in README.md grouped by `Skupina`, one source line per profile."""
     chars = ROOT / "03-characters"
     reg = chars / "README.md"
+    npc_dir = chars / "npc"
+    if not npc_dir.exists():
+        return
+    known = set()
+    for folder in ("02-corrected-sessions", "01-source-sessions"):
+        fd = ROOT / folder
+        if fd.exists():
+            known |= {p.name[:3] for p in fd.glob("*.md")}
+    for tier in NPC_TIERS:
+        if (chars / tier).exists() and any((chars / tier).glob("npc-*.md")):
+            err("03-characters/%s/ still contains profiles; profiles live in 03-characters/npc/" % tier)
     files = {}
-    for cat in ("major", "important", "minor"):
-        for p in sorted((chars / cat).glob("*.md")) if (chars / cat).exists() else []:
-            m = NPC_FILE_RE.match(p.name)
-            if not m:
-                warn("%s does not match npc-NNN-slug.md" % rel(p))
-                continue
-            npc_id = m.group(1)
-            if npc_id in files:
-                err("duplicate NPC id %s: %s and %s" % (npc_id, rel(files[npc_id][0]), rel(p)))
-            files[npc_id] = (p, cat)
-            text = read(p)
-            idm = re.search(r"\*\*ID:\*\*\s*(npc-\d+)", text)
-            catm = re.search(r"\*\*Kategória:\*\*\s*(major|important|minor)", text, re.I)
-            if not idm:
-                warn("%s has no **ID:** field" % rel(p))
-            elif idm.group(1) != npc_id:
-                err("%s: ID field %s does not match filename" % (rel(p), idm.group(1)))
-            if catm and catm.group(1).lower() != cat:
-                err("%s: category %s does not match folder %s/" % (rel(p), catm.group(1), cat))
-            if "01-source-sessions/" not in text:
-                warn("%s has no link to a source session" % rel(p))
-            if "## Postoj k družine" not in text:
-                warn("%s has no 'Postoj k družine' section" % rel(p))
+    for p in sorted(npc_dir.glob("*.md")):
+        r = rel(p)
+        m = NPC_FILE_RE.match(p.name)
+        if not m:
+            warn("%s does not match npc-NNN-slug.md" % r)
+            continue
+        npc_id = m.group(2)
+        if npc_id in files:
+            err("duplicate NPC id npc-%s: %s and %s" % (npc_id, rel(files[npc_id]), r))
+        files[npc_id] = p
+        text = mask_fences(read(p))
+        lines = text.split("\n")
+        if not lines[0].startswith("# "):
+            err("%s must start with a '# ' title" % r)
+        meta = {}
+        for l in lines[1:]:
+            mm = re.match(r"^- \*\*([^*]+):\*\*\s*(.*)$", l)
+            if mm:
+                meta.setdefault(mm.group(1), mm.group(2).strip())
+            elif l.startswith("## "):
+                break
+        for f in ("ID", "Kategória", "Skupina", "Stav", "Rola"):
+            if not meta.get(f):
+                err("%s has no '- **%s:**' field" % (r, f))
+        if meta.get("ID") and meta["ID"] != "npc-" + npc_id:
+            err("%s: ID field %s does not match the filename" % (r, meta["ID"]))
+        if meta.get("Kategória") and meta["Kategória"] not in NPC_TIERS:
+            err("%s: Kategória must be major / important / minor" % r)
+        if len(meta.get("Rola", "")) > 110:
+            warn("%s: Rola is longer than 110 characters (it should be a few words)" % r)
+        if len(meta.get("Stav", "")) > NPC_STAV_MAX:
+            warn("%s: Stav is longer than %d characters" % (r, NPC_STAV_MAX))
+        heads = re.findall(r"(?m)^## (.*)$", text)
+        for need in ("Súhrn", "Postoj k družine"):
+            if need not in heads:
+                err("%s has no '## %s' section" % (r, need))
+        mp = re.search(r"(?ms)^## Postoj k družine\n(.*?)(?=^## |\n  <sub>Zdroj|\Z)", text)
+        if mp and not re.match(r"\s*\*\*(Spojenecký|Naklonený|Neutrálny|Nedôverčivý|Nepriateľský|Neznámy)\*\*", mp.group(1)):
+            err("%s: 'Postoj k družine' must start with **Spojenecký / Naklonený / Neutrálny / Nedôverčivý / Nepriateľský / Neznámy**" % r)
+        tag = [l for l in lines if l.startswith("  <sub>Zdroj:")]
+        if len(tag) != 1:
+            err("%s must end with exactly one source line '  <sub>Zdroj: ...</sub>' (has %d)" % (r, len(tag)))
+        else:
+            if lines[-1:] and not lines[-1].startswith("  <sub>Zdroj:") and any(x.strip() for x in lines[lines.index(tag[0]) + 1:]):
+                warn("%s: the source line should be the last line" % r)
+            nums = set(re.findall(r"Sedenie (\d{3}) –", tag[0]))
+            ml = re.match(r"^  <sub>Zdroj: sedenia ([\d, ]+) \(", tag[0])
+            if ml:
+                nums |= set(re.findall(r"\d{3}", ml.group(1)))
+            if not nums:
+                err("%s: the source line lists no sessions" % r)
+            for n in sorted(nums - known) if known else []:
+                err("%s: cites session %s which does not exist" % (r, n))
+        if re.search(r"\]\((?:\.\./)+01-source-sessions/", text):
+            err("%s links 01-source-sessions/ (cite sessions in parentheses and in the source line)" % r)
+        body_cites = set(re.findall(r"\((\d{3})(?:, \d{3})*\)", text))
+        if "Neznáme" == meta.get("Iné mená"):
+            warn("%s: 'Iné mená: Neznáme' - omit the field when there is no alias" % r)
+        META_BY_ID[npc_id] = meta
     if not reg.exists():
         err("03-characters/README.md (register) missing")
         return
     rtext = read(reg)
-    reg_ids = set(re.findall(r"\bnpc-\d{3,}\b", rtext))
-    for npc_id, (p, cat) in files.items():
+    rows = re.findall(r"(?m)^\| (npc-\d{3}) \| \[([^\]]*)\]\(npc/([^)]+)\) \| (major|important|minor) \| ([^|]*) \| ([^|]*) \|", rtext)
+    reg_ids = {}
+    for rid, rname, rfile, rtier, rstav, rrola in rows:
+        reg_ids[rid[4:]] = (rfile, rtier, rstav.strip(), rrola.strip())
+    for npc_id, p in files.items():
         if npc_id not in reg_ids:
-            err("%s is not in the NPC register" % rel(p))
-        elif ("%s/%s" % (cat, p.name)) not in urllib.parse.unquote(rtext):
-            warn("register does not link %s/%s (category or path may be out of sync)" % (cat, p.name))
-    for npc_id in sorted(reg_ids - set(files)):
-        warn("register mentions %s but no profile file exists" % npc_id)
+            err("%s is not in the NPC register (03-characters/README.md)" % rel(p))
+            continue
+        rfile, rtier, rstav, rrola = reg_ids[npc_id]
+        meta = META_BY_ID.get(npc_id, {})
+        if rfile != p.name:
+            err("register links %s but the profile is %s" % (rfile, p.name))
+        if meta.get("Kategória") and meta["Kategória"] != rtier:
+            err("%s: Kategória %s differs from the register (%s)" % (rel(p), meta["Kategória"], rtier))
+        if meta.get("Stav") and meta["Stav"] != rstav:
+            warn("%s: Stav differs from the register ('%s' vs '%s')" % (rel(p), meta["Stav"], rstav))
+        if meta.get("Rola") and meta["Rola"] != rrola:
+            warn("%s: Rola differs from the register" % rel(p))
+    for npc_id in sorted(set(reg_ids) - set(files)):
+        err("register lists npc-%s but no profile file exists" % npc_id)
+    groups = re.findall(r"(?m)^### (.+)$", rtext.split("## Register podľa skupín", 1)[-1].split("## Abecedný zoznam", 1)[0])
+    seen_in_group = {}
+    sect = rtext.split("## Register podľa skupín", 1)[-1].split("## Abecedný zoznam", 1)[0]
+    for gname, block in re.findall(r"(?ms)^### (.+?)\n(.*?)(?=^### |\Z)", sect):
+        for rid in re.findall(r"(?m)^\| (npc-\d{3}) \|", block):
+            seen_in_group.setdefault(rid[4:], []).append(gname.strip())
+    for npc_id, meta in META_BY_ID.items():
+        gs = seen_in_group.get(npc_id, [])
+        if len(gs) != 1:
+            err("npc-%s must be listed in exactly one register group (found %d)" % (npc_id, len(gs)))
+        elif meta.get("Skupina") and meta["Skupina"] != gs[0]:
+            err("npc-%s: Skupina '%s' differs from its register group '%s'" % (npc_id, meta["Skupina"], gs[0]))
+    alpha = set(re.findall(r"(?m)^\| [^|]+ \| (npc-\d{3}) \| [^|]+ \|$", rtext.split("## Abecedný zoznam", 1)[-1]))
+    for npc_id in files:
+        if "npc-" + npc_id not in alpha:
+            warn("npc-%s is missing in the alphabetical list of the register" % npc_id)
     for pname in ("gorim", "kalten", "tristan"):
         if re.search(r"npc-\d+-%s\b" % pname, rtext, re.I):
             err("player character %s appears in the NPC register" % pname)
     if files:
-        nums = sorted(int(i.split("-")[1]) for i in files)
+        nums = sorted(int(i) for i in files)
         gaps = sorted(set(range(1, nums[-1] + 1)) - set(nums))
         if gaps:
             warn("NPC id gaps (fine if ids were retired): %s" % ", ".join("npc-%03d" % g for g in gaps))
+
+
+META_BY_ID = {}
 
 
 TAG_RE = re.compile(

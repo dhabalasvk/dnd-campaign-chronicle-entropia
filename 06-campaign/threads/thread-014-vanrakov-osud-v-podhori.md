@@ -6,8 +6,8 @@
 - **Posledný známy stav:** Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran zničil onyxový trón. Či je Vanrak avatar Shar (Rytier noci), nie je potvrdené.
 - **Priebeh:**
   - 005: Podľa Uriama Vanrak, predok Alathene, pred približne 300 rokmi uctieval Shar a útočil na Hlbinu.
-  - 055–057: Vajra sprostredkovala informáciu o Plameni temnoty (údajne stratený arcikňaz Shar); Vajra spomenula Chrám noci, ktorý podľa nej Vanrak vypálil. Chrám noci je v Podhorí (potvrdené používateľom 28. 11. 2026).
-  - 060–061: Lorinth potvrdil, že Rytier noci je avatar Shar. Alathene opísala Podhorie: Vanrakova skaza a Chrám noci sú na 18. obzore (pôvodný údaj o 15. obzore je chybný; potvrdené používateľom 28. 11. 2026).
+  - 055–057: Vajra sprostredkovala informáciu o Plameni temnoty (údajne stratený arcikňaz Shar); Vajra spomenula Chrám noci, ktorý podľa nej Vanrak vypálil. Chrám noci je v Podhorí.
+  - 060–061: Lorinth potvrdil, že Rytier noci je avatar Shar. Alathene opísala Podhorie: Vanrakova skaza a Chrám noci sú na 18. obzore (pôvodný údaj o 15. obzore je chybný).
   - 085–089: Alathene cíti rastúcu moc Rytiera temnoty a pripomenula družine prísahu zastaviť avatara. Vran sa vrátil a povedal, že ho Shar požiadala očistiť Chrám noci.
   - 090–094: Družina s Vranom zostúpila do Podhoria, v Chráme noci porazila kultistov Shar a stretla veľkňažku Kerestu Delvingstone.
   - 095–098: Družina porazila tieňového draka Umbraxakara; Keresta sa obrátila proti Shar. Vran zničil onyxový trón a vrátil sa do normálneho stavu. Portia Dzuth bola vyslobodená.
@@ -24,5 +24,5 @@
   - Aký bol skutočný cieľ Kerestinho rituálu a prenesenia chrámu do Tieňopádu?
   - Existuje avatar Shar a kto je Rytier noci?
   - Aké spomienky sa Vranovi vrátia po oslobodení spod vplyvu Shar?
-- **Súvisiace záznamy:** [Vanrak](../../03-characters/minor/npc-013-vanrak.md); [Keresta Delvingstone](../../03-characters/minor/npc-066-keresta-delvingstone.md); [Umbraxakar](../../03-characters/minor/npc-067-umbraxakar.md); [Portia Dzuth](../../03-characters/minor/npc-068-portia-dzuth.md); [Alathene Mesačný svit](../../03-characters/important/npc-012-alathene-mesacny-svit.md); [Vran](../../03-characters/important/npc-001-vran.md); [Lorinth](../../03-characters/important/npc-030-lorinth.md)
+- **Súvisiace záznamy:** [Vanrak](../../03-characters/npc/npc-013-vanrak.md); [Keresta Delvingstone](../../03-characters/npc/npc-066-keresta-delvingstone.md); [Umbraxakar](../../03-characters/npc/npc-067-umbraxakar.md); [Portia Dzuth](../../03-characters/npc/npc-068-portia-dzuth.md); [Alathene Mesačný svit](../../03-characters/npc/npc-012-alathene-mesacny-svit.md); [Vran](../../03-characters/npc/npc-001-vran.md); [Lorinth](../../03-characters/npc/npc-030-lorinth.md)
 - **Zdroje:** sedenia 005, 055–057, 060–061, 085–098, 104 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

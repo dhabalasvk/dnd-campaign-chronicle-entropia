@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `hlbina.md` - 250 riadkov, 29 záznamov
 - `locations.md` - 91 riadkov, 10 záznamov
 - `factions.md` - 45 riadkov, 5 záznamov
-- `items.md` - 119 riadkov, 13 záznamov
+- `items.md` - 118 riadkov, 13 záznamov
 - `lore.md` - 122 riadkov, 13 záznamov
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
@@ -22,8 +22,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Chrám Lolth | Pod mestom | hlbina.md | 237-243 | Potvrdené; navštívené družinou |
 | Chrám noci | Podhorie a Halasterove priestory | locations.md | 73-80 | Potvrdené; preskúmaný len čiastočne |
 | Chrámy a svätyne | Miesta v meste | hlbina.md | 173-182 | Potvrdené |
-| Demonomicon | Artefakty hlavnej línie | items.md | 45-51 | Originál si prezrel Elminster; ďalšie u… |
-| Dráp Revenancera | Artefakty hlavnej línie | items.md | 36-44 | V držbe Iggwilv; ďalšie umiestnenie nez… |
+| Demonomicon | Artefakty hlavnej línie | items.md | 44-50 | Originál si prezrel Elminster; ďalšie u… |
+| Dráp Revenancera | Artefakty hlavnej línie | items.md | 36-43 | V držbe Iggwilv; ďalšie umiestnenie nez… |
 | Entropia, jej väzenie a Vojna krvi | Entropia a Tasha | lore.md | 35-43 | Tvrdenie; kozmologické údaje z rozpráva… |
 | Halagar a Brána dvoch bratov | Pred príchodom do Hlbiny | locations.md | 7-14 | Potvrdené |
 | Halasterova sústava | Podhorie a Halasterove priestory | locations.md | 81-91 | Potvrdené pozorovanie; poloha a povaha … |
@@ -38,13 +38,13 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Hád a Barovia | Svet, božstvá a mocnosti | lore.md | 14-20 | Tvrdenie; informácie od Elminstera a So… |
 | Illithidi a splodenci hviezd | Tvory a hrozby | lore.md | 100-106 | Tvrdenie; Lorinth a Gorim |
 | Jantárový chrám | Pred príchodom do Hlbiny | locations.md | 15-21 | Tvrdenie; poloha podľa Elminstera |
-| Kaltenov meč (Asperius) | Artefakty hlavnej línie | items.md | 52-59 | V držbe Kaltena |
+| Kaltenov meč (Asperius) | Artefakty hlavnej línie | items.md | 51-58 | V držbe Kaltena |
 | Kolbište triumfu | Miesta v meste | hlbina.md | 166-172 | Potvrdené |
 | Kubická brána | Artefakty hlavnej línie | items.md | 29-35 | Zničená; explodovala pred Čiernoprútovo… |
 | Kult uctievačov Krakena | Pôvodné a neznáme skupiny | factions.md | 22-28 | Tvrdenie; existencia kultu uvedená v zá… |
 | Linnormy a Hád | Tvory a hrozby | lore.md | 116-122 | Tvrdenie; Gorimove identifikácie |
 | Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 15-21 | Bez čarovnej moci; u Maridov Yomoda a G… |
-| Magické predmety získané v Hlbine a Podhorí | Predmety družiny | items.md | 96-107 | U družiny alebo jej členov; podrobnosti… |
+| Magické predmety získané v Hlbine a Podhorí | Predmety družiny | items.md | 95-106 | U družiny alebo jej členov; podrobnosti… |
 | Minulosť mesta | Správa, spoločnosť a obrana | hlbina.md | 60-68 | Tvrdenie; rozprávanie Vajry, Uriama a G… |
 | Morská štvrť, prístav a priekopa | Miesta v meste | hlbina.md | 200-206 | Tvrdenie; zmiznutia podľa Astris nie sú… |
 | Myth Eithné | Pred príchodom do Hlbiny | locations.md | 22-29 | Potvrdené miesto; charakteristika mesta… |
@@ -52,18 +52,18 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Neznáma veža v Háde | Hád | locations.md | 32-40 | Potvrdené; navštívená družinou; poloha,… |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina.md | 43-52 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina.md | 35-42 | Tvrdenie; Gorimovo pozorovanie |
-| Odznak hliadky Hlbiny | Predmety družiny | items.md | 89-95 | U Gorima, Kaltena a Tristana |
+| Odznak hliadky Hlbiny | Predmety družiny | items.md | 88-94 | U Gorima, Kaltena a Tristana |
 | Podhorie | Pod mestom | hlbina.md | 244-250 | Tvrdenie; opis obzorov podľa Alathene |
 | Podhorie | Podhorie a Halasterove priestory | locations.md | 66-72 | Tvrdenie; opis obzorov podľa Alathene |
 | Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina.md | 53-59 | Tvrdenie; Gorimov zápis a Ulkoria |
-| Predmety z Hádu a z podzemia | Predmety družiny | items.md | 108-119 | Rôzne; pozri jednotlivé položky |
-| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 62-72 | Rôzne; pozri jednotlivé položky |
+| Predmety z Hádu a z podzemia | Predmety družiny | items.md | 107-118 | Rôzne; pozri jednotlivé položky |
+| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 61-71 | Rôzne; pozri jednotlivé položky |
 | Pôvod Kaltena a Tristana | Svet, božstvá a mocnosti | lore.md | 7-13 | Tvrdenie; rozprávanie postáv |
 | Skupina z Podtemna | Skupiny z Hádu | factions.md | 39-45 | Potvrdené; existencia a stretnutia; pôv… |
 | Správa a mocenské pomery | Správa, spoločnosť a obrana | hlbina.md | 23-34 | Potvrdené; rozdelenie právomocí medzi j… |
 | Stoky pod Hlbinou | Pod mestom | hlbina.md | 223-229 | Potvrdené; rozsah neznámy |
 | Stratená nevinnosť | Hád | locations.md | 57-63 | Tvrdenie; uvádza ju iba Tok |
-| Strieborný prsteň z vraku Spelljammeru | Predmety družiny | items.md | 82-88 | U Tristana; zlaďovanie ukončené v seden… |
+| Strieborný prsteň z vraku Spelljammeru | Predmety družiny | items.md | 81-87 | U Tristana; zlaďovanie ukončené v seden… |
 | Tajuplné tajomstvá | Miesta v meste | hlbina.md | 193-199 | Potvrdené; osud majiteľa a obchodu nezn… |
 | Tasha, Iggwilv a Demonomicon | Entropia a Tasha | lore.md | 44-51 | Tvrdenie; informácie od Elminstera, Ľad… |
 | Tashina citadela | Hád | locations.md | 41-48 | Potvrdené; navštívená družinou; poloha … |
@@ -81,4 +81,4 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Čiernoprútova veža | Miesta v meste | hlbina.md | 138-144 | Potvrdené |
 | Čierny prút | Artefakty hlavnej línie | items.md | 7-14 | Obnovený; u Vajry Safahr |
 | Šedé ruky | Skupiny v meste | hlbina.md | 71-79 | Potvrdené; existencia a základné postav… |
-| Žezlo štyroch mesiacov | Predmety družiny | items.md | 75-81 | V držbe Gorima; Gorim sa naň naviazal |
+| Žezlo štyroch mesiacov | Predmety družiny | items.md | 74-80 | V držbe Gorima; Gorim sa naň naviazal |
