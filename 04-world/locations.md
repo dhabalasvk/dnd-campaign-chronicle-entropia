@@ -284,3 +284,11 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 - **Popis:** Družina sa sem dostala z Chrámu noci cez oválny portál so zrkadlovou plochou. Miesto malo podobu pokojnej záhrady s lesíkom, jazierkom, dvoma drevenými mostíkmi a altánkom. Pri vstupe stála socha starca, ktorého Gorim považoval za Halastera; socha prehovorila a oznámila, že audiencia sa pripravuje. Rastliny mali nezvyčajné podoby a farby, ryby v jazierku pripomínali nebezpečné hlbokomorské tvory. V altánku sa objavili dryády a najády, ktoré družine priniesli jedlo a nápoje. Gorim sa domnieval, že miesto vytvoril Halaster, no jeho presná povaha, poloha a vzťah k nemu nie sú potvrdené. [Sedenie 098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 - **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Staršie runy](lore.md#staršie-runy)
 - **Zdroje:** [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+
+## Miestnosť s katafalkmi
+
+- **Stav:** Potvrdené pozorovanie; presná poloha neznáma
+- **Popis:** Družina sa prebrala v tmavej, zanedbanej miestnosti bez dverí, s rozkladajúcimi sa telami, hromadami kostí, kamennými katafalkmi, krbom a sochou, ktorú Gorim považoval za Halastera. V strope a podlahe boli otvory, ktorými prechádzala železná reťaz. Pri päte sochy sa nachádzala ploška s dvoma tlačidlami a otvor lemovaný neznámymi runami. Na južnej stene bolo vyblednuté číslo 68. Koberec zobrazoval pevnosť s vežou na pozadí hory; Gorim sa domnieval, že ide o dávnu Halasterovu pevnosť, no totožnosť miesta nie je potvrdená. Jedinými zjavnými východmi boli otvory v strope a podlahe. [Sedenie 099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+- **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Záhrada za zrkadlovým portálom](#záhrada-za-zrkadlovým-portálom)
+- **Zdroje:** [099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
