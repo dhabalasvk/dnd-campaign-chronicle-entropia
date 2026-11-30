@@ -445,6 +445,21 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Záhrada za zrkadlovým portálom](locations.md#záhrada-za-zrkadlovým-portálom); [Halaster](../03-characters/important/npc-069-halaster.md)
 - **Zdroje:** [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
+
+## Vorvolaka
+
+- **Stav:** Tvrdenie; opis podľa Gorimových znalostí
+- **Popis:** Gorim identifikoval útočiace nemŕtve tvory ako Vorvolaky. Podľa jeho znalostí sa na ne po smrti premieňajú ľudia, ktorí za života konali veľmi zlé skutky, najmä vrahovia a násilníci; ich dušiam túto podobu dávajú arcidiabli Deviatich pekiel. Opísal ich ako krvilačné bytosti, ktoré pijú krv, regenerujú sa podobne ako upíri, šíria auru strachu, odolávajú mágii a útočia pazúrmi napustenými nekrotickou energiou, schopnými poškodiť aj ťažkú zbroj. Ide o Gorimove znalosti uvedené v zápise, nie o nezávisle overené všeobecné pravidlá. [Sedenie 099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+- **Súvisiace záznamy:** [Miestnosť s katafalkmi](locations.md#miestnosť-s-katafalkmi)
+- **Zdroje:** [099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+
+## Bezkosť
+
+- **Stav:** Tvrdenie; Kaltenovo rozprávanie
+- **Popis:** Po vyslobodení družiny Kalten opísal Bezkosť ako oživlú ľudskú kožu, ktorá sa vznášala nad každým z ich skutočných tiel. Keď sa Kalten pohol, tvory sa naňho vrhli a pokúšali sa naňho priľnúť a zadusiť ho. Podľa Kaltenovho rozprávania nemali veľkú výdrž a dokázal ich ľahko rozsekať. Gorim ich priamo nevidel; informácia pochádza z Kaltenovho opisu. [Sedenie 099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+- **Súvisiace záznamy:** [Miestnosť s katafalkmi](locations.md#miestnosť-s-katafalkmi)
+- **Zdroje:** [099](../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)

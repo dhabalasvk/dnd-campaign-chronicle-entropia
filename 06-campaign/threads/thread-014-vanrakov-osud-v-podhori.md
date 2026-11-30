@@ -6,7 +6,11 @@
 
 V sedení 098 družina opustila Chrám noci cez nový zrkadlový portál a ocitla sa v záhrade, kde očakáva audienciu u Halastera. Zápis nepriniesol nové informácie o Vanrakovom osude, ktorý zostáva neznámy. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
+V sedení 099 sa družina prebrala v miestnosti s katafalkmi a sochou pripisovanou Halasterovi. Socha oznámila, že sa družina stretne s Halasterom Mocným, keď prídu sluhovia. Družina porazila útočiace Vorvolaky a dve bytosti zložené z kostí; jedna Vorvolaka unikla otvorom v strope. Následne vyslobodila neznámeho starca, ktorý po prebudení zomrel. Družina preskúmala reťaz, otvory v strope a podlahe a ovládacie prvky pri soche; naďalej hľadá cestu ďalej. Halastera osobne nestretla. [Sedenie 099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+
 - **Potvrdené udalosti a poznatky:**
+  - V sedení 099 sa družina prebrala v miestnosti s katafalkmi. Socha pripisovaná Halasterovi oznámila, že sa s ním družina stretne po príchode sluhov. Družina porazila útočiace Vorvolaky a dve bytosti zložené z kostí; jedna Vorvolaka unikla otvorom v strope. Následne vyslobodila neznámeho starca, ktorý po prebudení zomrel. Preskúmala reťaz, otvory v strope a podlahe a ovládacie prvky pri soche; Halastera osobne nestretla. [Sedenie 099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+
   - V sedení 096 družina porazila Umbraxakara; po jeho smrti opadli tiene a ukázala sa podoba bronzového draka Iskrivca. Gorim ho považoval za Vanrakovho verného druha a najlepšieho priateľa, ide však o jeho interpretáciu. Keresta sa obrátila proti Shar, pomohla družine a po smrti Umbraxakara nad ním smútila; následne utiekla pred Kaltenovým slnečným svetlom. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
   - Vran dosadol na onyxový trón v kupole temnoty; trón sa roztrieštil a temnota zmizla. Vran sa oslobodil od predchádzajúceho nutkania, ospravedlnil sa a uviedol, že si nepamätá udalosti od vstupu do tunelov Hlbinského hradu. Družina za trónom objavila sochy Shar a Halastera. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
   - V sedení 097 družina preskúmala ďalšie časti Chrámu noci a našla otvorený ametystový sarkofág naplnený hlinou a maľbu kostlivého rytiera na chrbte Umbraxakara. Gorim sa domnieval, že by mohlo ísť o Vanrakov sarkofág, ale táto identifikácia ani jeho použitie nie sú potvrdené. V severozápadnej sieni našla šesť identických drevených sôch, ktoré podľa mithrilovej košele a rukoväti Sintilmornu identifikovala ako Vanraka. Ich pôvodné umiestnenie a účel zostávajú neznáme. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
@@ -29,6 +33,9 @@ V sedení 098 družina opustila Chrám noci cez nový zrkadlový portál a ocitl
   - Družina prisahala, že urobí všetko pre zastavenie avatara Shar, a plánuje cestu do Chrámu noci v Podhorí. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 - **Tvrdenia a domnienky:**
+
+- Gorim sa domnieval, že koberec v miestnosti s katafalkmi zobrazuje Hlbinskú horu a dávnu Halasterovu pevnosť, ktorú mal Halaster obývať pred presunom do Podhoria. Ide o jeho interpretáciu obrazu a histórie miesta; totožnosť pevnosti ani jej vzťah k miestnosti nie sú potvrdené. [Sedenie 099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
+
 
   - Keresta Delvingstone tvrdila, že Vanrak spáchal samovraždu vlastným Slnečným mečom, ktorý si vrazil do úst. Podľa nej ho k tomu dohnal smútok za otcom a pochybnosti o minulých rozhodnutiach. Jej výpoveď neuvádza, odkiaľ tieto informácie pozná, a nie je nezávisle overená. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
   - Keresta sa označila za upírku a veľkňažku Shar. Tvrdila, že sa dostala do dočasnej nemilosti Shar a pripravuje rituál na prenesenie Chrámu noci do Tieňopádu; pri rituáli sa podľa nej využívali spomienky Umbraxakara, ktorého označila za strážcu chrámu. Všetky tieto informácie pochádzajú z Kerestinej výpovede. [Sedenie 094](../../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)

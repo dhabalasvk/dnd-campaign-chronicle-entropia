@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Čiernoplášť (označenie použité v zápise)
 - **Prvý známy výskyt:** Sedenie 096 (socha)
-- **Posledný známy stav:** Družina zatiaľ nepozná jeho skutočné miesto pobytu ani to, či sa osobne nachádzal na miestach, kde prehovorila jeho socha. [Sedenia 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- **Posledný známy stav:** Družina zatiaľ Halastera osobne nestretla. V miestnosti s katafalkmi socha, ktorú Gorim považoval za Halasterovu, oznámila, že sa s ním družina stretne po príchode sluhov; skutočná prítomnosť Halastera ani totožnosť miesta nie sú potvrdené. [Sedenia 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
 
 ## Opis
 
@@ -16,7 +16,7 @@ V sedení 096 družina za onyxovým trónom v Chráme noci objavila vysokú soch
 
 ## Interakcie s družinou
 
-- Družina zatiaľ Halastera osobne nestretla. V sedení 098 komunikovala so sochou, ktorú Gorim identifikoval ako Halastera; socha oznámila, že audiencia sa pripravuje. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- Družina zatiaľ Halastera osobne nestretla. V sedení 098 komunikovala so sochou, ktorú Gorim identifikoval ako Halastera; socha oznámila, že audiencia sa pripravuje. V sedení 099 iná socha pripisovaná Halasterovi oznámila, že sa s ním družina stretne po príchode sluhov, a vyzvala ju, aby sa pripravila. [Sedenia 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
 
 ## Vzťahy a väzby
 
@@ -30,10 +30,12 @@ V sedení 096 družina za onyxovým trónom v Chráme noci objavila vysokú soch
 
 - **Marpenoth 6th, 1499 DR:** Družina v Chráme noci objavila sochu Halastera za onyxovým trónom. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - **Marpenoth 6th, 1499 DR:** Socha v záhrade za zrkadlovým portálom privítala družinu a oznámila, že audiencia sa pripravuje. Neskôr hlas pripisovaný Halasterovi a protikúzlo, ktoré sa podľa Gorimovho dojmu zdalo prichádzať od sochy, prerušili Tristanov rituál. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- **Marpenoth 7th, 1499 DR:** Socha v miestnosti s katafalkmi oznámila, že sa družina stretne s Halasterom Mocným, a vyzvala ju, aby sa pripravila a počkala na sluhov. Družina ho osobne nestretla. [Sedenie 099](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
 
 ## Otvorené otázky
 
 - Kde sa Halaster skutočne nachádza?
+- Kto sú sluhovia, ktorých príchod oznámila socha, a kedy sa uskutoční sľúbené stretnutie?
 - Bola socha v záhrade iba jeho magickým prejavom, alebo bol Halaster prítomný iným spôsobom?
 - Aký je účel portálu, záhrady a pripravovanej audiencie?
 - Aký postoj má Halaster k družine a či jej chce pomôcť proti Entropii?
@@ -42,3 +44,4 @@ V sedení 096 družina za onyxovým trónom v Chráme noci objavila vysokú soch
 
 - [Sedenie 096 – Plány Shar sú v troskách](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- [Sedenie 099 – Halasterova čakáreň](../../01-source-sessions/099-08.02.2024-Halasterova_cakaren.md)
