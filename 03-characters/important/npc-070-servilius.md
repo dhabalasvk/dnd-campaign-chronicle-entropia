@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** 
 - **Prvý známy výskyt:** Sedenie 100 (spomenutý zajatými goblinmi a hobgoblinmi)
-- **Posledný známy stav:** Po aktivácii bezpečnostných protokolov sa Servilius spolu s troma operátormi a troma gobliními čističmi ocitol v riadiacej miestnosti s družinou. Po zničení mechanických konštruktov sa vzdal bez odporu a odpovedal na otázky družiny. Tvrdil, že reštarty systému sú v poslednom čase časté, že po reštarte sa obnovujú monitory, silová klietka a teleporty a že jedna z úrovní vedie k jeho pánovi a bohu. Uviedol, že Halastera nikdy osobne nevidel a nemá k nemu priamy prístup. Následne zaviedol družinu do svojich komnát, kde sa začal prehrabávať vo svojich veciach. Jeho ďalší stav nie je známy. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
+- **Posledný známy stav:** Po aktivácii bezpečnostných protokolov sa Servilius spolu s troma operátormi a troma gobliními čističmi ocitol v riadiacej miestnosti s družinou. Po zničení mechanických konštruktov sa vzdal bez odporu a odpovedal na otázky družiny. Tvrdil, že reštarty systému sú v poslednom čase časté, že po reštarte sa obnovujú monitory, silová klietka a teleporty a že jedna z úrovní vedie k jeho pánovi a bohu. Uviedol, že Halastera nikdy osobne nevidel a nemá k nemu priamy prístup. Následne zaviedol družinu do svojich komnát, kde sa začal prehrabávať vo svojich veciach. Servilius vybral starú prilbu s citrínmi, ktorú spolu s ďalšími časťami plátovej zbroje uchovávali jeho predchodcovia ako vzácnosť; jej vlastnosti nepoznal. Družina prehľadala miestnosť a zbroj si odniesla na preskúmanie. Servilius zostal vo svojich komnatách; jeho ďalší stav nie je známy. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
 
 ## Opis
 
@@ -19,7 +19,7 @@ Podľa zajatých goblinov je Servilius mocný čarodej a ich vodca. Tvrdili, že
 
 ## Interakcie s družinou
 
-Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servilius ju držal za silovou bariérou, odmietal ju prepustiť a opakovane trval na čakaní v čakárni. Po tom, čo Gorim začal manipulovať s ovládacou konzolou, Servilius vyzval operátora na plný výkon systému a následne sa sám pokúšal ovládanie prevziať. Po zániku bariéry a spustení bezpečnostných protokolov sa družina vybrala k Serviliovi. Po porážke mechanických konštruktov sa vzdal bez odporu a odpovedal na otázky družiny. Následne ju zaviedol do svojich komnát, kde sa začal prehrabávať vo svojich veciach. [Sedenia 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md), [102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
+Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servilius ju držal za silovou bariérou, odmietal ju prepustiť a opakovane trval na čakaní v čakárni. Po tom, čo Gorim začal manipulovať s ovládacou konzolou, Servilius vyzval operátora na plný výkon systému a následne sa sám pokúšal ovládanie prevziať. Po zániku bariéry a spustení bezpečnostných protokolov sa družina vybrala k Serviliovi. Po porážke mechanických konštruktov sa vzdal bez odporu a odpovedal na otázky družiny. Následne ju zaviedol do svojich komnát, kde sa začal prehrabávať vo svojich veciach. Servilius jej ukázal starú prilbu a ďalšie časti plátovej zbroje, ktoré sa podľa jeho slov dedili po generácie; ich magické vlastnosti nepoznal. Družina zbroj preskúmala a odniesla si ju. [Sedenia 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md), [102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
 
 ## Vzťahy a väzby
 
@@ -35,6 +35,7 @@ Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servi
 - **Marpenoth 7th, 1499 DR:** Družina sa so Serviliom prvýkrát stretla osobne v riadiacej miestnosti. Odmietol ju prepustiť, no po Gorimovom zásahu do konzoly vyzval operátora na plný výkon systému a následne sám prevzal ovládanie. Po zániku bariéry a spustení bezpečnostných protokolov sa družina vybrala k nemu; ďalší priebeh nie je známy. [Sedenie 101](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
 
 - **Marpenoth 7th, 1499 DR:** Po aktivácii bezpečnostných protokolov a porážke mechanických konštruktov sa vzdal družine bez odporu. Pri výsluchu opísal reštarty systému, prístupové portály a stav kójí; následne družinu zaviedol do svojich komnát. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
+- **Marpenoth 7th, 1499 DR:** V komnatách vybral starú prilbu s citrínmi a ďalšie časti plátovej zbroje, ktoré jeho predchodcovia uchovávali ako vzácnosť. Uviedol, že nepozná ich magické vlastnosti. Družina si zbroj odniesla na preskúmanie; Servilius zostal vo svojich komnatách. [Sedenie 103](../../01-source-sessions/103-19.10.2026-Tvorca.md)
 
 ## Otvorené otázky
 
@@ -49,3 +50,4 @@ Družina sa so Serviliom prvýkrát osobne stretla v riadiacej miestnosti. Servi
 - [Sedenie 100 – Čistiaca čata](../../01-source-sessions/100-06.01.2025-Cistiaca_cata.md)
 - [Sedenie 101 – Vyjednávanie so Serviliom](../../01-source-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)
 - [Sedenie 102 – Bezpečnostné protokoly spustené](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
+- [Sedenie 103 – Tvorca](../../01-source-sessions/103-19.10.2026-Tvorca.md)
