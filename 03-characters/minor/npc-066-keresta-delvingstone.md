@@ -6,7 +6,6 @@
 - **Prvý známy výskyt:** Sedenie 093 (spomenutá)
 - **Posledný známy stav:** V sedení 096 sa Keresta obrátila proti Shar a pomohla družine v boji proti Umbraxakarovi. Po jeho smrti nad ním smútila; keď Kalten použil slnečné svetlo, utiekla zo siene. Jej ďalšie miesto pobytu ani postoj k družine nie sú známe.
 
-- V sedení 096 sa Keresta obrátila proti Shar a pomohla družine v boji proti Umbraxakarovi. Jej žiarivá vlna zničila sedem slabších tieňov a zranila ďalšie štyri; neskôr poskytla ochranu Kaltenovi a Gorimovi. Po Umbraxakarovej smrti nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. Keď Kalten použil slnečné svetlo, Keresta utiekla; jej ďalšie miesto pobytu nie je známe. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Známe informácie
 
 - Portia Dzuth v sedení 097 uviedla, že ju Keresta držala pripútanú v miestnosti Chrámu noci niekoľko týždňov. Podľa Portie jej Keresta dovolila dávať krv a Portia ju považovala za priateľku; po tom, čo Kaltenova aura ochrany proti zmámeniu potlačila očarenie, Portia si uvedomila, že jej vzťah ku Kereste bol magicky ovplyvnený. Ide o Portiino svedectvo. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)

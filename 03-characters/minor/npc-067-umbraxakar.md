@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 094 (spomenutý); Sedenie 095 (spozorovaný)
-- **Posledný známy stav:** Družina ho v sedení 095 spozorovala v sieni Chrámu noci. Išlo o tieňového draka ležiaceho na vyvýšenom stupienku. Keď družinu zazrel, postavil sa a roztiahol krídla. Za ním sa nachádzal ovál ešte hlbšej temnoty. Družina usúdila, že ho drak stráži, no táto domnienka nebola potvrdená. K boju nedošlo.
+- **Posledný známy stav:** Družina ho v sedení 096 porazila. Po jeho smrti opadli tiene a ukázala sa podoba bronzového draka Iskrivca. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 ## Známe informácie
 
@@ -29,8 +29,9 @@ Družina ho v sedení 096 porazila v boji. Po jeho smrti opadli tiene a ukázala
 
 **Nepriateľský** — V sedení 096 zaútočil na družinu a bojoval proti nej až do svojej smrti. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
-- **Marpenoth 6th, 1499 DR:** Umbraxakar zaútočil na družinu a bol v boji porazený. Po jeho smrti opadli tiene a ukázala sa podoba bronzového draka Iskrivca. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 ## Časová os
+
+- **Marpenoth 6th, 1499 DR:** Umbraxakar zaútočil na družinu a bol v boji porazený. Po jeho smrti opadli tiene a ukázala sa podoba bronzového draka Iskrivca. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
 - **Marpenoth 6th, 1499 DR:** Družina ho prvýkrát osobne spozorovala v sieni Chrámu noci. Ležal na vyvýšenom stupienku; po jej príchode sa postavil a roztiahol krídla. Za ním sa nachádzal ovál temnoty, ktorý družina považovala za možný objekt jeho stráženia. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 
