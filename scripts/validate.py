@@ -27,7 +27,7 @@ SRC = ROOT / "01-source-sessions"
 COR = ROOT / "02-corrected-sessions"
 MANIFEST = ROOT / "00-project" / "source-manifest.sha256"
 NPC_FILE_RE = re.compile(r"^(npc-(\d{3,}))-.+\.md$")
-DATE_FILE_RE = re.compile(r"^\d{3,4}-[a-z]+-\d{1,2}\.md$")
+DATE_FILE_RE = re.compile(r"^\d{3,4}-(?:[a-z]+-\d{1,2}|[a-z]+)\.md$")   # 1499-eleint-25.md or a festival day such as 1499-highharvestide.md
 
 errors, warnings = [], []
 err = lambda m: errors.append(m)
@@ -64,12 +64,21 @@ def check_links():
                     warn("%s:%d anchor not found: %s" % (rel(p), no, target))
 
 
+STRICT_CORRECTED = ("05-timeline",)   # folders whose source references must point to 02-corrected-sessions/
+# Other folders may cite either 01-source-sessions/ or 02-corrected-sessions/ until they are migrated;
+# add a folder name here when its records have been switched to 02-corrected-sessions/.
+
+
 def check_source_links():
-    """Evidence links must point to 01-source-sessions, not to corrected copies."""
-    for p in md_files(exclude_top=("00-project", "01-source-sessions", "02-corrected-sessions")):
+    """Source references: strict folders cite 02-corrected-sessions/, the others may cite either."""
+    for p in md_files(exclude_top=("00-project", "01-source-sessions", "02-corrected-sessions", "scripts")):
+        top = rel(p).split("/")[0]
+        if top not in STRICT_CORRECTED:
+            continue
         for no, target in links(read(p)):
-            if "02-corrected-sessions/" in urllib.parse.unquote(target):
-                err("%s:%d source reference points to a corrected copy: %s" % (rel(p), no, target))
+            if "01-source-sessions/" in urllib.parse.unquote(target):
+                err("%s:%d points to 01-source-sessions/, but %s/ cites 02-corrected-sessions/: %s"
+                    % (rel(p), no, top, target))
 
 
 def check_sessions():
@@ -260,31 +269,115 @@ def check_npcs():
             warn("NPC id gaps (fine if ids were retired): %s" % ", ".join("npc-%03d" % g for g in gaps))
 
 
+TAG_RE = re.compile(
+    r"^  <sub>Zdroj: \[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./\.\./02-corrected-sessions/((?:[^()\s]|\([^()]*\))+\.md)\)(?:;[^\n]*?)?</sub>$")
+DAY_SESSIONS = {}      # date document stem -> list of session numbers (filled by check_timeline)
+
+
 def check_timeline():
     tl = ROOT / "05-timeline"
     idx = tl / "timeline.md"
     dates = tl / "dates"
+    DAY_SESSIONS.clear()
     if not dates.exists():
         return
     names = sorted(p.name for p in dates.glob("*.md"))
     itext = urllib.parse.unquote(read(idx)) if idx.exists() else ""
     if not idx.exists():
         err("05-timeline/timeline.md missing")
+    index_titles = {f: re.sub(r"\s+", " ", t).strip() for t, f in re.findall(r"- \[([^\]\n]*)\]\(dates/([^)\n]+\.md)\)", itext)}
+    titles = {}
     for n in names:
+        r = "05-timeline/dates/%s" % n
         if n != "unknown.md" and not DATE_FILE_RE.match(n):
-            warn("05-timeline/dates/%s does not look like YYYY-month-DD.md" % n)
+            warn("%s does not look like YYYY-month-DD.md" % r)
         if idx.exists() and n not in itext:
-            err("timeline index does not link 05-timeline/dates/%s" % n)
-        text = read(dates / n)
-        if "01-source-sessions/" not in text:
-            warn("05-timeline/dates/%s has no source-session link" % n)
-        if "02-corrected-sessions/" in text:
-            err("05-timeline/dates/%s links a corrected copy" % n)
-        if re.search(r"\]\((?:\.\./)?(?:03-characters|04-world|01-source-sessions)/", text):
-            err("05-timeline/dates/%s uses a link without the required ../../ prefix" % n)
+            err("timeline index does not link %s" % r)
+        lines = read(dates / n).split("\n")
+        if not lines[0].startswith("## ") or any(l.startswith("#") for l in lines[1:]):
+            err("%s: the file must start with one '## ' heading and have no other headings" % r)
+        elif n in index_titles and lines[0][3:].strip() != index_titles[n]:
+            warn("%s: heading differs from its entry in timeline.md" % r)
+        pending, last, sessions = 0, None, []
+        for no, l in enumerate(lines[1:], 2):
+            if not l.strip():
+                continue
+            if l.startswith("- "):
+                pending += 1
+                if l.count("**") % 2:
+                    err("%s:%d unbalanced bold markers" % (r, no))
+                if re.search(r"\]\((?:\.\./)+0[134]-", l):
+                    err("%s:%d links to a character/world/source record inside a bullet (not used in date documents)" % (r, no))
+                continue
+            m = TAG_RE.match(l)
+            if not m:
+                err("%s:%d unexpected line (only '- ' bullets and '  <sub>Zdroj: [Sedenie NNN – Názov](../../02-corrected-sessions/…)</sub>' lines are allowed): %.70s" % (r, no, l))
+                continue
+            num, title, fname = m.group(1), m.group(2).strip(), m.group(3)
+            if not fname.startswith(num + "-"):
+                err("%s:%d source line says session %s but links %s" % (r, no, num, fname))
+            if lines[no - 2].strip():
+                warn("%s:%d source line should be preceded by one blank line" % (r, no))
+            if pending == 0:
+                err("%s:%d source line without bullets before it" % (r, no))
+            pending = 0
+            if last is not None and int(num) <= last:
+                err("%s:%d sessions must be in ascending order, each only once per day (%s after %03d)" % (r, no, num, last))
+            last = int(num)
+            sessions.append(num)
+            if num in titles and titles[num] != title:
+                err("%s:%d title of session %s differs from the one used elsewhere ('%s' vs '%s')" % (r, no, num, title, titles[num]))
+            titles.setdefault(num, title)
+        if pending:
+            err("%s: bullets at the end of the file have no source line" % r)
+        if not sessions:
+            err("%s: no source lines found" % r)
+        DAY_SESSIONS[n[:-3]] = sessions
     for m in re.finditer(r"dates/([\w\-.]+\.md)", itext):
         if m.group(1) not in names:
             err("timeline index links missing date file %s" % m.group(1))
+
+
+def check_short_timeline():
+    p = ROOT / "05-timeline" / "timeline-short.md"
+    if not p.exists():
+        if DAY_SESSIONS:
+            warn("05-timeline/timeline-short.md is missing (short version of the timeline)")
+        return
+    cur, cov = None, {}
+    for no, l in enumerate(read(p).split("\n"), 1):
+        m = re.match(r"^## \[[^\]\n]*\]\(dates/([^)\n]+)\.md\)", l)
+        if m:
+            cur = m.group(1)
+            cov[cur] = set()
+            if cur not in DAY_SESSIONS:
+                err("05-timeline/timeline-short.md:%d day '%s' has no date document" % (no, cur))
+        elif l.startswith("## "):
+            warn("05-timeline/timeline-short.md:%d heading without a link to its date document" % no)
+        elif l.startswith("- "):
+            if l.count("**") % 2:
+                err("05-timeline/timeline-short.md:%d unbalanced bold markers" % no)
+            m = re.search(r"\((\d{3})(?:–(\d{3}))?\)$", l)
+            if not m:
+                err("05-timeline/timeline-short.md:%d bullet must end with (NNN) or (NNN–NNN) - the sessions it summarizes" % no)
+            elif cur is None:
+                err("05-timeline/timeline-short.md:%d bullet before the first day heading" % no)
+            else:
+                a = int(m.group(1)); b = int(m.group(2) or a)
+                if b < a:
+                    err("05-timeline/timeline-short.md:%d session range is reversed" % no)
+                cov[cur].update("%03d" % x for x in range(a, b + 1))
+    for day, sessions in DAY_SESSIONS.items():
+        if day not in cov:
+            err("05-timeline/timeline-short.md has no section for day '%s'" % day)
+            continue
+        missing = [s for s in sessions if s not in cov[day]]
+        if missing:
+            err("05-timeline/timeline-short.md: session(s) %s of dates/%s.md are not covered; add a story-relevant bullet ending with (NNN)"
+                % (", ".join(missing), day))
+        extra = sorted(cov[day] - set(sessions))
+        if extra:
+            warn("05-timeline/timeline-short.md: day '%s' cites session(s) %s that are not in dates/%s.md" % (day, ", ".join(extra), day))
 
 
 def check_world_sources():
@@ -464,6 +557,7 @@ def main():
         check_git_base(a.git_base)
     check_npcs()
     check_timeline()
+    check_short_timeline()
     check_world_sources()
     check_threads()
     check_glossary()

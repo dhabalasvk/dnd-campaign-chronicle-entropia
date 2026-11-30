@@ -6,6 +6,8 @@ Writes:
                            (file, line range, evidence status)
     06-campaign/INDEX.md   one line per thread file in 06-campaign/threads/
                            (id, status, highest session cited in Zdroje, size, current state)
+    05-timeline/SESSIONS.md one line per session: title, real-world date, in-world day(s) (from the source lines of
+                           the date documents) and a link to the corrected session. Read it with grep, not in full.
 
 Usage:
     python scripts/build_indexes.py          # write the indexes
@@ -121,12 +123,48 @@ def campaign_index() -> str:
     return "\n".join(out) + "\n"
 
 
+TAG = re.compile(r"^  <sub>Zdroj: \[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./\.\./02-corrected-sessions/((?:[^()\s]|\([^()]*\))+\.md)\)")
+
+
+def sessions_index() -> str:
+    dates = ROOT / "05-timeline" / "dates"
+    info = {}
+    for p in sorted(dates.glob("*.md")) if dates.exists() else []:
+        lines = read(p).split("\n")
+        label = lines[0][3:].split(" – ")[0].strip() if lines and lines[0].startswith("## ") else p.stem
+        for l in lines:
+            m = TAG.match(l)
+            if m:
+                e = info.setdefault(m.group(1), {"title": m.group(2).strip(), "file": m.group(3), "days": []})
+                if (p.stem, label) not in e["days"]:
+                    e["days"].append((p.stem, label))
+    corr = ROOT / "02-corrected-sessions"
+    for p in sorted(corr.glob("*.md")) if corr.exists() else []:
+        m = re.match(r"^(\d{3})-", p.name)
+        if m and m.group(1) not in info:
+            info[m.group(1)] = {"title": p.stem[4:].replace("_", " "), "file": p.name, "days": []}
+    out = [HEADER, "# Zoznam sedení\n",
+           "Jeden riadok na sedenie: názov (odkaz na opravený zápis), dátum sedenia a herný deň (odkaz na dátumový dokument). "
+           "Generovaný z `05-timeline/dates/`; číta sa cez `grep`, nie celý. Pregeneruj: `python scripts/build_indexes.py`.\n"]
+    n_without = sum(1 for e in info.values() if not e["days"])
+    out.append("Sedení: %d; bez herného dňa v časovej osi: %d.\n" % (len(info), n_without))
+    out.append("| Sedenie | Názov | Dátum sedenia | Herný deň |\n|---|---|---|---|")
+    for num in sorted(info):
+        e = info[num]
+        dm = re.match(r"^\d{3}-(\d{2}\.\d{2}\.\d{4})-", e["file"])
+        days = ", ".join("[%s](dates/%s.md)" % (lab.replace("|", "/"), stem) for stem, lab in e["days"]) or "–"
+        out.append("| %s | [%s](../02-corrected-sessions/%s) | %s | %s |" % (
+            num, e["title"].replace("|", "/"), e["file"], dm.group(1) if dm else "?", days))
+    return "\n".join(out) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     targets = {ROOT / "04-world" / "INDEX.md": world_index(),
-               ROOT / "06-campaign" / "INDEX.md": campaign_index()}
+               ROOT / "06-campaign" / "INDEX.md": campaign_index(),
+               ROOT / "05-timeline" / "SESSIONS.md": sessions_index()}
     stale = 0
     for path, content in targets.items():
         if a.check:

@@ -1,7 +1,7 @@
 name: Kontrola kroniky
 
 # Spustí validate.py a session_diff.py na každom PR a výsledok vloží ako komentár.
-# Indexy (04-world/INDEX.md, 06-campaign/INDEX.md) vie pregenerovať sama; vypnutie: AUTO_FIX_INDEXES: "false".
+# Indexy (04-world/INDEX.md, 06-campaign/INDEX.md, 05-timeline/SESSIONS.md) vie pregenerovať sama; vypnutie: AUTO_FIX_INDEXES: "false".
 # Pozor: push z GITHUB_TOKEN nespúšťa ďalší beh workflowu. Ak máš v ochrane vetvy main povinné status checks,
 # nový commit s indexmi ich nebude mať. Vtedy nastav AUTO_FIX_INDEXES na "false" (CI potom pri zastaraných
 # indexoch len zlyhá a index pregeneruješ ručne).
@@ -50,7 +50,7 @@ jobs:
         id: idx
         run: |
           python scripts/build_indexes.py
-          PATHS="04-world/INDEX.md 06-campaign/INDEX.md"
+          PATHS="04-world/INDEX.md 06-campaign/INDEX.md 05-timeline/SESSIONS.md"
           if [ -n "$(git status --porcelain -- $PATHS)" ]; then
             if [ "$AUTO_FIX_INDEXES" = "true" ]; then
               git config user.name "github-actions[bot]"
