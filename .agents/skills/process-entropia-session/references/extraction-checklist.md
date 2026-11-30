@@ -19,7 +19,7 @@ If uncertain, keep the uncertainty or ask the user.
 - [ ] Searched existing records before creating any NPC, location, faction, item or lore entry
 - [ ] Uncertain identities kept separate; stable IDs preserved
 - [ ] Party members only in `party.md`
-- [ ] NPC category judged cumulatively; attitude from the scale, explicit vs. inferred stated, evidence cited
+- [ ] NPC: category judged cumulatively, one `Skupina`, `Stav` and `Rola` updated (profile and register row), attitude from the scale with reason, open questions re-checked, no fact repeated in two sections
 - [ ] Significant items: last known status and holder only when supported
 - [ ] Information about the city of Hlbina goes into `hlbina.md` (also the `Vývoj udalostí` table); outside-city places and groups into `locations.md` / `factions.md`; one source line per entry
 

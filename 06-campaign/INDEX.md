@@ -13,7 +13,7 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 | [thread-019](threads/thread-019-zariel-kociar-a-haruman.md) | Zariel, kočiar a Haruman | Otvorená | 106 | 1.9 KiB | Zariel (podľa Kaltenovho sprostredkovania, 040) ponúka légiu diablov výmenou za Dráp Revenancera. Dráp družina odovzdal… |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a moc Čierneho prúta | Uzavretá | 067 | 3.3 KiB | Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneh… |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Uzavretá | 012 | 1.3 KiB | Epizóda je súčasťou línie thread-001. Muž bol podľa družiny očarovaný Uriasom; jeho spomienky sa podľa zápisov neskúmal… |
-| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a Dráp Revenancera | Uzavretá | 048 | 4.8 KiB | Družina cez Kubickú bránu vstúpila do Tashinej veže (020), dohodla sa so Simulacrom Tashy (027), v hostinci Brechajúci … |
+| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a Dráp Revenancera | Uzavretá | 048 | 4.7 KiB | Družina cez Kubickú bránu vstúpila do Tashinej veže (020), dohodla sa so Simulacrom Tashy (027), v hostinci Brechajúci … |
 
 ## Entropia a jej služobníci
 
@@ -21,14 +21,14 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 |---|---|---|---|---|---|
 | [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Entropia, stena temnoty a obrana Hlbiny | Aktívna | 106 | 3.4 KiB | Hlbinu zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala Halasterov plán: falošná trhlina pri … |
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 105 | 2.9 KiB | Teleportácia je podľa Elminstera (023) takmer nemožná a na mieste Jantárového chrámu je podľa neho čierna sféra. Príčin… |
-| [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Agralak a Illithidi | Otvorená | 088 | 3.7 KiB | Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pa… |
+| [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Agralak a Illithidi | Otvorená | 088 | 3.6 KiB | Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pa… |
 
 ## Shar, Selune a Podhorie
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinth, Shadar-kai a tajomný zadávateľ | Aktívna | 106 | 2.2 KiB | Elminster oznámil (106), že Lorinth a jeho Shadar-kai sa stiahli; družina poverila Vrana, aby ich vyhľadal a požiadal o… |
-| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrak, Chrám noci a avatar Shar | Otvorená | 104 | 3.3 KiB | Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran… |
+| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrak, Chrám noci a avatar Shar | Otvorená | 104 | 3.2 KiB | Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran… |
 | [thread-018](threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) | Kaltenova záchrana a Keptolov nárok | Otvorená | 093 | 2.5 KiB | Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý … |
 
 ## Vláda a spiklenci v Hlbine

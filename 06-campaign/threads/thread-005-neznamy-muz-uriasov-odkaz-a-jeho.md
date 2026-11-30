@@ -12,5 +12,5 @@
 - **Nevyriešené:**
   - Kto je muž a kde presne pracuje?
   - Čo obsahujú jeho spomienky a čo Urias po dvoch dňoch očakával?
-- **Súvisiace záznamy:** [Urias](../../03-characters/major/npc-011-urias.md)
+- **Súvisiace záznamy:** [Urias](../../03-characters/npc/npc-011-urias.md)
 - **Zdroje:** sedenia 011–012 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

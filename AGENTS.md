@@ -32,7 +32,7 @@ Do not read the whole repository or all of `00-project/`. Load only what the rou
 | Task | Read |
 |---|---|
 | Process / correct / structure a session | skill `process-entropia-session` (`.agents/skills/process-entropia-session/SKILL.md`); it names the further files |
-| Create or edit an NPC | `00-project/format-npc.md`, `03-characters/README.md` (register), `03-characters/TEMPLATE.md` |
+| Create or edit an NPC | `00-project/format-npc.md`, the matching profile in `03-characters/npc/` (find it with `grep` in the register `03-characters/README.md`) and `TEMPLATE.md` for a new one |
 | Hlbina (city), locations, factions, items, lore, party | `00-project/format-world.md`, the matching `04-world/INDEX.md` entry and only the affected block; anything about the city goes to `hlbina.md` |
 | Timeline, date documents, active threads | `00-project/format-timeline.md`, `05-timeline/timeline.md`, `SESSIONS.md` (grep), the affected date document and the same day in `timeline-short.md`, `06-campaign/INDEX.md` and only the affected thread files |
 | Branch, commit, pull request, merge | `00-project/git-workflow.md` |

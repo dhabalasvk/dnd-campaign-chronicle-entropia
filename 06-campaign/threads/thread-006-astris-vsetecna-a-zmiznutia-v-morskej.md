@@ -16,5 +16,5 @@
 - **Nevyriešené:**
   - Čo sa stalo s Astris po odovzdaní Zlodejskému cechu?
   - Došlo k zmiznutiam v Morskej štvrti, o ktorých hovorila?
-- **Súvisiace záznamy:** [Astris Všetečná](../../03-characters/minor/npc-024-astris-vsetecna.md); [Morská štvrť](../../04-world/hlbina.md#morská-štvrť-prístav-a-priekopa); [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Zlodejský cech](../../04-world/hlbina.md#zlodejský-cech)
+- **Súvisiace záznamy:** [Astris Všetečná](../../03-characters/npc/npc-024-astris-vsetecna.md); [Morská štvrť](../../04-world/hlbina.md#morská-štvrť-prístav-a-priekopa); [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Zlodejský cech](../../04-world/hlbina.md#zlodejský-cech)
 - **Zdroje:** sedenia 011–012, 049–050, 063–064 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

@@ -91,7 +91,7 @@ Already-processed session (a corrected copy exists): compare the complete source
 | `00-project/` | instructions, rules, formats |
 | `01-source-sessions/` | immutable originals |
 | `02-corrected-sessions/` | language-corrected copies |
-| `03-characters/` | NPC profiles in `major/`, `important/`, `minor/`; register `README.md`; `TEMPLATE.md`; `party.md` (player characters) |
+| `03-characters/` | NPC profiles in `npc/` (category is a field), register `README.md` (grouped by theme), `TEMPLATE.md`, `party.md` (player characters) |
 | `04-world/` | `hlbina.md` (everything about the city, incl. high-level development of events), `locations.md` (places outside Hlbina), `factions.md` (groups outside Hlbina), `items.md`, `lore.md`; `INDEX.md` (generated) |
 | `05-timeline/` | `timeline.md` (index), `dates/` (one file per in-world day, detailed), `timeline-short.md` (short story version), `SESSIONS.md` (generated session list) |
 | `06-campaign/` | `active-threads.md` (entry page, maintenance rules), `INDEX.md` (generated), `threads/thread-NNN-*.md` (one file per thread) |

@@ -4,7 +4,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 
 ## [Dátum neznámy](dates/unknown.md) – pred začiatkom kampane
 
-- **Gorim** bol približne tisíc rokov väznený v Halagare kúzlom *Uväznenie*. Družina ho vyslobodila a porazila **Uriasa**, otca **Uriama**, ktorý unikol (údaje od používateľa). Teleportácia z Halagaru zlyhala; postavy sa ocitli na neznámom mieste, napadli ich nepriateľské tvory. (001)
+- **Gorim** bol približne tisíc rokov väznený v Halagare kúzlom *Uväznenie*. Družina ho vyslobodila a porazila **Uriasa**, otca **Uriama**, ktorý unikol. Teleportácia z Halagaru zlyhala; postavy sa ocitli na neznámom mieste, napadli ich nepriateľské tvory. (001)
 
 ## [Eleint 18th, 1499 DR](dates/1499-eleint-18.md) – Myth Eithné
 

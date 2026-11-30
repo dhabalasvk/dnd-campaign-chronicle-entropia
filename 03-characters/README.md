@@ -1,100 +1,225 @@
 # Register postáv – Entropia
 
-Tento súbor je centrálnym registrom NPC. Hráčske postavy Gorim, Kalten a Tristan majú samostatný záznam v [prehľade družiny](party.md) a nie sú súčasťou registra NPC.
-
-Informácie sa zaznamenávajú výhradne na základe dostupných zápisov. Neznáme informácie sa nedopĺňajú odhadom.
+Centrálny register NPC. Hráčske postavy Gorim, Kalten a Tristan sú v [prehľade družiny](party.md) a v registri nie sú. Profily sú v priečinku `npc/` (`npc-NNN-meno.md`); ID je stabilné a nikdy sa nemení ani nepoužije znova. Informácie vychádzajú výhradne zo zápisov; neznáme údaje sa nedopĺňajú odhadom.
 
 ## Kategórie
 
-- **Major:** Významné postavy s opakovaným výskytom alebo zásadným vplyvom na udalosti kampane.
-- **Important:** Postavy s dôležitou úlohou v konkrétnych udalostiach alebo príbehových líniách.
-- **Minor:** Vedľajšie postavy, ktoré sa objavili v zápisoch, ale zatiaľ nemajú výraznejšiu úlohu.
+Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória` profilu (priečinok sa nemení). Posudzuje sa podľa kumulatívneho významu, nie podľa moci či titulu.
 
-Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID postavy sa pri zmene kategórie nemení.
+| Kategória | Kritérium |
+|---|---|
+| **major** | Postava, ktorá sa objavuje cez väčšinu kampane alebo rozhoduje o hlavných dejových líniách; bez nej by sa príbeh zmenil (zhruba 10+ sedení alebo zásadný vplyv na hlavnú líniu). |
+| **important** | Významná úloha v samostatnej dejovej línii alebo udalosti, opakované stretnutia (zhruba 3+ sedenia) alebo trvalý dopad na družinu. |
+| **minor** | Jednorazová alebo okrajová postava, zmienka alebo epizódny pomocník bez trvalého vplyvu. |
 
-## Register
+Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`). **Skupina** je tematická príslušnosť, jedna na postavu; nie je to frakcia ani vernosť.
 
-| ID | Meno | Kategória | Prvé známe vystúpenie | Súbor |
+## Register podľa skupín
+
+### Spoločníci a spojenci družiny
+
+| ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
-| npc-001 | Vran | important | Sedenie 001 | [Profil](./important/npc-001-vran.md) |
-| npc-002 | Bronwyn | important | Sedenie 001 | [Profil](./important/npc-002-bronwyn.md) |
-| npc-003 | Uriam | important | Sedenie 001 | [Profil](./important/npc-003-uriam.md) |
-| npc-004 | Beatry | minor | Sedenie 001 | [Profil](./minor/npc-004-beatry.md) |
-| npc-005 | Korith Isken | important | Sedenie 002 | [Profil](./important/npc-005-korith-isken.md) |
-| npc-006 | Kragan | minor | Sedenie 002 | [Profil](./minor/npc-006-kragan.md) |
-| npc-007 | Neznámy honosne odetý elf z Myth Eithné | minor | Sedenie 002 | [Profil](./minor/npc-007-neznamy-elf-z-myth-eithne.md) |
-| npc-008 | Liam | minor | Sedenie 003 | [Profil](./minor/npc-008-liam.md) |
-| npc-009 | Del | important | Sedenie 003 | [Profil](./important/npc-009-del.md) |
-| npc-010 | Vajra Safahr | major | Sedenie 003 | [Profil](./major/npc-010-vajra-safahr.md) |
-| npc-011 | Urias | major | Sedenie 004 (spomenutý) | [Profil](./major/npc-011-urias.md) |
-| npc-012 | Alathene Mesačný svit | important | Sedenie 004 | [Profil](./important/npc-012-alathene-mesacny-svit.md) |
-| npc-013 | Vanrak | minor | Sedenie 005 (spomenutý) | [Profil](./minor/npc-013-vanrak.md) |
-| npc-014 | Elminster | major | Sedenie 006 | [Profil](./major/npc-014-elminster.md) |
-| npc-015 | Laeral Striebroruká | major | Sedenie 006 | [Profil](./major/npc-015-laeral-striebroruka.md) |
-| npc-016 | Ulkoria Kameňodreň | important | Sedenie 006 (spomenutá) | [Profil](./important/npc-016-ulkoria-kamenodren.md) |
-| npc-017 | Samark | minor | Sedenie 007 (spomenutý) | [Profil](./minor/npc-017-samark.md) |
-| npc-018 | Durnan | minor | Sedenie 007 (spomenutý) | [Profil](./minor/npc-018-durnan.md) |
-| npc-019 | Stefen | minor | Sedenie 007 | [Profil](./minor/npc-019-stefen.md) |
-| npc-020 | Methrammar Aerasumeus | important | Sedenie 007 | [Profil](./important/npc-020-methrammar-aerasumeus.md) |
-| npc-021 | Kasvin Čiernoruký | important | Sedenie 010 | [Profil](./important/npc-021-kasvin-ciernoruky.md) |
-| npc-022 | Zaryx | minor | Sedenie 010 | [Profil](./minor/npc-022-zaryx.md) |
-| npc-023 | Xanarius | important | Sedenie 010 | [Profil](./important/npc-023-xanarius.md) |
-| npc-024 | Astris Všetečná | minor | Sedenie 011 | [Profil](./minor/npc-024-astris-vsetecna.md) |
-| npc-025 | Natasha aka Tasha aka Iggwilv | major | Sedenie 011 (spomenutá) | [Profil](./major/npc-025-tasha-iggwylv.md) |
-| npc-026 | Draven | minor | Sedenie 013 | [Profil](./minor/npc-026-draven.md) |
-| npc-027 | Dellov otec (meno neznáme) | important | Sedenie 013 | [Profil](./important/npc-027-dellov-otec.md) |
-| npc-028 | Kraken | minor | Sedenie 015 | [Profil](./minor/npc-028-kraken.md) |
-| npc-029 | Illina Draslen | important | Sedenie 017 | [Profil](./important/npc-029-illina-draslen.md) |
-| npc-030 | Lorinth | important | Sedenie 018 | [Profil](./important/npc-030-lorinth.md) |
-| npc-031 | Agralak | important | Sedenie 018 (spomenutý) | [Profil](./important/npc-031-agralak.md) |
-| npc-032 | Kansaldi Ohnivé oko (Billeas) | minor | Sedenie 018 (vtedy Billeas; meno zistené v sedení 070) | [Profil](./minor/npc-032-billeas.md) |
-| npc-033 | Sorikin | important | Sedenie 022 | [Profil](./important/npc-033-sorikin.md) |
-| npc-034 | Solar Admus | important | Sedenie 024 | [Profil](./important/npc-034-solar-admus.md) |
-| npc-035 | Ssazaram | important | Sedenie 025 | [Profil](./important/npc-035-ssazaram.md) |
-| npc-036 | Marilith (tvrdí, že je Aštarot) | important | Sedenie 026 | [Profil](./important/npc-036-marilith.md) |
-| npc-037 | Simulacrum Tashy | important | Sedenie 026 | [Profil](./important/npc-037-simulacrum-tashy.md) |
-| npc-038 | Svend Halfdanson | minor | Sedenie 030 | [Profil](./minor/npc-038-svend-halfdanson.md) |
-| npc-039 | Krásavec Tok | minor | Sedenie 031 | [Profil](./minor/npc-039-krasavec-tok.md) |
-| npc-040 | Aslaug | important | Sedenie 031 (spomenutá); Sedenie 032 (stretnutie) | [Profil](./important/npc-040-aslaug.md) |
-| npc-041 | Hendrik | minor | Sedenie 032 | [Profil](./minor/npc-041-hendrik.md) |
-| npc-042 | Haruman | important | Sedenie 033 | [Profil](./important/npc-042-haruman.md) |
-| npc-043 | Ruago Alendar | important | Sedenie 033 | [Profil](./important/npc-043-ruago-alendar.md) |
-| npc-044 | Zariel | important | Sedenie 032 (spomenutá) | [Profil](./important/npc-044-zariel.md) |
-| npc-045 | Krvavé vtelenie Kiaransalee | important | Sedenie 041 | [Profil](./important/npc-045-krvave-vtelenie-kiaransalee.md) |
-| npc-046 | Mualio, Osamelý lovec | minor | Sedenie 043 | [Profil](./minor/npc-046-mualio.md) |
-| npc-047 | Čiernonoc | minor | Sedenie 044 | [Profil](./minor/npc-047-ciernonoc.md) |
-| npc-048 | Ľadopád | important | Sedenie 044 (spozorovaný); Sedenie 045 (predstavil sa) | [Profil](./important/npc-048-ladopad.md) |
-| npc-049 | Neznáma elfská kňažka | important | Sedenie 045 | [Profil](./important/npc-049-nezname-elfske-knazstvo.md) |
-| npc-050 | Patrina Velikovna | important | Sedenie 048 (identifikovaná v sedení 049) | [Profil](./important/npc-050-patrina-velikovna.md) |
-| npc-051 | Corylus Thann | important | Sedenie 020 (spomenutý) | [Profil](./important/npc-051-corylus-thann.md) |
-| npc-052 | Victoro Cassalanter | important | Sedenie 051 (spomenutý); Sedenie 052 (stretnutie) | [Profil](./important/npc-052-victoro-cassalanter.md) |
-| npc-053 | Amalia | minor | Sedenie 051 (spomenutá); Sedenie 052 (stretnutie) | [Profil](./minor/npc-053-amalia.md) |
-| npc-054 | Oswaldo Cassalanter | minor | Sedenie 054 (spomenutý) | [Profil](./minor/npc-054-oswaldo-cassalanter.md) |
-| npc-055 | Caladorn Cassalanter | important | Sedenie 055 | [Profil](./important/npc-055-caladorn-cassalanter.md) |
-| npc-056 | Diana | minor | Sedenie 058 | [Profil](./minor/npc-056-diana.md) |
-| npc-057 | Naneatha Suaril | important | Sedenie 061 | [Profil](./important/npc-057-naneatha-suaril.md) |
-| npc-058 | Xanathar | important | Sedenie 063 | [Profil](./important/npc-058-xanathar.md) |
-| npc-059 | Arasta Davidovich | important | Sedenie 069 | [Profil](./important/npc-059-arasta-davidovich.md) |
-| npc-060 | Dragomir Silmar | important | Sedenie 074 | [Profil](./important/npc-060-dragomir-silmar.md) |
-| npc-061 | Kara | important | Sedenie 075 | [Profil](./important/npc-061-kara.md) |
-| npc-062 | Solomon Bleskavec | minor | Sedenie 078 | [Profil](./minor/npc-062-solomon-bleskavec.md) |
-| npc-063 | Kelan | minor | Sedenie 079 | [Profil](./minor/npc-063-kelan.md) |
-| npc-064 | Keptolo | important | Sedenie 071 | [Profil](./important/npc-064-keptolo.md) |
-| npc-065 | Kiaransalee | important | Sedenie 089 | [Profil](./important/npc-065-kiaransalee.md) |
-| npc-066 | Keresta Delvingstone | minor | Sedenie 093 (spomenutá) | [Profil](./minor/npc-066-keresta-delvingstone.md) |
-| npc-067 | Umbraxakar | minor | Sedenie 094 (spomenutý) | [Profil](./minor/npc-067-umbraxakar.md) |
-| npc-068 | Portia Dzuth | minor | Sedenie 097 | [Profil](./minor/npc-068-portia-dzuth.md) |
-| npc-069 | Halaster | important | Sedenie 096 (socha); Sedenie 098 (hlas zo sochy) | [Profil](./important/npc-069-halaster.md) |
-| npc-070 | Servilius | important | Sedenie 100 (spomenutý) | [Profil](./important/npc-070-servilius.md) |
+| npc-001 | [Vran](npc/npc-001-vran.md) | major | živý | Spoločník družiny; po pobyte v ríši Entropie pod vplyvom Shar |
+| npc-038 | [Svend Halfdanson](npc/npc-038-svend-halfdanson.md) | important | živý | Chlapec zachránený v osade, sprievodca družiny |
+| npc-040 | [Aslaug](npc/npc-040-aslaug.md) | important | živá | Búrková obryňa, spojenkyňa družiny |
+| npc-068 | [Portia Dzuth](npc/npc-068-portia-dzuth.md) | important | živá | Dobrodružka z Rashemen vyslobodená z Chrámu noci |
+| npc-046 | [Mualio, Osamelý lovec](npc/npc-046-mualio.md) | minor | živý | Goliáš, lovec cestujúci s družinou |
+
+### Vedenie a obrana Hlbiny
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-010 | [Vajra Safahr](npc/npc-010-vajra-safahr.md) | major | živá | Majsterka Čiernoprútovej veže, nositeľka Čierneho prúta |
+| npc-014 | [Elminster](npc/npc-014-elminster.md) | major | živý | Ochranca Hlbiny, spojenec družiny |
+| npc-015 | [Laeral Striebroruká](npc/npc-015-laeral-striebroruka.md) | major | živá | Vládkyňa Hlbiny |
+| npc-016 | [Ulkoria Kameňodreň](npc/npc-016-ulkoria-kamenodren.md) | important | živá | Šéfka Bedlivého rádu, Gorimova príbuzná |
+| npc-060 | [Dragomir Silmar](npc/npc-060-dragomir-silmar.md) | important | živý | Veliteľ vojakov Hlbiny, spojenec družiny |
+| npc-017 | [Samark](npc/npc-017-samark.md) | minor | mŕtvy | Predchádzajúci Čierny prút, Vajrin učeň |
+| npc-020 | [Methrammar Aerasumeus](npc/npc-020-methrammar-aerasumeus.md) | minor | mŕtvy | Laeralin synovec, psionik |
+| npc-032 | [Kansaldi Ohnivé oko](npc/npc-032-billeas.md) | minor | živý | Člen Šedých rúk, bojoval po boku družiny |
+| npc-061 | [Kara](npc/npc-061-kara.md) | minor | mŕtva | Kapitánka Šedých rúk |
+| npc-063 | [Kelan](npc/npc-063-kelan.md) | minor | živý | Seržant hlbinských vojakov, svedok o žene s kvetom |
+
+### Obyvatelia a spojenci v meste
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-012 | [Alathene Mesačný svit](npc/npc-012-alathene-mesacny-svit.md) | major | živá | Pani Vily mesačný svit, spojenkyňa družiny |
+| npc-002 | [Bronwyn](npc/npc-002-bronwyn.md) | important | nezvestná | Trpaslíčia kontakt družiny, zmluva s Asmodeom |
+| npc-003 | [Uriam](npc/npc-003-uriam.md) | important | živý | Uriasov syn, sprievodca družiny v Hlbine |
+| npc-057 | [Naneatha Suaril](npc/npc-057-naneatha-suaril.md) | important | živá | Predstavená Domu mesiaca |
+| npc-008 | [Liam](npc/npc-008-liam.md) | minor | mŕtvy | Učeň Čiernoprútovej veže zabitý pri útoku |
+| npc-009 | [Del](npc/npc-009-del.md) | minor | neznámy | Učeň veže, Dellov syn sklárskeho majstra |
+| npc-018 | [Durnan](npc/npc-018-durnan.md) | minor | živý | Majiteľ Zívajúceho portálu, zástupca Červených šatiek |
+| npc-019 | [Stefen](npc/npc-019-stefen.md) | minor | neznámy | Návštevník Zívajúceho portálu s informáciami |
+| npc-026 | [Draven](npc/npc-026-draven.md) | minor | živý | Alchymista, Bronwynin priateľ |
+| npc-027 | [Dellov otec (meno neznáme)](npc/npc-027-dellov-otec.md) | minor | mŕtvy | Hlava cechu sklárov zabitá Kaltenom |
+| npc-056 | [Diana](npc/npc-056-diana.md) | minor | mŕtva | Služobnica Selune, skúšky v mesačnom labyrinte |
+
+### Thann, spiklenci a rody
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-051 | [Corylus Thann](npc/npc-051-corylus-thann.md) | major | zajatý | Hlavný protivník v Hlbine; podľa Vajry zajatý Šedými rukami |
+| npc-004 | [Beatry](npc/npc-004-beatry.md) | important | mŕtva | Bojovníčka z veže, premenená; zomrela v hrade |
+| npc-024 | [Astris Všetečná](npc/npc-024-astris-vsetecna.md) | important | neznáma | Novinárka; priznala spoluprácu s Thannom |
+| npc-050 | [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | important | neznáma | Veliteľka Šedých rúk (podľa vlastných slov), zmizla v trhline |
+| npc-052 | [Victoro Cassalanter](npc/npc-052-victoro-cassalanter.md) | important | mŕtvy | Hlava rodu Cassalanter, uzavrel pakt s diablom |
+| npc-058 | [Xanathar](npc/npc-058-xanathar.md) | important | nezvestný | Šéf Zlodejského cechu |
+| npc-059 | [Arasta Davidovich](npc/npc-059-arasta-davidovich.md) | important | uväznená | Veľkňažka Lolth v podobe pavúčice |
+| npc-053 | [Amalia](npc/npc-053-amalia.md) | minor | neznáma | Victorova manželka, nepríčetná |
+| npc-054 | [Oswaldo Cassalanter](npc/npc-054-oswaldo-cassalanter.md) | minor | neznámy | Cassalanterovo dieťa, podľa Victora reťazový diabol |
+| npc-055 | [Caladorn Cassalanter](npc/npc-055-caladorn-cassalanter.md) | minor | duch | Duch bývalého Otvoreného lorda |
+| npc-062 | [Solomon Bleskavec](npc/npc-062-solomon-bleskavec.md) | minor | zadržaný | Vrah vojačky, Xanatharov agent |
+
+### Entropia a Illithidi
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-031 | [Agralak](npc/npc-031-agralak.md) | major | porazený | Illithid, hlavný nepriateľ v hrade |
+| npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka sklárskeho cechmajstra |
+
+### Tasha a veža v Háde
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-011 | [Urias](npc/npc-011-urias.md) | major | neznámy | Hlavný protivník; odsúdený Iggwilv, osud neznámy |
+| npc-025 | [Natasha aka Tasha aka Iggwilv](npc/npc-025-tasha-iggwylv.md) | major | živá | Iggwilv, autorka Demonomiconu, pani Hádu |
+| npc-033 | [Sorikin](npc/npc-033-sorikin.md) | important | mŕtvy | Inkubus, vydával sa za elfa |
+| npc-035 | [Ssazaram](npc/npc-035-ssazaram.md) | important | zničený | Lich z veže, vydieral družinu |
+| npc-036 | [Marilith (tvrdí, že je Aštarot)](npc/npc-036-marilith.md) | important | neznáma | Démonka tvrdiaca, že je Aštarot |
+| npc-037 | [Simulacrum Tashy](npc/npc-037-simulacrum-tashy.md) | important | neznáme | Staré Simulacrum Tashy |
+| npc-034 | [Solar Admus](npc/npc-034-solar-admus.md) | minor | mŕtvy | Solar uväznený v Háde |
+| npc-047 | [Čiernonoc](npc/npc-047-ciernonoc.md) | minor | živý | Quasit, herold Iggwilv |
+| npc-048 | [Ľadopád](npc/npc-048-ladopad.md) | minor | neznámy | Démonický drak pod citadelou |
+| npc-049 | [Neznáma elfská kňažka](npc/npc-049-nezname-elfske-knazstvo.md) | minor | mŕtva | Zmrzačená elfská kňažka v mučiarni |
+
+### Hostinec Brechajúci démon a Averno
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-039 | [Krásavec Tok](npc/npc-039-krasavec-tok.md) | important | živý | Hostinský Brechajúceho démona |
+| npc-042 | [Haruman](npc/npc-042-haruman.md) | important | neznámy | Vodca výpravy z Avernu |
+| npc-043 | [Ruago Alendar](npc/npc-043-ruago-alendar.md) | important | mŕtvy | Drow, vodca skupiny z Podtemna |
+| npc-041 | [Hendrik](npc/npc-041-hendrik.md) | minor | mŕtvy | Vodca dobrodruhov z Baldurovej brány |
+
+### Božstvá a vyššie mocnosti
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-044 | [Zariel](npc/npc-044-zariel.md) | important | neznáma | Pani Avernu, ponúka légiu diablov |
+| npc-064 | [Keptolo](npc/npc-064-keptolo.md) | important | zničený (nepotvrdené) | Drowský boh hedonizmu, nárok na Kaltena |
+| npc-045 | [Krvavé vtelenie Kiaransalee](npc/npc-045-krvave-vtelenie-kiaransalee.md) | minor | zničené | Krvavé vtelenie Kiaransalee z Ruagovho tela |
+| npc-065 | [Kiaransalee](npc/npc-065-kiaransalee.md) | minor | neznáma | Bohyňa nemŕtvych, objavila sa pri obrade |
+
+### Shar, Selune a Podhorie
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-013 | [Vanrak](npc/npc-013-vanrak.md) | important | neznámy | Predok Alathene, odpadlík k Shar; osud neznámy |
+| npc-030 | [Lorinth](npc/npc-030-lorinth.md) | important | neznámy | Shadar-kai, uctievač Shar |
+| npc-066 | [Keresta Delvingstone](npc/npc-066-keresta-delvingstone.md) | important | živá | Veľkňažka Chrámu noci, upírka |
+| npc-067 | [Umbraxakar](npc/npc-067-umbraxakar.md) | minor | mŕtvy | Tieňový drak z Chrámu noci |
+
+### Halaster a jeho sústava
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-069 | [Halaster](npc/npc-069-halaster.md) | major | neznámy | Čarodej, majiteľ umelej sústavy |
+| npc-070 | [Servilius](npc/npc-070-servilius.md) | important | živý | Správca Halasterovej sústavy |
+
+### Staré záhady a jednorazové postavy
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-005 | [Korith Isken](npc/npc-005-korith-isken.md) | minor | neznámy | Baelnorn, strážca Myth Eithné |
+| npc-006 | [Kragan](npc/npc-006-kragan.md) | minor | neznámy | Opitý človek z Myth Eithné |
+| npc-007 | [Neznámy honosne odetý elf z Myth Eithné](npc/npc-007-neznamy-elf-z-myth-eithne.md) | minor | neznámy | Pán Myth Eithné, poslal družinu do Hlbiny |
+| npc-021 | [Kasvin Čiernoruký](npc/npc-021-kasvin-ciernoruky.md) | minor | mŕtvy | Majiteľ Tajuplných tajomstiev, zavraždený gnóm |
+| npc-022 | [Zaryx](npc/npc-022-zaryx.md) | minor | živý | Quasit, Kasvinov a teraz Gorimov sluha |
+| npc-023 | [Xanarius](npc/npc-023-xanarius.md) | minor | neznámy | Esencia v Kaltenovom meči |
+| npc-028 | [Kraken](npc/npc-028-kraken.md) | minor | neznámy | Príšera zo stôk |
+
+## Abecedný zoznam
+
+| Meno | ID | Skupina |
+|---|---|---|
+| Agralak | npc-031 | Entropia a Illithidi |
+| Alathene Mesačný svit | npc-012 | Obyvatelia a spojenci v meste |
+| Amalia | npc-053 | Thann, spiklenci a rody |
+| Arasta Davidovich | npc-059 | Thann, spiklenci a rody |
+| Aslaug | npc-040 | Spoločníci a spojenci družiny |
+| Astris Všetečná | npc-024 | Thann, spiklenci a rody |
+| Beatry | npc-004 | Thann, spiklenci a rody |
+| Bronwyn | npc-002 | Obyvatelia a spojenci v meste |
+| Caladorn Cassalanter | npc-055 | Thann, spiklenci a rody |
+| Corylus Thann | npc-051 | Thann, spiklenci a rody |
+| Del | npc-009 | Obyvatelia a spojenci v meste |
+| Dellov otec (meno neznáme) | npc-027 | Obyvatelia a spojenci v meste |
+| Diana | npc-056 | Obyvatelia a spojenci v meste |
+| Dragomir Silmar | npc-060 | Vedenie a obrana Hlbiny |
+| Draven | npc-026 | Obyvatelia a spojenci v meste |
+| Durnan | npc-018 | Obyvatelia a spojenci v meste |
+| Elminster | npc-014 | Vedenie a obrana Hlbiny |
+| Halaster | npc-069 | Halaster a jeho sústava |
+| Haruman | npc-042 | Hostinec Brechajúci démon a Averno |
+| Hendrik | npc-041 | Hostinec Brechajúci démon a Averno |
+| Illina Draslen | npc-029 | Entropia a Illithidi |
+| Kansaldi Ohnivé oko | npc-032 | Vedenie a obrana Hlbiny |
+| Kara | npc-061 | Vedenie a obrana Hlbiny |
+| Kasvin Čiernoruký | npc-021 | Staré záhady a jednorazové postavy |
+| Kelan | npc-063 | Vedenie a obrana Hlbiny |
+| Keptolo | npc-064 | Božstvá a vyššie mocnosti |
+| Keresta Delvingstone | npc-066 | Shar, Selune a Podhorie |
+| Kiaransalee | npc-065 | Božstvá a vyššie mocnosti |
+| Korith Isken | npc-005 | Staré záhady a jednorazové postavy |
+| Kragan | npc-006 | Staré záhady a jednorazové postavy |
+| Kraken | npc-028 | Staré záhady a jednorazové postavy |
+| Krvavé vtelenie Kiaransalee | npc-045 | Božstvá a vyššie mocnosti |
+| Krásavec Tok | npc-039 | Hostinec Brechajúci démon a Averno |
+| Laeral Striebroruká | npc-015 | Vedenie a obrana Hlbiny |
+| Liam | npc-008 | Obyvatelia a spojenci v meste |
+| Lorinth | npc-030 | Shar, Selune a Podhorie |
+| Marilith (tvrdí, že je Aštarot) | npc-036 | Tasha a veža v Háde |
+| Methrammar Aerasumeus | npc-020 | Vedenie a obrana Hlbiny |
+| Mualio, Osamelý lovec | npc-046 | Spoločníci a spojenci družiny |
+| Naneatha Suaril | npc-057 | Obyvatelia a spojenci v meste |
+| Natasha aka Tasha aka Iggwilv | npc-025 | Tasha a veža v Háde |
+| Neznáma elfská kňažka | npc-049 | Tasha a veža v Háde |
+| Neznámy honosne odetý elf z Myth Eithné | npc-007 | Staré záhady a jednorazové postavy |
+| Oswaldo Cassalanter | npc-054 | Thann, spiklenci a rody |
+| Patrina Velikovna | npc-050 | Thann, spiklenci a rody |
+| Portia Dzuth | npc-068 | Spoločníci a spojenci družiny |
+| Ruago Alendar | npc-043 | Hostinec Brechajúci démon a Averno |
+| Samark | npc-017 | Vedenie a obrana Hlbiny |
+| Servilius | npc-070 | Halaster a jeho sústava |
+| Simulacrum Tashy | npc-037 | Tasha a veža v Háde |
+| Solar Admus | npc-034 | Tasha a veža v Háde |
+| Solomon Bleskavec | npc-062 | Thann, spiklenci a rody |
+| Sorikin | npc-033 | Tasha a veža v Háde |
+| Ssazaram | npc-035 | Tasha a veža v Háde |
+| Stefen | npc-019 | Obyvatelia a spojenci v meste |
+| Svend Halfdanson | npc-038 | Spoločníci a spojenci družiny |
+| Ulkoria Kameňodreň | npc-016 | Vedenie a obrana Hlbiny |
+| Umbraxakar | npc-067 | Shar, Selune a Podhorie |
+| Uriam | npc-003 | Obyvatelia a spojenci v meste |
+| Urias | npc-011 | Tasha a veža v Háde |
+| Vajra Safahr | npc-010 | Vedenie a obrana Hlbiny |
+| Vanrak | npc-013 | Shar, Selune a Podhorie |
+| Victoro Cassalanter | npc-052 | Thann, spiklenci a rody |
+| Vran | npc-001 | Spoločníci a spojenci družiny |
+| Xanarius | npc-023 | Staré záhady a jednorazové postavy |
+| Xanathar | npc-058 | Thann, spiklenci a rody |
+| Zariel | npc-044 | Božstvá a vyššie mocnosti |
+| Zaryx | npc-022 | Staré záhady a jednorazové postavy |
+| Čiernonoc | npc-047 | Tasha a veža v Háde |
+| Ľadopád | npc-048 | Tasha a veža v Háde |
 
 ## Pravidlá registra
 
-- Kategóriu určuj podľa významu postavy v doteraz spracovaných zápisoch: opakovaný výskyt, vplyv na hlavné udalosti a dejové línie, dôležité väzby a dlhodobý význam. Neodvodzuj ju iba od moci, titulu alebo jednorazovej výraznej scény. Kategóriu pravidelne prehodnocuj; ID zostáva stabilné.
-- Pri každej NPC udržiavaj sekciu **Postoj k družine** podľa škály v [pravidlách pre NPC záznamy](../00-project/format-npc.md#postoj-k-družine). Postoj sa týka postoja NPC voči družine, nie názoru družiny na NPC.
-
-- Každá NPC má vlastný Markdown súbor a jedinečné, stabilné ID vo formáte `npc-001`.
-- ID sa nikdy neprideľuje druhej postave ani nemení.
-- Súbor sa nachádza v priečinku podľa aktuálnej kategórie; pri zmene kategórie sa zachová ID.
-- Každá informácia v profile musí mať zdrojové sedenie.
-- Podobnosť mien nie je dôkazom totožnosti. Pri neistote ponecháme záznamy oddelené.
-- Významné väzby medzi NPC sa zaznamenávajú v sekcii **Vzťahy a väzby** ich profilov.
+- Každá NPC má jeden súbor `npc/npc-NNN-meno.md`; register, súbor a polia `ID`, `Kategória`, `Skupina` musia súhlasiť (`validate.py`).
+- Nová postava: najprv hľadaj v registri (aj podľa alias), potom pridaj profil z `TEMPLATE.md`, riadok do skupiny a do abecedného zoznamu.
+- Podobnosť mien nie je dôkazom totožnosti; pri neistote ostávajú záznamy oddelené.
+- Pole `Stav` je posledný známy stav (živý, mŕtvy, zajatý, nezvestný, neznámy, …); `Rola` je krátky popis na pár slov.
+- Postoj k družine určuj podľa škály v [pravidlách pre NPC záznamy](../00-project/format-npc.md#postoj-k-družine).

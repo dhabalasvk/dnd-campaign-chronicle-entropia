@@ -17,5 +17,5 @@
   - Čo mala Bronwyn odovzdať Asmodeovi a je to Svend?
   - Bola zmluva platná a splnila ju Bronwyn?
   - Kde sú Bronwyn a Svend?
-- **Súvisiace záznamy:** [Bronwyn](../../03-characters/important/npc-002-bronwyn.md); [Svend Halfdanson](../../03-characters/minor/npc-038-svend-halfdanson.md); [Naneatha Suaril](../../03-characters/important/npc-057-naneatha-suaril.md); [Zmluvy s diablom z krypty Cassalanterovcov](../../04-world/items.md#predmety-z-krypty-cassalanterovcov)
+- **Súvisiace záznamy:** [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md); [Svend Halfdanson](../../03-characters/npc/npc-038-svend-halfdanson.md); [Naneatha Suaril](../../03-characters/npc/npc-057-naneatha-suaril.md); [Zmluvy s diablom z krypty Cassalanterovcov](../../04-world/items.md#predmety-z-krypty-cassalanterovcov)
 - **Zdroje:** sedenia 049, 056, 061–063, 085 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
