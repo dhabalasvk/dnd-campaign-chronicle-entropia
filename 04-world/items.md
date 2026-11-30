@@ -405,6 +405,6 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 - **Stav:** Odovzdané členom družiny okrem Vrana; posledný známy stav u členov družiny.
 - **Držiteľ / umiestnenie:** Gorim, Kalten a Tristan.
 - **Známe účinky alebo vlastnosti:** Podľa Laeralinho vysvetlenia umožňuje Laeral vždy vedieť, kde sa nositeľ nachádza. Ak nositeľ zomrie, odznak sa opäť objaví pri Laeral.
-- **Pôvod a história:** Laeral odovzdala odznaky družine z vďačnosti za pomoc jej a Hlbine. Spolu s nimi udelila členom družiny okrem Vrana hodnosť kapitánov Hlbinskej stráže a garde. Kalten sa na odznak naviazal a zrušil naviazanie na Plášť klamu.
+- **Pôvod a história:** Laeral odovzdala odznaky družine z vďačnosti za pomoc jej a Hlbine. Spolu s nimi udelila členom družiny okrem Vrana hodnosť kapitánov Hlbinskej stráže a garde. Kalten sa na odznak naviazal a zrušil naviazanie na Plášť klamu; v sedení 091 naviazanie na odznak ukončil a namiesto neho sa naviazal na Svätý symbol havranieho ľudu. Odznak mu zostal v držbe.
 - **Súvisiace záznamy:** [Laeral Striebroruká](../03-characters/major/npc-015-laeral-striebroruka.md); [Kalten – prehľad družiny](../03-characters/party.md#kalten)
-- **Zdroje:** [090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+- **Zdroje:** [090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md); [091](../01-source-sessions/091-09.11.2023-Po_schodoch_po_schodoch.md)
