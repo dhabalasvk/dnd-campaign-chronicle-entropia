@@ -85,6 +85,7 @@ Záznamy oddeľujú potvrdenú existenciu skupiny od tvrdení o jej cieľoch, č
 - **Stav po sedení 088:** Podľa informácií, ktoré družina získala na večernej porade, boli Šedé ruky takmer zničené. Časť odišla s Corylusom, časť odišla pre nedostatok stabilného vedenia a časť zahynula. Označenie „spodné prúdy“, ktorými mali byť zničené, nebolo vysvetlené. [Sedenie 088](../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 - **Otvorené otázky:** Aké úlohy plnia, aká je ich početnosť a aký je presný vzťah ich velenia k Čiernoprútovej veži? Je Patrina skutočne ich novou veliteľkou? Bol Billeasov odtrhnutý plášť akokoľvek spojený s Uriasom, alebo išlo o náhodnú okolnosť?
 - **Zdroje:** [010](../01-source-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [018](../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [020](../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [049](../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [070](../01-source-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [074](../01-source-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [075](../01-source-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)
+- **Sedenie 106:** Gorim uviedol, že zvyšní príslušníci Šedých rúk boli dosadení na veliace pozície jednotiek brániacich Hlbinu. [Sedenie 106](../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Šedá sila
 
@@ -162,6 +163,7 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
 - **Známe udalosti:** Skupina zaútočila na oddiel Šedých plášťov a pokúsila sa ho zasypať šípmi a šípkami; Šedé plášte napokon získali prevahu a útočníkov zahnali na ústup. Bronwyn potvrdila, že Červené šatky pôsobili v Hlbine už pred aktuálnou krízou.
 - **Otvorené otázky:** Kto frakciu vedie, aké má ciele a akú úlohu zohráva v aktuálnej kríze Hlbiny?
 - **Zdroje:** [048](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [062](../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- **Sedenie 106:** Na porade zaznelo, že Červených šatiek je príliš málo na sledovanie aktivít Zlodejského cechu; pomáhajú obyvateľom aj inými spôsobmi a nemali užitočné informácie o cechu ani Xanatharovi. [Sedenie 106](../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Zlodejský cech
 
@@ -174,6 +176,7 @@ Neviditeľní stopári sú označením útočníkov v Tajuplných tajomstvách. 
   V sedení 064 družina po výsluchu odovzdala Astris Zlodejskému cechu, pretože priznala dlhodobú spoluprácu s Corylusom Thannom a prezradenie miesta stretnutia U Trollej lebky. Členovia cechu následne hovorili o dlhom mučení a ďalšom výsluchu; ich skutočný priebeh ani Astrisin ďalší osud nie sú známe. V sedení 065 družinu Feran a Joran priviedli do jedného z neoficiálnych prekladísk cechu v pivnici. Členovia cechu tam triedili a presúvali prijatý tovar, družine poskytli výbavu a vybavili nákup lektvarov. Následne ju Feran a Joran bezpečne previedli stokami do prístavnej štvrte. [Sedenie 065](../01-source-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md) [Sedenie 064](../01-source-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)
 - **Otvorené otázky:** Aká je štruktúra cechu a kto sú jeho ďalší predstavitelia? Kto zaútočil na stretnutie v sedení 050 a kto z cechu donáša Corylusovi Thannovi? Aký je skutočný vzťah cechu k Vajre a shadar’kai?
 - **Zdroje:** [050](../01-source-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [063](../01-source-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)
+- **Sedenie 106:** Družina sa dozvedela, že Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nepoznajú ani agenti lordov, ani jeho vlastní agenti. Pri vražde veľmajstra cechu runotepcov našla družina na čele obete symbol, ktorý Gorim rozpoznal ako Xanatharov. Vdova uviedla, že cechmajstri sa v posledných dňoch stali terčom série vrážd; niektoré obete mali byť zoschnuté a sčernaté, pričom ich smrť pripisovala tvorovi z iných dimenzií alebo nekróze. Tieto informácie o vraždách pochádzajú z jej výpovede a samotný symbol nepotvrdzuje, kto vraždy nariadil alebo vykonal. [Sedenie 106](../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Temný úsvit
 

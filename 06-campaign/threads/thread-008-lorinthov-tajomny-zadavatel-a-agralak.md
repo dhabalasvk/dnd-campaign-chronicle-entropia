@@ -43,6 +43,8 @@
 - **Súvisiace záznamy:** [Lorinth](../../03-characters/important/npc-030-lorinth.md); [Agralak](../../03-characters/important/npc-031-agralak.md); [Pátranie v stokách](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 - Elminster v sedení 090 uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. Ide o Elminsterovo vlastné vysvetlenie. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
+- V sedení 106 Elminster uviedol, že Lorinth a jeho Shadar-kai sa stiahli a vedenie Hlbiny sa už nemohlo spoliehať na ich pomoc. Družina poverila Vrana, aby ich našiel a pokúsil sa získať ich pomoc pri pátraní po Xanatharovi. Dôvod stiahnutia ani miesto pobytu skupiny nie sú známe. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 - **Zdroje:** [018](../../01-source-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [019](../../01-source-sessions/019-30.06.2021-Grilovanie_u_Vajry.md); [020](../../01-source-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [047](../../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [049](../../01-source-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)
 
@@ -53,3 +55,4 @@
 
 - [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

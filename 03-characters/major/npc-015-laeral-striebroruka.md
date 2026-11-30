@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Iné mená:** Odhalený lord
 - **Prvý známy výskyt:** Sedenie 006
-- **Posledný známy stav:** Marpenoth 5th, 1499 DR: družina ju našla v Hlbinskom paláci a pomohla jej vymaniť sa z mentálneho väzenia. Po návrate do reality bola stále fyzicky veľmi zoslabnutá, no rozhodla sa čeliť ďalším hrozbám. Zostala v paláci s družinou a Elminsterom. Na verejnom zhromaždení na Kolbišti triumfu vystúpila po boku Elminstera a Vajry. Počas útoku siedmich ozbrojencov bojovala na balkóne, paralyzovala trpasličieho útočníka svojimi vlasmi, neskôr vyradila Barda Mocným slovom a Asasína kúzlom Slabomyseľnosť. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+- **Posledný známy stav:** V Marpenoth 7th, 1499 DR predsedala spolu s Elminsterom a Vajrou porade o obrane Hlbiny. Po vypočutí družiny a diskusii o Halasterovom pláne rada súhlasila s jeho prijatím a povolila kontaktovať Tashu a Zariel.
 
 ## Opis
 
@@ -24,6 +24,8 @@ Vládkyňa Hlbiny. V zápise je označená aj titulom Odhalený lord.
 
 - Na verejnom zhromaždení na Kolbišti triumfu vystúpila na balkón spolu s Elminsterom, Vajrou a družinou. Sedenie sa skončilo na začiatku prejavu; jeho obsah ani následné rokovanie nie sú známe. [Sedenie 086](../../01-source-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)
 - Počas útoku na balkón sa zapojila do obrany družiny: znehybnila trpasličieho útočníka svojimi vlasmi, vyradila Barda Mocným slovom a Asasína kúzlom Slabomyseľnosť. [Sedenie 087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+
+- V Marpenoth 7th, 1499 DR sa zúčastnila porady velenia Hlbiny, na ktorej družina predstavila výsledky výpravy a Halasterov plán. Rada po diskusii súhlasila s plánom napriek obavám z možných strát. Po zvážení rizík povolila družine osloviť Tashu a Zariel. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -50,6 +52,8 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 
 - Marpenoth 6th, 1499 DR: Odovzdala členom družiny okrem Vrana Odznaky hliadky Hlbiny a udelila im hodnosť kapitánov Hlbinskej stráže a garde. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
+- **Marpenoth 7th, 1499 DR:** Zúčastnila sa porady velenia Hlbiny, na ktorej družina predstavila Halasterov plán. Rada s ním po diskusii súhlasila a povolila kontaktovať Tashu a Zariel. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 
 - Čo presne Laeral vie o vypustenej entite?
@@ -62,3 +66,4 @@ Družinu podrobila niekoľkohodinovému výsluchu. Následne jej uložila pokra�
 - [048](../../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

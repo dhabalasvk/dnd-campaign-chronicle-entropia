@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Hovorca biednych a prehliadaných
 - **Prvý známy výskyt:** Sedenie 063
-- **Posledný známy stav:** V Marpenoth 5th, 1499 DR komunikoval s družinou prostredníctvom komunikačnej sošky. Družina mu oznámila, že cesta k hradu by jej pri priaznivom postupe mala trvať ešte 3 – 4 hodiny; Xanathar požiadal o ďalšiu správu, keď bude družinu od hradu deliť približne hodina. Odoslanie tejto následnej správy ani začatie jeho diverzných akcií nie sú potvrdené. Jeho fyzická poloha a ďalší stav nie sú známe.
+- **Posledný známy stav:** Podľa informácií oznámených na porade v Marpenoth 7th, 1499 DR zmizol z Prístavu lebiek a jeho vlastní agenti ani agenti lordov ho nedokázali vypátrať. Jeho osud a miesto pobytu sú neznáme.
 
 ## Opis
 
@@ -24,6 +24,8 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 
 - V sedení 080 Beatry uviedla, že Corylus dostal od Oka informáciu o príchode družiny a pripravil na ňu pascu vo vežiach Hlbinského hradu. Gorim označil Oko za Xanathara; informácia sa tak dostala ku Corylusovi a potvrdila Xanatharovu zradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - V sedení 078 potvrdil, že Solomon Bleskavec pracuje preňho. Priznal, že v podhubí prebieha informačný boj a že družine hovorí len to, čo podľa neho potrebuje počuť; zároveň ju označil za ľahko manipulovateľnú. Uviedol, že jeho ľudia bojovali v stokách o teritórium s Tieňovými dýkami, ktoré označil za uctievačov Shar. Tvrdil, že o Sedmokráske nič nevie, čo Kalten považoval za nedôveryhodné. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
+
+- Na porade v Marpenoth 7th, 1499 DR sa družina dozvedela, že Xanathar zmizol z Prístavu lebiek a nedokázali ho vypátrať ani jeho vlastní agenti, ani agenti lordov. Jeho osud a miesto pobytu zostávajú neznáme. Družina uvažovala, že môže byť mŕtvy a jeho činnosť mohli prevziať služobníci Entropie; ide o domnienku, nie potvrdený stav. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Interakcie s družinou
 
@@ -50,6 +52,8 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 - **Marpenoth 5th, 1499 DR:** Beatry uviedla, že Corylus dostal od Oka informáciu o príchode družiny a pripravil na ňu pascu. Gorim identifikoval Oko ako Xanathara; jeho informácia sa dostala ku Corylusovi a potvrdila Xanatharovu zradu. [Sedenie 080](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - **Marpenoth 5th, 1499 DR:** Počas komunikácie so družinou potvrdil, že Solomon Bleskavec pracuje preňho. Priznal, že družine poskytuje selektívne informácie a že v podhubí prebieha informačný boj. Uviedol, že jeho ľudia bojujú v stokách s Tieňovými dýkami; o Sedmokráske tvrdil, že nič nevie. [Sedenie 078](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 
+- **Marpenoth 7th, 1499 DR:** Na porade sa družina dozvedela, že Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nepoznajú ani jeho vlastní agenti, ani agenti lordov. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 
 - Kde sa Xanathar fyzicky nachádzal počas stretnutia?
@@ -65,3 +69,4 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 - [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../01-source-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
 - [Sedenie 078 – Xanatharove machinácie](../../01-source-sessions/078-05.06.2023-Xanatharove_machinacie.md)
 - [Sedenie 080 – Posledný rozhovor s Beatry](../../01-source-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

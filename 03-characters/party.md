@@ -18,6 +18,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Zaryx:** Gorimov familiár a quasit. V sedení 091 ho Gorim vyslal preskúmať temnotu pod schodiskom; po výbuchu pasce sa zjavne nevrátil živý, no Gorim ho neskôr opätovne privolal. Zaryx bol traumatizovaný, žiadal o prepustenie a Gorim mu dovolil sadnúť si na plece. [Sedenie 091](../01-source-sessions/091-09.11.2023-Po_schodoch_po_schodoch.md)
 - **Kúzla – Marpenoth 6th, 1499 DR:** Pripravil si Synaptický šum a Jedovatú guľu; Vitaleho oživlé predmety vymenil za Oberonovu telekinézu. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 
+- **Marpenoth 7th, 1499 DR:** Ponúkol pomoc Elminsterovi, Vajre a Ulkorii pri stabilizácii Mythalu na základe skúsenosti s Halasterovým strieborným orbom. Nie je jednoznačné, ktorí dvaja z trojice ponuku prijali. [Sedenie 106](../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Kalten
 - **Marpenoth 5th, 1499 DR – zmeny po rituáli:** Po rituáli mu zostala chladná pokožka a nevrátil sa mu tieň, ktorý stratil v Barovii. Staré zranenia a jazvy zmizli; na mieste, kde doňho prvýkrát vošiel pavúk, zostalo malé materské znamienko. [Sedenie 089](../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
@@ -43,6 +45,8 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 ## Gorim – prísaha proti Entropii
 
 - **Marpenoth 3rd, 1499 DR:** Po tom, čo Alathene upustila od pokusu privolať avatara Selune, Gorim jej prisahal, že všetky jeho ďalšie činy budú smerovať k záchrane sveta pred Entropiou a že je za tento cieľ ochotný položiť život. [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
+- **Marpenoth 7th, 1499 DR:** Dostal úlohu osloviť Alathene, Selunitov a ďalšie chrámy a pokúsiť sa obnoviť ich podporu obrane Hlbiny. [Sedenie 106](../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
 
 ## Tristan
 
@@ -101,3 +105,4 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - [048-14.05.2022-Vrele_uvitanie_v_Hlbine.md](../01-source-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)
 - [047](../01-source-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)
 - Používateľove upresnenia o postavách a ich pôvode z 24. 11. 2026.
+- **Marpenoth 7th, 1499 DR:** Rozhodol sa vyzbrojiť dobrovoľníkov z radov civilistov a zorganizovať ich na obranu vlastných domovov. [Sedenie 106](../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)

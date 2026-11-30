@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** V Marpenoth 6th, 1499 DR sa po zničení onyxového trónu oslobodil spod nutkania spojeného s Chrámom noci. Počas odpočinku sa mu začali vracať spomienky na obdobie, keď bola jeho myseľ zastrená vôľou Shar; vnímal ich ako cudzie a potreboval si ich utriediť. V sedení 098 vstúpil s družinou cez zrkadlový portál do záhrady, kde zostal počas noci hore. Ráno mal bolesti brucha napriek tomu, že nejedol ani nepil. V sedení 102 bojoval s mechanickými konštruktmi v riadiacej miestnosti; jeden z nich ho prehltol, no po zničení konštruktov sa dostal z trosiek von. V sedení 104 bojoval proti Halasterovi a utrpel vážne zranenia; po boji bol nažive, no jeho presný zdravotný stav nie je známy. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md), [104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
+- **Posledný známy stav:** V Marpenoth 7th, 1499 DR dostal od družiny úlohu nájsť Lorintha a jeho Shadar-kai a presvedčiť ich, aby pomohli pátrať po Xanatharovi. Po úvodnom nezáujme prejavil odhodlanie úlohu splniť; jeho ďalší postup nie je známy.
 
 ## Opis
 
@@ -36,6 +36,8 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 
 - V sedení 104 bojoval proti Halasterovi. Počas boja utrpel vážne zranenia, no stretnutie prežil. Jeho presný zdravotný stav po boji nie je známy. [Sedenie 104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
 
+- V sedení 106 dostal od družiny úlohu nájsť Lorintha a jeho Shadar-kai a presvedčiť ich, aby pomohli s pátraním po Xanatharovi. Spočiatku prejavil nezáujem, no po rozhovore o vlastnej identite a odmietnutí predstavy, že je iba prázdnou nádobou pre Shar, sa k úlohe postavil s odhodlaním. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Interakcie s družinou
 
 - V sedení 095 sa dostal do ostrého sporu s družinou, ktorá mu odmietla dovoliť vstup do Chrámu noci. Gorim ho následne uzavrel do Silovej klietky na ôsmom stupni; Vran sa pokúsil uniknúť Tieňovým krokom. Pri poslednom pozorovaní bol stále v klietke. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -63,6 +65,8 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - Marpenoth 7th, 1499 DR: Bojoval s mechanickými konštruktmi v riadiacej miestnosti; jeden z nich ho prehltol, no po ich zničení sa dostal z trosiek von. [Sedenie 102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
 - Marpenoth 7th, 1499 DR: Bojoval proti Halasterovi a utrpel vážne zranenia; po boji bol nažive. Jeho presný zdravotný stav nie je známy. [Sedenie 104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
 
+- **Marpenoth 7th, 1499 DR:** Dostal úlohu nájsť Lorintha a jeho Shadar-kai a získať ich pomoc pri pátraní po Xanatharovi. Po rozhovore s družinou prejavil odhodlanie úlohu splniť. [Sedenie 106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
+
 ## Otvorené otázky
 - Či sa Vran skutočne stretol so Shar, alebo sa za ňu vydávala Entropia, zostáva nejasné. Gorim vyslovil podozrenie na Entropiu; Alathene však na Vranovi cítila silný vplyv Shar. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
@@ -84,3 +88,4 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 - [102](../../01-source-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)
 - [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
+- [106](../../01-source-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)
