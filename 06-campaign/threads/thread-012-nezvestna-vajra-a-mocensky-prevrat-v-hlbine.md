@@ -163,3 +163,6 @@ V sedení 084 družina pomohla Laeral vymaniť sa z mentálneho väzenia. Laeral
 
 - [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md); [087](../../01-source-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)
+
+
+- V Marpenoth 6th, 1499 DR družina pozorovala rozsiahle obranné prípravy Hlbiny. Laeral jej odovzdala Odznaky hliadky Hlbiny a udelila členom družiny okrem Vrana hodnosť kapitánov Hlbinskej stráže a garde. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
