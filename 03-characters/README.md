@@ -81,6 +81,7 @@ Zaradenie je predbežné, organizačné a môže sa časom zmeniť. Stabilné ID
 | npc-063 | Kelan | minor | Sedenie 079 | [Profil](./minor/npc-063-kelan.md) |
 | npc-064 | Keptolo | important | Sedenie 071 | [Profil](./important/npc-064-keptolo.md) |
 | npc-065 | Kiaransalee | important | Sedenie 089 | [Profil](./important/npc-065-kiaransalee.md) |
+| npc-066 | Keresta Delvingstone | minor | Sedenie 093 (spomenutá) | [Profil](./minor/npc-066-keresta-delvingstone.md) |
 
 ## Pravidlá registra
 
