@@ -28,6 +28,8 @@
 - Zúčastniť sa plánovaného polnočného obradu a zistiť, či Selune Kaltena prijme za svojho šampióna a či sa tým podarí zastaviť Keptolov vplyv.
 - Zistiť, či sa Keptolo pokúsi zasiahnuť a aký bude jeho postoj k obradu.
 
+- V noci pred Marpenoth 6th, 1499 DR Kalten pociťoval úzkosť a strach z tvorov noci a tieňov. Alathene mu odporučila zdôveriť sa najbližším druhom. Príčina jeho pocitov nie je známa; Gorimova nedôvera voči Vranovi je jeho osobný názor. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
+
 ## Otvorené otázky
 - Aké trvalé zmeny prinieslo Kaltenovo znovuzrodenie?
 - Boli Keptolo a Kiaransalee svetelným zásahom definitívne zničení?
