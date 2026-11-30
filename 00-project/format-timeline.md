@@ -8,9 +8,9 @@ Files: `05-timeline/timeline.md` (navigation index), `05-timeline/dates/*.md` (d
 
 ### Detailed record (`dates/`)
 
-- **Exactly one file per known in-world day**, with a stable name such as `1499-eleint-25.md`. Undated events go to `dates/unknown.md`. If several sessions cover the same day, append to the existing file; create a new file only for a genuinely new day and add it to `timeline.md` in the same change. Never create session-specific files or duplicate date files.
+- **Exactly one file per known in-world day.** The day comes from the **bold date lines** of the session (`format-session.md`): `**Eleint 25th, 1499 DR (25.9.1499)**` -> file `1499-eleint-25.md`. Name rule: `YEAR-month-DD.md`, month in lowercase English (`hammer`, `alturiak`, `ches`, `tarsakh`, `mirtul`, `kythorn`, `flamerule`, `eleasis`, `eleint`, `marpenoth`, `uktar`, `nightal`), day with two digits; a festival day uses its lowercase name instead (`1499-highharvestide.md`). A session with several date lines contributes to several day files, in story order. Undated events (text before the first date line, or a day that is not stated) go to `dates/unknown.md`; never guess the day. If several sessions cover the same day, append to the existing file; create a new file only for a genuinely new day and add it to `timeline.md` in the same change. Never create session-specific files or duplicate date files.
 - **Format** (checked by `scripts/validate.py`):
-  - one heading, `## <date>, <year> DR - <subtitle>`, identical to the entry in `timeline.md` (heading level `##`, no other headings in the file);
+  - one heading, `## <date>, <year> DR – <subtitle>` (the date exactly as in the session's bold line, without the numeric parenthetical), identical to the entry in `timeline.md` (heading level `##`, no other headings in the file); a new day gets a short subtitle of a few words about what happened;
   - the bullets of one session follow each other, then one blank line and one source line:
     `  <sub>Zdroj: [Sedenie NNN - Názov](../../02-corrected-sessions/NNN-DD.MM.YYYY-nazov.md)</sub>` (two leading spaces; the title exactly as in the session list; the en dash `–` as in the existing files);
   - sessions in ascending order, each session only once per day; bullets of different sessions are never mixed under one source line;

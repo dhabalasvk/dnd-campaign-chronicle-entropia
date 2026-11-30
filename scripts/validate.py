@@ -355,6 +355,7 @@ META_BY_ID = {}
 TAG_RE = re.compile(
     r"^  <sub>Zdroj: \[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./\.\./02-corrected-sessions/((?:[^()\s]|\([^()]*\))+\.md)\)(?:;[^\n]*?)?</sub>$")
 DAY_SESSIONS = {}      # date document stem -> list of session numbers (filled by check_timeline)
+SESSION_TITLES = {}    # session number -> title used in the source lines of the date documents
 
 
 def check_timeline():
@@ -369,7 +370,8 @@ def check_timeline():
     if not idx.exists():
         err("05-timeline/timeline.md missing")
     index_titles = {f: re.sub(r"\s+", " ", t).strip() for t, f in re.findall(r"- \[([^\]\n]*)\]\(dates/([^)\n]+\.md)\)", itext)}
-    titles = {}
+    titles = SESSION_TITLES
+    titles.clear()
     for n in names:
         r = "05-timeline/dates/%s" % n
         if n != "unknown.md" and not DATE_FILE_RE.match(n):
@@ -419,6 +421,72 @@ def check_timeline():
     for m in re.finditer(r"dates/([\w\-.]+\.md)", itext):
         if m.group(1) not in names:
             err("timeline index links missing date file %s" % m.group(1))
+
+
+NEW_FORMAT_FROM = 107   # first session written in the new format (heading + bold in-world dates)
+ASCII_NAME_RE = re.compile(r"^\d{3}-\d{2}\.\d{2}\.\d{4}-[A-Za-z0-9_()&\-]+\.md$")
+WORD = r"[^\W\d_]+"
+DATE_CORE_RE = re.compile(r"^%s(?: %s)*(?: \d{1,2}(?:st|nd|rd|th))?, \d{4} DR(?: \([^)]*\))?$" % (WORD, WORD))
+
+
+HEAD_PREFIX_RE = re.compile(r"^Sedenie\s+\d{3}\s*[-–—:]\s*")
+
+
+def heading_title(line):
+    """Title of a session heading line ('# Title' or '# Sedenie NNN - Title')."""
+    return HEAD_PREFIX_RE.sub("", line[2:].strip()) if line.startswith("# ") else ""
+
+
+def _session_head(p):
+    lines = read(p).split("\n")
+    dates = []
+    for i, l in enumerate(lines):
+        core = l.strip().replace("*", "")
+        if core and DATE_CORE_RE.match(core):
+            dates.append((i + 1, l.strip()))
+    return lines, dates
+
+
+def check_new_sessions():
+    """Sessions >= NEW_FORMAT_FROM: ASCII file name, '# Title' on line 1, in-world dates as bold lines,
+    corrected copy keeps both exactly, title equals the title used in the date documents."""
+    heads = {}
+    for folder, label in ((SRC, "01-source-sessions"), (COR, "02-corrected-sessions")):
+        if not folder.exists():
+            continue
+        for p in sorted(folder.glob("*.md")):
+            m = SESSION_RE.match(p.name)
+            if not m or int(m.group(1)) < NEW_FORMAT_FROM:
+                continue
+            r = "%s/%s" % (label, p.name)
+            num = m.group(1)
+            if not ASCII_NAME_RE.match(p.name):
+                err("%s: file name must be NNN-DD.MM.YYYY-Title_in_ASCII.md (no diacritics, spaces, quotes or colons)" % r)
+            if not (1 <= int(m.group(2)) <= 31 and 1 <= int(m.group(3)) <= 12):
+                err("%s: the session date in the file name is not a valid DD.MM" % r)
+            lines, dates = _session_head(p)
+            if not lines[0].startswith("# ") or not lines[0][2:].strip():
+                err("%s: line 1 must be the heading '# Title' (or '# Sedenie NNN - Title')" % r)
+            elif len(lines) < 2 or lines[1].strip():
+                err("%s: line 2 must be empty (after the heading)" % r)
+            if not dates:
+                warn("%s: no in-world date line found (expected e.g. **Eleint 25th, 1499 DR (25.9.1499)**)" % r)
+            for no, l in dates:
+                if l != "**" + l.replace("*", "") + "**":
+                    err("%s:%d in-world date line must be exactly **%s** (the whole line bold)" % (r, no, l.replace("*", "")))
+            heads.setdefault(num, {})[label] = (lines[0], [l for _no, l in dates])
+    for num, h in heads.items():
+        if "01-source-sessions" in h and "02-corrected-sessions" in h:
+            s, c = h["01-source-sessions"], h["02-corrected-sessions"]
+            if s[0] != c[0]:
+                err("session %s: the heading of the corrected copy differs from the source ('%s' vs '%s')" % (num, c[0][:60], s[0][:60]))
+            if s[1] != c[1]:
+                err("session %s: the in-world date lines of the corrected copy differ from the source (dates are never changed)" % num)
+        title = heading_title((h.get("01-source-sessions") or h.get("02-corrected-sessions") or ("",))[0])
+        if num in SESSION_TITLES and title and SESSION_TITLES[num] != title:
+            err("session %s: title in the date documents ('%s') differs from the heading ('%s')" % (num, SESSION_TITLES[num], title))
+        if "02-corrected-sessions" in h and num not in SESSION_TITLES and DAY_SESSIONS:
+            warn("session %s has a corrected copy but is not cited in any date document yet (05-timeline/dates/)" % num)
 
 
 def check_short_timeline():
@@ -716,6 +784,7 @@ def main():
     check_npcs()
     check_timeline()
     check_short_timeline()
+    check_new_sessions()
     check_world_sources()
     check_threads()
     check_glossary()
