@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 097
-- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci pokračovala s družinou. V sedení 098 vstúpila cez zrkadlový portál do záhrady; sprevádzal ju malý goblin s rovnakou runou na čele, ktorý sa jej opakovane pýtal na priania. Ráno mala bolesti brucha a jej správanie sa zmenilo na hysterické. V sedení 104 počas boja s Halasterom utiekla zo sály; jej ďalšia poloha a osud nie sú známe. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
+- **Posledný známy stav:** Po vyslobodení z väzenia v Chráme noci pokračovala s družinou. V sedení 098 vstúpila cez zrkadlový portál do záhrady; sprevádzal ju malý goblin s rovnakou runou na čele, ktorý sa jej opakovane pýtal na priania. Ráno mala bolesti brucha a jej správanie sa zmenilo na hysterické. V sedení 104 počas boja s Halasterom utiekla zo sály, no v sedení 105 sa vrátila k družine, ospravedlnila sa za svoju paniku a pokračovala s ňou v rozhovore s Halasterom. Na konci sedenia bola spolu s družinou prenesená na povrch k Zívajúcemu portálu. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md), [104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md), [105](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
 
 ## Opis
 
@@ -23,6 +23,9 @@
 
 ## Interakcie s družinou
 
+- V sedení 105 sa po boji s Halasterom ospravedlnila družine za to, že počas boja spanikárila a utiekla zo sály. Gorim jej odpustil a uznal, že v danom boji by pravdepodobne len zbytočne riskovala život. Následne pokračovala s družinou pri prehľadávaní siene a zúčastnila sa stretnutia s Halasterom. [Sedenie 105](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
+
+
 - Družina ju našla v bezvedomí, pripútanú v miestnosti Chrámu noci. Kalten ju prebral, vyslobodil z okov a poskytol jej jedlo, vodu a liečenie.
 - Počas ďalšieho prieskumu sa pripojila k družine a bojovala proti štyrom pláštnikom; Gorim zaznamenal, že napriek oslabeniu si s obojručným mečom počínala dobre.
 - Družina jej porozprávala o Iskrivcovi a o udalostiach, ktoré viedli k jeho smrti.
@@ -37,7 +40,7 @@
 
 ## Postoj k družine
 
-**Naklonený** — Po vyslobodení prijala pomoc družiny, pokračovala s ňou v prieskume a počas boja proti pláštnikom sa zapojila do boja. Hodnotenie je interpretáciou jej správania. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+**Naklonený** — Po vyslobodení prijala pomoc družiny, pokračovala s ňou v prieskume a počas boja proti pláštnikom sa zapojila do boja. Po úteku zo sály sa vrátila, ospravedlnila sa a pokračovala v spolupráci. Hodnotenie je interpretáciou jej správania. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [105](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
 
 ## Časová os
 
@@ -46,7 +49,7 @@
 - Čo znamená runa, ktorú Portia dostala pri prechode portálom, a aká je povaha goblina, ktorý ju sprevádzal? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 - Kde sa nachádza Portiino skutočné telo? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
-- **Marpenoth 7th, 1499 DR:** Počas boja družiny s Halasterom ju premohol strach a utiekla zo sály. Jej ďalšia poloha a osud nie sú známe. [Sedenie 104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
+- **Marpenoth 7th, 1499 DR:** Počas boja družiny s Halasterom ju premohol strach a utiekla zo sály. Neskôr sa vrátila, ospravedlnila sa družine a pokračovala s ňou v rozhovore s Halasterom. Na konci sedenia bola spolu s družinou prenesená na povrch. [Sedenia 104](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md), [105](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
 
 ## Otvorené otázky
 
@@ -58,6 +61,7 @@
 ## Zdroje
 
 - [Sedenie 104 – Pád Pána jaskyne](../../01-source-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)
+- [Sedenie 105 – Jednanie s Halasterom](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
 
 - [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
 - [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)

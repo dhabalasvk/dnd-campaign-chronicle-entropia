@@ -321,3 +321,11 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 - **Popis:** Za jednými z dverí v nekonečnej chodbe sa nachádzala obrovská sieň s kovovo-kamennou konštrukciou, ktorú obopínali rúry, reťaze a pomaly sa otáčajúce kruhy rún. V jej jadre sa vznášal veľký strieborný orb, okolo ktorého sa podľa pozorovania krivil vzduch a podlaha sa chvela v rytme jeho hučania. V miestnosti sa nachádzali staré aj čerstvo popísané zvitky, rozbité nádoby, prevrátené stoly a opustené aparatúry. Pred konštrukciou stál starý mág v plášti pokrytom očami, ktorý nereagoval na oslovenia družiny. Jeho totožnosť ani účel zariadenia nie sú známe. Gorim sa domnieval, že zariadenie stláča hmotu pomocou transmutačnej mágie a telekinézy; ide o jeho interpretáciu. Vran našiel kameň s jednou polovicou premenenou na zlato a popraskanú sklenenú nádobu s vodou v troch skupenstvách naraz.
 - **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
 - **Zdroje:** [103](../01-source-sessions/103-19.10.2026-Tvorca.md)
+
+
+## Halasterova umelá sféra
+
+- **Stav:** Tvrdenie; vytvorenie sféry podľa Halasterovho vyjadrenia
+- **Popis:** Halaster uviedol, že vytvoril umelú sféru, v ktorej družinu prijal po udalostiach v laboratóriu. V nej sa nachádzalo jeho súkromné obydlie s pracovňou, knižnicou a obytnými miestnosťami. Okná ukazovali Hlbinskú horu a zátoku, podľa ktorej dostala meno Hlbina; v okolí družina nevidela žiadne budovy. Halaster uviedol, že používanie mágie ho v tejto sfére obťažuje. Presná povaha, poloha a mechanizmus sféry nie sú známe.
+- **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Laboratórium so strieborným orbom](#laboratórium-so-strieborným-orbom)
+- **Zdroje:** [105](../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
