@@ -411,12 +411,12 @@ Formát a pravidlá nových záznamov predmetov sú uvedené vo [formáte zázna
 
 ## Sintilmorn
 
-- **Stav:** Družina našla bronzovú rukoväť bez čepele; ďalší stav nie je známy.
-- **Držiteľ / umiestnenie:** Družina po nájdení; konkrétny držiteľ neskôr nie je uvedený.
+- **Stav:** V držbe Tristana; začal sa s ním zlaďovať v sedení 098, dokončenie zlaďovania nie je potvrdené.
+- **Držiteľ / umiestnenie:** Tristan (posledný známy držiteľ).
 - **Známe účinky alebo vlastnosti:** Počas vízie sa z rukoväti tvorilo svetlo v podobe čepele. Podľa slov postavy vo vízii má ísť o elfský meč určený na ničenie upírov a iných tvorov noci; toto tvrdenie nebolo nezávisle overené. V sedení 097 Tristan pri skúmaní zistil, že meč má vlastnosti bežnej Slnečnej čepele; konkrétne vlastnosti ani ďalšie mechanické podrobnosti zápis neuvádza.
-- **Pôvod a história:** Družina našla bronzovú rukoväť bez čepele v malej miestnosti za tajnými dverami v oblasti, ktorú Gorim označil ako Vanrakovu skazu. Záštitu tvorili roztiahnuté dračie krídla. Gorim usúdil, že ide o Vanrakovu zbraň, známu aj ako Hnev slnka a Sharina skaza, ktorej skutočné meno má byť Sintilmorn. Totožnosť zbrane a informácie o jej pôvode vychádzajú z vízie a záveru družiny.
+- **Pôvod a história:** Družina našla bronzovú rukoväť bez čepele v malej miestnosti za tajnými dverami v oblasti, ktorú Gorim označil ako Vanrakovu skazu. Záštitu tvorili roztiahnuté dračie krídla. Gorim usúdil, že ide o Vanrakovu zbraň, známu aj ako Hnev slnka a Sharina skaza, ktorej skutočné meno má byť Sintilmorn. Totožnosť zbrane a informácie o jej pôvode vychádzajú z vízie a záveru družiny. V sedení 098 sa Tristan rozhodol začať zlaďovanie so Sintilmornom namiesto Kavanovej kopije; dokončenie zlaďovania nie je potvrdené.
 - **Súvisiace záznamy:** [Vanrak](../03-characters/minor/npc-013-vanrak.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
-- **Zdroje:** [092](../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [097](../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- **Zdroje:** [092](../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [097](../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md); [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
 ## Plášť netopiera
 

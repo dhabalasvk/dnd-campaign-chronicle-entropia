@@ -4,10 +4,10 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 279 riadkov, 37 záznamov
+- `locations.md` - 287 riadkov, 38 záznamov
 - `factions.md` - 196 riadkov, 19 záznamov
 - `items.md` - 438 riadkov, 47 záznamov
-- `lore.md` - 459 riadkov, 17 záznamov
+- `lore.md` - 473 riadkov, 19 záznamov
 - `hlbina.md` - 81 riadkov, 7 záznamov
 
 | Záznam | Súbor | Riadky | Stav |
@@ -73,6 +73,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Náboženstvá a božstvá | lore.md | 149-206 | Tvrdenie Koritha Iskena |
 | Obyvatelia a spoločenské pomery | hlbina.md | 14-19 |  |
 | Oceľový prsteň | items.md | 133-141 | Nájdený družinou; ďalší osud neznámy |
+| Oddelenie vnímania a skutočných tiel | lore.md | 441-447 | Pozorovanie a Gorimova domnienka; mecha… |
 | Odznak hliadky Hlbiny | items.md | 403-411 | Odovzdané členom družiny okrem Vrana; p… |
 | Okovaná kožená zbroj majstra prevlekov +1 | items.md | 289-297 | Družina ju našla u Victora; ďalší stav … |
 | Organizácia, ktorá vyslala Uriama | factions.md | 16-25 | Potvrdené; existencia; názov a identita… |
@@ -88,11 +89,12 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
 | Seldarinský chrám | locations.md | 154-159 | Potvrdené |
 | Sieň spravodlivosti | locations.md | 46-52 | Potvrdené |
-| Sintilmorn | items.md | 412-420 | Družina našla bronzovú rukoväť bez čepe… |
+| Sintilmorn | items.md | 412-420 | V držbe Tristana; začal sa s ním zlaďov… |
 | Skupina z Podtemna | factions.md | 146-155 | Potvrdené; existencia a stretnutia; pôv… |
 | Služobníci prázdnoty | factions.md | 37-46 | Potvrdené; existencia a stretnutia; ich… |
 | Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 109-115 |  |
 | Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
+| Staršie runy | lore.md | 434-440 | Potvrdené pozorovanie rún; ich účinky i… |
 | Stavba s obrazcom hríbu | locations.md | 133-139 | Potvrdené; návšteva a pozorované uspori… |
 | Stoky pod Hlbinou | locations.md | 189-196 | Potvrdené; vstup a viacero podzemných p… |
 | Stratená nevinnosť | locations.md | 244-251 | Tvrdenie; existencia a poloha neznáme, … |
@@ -102,7 +104,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
 | Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
 | Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 434-440 |  |
+| Súvisiace záznamy | lore.md | 448-454 |  |
 | Tajuplné tajomstvá | locations.md | 160-166 | Potvrdené; existencia a miesto nájdenia… |
 | Tashina citadela v Háde | locations.md | 237-243 | Potvrdené; citadela navštívená družinou… |
 | Temný úsvit | factions.md | 178-189 | Tvrdenie; skupinu a jej označenie opísa… |
@@ -110,7 +112,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Tieňové dýky | factions.md | 190-196 | Tvrdenie |
 | Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
 | Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
-| U Trollej lebky | locations.md | 273-279 | Potvrdené |
+| U Trollej lebky | locations.md | 273-280 | Potvrdené |
 | U červenookej sovy | locations.md | 94-99 | Potvrdené |
 | Veľký opilec | locations.md | 167-173 | Potvrdené |
 | Vila Cassalanter | locations.md | 252-258 | Potvrdené; komplex budov a jeho vnútorn… |
@@ -119,7 +121,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
 | Zdroj znalostí | locations.md | 80-86 | Potvrdené |
 | Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 441-459 | Potvrdené udalosti; konečný osud Keptol… |
+| Zdroje | lore.md | 455-473 | Potvrdené udalosti; konečný osud Keptol… |
 | Zlodejský cech | factions.md | 166-177 | Potvrdené; existencia frakcie a jej čle… |
 | Zlomený drevec | locations.md | 39-45 | Potvrdené |
 | Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
@@ -127,6 +129,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Zvitok kúzla Kamenná stena | items.md | 52-60 | Nájdený v skrytej schránke; ďalší stav … |
 | Zvitok kúzla Tvarovanie kameňa | items.md | 43-51 | Nájdený v skrytej schránke; ďalší stav … |
 | Zvitok kúzla Vyčerpanie | items.md | 25-33 | Darovaný družine; ďalší stav neznámy |
+| Záhrada za zrkadlovým portálom | locations.md | 281-287 | Potvrdené pozorovanie; presná povaha a … |
 | Zívajúci portál | locations.md | 87-93 | Potvrdené |
 | Červené šatky | factions.md | 156-165 | Potvrdené; existencia frakcie |
 | Čierne prúty – nositelia úradu | factions.md | 99-108 | Potvrdené; existencia úradu a jeho býva… |

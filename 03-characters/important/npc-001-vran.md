@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Iné mená:** Neznáme
 - **Prvý známy výskyt:** Sedenie 001
-- **Posledný známy stav:** V Marpenoth 6th, 1499 DR sa po zničení onyxového trónu oslobodil spod nutkania spojeného s Chrámom noci. Počas odpočinku sa mu začali vracať spomienky na obdobie, keď bola jeho myseľ zastrená vôľou Shar; vnímal ich ako cudzie a potreboval si ich utriediť. Po približne hodine sa vrátil k obvyklému správaniu, hoci mnohé spomienky mu zostali nejasné. [Sedenie 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- **Posledný známy stav:** V Marpenoth 6th, 1499 DR sa po zničení onyxového trónu oslobodil spod nutkania spojeného s Chrámom noci. Počas odpočinku sa mu začali vracať spomienky na obdobie, keď bola jeho myseľ zastrená vôľou Shar; vnímal ich ako cudzie a potreboval si ich utriediť. V sedení 098 vstúpil s družinou cez zrkadlový portál do záhrady, kde zostal počas noci hore. Ráno mal bolesti brucha napriek tomu, že nejedol ani nepil. Jeho skutočná telesná poloha po odhalení ilúzie nie je známa. [Sedenia 097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
 ## Opis
 
@@ -30,6 +30,8 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - Tvrdil, že Agralak aj Chronepsis mohli byť kedysi strážcami dobrovoľne uväznenými s Entropiou; ide o jeho domnienku.
 - Podľa jeho odhadu sa v ríši Entropie nachádzajú tisíce splodencov hviezd a Entropia sa pripravuje na blížiaci sa útok.
 
+- V sedení 098 vstúpil s družinou cez zrkadlový portál do záhrady. Počas noci nezaspal; ráno mal bolesti brucha napriek tomu, že nejedol ani nepil. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
 ## Interakcie s družinou
 
 - V sedení 095 sa dostal do ostrého sporu s družinou, ktorá mu odmietla dovoliť vstup do Chrámu noci. Gorim ho následne uzavrel do Silovej klietky na ôsmom stupni; Vran sa pokúsil uniknúť Tieňovým krokom. Pri poslednom pozorovaní bol stále v klietke. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
@@ -54,6 +56,8 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - Marpenoth 6th, 1499 DR: Družina ho uzavrela do Silovej klietky na ôsmom stupni, keď sa pokúšal dostať do Chrámu noci. Vran sa pokúsil uniknúť Tieňovým krokom. [Sedenie 095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)
 - Marpenoth 6th, 1499 DR: Po dosadnutí na onyxový trón sa trón roztrieštil a Vran sa oslobodil spod predchádzajúceho nutkania. Na svoje konanie od vstupu do tunelov Hlbinského hradu si nepamätal; Kalten z neho naďalej cítil dotyk božstva a tieň, no prepojenie s chrámom považoval za ukončené. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 
+- Aké bolo miesto, v ktorom sa Vran po prechode portálom ocitol, a kde sa nachádza jeho skutočné telo? [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
 ## Otvorené otázky
 - Či sa Vran skutočne stretol so Shar, alebo sa za ňu vydávala Entropia, zostáva nejasné. Gorim vyslovil podozrenie na Entropiu; Alathene však na Vranovi cítila silný vplyv Shar. [Sedenie 089](../../01-source-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)
 
@@ -72,4 +76,5 @@ V dostupných zápisoch nie sú doložené konkrétne osobné väzby.
 - [088](../../01-source-sessions/088-08.10.2023-Elminsterova_rada.md)
 - [096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
 - [097](../../01-source-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)
+- [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 - [095](../../01-source-sessions/095-23.12.2023-Prevracanie_kabatov.md)

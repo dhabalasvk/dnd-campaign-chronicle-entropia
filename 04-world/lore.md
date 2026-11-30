@@ -431,6 +431,20 @@ O stretnutiach družiny s tvormi prázdnoty a o Vajrinom vysvetlení ich útokov
 - **Súvisiace záznamy:** [Chrám noci](locations.md#chrám-noci); [Keresta Delvingstone](../03-characters/minor/npc-066-keresta-delvingstone.md); [Umbraxakar](../03-characters/minor/npc-067-umbraxakar.md); [Vanrakov osud v Podhorí](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)
 - **Zdroje:** [094](../01-source-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)
 
+## Staršie runy
+
+- **Stav:** Potvrdené pozorovanie rún; ich účinky identifikoval Gorim
+- **Popis:** Po prechode zrkadlovým portálom sa členom družiny na krku objavili staršie runy. Gorim identifikoval Tristanovu runu Anarath ako runu ochrany a obety. Jej možné účinky boli buď skúška odolnosti, pri ktorej neúspech znemožní obnovu životnej energie (podľa Gorimových znalostí tento účinok odstráni iba Vyššia obnova), alebo jednodňová imunita voči väčšine stavov. Kalten dostal runu Ullathar, runu priechodu: jej účinkom mohla byť jednodňová paralýza po neúspešnej skúške múdrosti, alebo jednodňová Voľnosť pohybu a možnosť ľubovoľne zosielať Zaklop bez komponentov. Vran dostal runu Angras, runu vojny: jej účinkom mohla byť zraniteľnosť voči všetkým typom zranenia a nevýhoda pri záchranných hodoch proti smrti po neúspešnej skúške odolnosti, alebo možnosť zmeniť jeden úspešný útok na kritický zásah. Družina pocítila posilňujúce účinky; Gorim zistil, že jeho vlastná, neidentifikovaná runa mu raz umožní znížiť zranenie z jedného zdroja o 10d6. Portiinu runu Gorim neidentifikoval; pri nej sa objavil malý goblin s rovnakou runou na čele, ktorý jej ponúkal splnenie prianí. Gorim predpokladal, že ide o pozitívny účinok, no povaha runy ani goblina nie sú známe.
+- **Súvisiace záznamy:** [Záhrada za zrkadlovým portálom](locations.md#záhrada-za-zrkadlovým-portálom)
+- **Zdroje:** [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Oddelenie vnímania a skutočných tiel
+
+- **Stav:** Pozorovanie a Gorimova domnienka; mechanizmus neznámy
+- **Popis:** V sedení 098 Tristan nadobudol pocit, že jeho vnímané telo nie je jeho skutočným telom a že bolesti nevychádzajú z tela, ktoré práve ovláda. Gorim vyslovil domnienku, že ide o ilúziu spojenú so skupinovou halucináciou a že ich skutočné telá môžu byť oddelené od vnímaných projekcií. Kalten sa ako prvý dokázal opätovne spojiť so svojím skutočným telom; vnímal, že leží na drsnej zemi s hadičkou zavedenou do úst a vedúcou do žalúdka. Pomocou Pravdivého videnia rozptýlil ilúziu a uvidel miesta, kde ležia bezvládne telá družiny. Presná povaha javu, príčina a umiestnenie tiel nie sú známe.
+- **Súvisiace záznamy:** [Záhrada za zrkadlovým portálom](locations.md#záhrada-za-zrkadlovým-portálom); [Halaster](../03-characters/important/npc-069-halaster.md)
+- **Zdroje:** [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
 ## Súvisiace záznamy
 
 - [Hlbina](hlbina.md)

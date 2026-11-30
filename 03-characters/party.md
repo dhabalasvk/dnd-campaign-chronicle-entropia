@@ -36,11 +36,17 @@ Tento súbor zachytáva hráčske postavy a ich známe prepojenia. Nie je súča
 - **Marpenoth 6th, 1499 DR:** V predchádzajúcej noci pociťoval úzkosť a strach z tvorov noci a tieňov; príčina nie je známa. Naviazal sa na Odznak hliadky Hlbiny a zrušil naviazanie na Plášť klamu. [Sedenie 090](../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
 - **Marpenoth 6th, 1499 DR:** Pred zostupom si vymenil Plášť klamu, na ktorý nebol naviazaný, za Pláštenku šarlatána. Počas odpočinku na osemnástom obzore sa naviazal na Svätý symbol havranieho ľudu namiesto Odznaku hliadky Hlbiny; odznak však zostal v jeho držbe. [Sedenie 091](../01-source-sessions/091-09.11.2023-Po_schodoch_po_schodoch.md)
 
+- **Marpenoth 6th, 1499 DR:** Po prechode zrkadlovým portálom sa Kaltenovi na krku objavila staršia runa Ullathar. Gorim ju identifikoval ako runu priechodu; Kalten získal jej posilňujúci účinok, ktorý mu poskytoval Voľnosť pohybu na jeden deň a umožňoval mu ľubovoľne zosielať Zaklop bez komponentov. [Sedenie 098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- **Marpenoth 7th, 1499 DR:** Ako prvý z družiny sa dokázal opätovne spojiť so svojím skutočným telom. Vnímal, že leží na drsnej zemi a má v ústach zavedenú hadičku vedúcu do žalúdka. Následne použil Pravdivé videnie, ktorým rozptýlil ilúziu a uvidel miesta, kde ležia bezvládne telá členov družiny. [Sedenie 098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
 ## Gorim – prísaha proti Entropii
 
 - **Marpenoth 3rd, 1499 DR:** Po tom, čo Alathene upustila od pokusu privolať avatara Selune, Gorim jej prisahal, že všetky jeho ďalšie činy budú smerovať k záchrane sveta pred Entropiou a že je za tento cieľ ochotný položiť život. [Sedenie 060](../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
 
 ## Tristan
+
+- **Marpenoth 6th, 1499 DR:** Po prechode zrkadlovým portálom sa mu na krku objavila staršia runa Anarath. Gorim ju identifikoval ako runu ochrany a obety; Tristan získal jej posilňujúci účinok, ktorý mu poskytoval imunitu voči väčšine stavov počas jedného dňa. [Sedenie 098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- **Marpenoth 6th, 1499 DR:** Začal sa zlaďovať so Sintilmornom namiesto Kavanovej kopije; dokončenie zlaďovania nie je potvrdené. [Sedenie 098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
 
 - **Povolanie:** Barbar
 - **Pôvod:** Spolu s Kaltenom prišiel na Faerûn zo sveta Asterion.

@@ -1,0 +1,44 @@
+# Halaster
+
+- **ID:** npc-069
+- **Kategória:** important
+- **Iné mená:** Čiernoplášť (označenie použité v zápise)
+- **Prvý známy výskyt:** Sedenie 096 (socha)
+- **Posledný známy stav:** Družina zatiaľ nepozná jeho skutočné miesto pobytu ani to, či sa osobne nachádzal na miestach, kde prehovorila jeho socha. [Sedenia 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md), [098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Opis
+
+V sedení 096 družina za onyxovým trónom v Chráme noci objavila vysokú sochu Halastera. V sedení 098 sa v záhrade za zrkadlovým portálom nachádzala socha divoko vyzerajúceho starca zosielajúceho zaklínadlo, ktorú Gorim považoval za Halastera. Skutočná podoba Halastera nie je z týchto pozorovaní potvrdená.
+
+## Známe informácie
+
+- V sedení 098 socha privítala družinu a oznámila, že audiencia sa pripravuje. Neskôr hlas pripisovaný Halasterovi prerušil Tristanov pokus o rituál Spojenie s prírodou; protikúzlo, ktoré podľa Gorimovho dojmu prišlo od sochy, rituál zrušilo. Družina tieto prejavy pripísala Halasterovi, no jeho osobná prítomnosť nie je potvrdená. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Interakcie s družinou
+
+- Družina zatiaľ Halastera osobne nestretla. V sedení 098 komunikovala so sochou, ktorú Gorim identifikoval ako Halastera; socha oznámila, že audiencia sa pripravuje. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Vzťahy a väzby
+
+- Gorim sa domnieval, že Halaster vytvoril záhradu a portál po tom, čo oslabil vplyv Shar nad priestormi Chrámu noci. Ide o jeho interpretáciu; potvrdené to nie je. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Postoj k družine
+
+**Neznámy** — Družina sa s Halasterom osobne nestretla. Oznámenie sochy o pripravovanej audiencii môže naznačovať ochotu prijať družinu, no jeho postoj z neho nemožno spoľahlivo určiť. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Časová os
+
+- **Marpenoth 6th, 1499 DR:** Družina v Chráme noci objavila sochu Halastera za onyxovým trónom. [Sedenie 096](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
+- **Marpenoth 6th, 1499 DR:** Socha v záhrade za zrkadlovým portálom privítala družinu a oznámila, že audiencia sa pripravuje. Neskôr hlas pripisovaný Halasterovi a protikúzlo, ktoré sa podľa Gorimovho dojmu zdalo prichádzať od sochy, prerušili Tristanov rituál. [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+
+## Otvorené otázky
+
+- Kde sa Halaster skutočne nachádza?
+- Bola socha v záhrade iba jeho magickým prejavom, alebo bol Halaster prítomný iným spôsobom?
+- Aký je účel portálu, záhrady a pripravovanej audiencie?
+- Aký postoj má Halaster k družine a či jej chce pomôcť proti Entropii?
+
+## Zdroje
+
+- [Sedenie 096 – Plány Shar sú v troskách](../../01-source-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)
+- [Sedenie 098](../../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)

@@ -276,3 +276,11 @@ V sedení 082 výbuch naružovelého prášku zničil Prizmatickú stenu a pribl
 - **Popis:** Budova v Hlbine, ktorá v čase návštevy družiny pôsobila zanedbane a mala zatlčené okná a dvere. Na zadnej strane viedlo schodisko na prvé poschodie. Podľa Tristanovej spomienky kedysi patrila Ulkorii Kameňodreň, neskôr ju vlastnili iní trpaslíci, ktorí ju predali starenke plánujúcej zriadiť sirotinec. Tristan si spomínal, že zo starenky sa vykľula bosorka požierajúca siroty a po jej odhalení skončila na hranici. Neskôr budovu kúpil muž menom Lif a zriadil v nej tavernu U Trollej lebky. Nad pultom visela lebka, ktorá podľa Tristanovej spomienky zrejme nepatrila trollovi. Po Lifovej smrti sa povrávalo, že v budove straší jeho duch. V čase návštevy bola budova opäť na predaj, no podľa Tristanovej spomienky o ňu nikto nemal záujem.
 - **Súvisiace záznamy:** [Ulkoria Kameňodreň](../03-characters/important/npc-016-ulkoria-kamenodren.md); [Hlbina](hlbina.md); [Nezvestná Vajra a mocenský prevrat v Hlbine](../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md)
 - **Zdroje:** [062](../01-source-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md)
+
+
+## Záhrada za zrkadlovým portálom
+
+- **Stav:** Potvrdené pozorovanie; presná povaha a poloha neznáme
+- **Popis:** Družina sa sem dostala z Chrámu noci cez oválny portál so zrkadlovou plochou. Miesto malo podobu pokojnej záhrady s lesíkom, jazierkom, dvoma drevenými mostíkmi a altánkom. Pri vstupe stála socha starca, ktorého Gorim považoval za Halastera; socha prehovorila a oznámila, že audiencia sa pripravuje. Rastliny mali nezvyčajné podoby a farby, ryby v jazierku pripomínali nebezpečné hlbokomorské tvory. V altánku sa objavili dryády a najády, ktoré družine priniesli jedlo a nápoje. Gorim sa domnieval, že miesto vytvoril Halaster, no jeho presná povaha, poloha a vzťah k nemu nie sú potvrdené. [Sedenie 098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
+- **Súvisiace záznamy:** [Halaster](../03-characters/important/npc-069-halaster.md); [Staršie runy](lore.md#staršie-runy)
+- **Zdroje:** [098](../01-source-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)
