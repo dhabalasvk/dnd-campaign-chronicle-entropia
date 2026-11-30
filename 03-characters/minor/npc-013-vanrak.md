@@ -43,11 +43,11 @@ Družina sa s Vanrakom osobne nestretla. V sedení 092 zažila víziu postavy, k
 
 ## Časová os
 
-- **Marpenoth 6th, 1499 DR:** Družina zažila víziu bojovníka v mithrilovej zbroji, ktorého Gorim považoval za možného Vanraka. Totožnosť postavy ani povaha vízie nie sú potvrdené. [Sedenie 092](../../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
-
 - **Približne pred 300 rokmi (presný dátum neznámy):** Podľa Uriamovho rozprávania Vanrak opakovane útočil na Hlbinu, pričom pri jednom útoku zničil chrám Selune. Neskôr útoky ustali a jeho osud zostal neznámy. [Sedenie 005](../../01-source-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)
 
 - **Marpenoth 3rd, 1499 DR:** Alathene sa domnievala, že Vanrak je Sharinho avatara, Rytierom noci. Ide o jej presvedčenie, nie potvrdenú totožnosť. [Sedenie 060](../../01-source-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)
+
+- **Marpenoth 6th, 1499 DR:** Družina zažila víziu bojovníka v mithrilovej zbroji, ktorého Gorim považoval za možného Vanraka. Totožnosť postavy ani povaha vízie nie sú potvrdené. [Sedenie 092](../../01-source-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)
 
 ## Otvorené otázky
 
