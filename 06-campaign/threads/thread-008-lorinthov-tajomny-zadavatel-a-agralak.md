@@ -51,3 +51,6 @@
 
 - [081](../../01-source-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [082](../../01-source-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 - [084](../../01-source-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)
+
+
+- Elminster v sedení 090 uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. Ide o Elminsterovo vlastné vysvetlenie. [Sedenie 090](../../01-source-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)
