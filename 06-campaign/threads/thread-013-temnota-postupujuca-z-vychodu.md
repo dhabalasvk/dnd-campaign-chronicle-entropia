@@ -22,9 +22,11 @@
 
   - V sedení 083 Elminster uviedol, že proti Chronepsisovi by mohli byť použiteľné aj konvenčné zbrane a že Kráčajúce sochy Hlbiny by naňho mohli vrhať veľké predmety. Hovoril aj o možnej pomoci šampiónov Shar a Selûne; zapojenie samotných bohýň by podľa neho mohlo privolať zásah Aoa. Išlo o úvahy o možných spôsoboch obrany, nie o dohodnutý plán. [Sedenie 083](../../01-source-sessions/083-27.07.2023-Smer_palac.md)
 
+- Halaster v sedení 105 uviedol, že Entropia sa podľa jeho výkladu usiluje dostať k trhline stráženej Arastou, ktorá má byť bránou z tohto sveta. Jeho plán počíta s vytvorením falošnej trhliny pri Zívajúcom portáli, zamaskovaním aury skutočnej trhliny a prilákaním Entropie do Halasterovej domény. Obrana má pokrývať aj ostatné časti mesta, aby Zívajúci portál neostal bez posíl a civilné oblasti bez ochrany. Ide o Halasterov návrh a výklad cieľa Entropie; plán ešte nebol uskutočnený a Halaster neuviedol, ako ju presne porazí a spúta. [Sedenie 105](../../01-source-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)
+
 - **Možné stopy / ďalšie kroky:** Zistiť, čo je Chronepsis schopný urobiť a či Agaironov Mythal dokáže ochrániť Hlbinu.
 
-- **Otvorené otázky:** Aký je pôvod a účel steny temnoty? Čo sa stalo s prieskumníkmi a grifej kavalériou? Aký je rozsah a súčasný stav Agaironovho Mythalu? Dokáže Mythal zastaviť Chronepsisa?
+- **Otvorené otázky:** Aký je pôvod a účel steny temnoty? Čo sa stalo s prieskumníkmi a grifej kavalériou? Aký je rozsah a súčasný stav Agaironovho Mythalu? Dokáže Mythal zastaviť Chronepsisa? Čo presne je trhlina strážená Arastou a ako súvisí s Entropiiným cieľom? Podarí sa uskutočniť Halasterov plán a akým spôsobom chce Entropiu poraziť a spútať?
 
 - **Súvisiace záznamy:** [Corylus Thann](../../03-characters/important/npc-051-corylus-thann.md); [Časová os – Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md)
 
