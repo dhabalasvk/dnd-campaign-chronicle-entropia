@@ -21,7 +21,7 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 |---|---|---|---|---|---|
 | [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Entropia, stena temnoty a obrana Hlbiny | Aktívna | 106 | 3.4 KiB | Hlbinu zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala Halasterov plán: falošná trhlina pri … |
 | [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 105 | 2.9 KiB | Teleportácia je podľa Elminstera (023) takmer nemožná a na mieste Jantárového chrámu je podľa neho čierna sféra. Príčin… |
-| [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Agralak a Illithidi | Otvorená | 088 | 3.6 KiB | Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pa… |
+| [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Agralak a Illithidi | Otvorená | 088 | 3.7 KiB | Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pa… |
 
 ## Shar, Selune a Podhorie
 
@@ -40,7 +40,7 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 | [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 060 | 2.5 KiB | Victoro zahynul v rodinnej krypte (055); družina zničila sochu Asmodea a prerušila zaklínanie. Osud detí (Oswaldo, ďalš… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom | Otvorená | 085 | 1.9 KiB | Bronwyn utiekla pred zákonom (062); jej pobyt nie je známy. Družina odovzdala jej zmluvu Naneathe Suaril a požiadala o … |
 | [thread-017](threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) | Sedmokráska a varovanie pred nebezpečenstvom | Otvorená | 080 | 2.1 KiB | Beatry zomrela (080) a z jej tela vyšiel chápadlovitý tvor. Kto alebo čo je „Sedmokráska“, nie je známe. |
-| [thread-006](threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md) | Astris Všetečná a zmiznutia v Morskej štvrti | Uzavretá | 064 | 2.2 KiB | Astris v Zóne pravdy (064) priznala, že už mesiace spolupracovala s Corylusom Thannom; družina ju po výsluchu odovzdala… |
+| [thread-006](threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md) | Astris Všetečná a zmiznutia v Morskej štvrti | Uzavretá | 064 | 2.3 KiB | Astris v Zóne pravdy (064) priznala, že už mesiace spolupracovala s Corylusom Thannom; družina ju po výsluchu odovzdala… |
 
 ## Staré záhady
 

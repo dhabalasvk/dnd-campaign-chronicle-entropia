@@ -24,5 +24,5 @@
   - Kto sú ďalší Illithidi, o ktorých hovoril Lorinth, a aké majú plány?
   - Čo sa stalo s Illinou Draslen vo väzení?
   - Dá sa Agralak vzkriesiť a kto je neznáma bytosť v Južnej štvrti?
-- **Súvisiace záznamy:** [Agralak](../../03-characters/important/npc-031-agralak.md); [Illina Draslen](../../03-characters/important/npc-029-illina-draslen.md); [Elminster](../../03-characters/major/npc-014-elminster.md); [Stoky pod Hlbinou](../../04-world/locations.md#stoky-pod-hlbinou); [Strieborný roh](../../04-world/items.md#strieborný-roh); [Iounský kameň](../../04-world/items.md#iounský-kameň); [Lorinth](../../03-characters/important/npc-030-lorinth.md)
+- **Súvisiace záznamy:** [Agralak](../../03-characters/important/npc-031-agralak.md); [Illina Draslen](../../03-characters/important/npc-029-illina-draslen.md); [Elminster](../../03-characters/major/npc-014-elminster.md); [Stoky pod Hlbinou](../../04-world/hlbina.md#stoky-pod-hlbinou); [Strieborný roh](../../04-world/items.md#predmety-z-hádu-a-z-podzemia); [Iounský kameň](../../04-world/items.md#predmety-z-hádu-a-z-podzemia); [Lorinth](../../03-characters/important/npc-030-lorinth.md)
 - **Zdroje:** sedenia 013–018, 020, 034–037, 055, 063, 080–084, 088 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

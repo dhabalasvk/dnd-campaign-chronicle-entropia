@@ -8,5 +8,5 @@
   - 013–014: Pri večeri u Dellových rodičov družina zistila, že dom skrýva posadnuté bytosti; po úteku získala späť vybavenie a vrátila sa na prieskum.
 - **Nevyriešené:**
   - Kto je hostiteľova „pani“ a čo sa stalo s Dellom?
-- **Súvisiace záznamy:** [Del](../../03-characters/important/npc-009-del.md); [Dellov otec](../../03-characters/important/npc-027-dellov-otec.md); [Cech sklárov](../../04-world/factions.md#cech-sklárov)
+- **Súvisiace záznamy:** [Del](../../03-characters/important/npc-009-del.md); [Dellov otec](../../03-characters/important/npc-027-dellov-otec.md); [Cech sklárov](../../04-world/hlbina.md#cech-sklárov)
 - **Zdroje:** sedenia 013–014 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

@@ -13,5 +13,5 @@
 - **Otvorené otázky:**
   - Kto text poslal a prečo?
   - Súvisí slovo „entropia“ s entitou Entropia z neskorších sedení? Zápisy to nespájajú.
-- **Súvisiace záznamy:** [Cech prekladateľov a tlmočníkov](../../04-world/factions.md#cech-prekladateľov-a-tlmočníkov)
+- **Súvisiace záznamy:** [Cech prekladateľov a tlmočníkov](../../04-world/hlbina.md#cech-prekladateľov-a-tlmočníkov)
 - **Zdroje:** sedenia 006, 009, 011 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

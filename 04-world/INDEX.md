@@ -4,152 +4,81 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `locations.md` - 332 riadkov, 44 záznamov
-- `factions.md` - 199 riadkov, 19 záznamov
-- `items.md` - 457 riadkov, 49 záznamov
-- `lore.md` - 507 riadkov, 22 záznamov
-- `hlbina.md` - 81 riadkov, 7 záznamov
+- `hlbina.md` - 250 riadkov, 29 záznamov
+- `locations.md` - 91 riadkov, 10 záznamov
+- `factions.md` - 45 riadkov, 5 záznamov
+- `items.md` - 119 riadkov, 13 záznamov
+- `lore.md` - 122 riadkov, 13 záznamov
 
-| Záznam | Súbor | Riadky | Stav |
-|---|---|---|---|
-| Agaironova palica a ochrana Mythalu | lore.md | 409-415 | Tvrdenie – informácie sprostredkoval El… |
-| Agralakova kniha | items.md | 383-392 | V držbe družiny; posledný známy držiteľ… |
-| Ashardalon a greatwyrmovia | lore.md | 423-428 | Tvrdenie – informácie sprostredkoval El… |
-| Aurinax a Hlbinská pokladnica | lore.md | 402-408 | Tvrdenie – informácie sprostredkoval El… |
-| Bedlivý rád strážcov a magikov | factions.md | 47-57 | Potvrdené; existencia; niektoré informá… |
-| Bezkosť | lore.md | 458-464 | Tvrdenie; Kaltenovo rozprávanie |
-| Bezpečnosť a obrana mesta | hlbina.md | 20-28 |  |
-| Brechajúci démon | locations.md | 230-236 | Potvrdené; hostinec navštívený družinou… |
-| Brána dvoch bratov | locations.md | 19-24 | Potvrdené |
-| Caladornov palcát | items.md | 234-242 | Zničený; zostala iba rukoväť. |
-| Cech prekladateľov a tlmočníkov | factions.md | 58-67 | Potvrdené; existencia; ďalšie podrobnos… |
-| Cech sklárov | factions.md | 117-127 | Potvrdené; existencia; rozsah činnosti … |
-| Chadvik a predchádzajúca krádež Agaironovej palice | lore.md | 416-422 | Tvrdenie – historické rozprávanie Elmin… |
-| Chrám Lolth v Hlbinskej hore | locations.md | 126-132 | Potvrdené; miesto navštívené družinou |
-| Chrám noci | locations.md | 197-215 | Potvrdené miesto; nachádza sa v Podhorí… |
-| Demonomicon | items.md | 123-132 | Originál si prezrel Elminster; ďalšie u… |
-| Dom mesiaca | locations.md | 223-229 | Potvrdené |
-| Dráp Revenancera | items.md | 189-196 | V sedení 046 ho družina odovzdala Iggwi… |
-| Dýka s esenciou Xanaria | items.md | 114-122 | Osud dýky neznámy |
-| Entropia, jej väzenie a Vojna krvi | lore.md | 207-215 | Tvrdenie; kozmologické informácie pochá… |
-| Flakónik s esenciou Xanaria | items.md | 96-104 | Rozbitý |
-| Goristrov roh s neznámymi symbolmi | items.md | 197-206 | Odnesený družinou; ďalší stav neznámy |
-| Gunárova taverna | locations.md | 147-153 | Potvrdené |
-| Halagar | locations.md | 5-11 | Potvrdené |
-| Halasterova umelá sféra | locations.md | 326-332 | Tvrdenie; vytvorenie sféry podľa Halast… |
-| Halasterove miestnosti, čistiaca čata a kóje | lore.md | 465-481 | Pozorovania družiny a sprostredkované t… |
-| Helm of Brilliance | items.md | 16-24 | Zničená |
-| História a významné udalosti | lore.md | 125-141 | Tvrdenie; historické udalosti podľa roz… |
-| Hlbina | locations.md | 32-38 | Potvrdené |
-| Hlbinná svieca | items.md | 326-334 | V držbe družiny; v sedení 067 našla ďal… |
-| Hlbinská hora | locations.md | 118-125 | Potvrdené |
-| Hlbinská pokladnica | locations.md | 111-117 | Tvrdenie – poloha a charakteristika pod… |
-| Hlbinská výprava | factions.md | 5-15 | Potvrdené |
-| Hlbinský hrad | locations.md | 100-110 | Potvrdené |
-| Hlbinský palác | locations.md | 73-79 | Potvrdené |
-| Iounský kameň | items.md | 151-159 | Odnesený družinou; presný druh a ďalšie… |
-| Jantárový chrám | locations.md | 12-18 | Potvrdené miesto; aktuálny stav podľa E… |
-| Kaltenov meč – Asperius | items.md | 225-233 | V držbe Kaltena |
-| Kavanova kopija | items.md | 345-354 | V držbe Tristana |
-| Kniha démonického žalárnika | items.md | 169-178 | Vybuchla Gorimovi pod rukami; stav príp… |
-| Kniha posilovania | items.md | 160-168 | Tristan si ju vzal so súhlasom Simulacr… |
-| Kolbište triumfu | locations.md | 140-146 | Potvrdené |
-| Kubická brána | items.md | 70-77 | Zničená; po návrate družiny do Hlbiny v… |
-| Kult uctievačov Krakena | factions.md | 128-136 | Tvrdenie; existencia kultu uvedená v zá… |
-| Kvety z Myth Eithné | items.md | 7-15 | Gorim si ich odniesol; ďalší stav nezná… |
-| Laboratórium so strieborným orbom | locations.md | 318-325 | Potvrdené pozorovanie; presná poloha ne… |
-| Lampáš odhalenia | items.md | 317-325 | V držbe družiny; ďalší držiteľ nie je u… |
-| Larva mág a jeho služobníci | lore.md | 244-401 | Gorimova identifikácia podľa jeho znalo… |
-| Lebka Balora | items.md | 61-69 | Podľa Uriamových slov sa nachádzala v Č… |
-| Lintirová tyč | items.md | 207-215 | Bez čarovnej moci; odovzdaná Maridom, p… |
-| Mapa Hlbinskej pokladnice | items.md | 374-382 | V držbe družiny; posledný známy stav po… |
-| Miestnosť s katafalkmi | locations.md | 296-303 | Potvrdené pozorovanie; presná poloha ne… |
-| Morská štvrť | locations.md | 174-181 | Potvrdené; existencia štvrte spomenutá;… |
-| Mramorová veža v mesačnom labyrinte | locations.md | 266-272 | Potvrdené; Pokladnica hviezd |
-| Myth Drannor | locations.md | 60-65 | Potvrdené ako miesto Gorimovej spomienky |
-| Myth Eithné | locations.md | 53-59 | Potvrdené miesto; charakteristika mesta… |
-| Mágia a magické javy | lore.md | 29-107 | Potvrdené používateľom (24. 11. 2026) |
-| Naružovelý prášok | items.md | 355-364 | Približne 50 kg z mechu bolo použitých … |
-| Nekonečná chodba s obrazmi | locations.md | 311-317 | Potvrdené pozorovanie; presná poloha a … |
-| Neobvyklé javy | lore.md | 108-124 | Potvrdené; pozorované javy; pôvod a pov… |
-| Nepriateľské entity a hrozby | lore.md | 216-236 | Tvrdenie; Gorimova identifikácia a pozn… |
-| Neznáma rastlinná obluda v Agralakovej veži | lore.md | 237-243 | Potvrdené pozorovanie a porážka; totožn… |
-| Neznáma veža v Háde | locations.md | 182-188 | Potvrdené; miesto navštívené družinou; … |
-| Nová Olamova akadémia hudby a iných umení | factions.md | 68-76 | Tvrdenie; spomenutá; informácia o absol… |
-| Náboženstvá a božstvá | lore.md | 149-206 | Tvrdenie Koritha Iskena |
-| Obyvatelia a spoločenské pomery | hlbina.md | 14-19 |  |
-| Oceľový prsteň | items.md | 133-141 | Nájdený družinou; ďalší osud neznámy |
-| Oddelenie vnímania a skutočných tiel | lore.md | 443-450 | Pozorovanie a Gorimova domnienka; mecha… |
-| Odznak hliadky Hlbiny | items.md | 403-411 | Odovzdané členom družiny okrem Vrana; p… |
-| Okovaná kožená zbroj majstra prevlekov +1 | items.md | 289-297 | Družina ju našla u Victora; ďalší stav … |
-| Organizácia, ktorá vyslala Uriama | factions.md | 16-25 | Potvrdené; existencia; názov a identita… |
-| Plátová zbroj s citrínmi | items.md | 449-457 | V držbe Gorima. |
-| Plášť klamu | items.md | 393-402 | V držbe Kaltena ako záloha za Dravenov … |
-| Plášť netopiera | items.md | 421-429 | Družina ho odniesla z Chrámu noci; ďalš… |
-| Podhorie | locations.md | 216-222 | Potvrdené miesto; opis obzorov sprostre… |
-| Pravidlá používania mágie | hlbina.md | 29-32 |  |
-| Prekliata dýka od Cassalanterovcov | items.md | 262-270 | Odovzdaná Naneathe Suaril na zničenie; … |
-| Prsteň ochrany | items.md | 280-288 | Družina ho našla u Victora; ďalší stav … |
-| Píšťalka v tvare orlej hlavy | items.md | 439-448 | V držbe družiny; posledným známym držit… |
-| Rajin plášť | items.md | 335-344 | V držbe Gorima. |
-| Riadiaca miestnosť (velín) | locations.md | 289-295 | Potvrdené; miestnosť navštívená družinou |
-| Rituál prenesenia Chrámu noci do Tieňopádu | lore.md | 429-435 | Tvrdenie; informácie pochádzajú z výpov… |
-| Rod Cassalanterovcov a historické väzby na rod Thannovcov | lore.md | 142-148 | Tvrdenie a Gorimove spomienky; časť inf… |
-| Roviny existencie a kozmológia | lore.md | 7-28 | Potvrdené používateľom (24. 11. 2026) |
-| Seldarinský chrám | locations.md | 154-159 | Potvrdené |
-| Sieň spravodlivosti | locations.md | 46-52 | Potvrdené |
-| Sintilmorn | items.md | 412-420 | V držbe Tristana; začal sa s ním zlaďov… |
-| Skupina z Podtemna | factions.md | 147-156 | Potvrdené; existencia a stretnutia; pôv… |
-| Služobníci prázdnoty | factions.md | 37-46 | Potvrdené; existencia a stretnutia; ich… |
-| Služobníci prázdnoty a Neviditeľní stopári – otvorené rozlíšenie | factions.md | 110-116 |  |
-| Správa mesta a mocenské pomery | hlbina.md | 5-13 |  |
-| Staršie runy | lore.md | 436-442 | Potvrdené pozorovanie rún; ich účinky i… |
-| Stavba s obrazcom hríbu | locations.md | 133-139 | Potvrdené; návšteva a pozorované uspori… |
-| Stoky pod Hlbinou | locations.md | 189-196 | Potvrdené; vstup a viacero podzemných p… |
-| Stratená nevinnosť | locations.md | 244-251 | Tvrdenie; existencia a poloha neznáme, … |
-| Strieborná tyč s kľúčikom | items.md | 430-438 | Družina ju našla a použila pri pokuse o… |
-| Strieborný kalich z krypty Cassalanterovcov | items.md | 243-252 | Ďalší stav neznámy. |
-| Strieborný prsteň z vraku Spelljammeru | items.md | 179-188 | Družina ho našla vo vraku Spelljammeru … |
-| Strieborný roh | items.md | 142-150 | Odnesený družinou; ďalšie vlastnosti a … |
-| Stránka z Manuálu golemov | items.md | 105-113 | V držbe družiny podľa Gorimovho zápisu |
-| Súvisiace záznamy | hlbina.md | 73-81 |  |
-| Súvisiace záznamy | lore.md | 482-488 |  |
-| Tajuplné tajomstvá | locations.md | 160-166 | Potvrdené; existencia a miesto nájdenia… |
-| Tashina citadela v Háde | locations.md | 237-243 | Potvrdené; citadela navštívená družinou… |
-| Temný úsvit | factions.md | 181-192 | Tvrdenie; skupinu a jej označenie opísa… |
-| Tetovacia ihlica – Krvavá zúrivosť | items.md | 365-373 | Tristan sa s ňou v sedení 086 začal zla… |
-| Tieňové dýky | factions.md | 193-199 | Tvrdenie |
-| Tvory prázdnoty | factions.md | 26-36 | Potvrdené; existencia a stretnutia; pôv… |
-| Tábor hlbinskej výpravy | locations.md | 25-31 | Potvrdené |
-| U Trollej lebky | locations.md | 273-280 | Potvrdené |
-| U červenookej sovy | locations.md | 94-99 | Potvrdené |
-| Uvítacia sieň za portálom Tvorcu | locations.md | 304-310 | Potvrdené pozorovanie; presná poloha ne… |
-| Veľký opilec | locations.md | 167-173 | Potvrdené |
-| Vila Cassalanter | locations.md | 252-258 | Potvrdené; komplex budov a jeho vnútorn… |
-| Vila mesačný svit | locations.md | 259-265 | Potvrdené |
-| Vorvolaka | lore.md | 451-457 | Tvrdenie; opis podľa Gorimových znalostí |
-| Výprava z Avernu | factions.md | 137-146 | Potvrdené; existencia a stretnutia; pôv… |
-| Xanatharova komunikačná soška | items.md | 308-316 | V držbe družiny; posledný známy držiteľ… |
-| Zdroj znalostí | locations.md | 80-86 | Potvrdené |
-| Zdroje | hlbina.md | 64-72 |  |
-| Zdroje | lore.md | 489-507 | Potvrdené udalosti; konečný osud Keptol… |
-| Zlodejský cech | factions.md | 168-180 | Potvrdené; existencia frakcie a jej čle… |
-| Zlomený drevec | locations.md | 39-45 | Potvrdené |
-| Zmluvy s diablom z krypty Cassalanterovcov | items.md | 253-261 | 31 vyplnených dokumentov nájdených; Bro… |
-| Zvitok kúzla Abi-dalzimovo strašlivé sucho | items.md | 34-42 | Darovaný družine; ďalší stav neznámy |
-| Zvitok kúzla Kamenná stena | items.md | 52-60 | Nájdený v skrytej schránke; ďalší stav … |
-| Zvitok kúzla Tvarovanie kameňa | items.md | 43-51 | Nájdený v skrytej schránke; ďalší stav … |
-| Zvitok kúzla Vyčerpanie | items.md | 25-33 | Darovaný družine; ďalší stav neznámy |
-| Záhrada za zrkadlovým portálom | locations.md | 281-288 | Potvrdené pozorovanie; presná povaha a … |
-| Zívajúci portál | locations.md | 87-93 | Potvrdené |
-| Červené šatky | factions.md | 157-167 | Potvrdené; existencia frakcie |
-| Čierne prúty – nositelia úradu | factions.md | 100-109 | Potvrdené; existencia úradu a jeho býva… |
-| Čiernoprútova veža | locations.md | 66-72 | Potvrdené |
-| Čierny fazetovaný orb | items.md | 216-224 | U Maridov; družina ho po preskúmaní vrá… |
-| Čierny prút | items.md | 78-86 | Vrátený Vajre Safahr po skončení boja v… |
-| Šedá sila | factions.md | 90-99 | Potvrdené; existencia a postavenie podľ… |
-| Šedé ruky | factions.md | 77-89 | Potvrdené; existencia a základné postav… |
-| Štvrte a významné miesta | hlbina.md | 33-63 |  |
-| Železná Balorova lebka | items.md | 87-95 | Družina ju odniesla do Čiernoprútovej v… |
-| Žezlo panovania | items.md | 271-279 | Družina ho našla u Victora; ďalší stav … |
-| Žezlo štyroch mesiacov | items.md | 298-307 | V držbe Gorima; Gorim sa naň naviazal. |
+| Záznam | Skupina | Súbor | Riadky | Stav |
+|---|---|---|---|---|
+| Agaironov Mythal | Mágia a magické javy | lore.md | 63-69 | Tvrdenie; informácie od Elminstera |
+| Aurinax a Hlbinská pokladnica | Mágia a magické javy | lore.md | 70-76 | Tvrdenie; informácie od Elminstera |
+| Balorova lebka (železná lebka) | Artefakty hlavnej línie | items.md | 22-28 | Odovzdaná do Čiernoprútovej veže; ďalší… |
+| Bedlivý rád strážcov a magikov | Skupiny v meste | hlbina.md | 80-86 | Potvrdené; existencia; časť informácií … |
+| Božstvá a mocnosti | Svet, božstvá a mocnosti | lore.md | 21-32 | Tvrdenie; väčšina údajov od Gorima, Kep… |
+| Cech prekladateľov a tlmočníkov | Skupiny v meste | hlbina.md | 115-121 | Potvrdené; existencia |
+| Cech sklárov | Skupiny v meste | hlbina.md | 108-114 | Potvrdené; existencia; rozsah činnosti … |
+| Chrám Lolth | Pod mestom | hlbina.md | 237-243 | Potvrdené; navštívené družinou |
+| Chrám noci | Podhorie a Halasterove priestory | locations.md | 73-80 | Potvrdené; preskúmaný len čiastočne |
+| Chrámy a svätyne | Miesta v meste | hlbina.md | 173-182 | Potvrdené |
+| Demonomicon | Artefakty hlavnej línie | items.md | 45-51 | Originál si prezrel Elminster; ďalšie u… |
+| Dráp Revenancera | Artefakty hlavnej línie | items.md | 36-44 | V držbe Iggwilv; ďalšie umiestnenie nez… |
+| Entropia, jej väzenie a Vojna krvi | Entropia a Tasha | lore.md | 35-43 | Tvrdenie; kozmologické údaje z rozpráva… |
+| Halagar a Brána dvoch bratov | Pred príchodom do Hlbiny | locations.md | 7-14 | Potvrdené |
+| Halasterova sústava | Podhorie a Halasterove priestory | locations.md | 81-91 | Potvrdené pozorovanie; poloha a povaha … |
+| Halasterove priestory a ich obyvatelia | Halasterova sústava | lore.md | 79-88 | Potvrdené pozorovanie; mnohé údaje sú s… |
+| Hlbinská hora a podmorské tunely | Pod mestom | hlbina.md | 230-236 | Potvrdené; návšteva družinou |
+| Hlbinská pokladnica | Miesta v meste | hlbina.md | 159-165 | Tvrdenie; poloha a charakteristika podľ… |
+| Hlbinská výprava a organizácia, ktorá vyslala Uriama | Pôvodné a neznáme skupiny | factions.md | 7-13 | Potvrdené; existencia; názov a ciele ne… |
+| Hlbinský hrad | Miesta v meste | hlbina.md | 152-158 | Potvrdené; vnútorné pomery pozorovala d… |
+| Hlbinský palác | Miesta v meste | hlbina.md | 145-151 | Potvrdené |
+| Hostince a krčmy | Miesta v meste | hlbina.md | 183-192 | Potvrdené |
+| Hostinec Brechajúci démon | Hád | locations.md | 49-56 | Potvrdené; navštívený družinou; vlastní… |
+| Hád a Barovia | Svet, božstvá a mocnosti | lore.md | 14-20 | Tvrdenie; informácie od Elminstera a So… |
+| Illithidi a splodenci hviezd | Tvory a hrozby | lore.md | 100-106 | Tvrdenie; Lorinth a Gorim |
+| Jantárový chrám | Pred príchodom do Hlbiny | locations.md | 15-21 | Tvrdenie; poloha podľa Elminstera |
+| Kaltenov meč (Asperius) | Artefakty hlavnej línie | items.md | 52-59 | V držbe Kaltena |
+| Kolbište triumfu | Miesta v meste | hlbina.md | 166-172 | Potvrdené |
+| Kubická brána | Artefakty hlavnej línie | items.md | 29-35 | Zničená; explodovala pred Čiernoprútovo… |
+| Kult uctievačov Krakena | Pôvodné a neznáme skupiny | factions.md | 22-28 | Tvrdenie; existencia kultu uvedená v zá… |
+| Linnormy a Hád | Tvory a hrozby | lore.md | 116-122 | Tvrdenie; Gorimove identifikácie |
+| Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 15-21 | Bez čarovnej moci; u Maridov Yomoda a G… |
+| Magické predmety získané v Hlbine a Podhorí | Predmety družiny | items.md | 96-107 | U družiny alebo jej členov; podrobnosti… |
+| Minulosť mesta | Správa, spoločnosť a obrana | hlbina.md | 60-68 | Tvrdenie; rozprávanie Vajry, Uriama a G… |
+| Morská štvrť, prístav a priekopa | Miesta v meste | hlbina.md | 200-206 | Tvrdenie; zmiznutia podľa Astris nie sú… |
+| Myth Eithné | Pred príchodom do Hlbiny | locations.md | 22-29 | Potvrdené miesto; charakteristika mesta… |
+| Mágia, teleportácia a ochrany | Mágia a magické javy | lore.md | 54-62 | Potvrdené pozorovania; väčšina výkladov… |
+| Neznáma veža v Háde | Hád | locations.md | 32-40 | Potvrdené; navštívená družinou; poloha,… |
+| Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina.md | 43-52 | Tvrdenie; časť údajov sprostredkovaná, … |
+| Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina.md | 35-42 | Tvrdenie; Gorimovo pozorovanie |
+| Odznak hliadky Hlbiny | Predmety družiny | items.md | 89-95 | U Gorima, Kaltena a Tristana |
+| Podhorie | Pod mestom | hlbina.md | 244-250 | Tvrdenie; opis obzorov podľa Alathene |
+| Podhorie | Podhorie a Halasterove priestory | locations.md | 66-72 | Tvrdenie; opis obzorov podľa Alathene |
+| Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina.md | 53-59 | Tvrdenie; Gorimov zápis a Ulkoria |
+| Predmety z Hádu a z podzemia | Predmety družiny | items.md | 108-119 | Rôzne; pozri jednotlivé položky |
+| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 62-72 | Rôzne; pozri jednotlivé položky |
+| Pôvod Kaltena a Tristana | Svet, božstvá a mocnosti | lore.md | 7-13 | Tvrdenie; rozprávanie postáv |
+| Skupina z Podtemna | Skupiny z Hádu | factions.md | 39-45 | Potvrdené; existencia a stretnutia; pôv… |
+| Správa a mocenské pomery | Správa, spoločnosť a obrana | hlbina.md | 23-34 | Potvrdené; rozdelenie právomocí medzi j… |
+| Stoky pod Hlbinou | Pod mestom | hlbina.md | 223-229 | Potvrdené; rozsah neznámy |
+| Stratená nevinnosť | Hád | locations.md | 57-63 | Tvrdenie; uvádza ju iba Tok |
+| Strieborný prsteň z vraku Spelljammeru | Predmety družiny | items.md | 82-88 | U Tristana; zlaďovanie ukončené v seden… |
+| Tajuplné tajomstvá | Miesta v meste | hlbina.md | 193-199 | Potvrdené; osud majiteľa a obchodu nezn… |
+| Tasha, Iggwilv a Demonomicon | Entropia a Tasha | lore.md | 44-51 | Tvrdenie; informácie od Elminstera, Ľad… |
+| Tashina citadela | Hád | locations.md | 41-48 | Potvrdené; navštívená družinou; poloha … |
+| Temný úsvit | Skupiny v meste | hlbina.md | 122-128 | Tvrdenie; opísala ju Vajra |
+| Tieňové dýky | Skupiny v meste | hlbina.md | 129-135 | Tvrdenie; uvádza ich Xanathar |
+| Tvory a služobníci prázdnoty | Pôvodné a neznáme skupiny | factions.md | 14-21 | Potvrdené; existencia a stretnutia; pôv… |
+| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 107-115 | Tvrdenie; identifikácie sú Gorimove, Ka… |
+| Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 91-99 | Tvrdenie; identifikácie sú Gorimove |
+| Vila Cassalanter | Miesta v meste | hlbina.md | 214-220 | Potvrdené |
+| Vila mesačný svit a Pokladnica hviezd | Miesta v meste | hlbina.md | 207-213 | Potvrdené |
+| Výprava z Avernu | Skupiny z Hádu | factions.md | 31-38 | Potvrdené; existencia a stretnutia; pôv… |
+| Zlodejský cech | Skupiny v meste | hlbina.md | 94-100 | Potvrdené; existencia; rozsah vplyvu po… |
+| Úrad Čierneho prúta | Skupiny v meste | hlbina.md | 87-93 | Potvrdené; samostatná organizácia nie j… |
+| Červené šatky | Skupiny v meste | hlbina.md | 101-107 | Potvrdené; existencia; ciele neznáme |
+| Čiernoprútova veža | Miesta v meste | hlbina.md | 138-144 | Potvrdené |
+| Čierny prút | Artefakty hlavnej línie | items.md | 7-14 | Obnovený; u Vajry Safahr |
+| Šedé ruky | Skupiny v meste | hlbina.md | 71-79 | Potvrdené; existencia a základné postav… |
+| Žezlo štyroch mesiacov | Predmety družiny | items.md | 75-81 | V držbe Gorima; Gorim sa naň naviazal |

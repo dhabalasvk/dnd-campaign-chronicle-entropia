@@ -8,13 +8,15 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 - [Register NPC](03-characters/README.md)
 - [Aktívne a otvorené dejové línie](06-campaign/active-threads.md) ([index](06-campaign/INDEX.md))
 - [Časová os – index dátumov](05-timeline/timeline.md)
+- [Časová os – skrátená verzia](05-timeline/timeline-short.md)
+- [Zoznam sedení a herných dní](05-timeline/SESSIONS.md)
 - [Udalosti podľa herného dátumu](05-timeline/dates/)
 
 ## Svet kampane
 
-- [Miesta](04-world/locations.md)
-- [Hlbina](04-world/hlbina.md)
-- [Frakcie a organizácie](04-world/factions.md)
+- [Hlbina – všetko o meste a vývoj udalostí](04-world/hlbina.md)
+- [Miesta mimo Hlbiny](04-world/locations.md)
+- [Skupiny mimo Hlbiny](04-world/factions.md)
 - [Predmety a významné objekty](04-world/items.md)
 - [Lore a známe súvislosti](04-world/lore.md)
 - [Index záznamov sveta](04-world/INDEX.md)
@@ -33,7 +35,7 @@ Kontrolné skripty (Python 3.9+, bez závislostí):
 ```bash
 python scripts/validate.py          # odkazy, ID NPC, časová os, zdroje, nemennosť 01-source-sessions
 python scripts/session_diff.py 026  # rozdiely medzi pôvodným a opraveným zápisom
-python scripts/build_indexes.py     # pregeneruje 04-world/INDEX.md a 06-campaign/INDEX.md
+python scripts/build_indexes.py     # pregeneruje 04-world/INDEX.md, 06-campaign/INDEX.md a 05-timeline/SESSIONS.md
 ```
 
 Všetky štruktúrované informácie musia byť dohľadateľné k zdrojovému sedeniu. Tvrdenia NPC, dohady postáv a nepotvrdené informácie sa nesmú zapisovať ako objektívne potvrdené fakty.
