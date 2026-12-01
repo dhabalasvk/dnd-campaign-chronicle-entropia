@@ -5,7 +5,7 @@
 - **Téma:** Vláda a spiklenci v Hlbine
 - **Posledný známy stav:** Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa Vajry (086) zajali Thanna živého. Jeho výsluch nie je zaznamenaný. Mocenské pomery po prevrate rieši rada s Laeral, Elminsterom, Vajrou a siedmimi zahalenými lordmi (106).
 - **Priebeh:**
-  - 048–050: Po návrate do Hlbiny družina zistila, že Vajra a Elminster zmizli a Hlbinu zahalila tma. Šedé ruky viedla Patrina Velikovna. Družinu s Astris prepadli vrahovia; zajatý mních tvrdil, že pracuje pre Thanna.
+  - 048–050: Po návrate do Hlbiny družina zistila, že Vajra a Elminster zmizli a Hlbinu zahalila tma. Bronwyn oznámila, že Patrina Velikovna prevzala velenie Šedých rúk a titul Čierneho prúta. Družinu s Astris prepadli vrahovia; zajatý mních tvrdil, že pracuje pre Thanna.
   - 051–053: Družina sledovala voz k Vile Cassalanter a našla tam omámenú Vajru. Po boji (053) bol Victoro vyradený, Kalten získal od neho Čierny prút a odovzdal ho Vajre.
   - 055–056: Victoro priznal, že Vajru uniesol na Thannov pokyn. Caladorn dal informácie o tajnej ceste do Hlbinského hradu.
   - 060–065: Vajra pozvala družinu na stretnutie U Trollej lebky; odpor proti Thannovi sa dohodol na prieniku do hradu cez labyrint v hore. Garda zaútočila, družina unikla stokami (Astris, pozri [thread-006](thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md)).

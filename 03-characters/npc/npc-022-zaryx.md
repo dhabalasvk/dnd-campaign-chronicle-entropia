@@ -1,15 +1,15 @@
 # Zaryx
 
 - **ID:** npc-022
-- **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Kategória:** important
+- **Skupina:** Spoločníci a spojenci družiny
 - **Stav:** živý
-- **Rola:** Quasit, Kasvinov a teraz Gorimov sluha
+- **Rola:** Quasit, Gorimov familiár
 - **Prvý výskyt:** Sedenie 010
 
 ## Súhrn
 
-V sedení 091 ho Gorim opätovne privolal po tom, čo ho stratil v temnote pasce. Zaryx bol po návrate traumatizovaný, žiadal o prepustenie a Gorim mu dovolil sadnúť si na plece. Jeho ďalší stav nie je známy.
+Gorimov familiár. V sedení 091 ho Gorim opätovne privolal po tom, čo ho stratil v temnote pasce. Zaryx bol po návrate traumatizovaný, žiadal o prepustenie a Gorim mu dovolil sadnúť si na plece. Jeho ďalší stav nie je známy.
 
 ## Opis
 

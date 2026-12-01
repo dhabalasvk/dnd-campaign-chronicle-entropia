@@ -2,7 +2,7 @@
 
 - **ID:** npc-039
 - **Kategória:** important
-- **Skupina:** Hostinec Brechajúci démon a Averno
+- **Skupina:** Hostinec Brechajúci démon
 - **Stav:** živý
 - **Rola:** Hostinský Brechajúceho démona
 - **Prvý výskyt:** Sedenie 031

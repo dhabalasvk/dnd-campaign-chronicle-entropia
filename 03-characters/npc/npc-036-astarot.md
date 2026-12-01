@@ -1,20 +1,19 @@
-# Marilith (tvrdí, že je Aštarot)
+# Aštarot
 
 - **ID:** npc-036
 - **Kategória:** important
 - **Skupina:** Tasha a veža v Háde
 - **Stav:** neznáma
-- **Rola:** Démonka tvrdiaca, že je Aštarot
-- **Iné mená:** Aštarot (identitu tvrdila sama; nie je nezávisle potvrdená)
+- **Rola:** Marilith z Veže v Háde
 - **Prvý výskyt:** Sedenie 026
 
 ## Súhrn
 
-Po tom, čo ju družina prepustila, sama napadla Tristana pri pokuse družiny uniknúť. Gorim usúdil, že priviedla démonické posily; Simulacrum Tashy však prikázalo démonom, aby družinu nechali na pokoji a odišli, a oni poslúchli. Ďalší osud Marilith nie je známy.
+Po tom, čo ju družina prepustila, sama napadla Tristana pri pokuse družiny uniknúť. Gorim usúdil, že priviedla démonické posily; Simulacrum Tashy však prikázalo démonom, aby družinu nechali na pokoji a odišli, a oni poslúchli. Ďalší osud Aštarot nie je známy.
 
 ## Opis
 
-Hadovitý démon so šiestimi rukami, v ktorých drží meče. Počas boja používala svoj chvost na znehybňovanie Tristana.
+Je to Marilith: hadovité telo, šesť rúk držiacich meče a chvost, ktorým počas boja znehybňovala Tristana.
 
 ## Čo vieme
 
@@ -24,7 +23,7 @@ Hadovitý démon so šiestimi rukami, v ktorých drží meče. Počas boja použ
 - Tvrdila, že sídlo je magicky skryté a nevie družinu k nemu nasmerovať.
 - Jej tvrdenia o Tashinom odchode, klone, Aštarotinej identite a Maskovom sídle nie sú nezávisle potvrdené.
 - Gorim usúdil, že si priviedla démonické posily; toto je jeho záver, nie nezávisle potvrdená skutočnosť.
-- Po jeho smrti a po tom, čo ju Gorim zranil kúzlom *Iluzórny drak*, sa vzdala. Družina ju vypočula; následne ju prepustila. Marilith požiadala družinu, aby sa zbavila Tashinho klonu, ktorý podľa nej vládne veži.
+- Po jeho smrti a po tom, čo ju Gorim zranil kúzlom *Iluzórny drak*, sa vzdala. Družina ju vypočula; následne ju prepustila. Aštarot požiadala družinu, aby sa zbavila Tashinho klonu, ktorý podľa nej vládne veži.
 
 ## Priebeh
 

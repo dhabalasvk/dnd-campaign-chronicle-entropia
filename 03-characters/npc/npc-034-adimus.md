@@ -1,11 +1,10 @@
-# Solar Admus
+# Adimus
 
 - **ID:** npc-034
 - **Kategória:** minor
 - **Skupina:** Tasha a veža v Háde
 - **Stav:** mŕtvy
-- **Rola:** Solar uväznený v Háde
-- **Iné mená:** Adimus (takto je meno uvedené v texte sedenia); Solar
+- **Rola:** Emisár Kelemvora uväznený v Háde
 - **Prvý výskyt:** Sedenie 024
 
 ## Súhrn
@@ -14,7 +13,7 @@ Zahynul na vrchole neznámej veže v Háde. Družina vystúpila na vrchol po jeh
 
 ## Opis
 
-Solar so spálenými krídlami, ktorého družina pozorovala v jednej z väzenských ciel neznámej veže v Háde. Jeho meno sa v názve zdrojového sedenia uvádza ako **Admus**, v samotnom texte ako **Adimus**.
+Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala v jednej z väzenských ciel neznámej veže v Háde.
 
 ## Čo vieme
 
@@ -42,4 +41,4 @@ Solar so spálenými krídlami, ktorého družina pozorovala v jednej z väzensk
 
 - Bolo jeho tvrdenie o službe Kelemvorovi pravdivé?
 
-  <sub>Zdroj: [Sedenie 024 – Inkubus Sorikin & Solar Adimus](../../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
+  <sub>Zdroj: [Sedenie 024 – Inkubus Sorikin & Solar Adimus](../../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>

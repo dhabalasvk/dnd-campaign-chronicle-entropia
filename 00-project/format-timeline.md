@@ -13,8 +13,7 @@ Files: `05-timeline/timeline.md` (navigation index), `05-timeline/dates/*.md` (d
   - one heading, `## <date>, <year> DR – <subtitle>` (the date exactly as in the session's bold line, without the numeric parenthetical), identical to the entry in `timeline.md` (heading level `##`, no other headings in the file); a new day gets a short subtitle of a few words about what happened;
   - the bullets of one session follow each other, then one blank line and one source line:
     `  <sub>Zdroj: [Sedenie NNN - Názov](../../02-corrected-sessions/NNN-DD.MM.YYYY-nazov.md)</sub>` (two leading spaces; the title exactly as in the session list; the en dash `–` as in the existing files);
-  - sessions in ascending order, each session only once per day; bullets of different sessions are never mixed under one source line;
-  - a source line may carry a user note after a semicolon (`; doplňujúce údaje ... poskytol používateľ DD. MM. YYYY`).
+  - sessions in ascending order, each session only once per day; bullets of different sessions are never mixed under one source line.
 - **Style:** consecutive, concise bullets that read naturally; no labels such as "Udalosť" or "Zdroj" inside bullets. Character names in **bold** (also inflected forms), spell and book names in *italics*, no other bold. No links to character, world or source records inside bullets. Use a plain en dash `–`, single spaces, LF line endings.
 - **Sources** of the date documents are the corrected sessions in `02-corrected-sessions/` (not `01-source-sessions/`).
 - Preserve uncertainty: attribute claims, interpretations and suspicions to who expressed them. Use in-world dates exactly as given and never calculate a missing one. Keep the known order of events and do not imply an order the source does not establish.

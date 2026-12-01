@@ -13,7 +13,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 ## [Eleint 19th, 1499 DR](dates/1499-eleint-19.md) – príchod do Hlbiny
 
 - Elf z Myth Eithné (podľa **Kaltena** božská bytosť) družinu požehnal a jednorožcom ju preniesol do Hlbiny. (002)
-- Čiernoprútova veža bola pod útokom tvorov prázdnoty. Družina ich porazila, našla mŕtvych mágov a učňa **Dela** bez pamäti. Majsterka veže **Vajra Safahr** zničila **Gorimovho** mozgového parazita. (003)
+- Čiernoprútova veža bola pod útokom tvorov prázdnoty. Družina ich porazila, našla mŕtvych mágov a učňa **Della** bez pamäti. Majsterka veže **Vajra Safahr** zničila **Gorimovho** mozgového parazita. (003)
 - **Vajra** vysvetlila, že tvory prázdnoty útočia na každého, kto použije teleportáciu, a znefunkčnila teleportačný kruh. Podľa **Gorima** sa v meste bežne nenosia zbrane a mágia je zakázaná okrem sebaobrany, kým sa používateľ nezaregistruje v cechu. (003–004)
 - Dav obviňoval **Alathene Mesačný svit** z paktovania sa so zlom a zaútočil na jej vilu. Družina vilu ubránila bez zbytočných obetí. **Alathene** jej darovala dva zvitky; **Uriam** rozprával (nepotvrdene) o jej predkovi **Vanrakovi**, ktorý pred približne 300 rokmi uctieval Shar a útočil na Hlbinu. (004–005)
 - Večer **Gorim** študoval Vajrin manuskript o meste a od barda v hostinci sa dozvedel viac o obyvateľoch Hlbiny než z manuskriptu. (006)
@@ -70,7 +70,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 
 ## [Eleint 28th, 1499 DR](dates/1499-eleint-28.md) – Ssazaramovo ultimátum
 
-- **Ssazaram** žiadal Dráp výmenou za **Svenda**, ktorého uväznil. **Ruago** zomrel a na jeho mieste sa podľa **Gorima** objavilo vtelenie Kiaransalee; vzalo Dráp, no bolo roztrhané. **Hendrik** zahynul. (040–041)
+- **Ssazaram** žiadal Dráp výmenou za **Svenda**, ktorého uväznil. **Ruago** zomrel a z jeho tela sa vynorilo krvavé vtelenie **Kiaransalee**; vzalo Dráp, no vírivý vzduch ho roztrhal. Išlo o tú istú Kiaransalee, ktorá sa neskôr zjavila pri Kaltenovom obrade. (041–042, 089) **Hendrik** zahynul. (040–041)
 - **Gorim** **Ssazarama** zničil na druhej strane Kubickej brány pred Čiernoprútovou vežou (možná regenerácia z filaktérie nie je vylúčená). Dráp mala družina späť; **Svend** bol prepustený. Hlbina bola nezvyčajne tichá a Kubická brána sa zahrievala. (042)
 - K družine sa pripojil lovec **Mualio**, ktorý chce pomôcť goliášskym klanom v Háde. (043)
 
@@ -96,7 +96,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 ## [Marpenoth 2nd, 1499 DR](dates/1499-marpenoth-02.md) – Hlbina pod Thannom
 
 - Družina sa Kubickou bránou vrátila do Hlbiny, kocka explodovala. Hlbina bola v neprirodzenej tme, družina obvinená zo sprisahania a **Vajra** aj **Elminster** zmizli. **Svend** zostal pod **Bronwynou** ochranou. Stena temnoty postupuje z východu. (048–049)
-- Šedé ruky viedla **Patrina Velikovna**. Družinu s **Astris** prepadli kláštorní vrahovia pracujúci pre **Corylusa Thanna**. Stopy viedli k Vile Cassalanter. (049–051)
+- Podľa informácií, ktoré **Bronwyn** oznámila družine, **Patrina Velikovna** prevzala velenie Šedých rúk a titul Čierneho prúta, nie však fyzickú palicu (049; potvrdené používateľom; upresnenie používateľa 01. 12. 2026). Družinu s **Astris** prepadli kláštorní vrahovia pracujúci pre **Corylusa Thanna**. Stopy viedli k Vile Cassalanter. (049–051)
 - Vo Vile Cassalanter našla družina **Vajru** (únos na **Thannov** pokyn). **Victoro** a **Amalia** Cassalanter boli zapojení do Asmodeovho kultu. Družina získala fyzický Čierny prút; **Gorim** zrušil väzbu duší v lintirovej tyči a moc Čierneho prúta sa obnovila. Vila sa rozpadla. (052–056)
 - **Alathene** sľúbila úkryt výmenou za preverenie osudu **Vanraka**. Stoky viedli do labyrintu a do veže Selune. (056–058)
 

@@ -3,7 +3,7 @@
 - **ID:** thread-018
 - **Stav:** Otvorená
 - **Téma:** Shar, Selune a Podhorie
-- **Posledný známy stav:** Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý zomrel. Po svetelnom lúči bol Kalten zhojený a pavúčia nákaza zmizla. Gorim sa domnieva, že obe bytosti boli zničené; potvrdené to nie je. Či Selune Kaltena prijala za šampióna, nie je potvrdené.
+- **Posledný známy stav:** Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý zomrel. Po svetelnom lúči bol Kalten zhojený a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo aj Kiaransalee boli zničení; potvrdené to nie je. Kiaransalee sa predtým prejavila v krvavom vtelení, ktoré družina zničila v sedení 042. Či Selune Kaltena prijala za šampióna, nie je potvrdené.
 - **Priebeh:**
   - 071–072: Oslobodené božstvo Keptolo dalo Kaltenovi pavúka za sprievodcu; ten sa zavŕtal pod kožu.
   - 085–086: Parazity sa rozšírili po tele; Naneatha Suaril vysvetlila stav ako dotyk božstva a že si Keptolo robí nárok pre Kaltenov súhlas s pavúkom. Bez zásahu zostávalo 12 až 16 hodín. Kalten sa rozhodol usilovať o Seluninu priazeň.

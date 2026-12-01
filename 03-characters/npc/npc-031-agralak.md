@@ -2,7 +2,7 @@
 
 - **ID:** npc-031
 - **Kategória:** major
-- **Skupina:** Entropia a Illithidi
+- **Skupina:** Služobníci Entropie
 - **Stav:** porazený
 - **Rola:** Illithid, hlavný nepriateľ v hrade
 - **Prvý výskyt:** Sedenie 018 (spomenutý Lorinthom)

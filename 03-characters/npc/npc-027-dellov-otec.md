@@ -27,7 +27,7 @@ Dellov otec a hlava cechu sklárov. Jeho meno ani ďalšie osobné údaje nie s�
 
 ## Vzťahy
 
-- **Del:** Jeho otec. Del sa počas večere v prítomnosti rodičov odmlčal a vytratil sa; jeho ďalší osud nie je známy.
+- **[Dell Draslen](npc-009-dell-draslen.md):** jeho syn. (013)
 - Účasť ďalších členov cechu na útoku nie je potvrdená.
 - **Neznáma „pani“:** Pred útokom vyhlásil, že družina sa jej už nebude pliesť do cesty. Jej totožnosť ani vzťah k nemu nie sú známe.
 

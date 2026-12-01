@@ -2,14 +2,14 @@
 
 - **ID:** npc-051
 - **Kategória:** major
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Služobníci Entropie
 - **Stav:** zajatý
-- **Rola:** Hlavný protivník v Hlbine; podľa Vajry zajatý Šedými rukami
+- **Rola:** Hlavný protivník v Hlbine; zajatý Šedými rukami
 - **Prvý výskyt:** Sedenie 020 (spomenutý)
 
 ## Súhrn
 
-Podľa Dragomira unikol z Hlbinského hradu spolu so svojou osobnou strážou, keď zistil, že do hradu vstúpili Dragomirovi vojaci. Laeral v sedení 084 uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. (084, 086)
+Laeral uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. (084) V Marpenoth 5th, 1499 DR ho Šedé ruky na čele s Vajrou zajali živého v podzemí pod Hlbinským palácom keď sa snažil zrušiť Agaironov Mythal. (086)
 
 ## Opis
 
@@ -24,7 +24,6 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 - Tvrdil tiež, že Thann vlastní v meste mnoho nehnuteľností a môže byť aj v paláci. Ide o výpoveď zajatca, ktorú družina nezávisle neoverila.
 - Thann sa s družinou v dostupných zápisoch priamo nestretol. Družina sa o ňom dozvedela prostredníctvom vlastnej spomienky, Astris a výpovede zajatého mnícha.
 - Victoro Cassalanter v sedení 054 tvrdil, že Corylus Thann Cassalanterovcom sľúbil návrat ich detí, ak budú poslúchať, a hrozil im večným utrpením detí v pekle, ak odmietnu spolupracovať. Podľa Victora ich Corylus oslovil až po Oswaldovej premene a smrti ďalších dvoch detí. Tieto tvrdenia nie sú nezávisle potvrdené.
-- Tvrdil, že z nej chcel najprv získať spôsob, ako zachrániť svoje deti. Ide o Victoroovu výpoveď, nie o nezávislé potvrdenie okolností únosu. (055)
 - Podľa Astris jej Thannovi ľudia zinscenovali útok a zabili jej strážcov, aby posilnili dojem, že stojí na strane družiny. Ide o výpoveď Astris; Thannovo priame zapojenie ani jeho pokyny nie sú nezávisle potvrdené. (064)
 - V sedení 079 Dragomir uviedol, že neznámu ženu, ktorú družina spája so Sedmokráskou a neskôr rozpoznala ako Beatry, niekoľkokrát videl v Corylusovej prítomnosti.
 - Ide o Dragomirovu správu; družina Corylusov útek priamo nevidela. Elminster zároveň uviedol, že Corylus má titul Ochranca Hlbiny a môže mať právomoc požiadať Aurinaxa o vydanie Agaironovej palice; nie je potvrdené, že tak urobil alebo že palicu získal. (083)
@@ -36,7 +35,7 @@ Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
 - **Marpenoth 2nd, 1499 DR:** Victoro Cassalanter uviedol, že s Corylusom spolupracoval dobrovoľne a Vajru uniesol na jeho pokyn. (055)
 - **Marpenoth 3rd, 1499 DR:** Podľa Astris s ňou Thann spolupracoval už mesiace a poveril ju získaním dôvery družiny. Astris priznala, že mu oznámila miesto stretnutia U Trollej lebky. (064)
 - **Marpenoth 5th, 1499 DR:** Beatry uviedla, že Corylus dal do jej hlavy vložiť tvora a zakázal mu ovládnuť ju, aby mohla trpieť za údajnú zradu. Podľa Beatry sa Corylus nachádzal v jednej z veží Hlbinského hradu. (080)
-- **Marpenoth 5th, 1499 DR:** Laeral uviedla, že počas jej mentálneho väzenia bol Corylus jediným radcom, ktorému dôverovala. Vajra sa po návrate do paláca rozhodla osobne viesť zásah proti nemu; jeho výsledok nie je známy. (084)
+- **Marpenoth 5th, 1499 DR:** Laeral uviedla, že počas jej mentálneho väzenia bol Corylus jediným radcom, ktorému dôverovala. Vajra viedla zásah Šedých rúk proti Thannovi v podzemí pod palácom. Thann sa pokúsil uniknúť pomocou viacerých kúziel, no Vajra a jej čarodeji ich zrušili protizaklínadlami a zajali ho živého. (084, 086)
 
 ## Postoj k družine
 

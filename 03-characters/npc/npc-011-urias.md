@@ -30,7 +30,7 @@ Mocný a zlý čarodejník. 2026) pri spracovaní sedenia 004.
 
 - **Dátum neznámy:** Družina ho porazila v Halagare, no unikol.
 - **Eleint 19th, 1499 DR:** Gorim sa zmienil, že lebka Balora v Čiernoprútovej veži je „od toho Uriasa“. (004)
-- **Eleint 23rd, 1499 DR:** Gorim vyslovil podozrenie, že Urias stojí za udalosťami v Tajuplných tajomstvách. Xanarius tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; toto tvrdenie však pochádza od postavy, ktorú Gorim považuje za nedôveryhodnú. (010)
+- **Eleint 23rd, 1499 DR:** Gorim vyslovil podozrenie, že Urias stojí za udalosťami v Tajuplných tajomstvách. Asperius (vtedy vystupujúci ako Xanarius) tvrdil, že Urias dal vyextrahovať jeho esenciu z dýky; toto tvrdenie však pochádza od postavy, ktorú Gorim považuje za nedôveryhodnú. (010)
 - **Eleint 23rd, 1499 DR:** Družina usúdila, že Urias prostredníctvom ovládaného muža nadviazal kontakt a snažil sa ju získať na svoju stranu. Muž jej dal dva dni na rozmyslenie. Uriasova priama účasť zostáva záverom družiny, nie nezávisle potvrdenou skutočnosťou. (011)
 - **Eleint 23rd, 1499 DR:** Po prepadnutí družiny sa objavila ilúzia pripísaná Uriasovi, ktorá jej adresovala varovanie. Útočníci tvrdili, že ich najal muž zamaskovaný za mladého elfa menom Sarizar a sľúbil im po 1 000 zlatých za likvidáciu družiny. Družina z toho usúdila, že Urias je osobne v Hlbine, no jeho fyzická prítomnosť ani totožnosť so Sarizarom nie sú nezávisle potvrdené. (012)
 - **Marpenoth 1st, 1499 DR:** Družina ho našla v Tashinej citadele. Iggwilv ho odsúdila na večné utrpenie a démoni ho odviedli na neznáme miesto. (046)

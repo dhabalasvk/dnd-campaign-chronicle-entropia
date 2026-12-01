@@ -2,10 +2,10 @@
 
 - **ID:** npc-050
 - **Kategória:** important
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Služobníci Entropie
 - **Stav:** neznáma
-- **Rola:** Veliteľka Šedých rúk (podľa vlastných slov), zmizla v trhline
-- **Prvý výskyt:** Sedenie 048 (ako neidentifikovaná veliteľka Šedých plášťov; totožnosť odhalená v sedení 049)
+- **Rola:** Veliteľka Šedých rúk; prevzala titul Čierneho prúta
+- **Prvý výskyt:** Sedenie 048 (ako neidentifikovaná veliteľka Šedých plášťov; totožnosť oznámila Bronwyn v sedení 049)
 
 ## Súhrn
 
@@ -20,14 +20,13 @@ Elfka. Podľa Gorimovho zápisu je starou známou Kaltena a Tristana z Barovie.
 - Dôvody neuviedla.
 - Gorim ju opísal ako nevyspytateľnú a sebeckú a vyslovil domnienku, že pravdepodobne slúži Entropii. Jej prípadná služba Entropii nie je potvrdená.
 - O Agralakovi uviedla, že nič nevie. Jej vyjadrenie nedokazuje, že Agralak nie je zapojený do aktuálnej krízy.
-- Kalten ju označil za aktuálny Čierny prút a uviedol, že Šedé ruky spadajú pod jej velenie; družina nevidela, či pri sebe mala fyzickú magickú palicu.
-- V sedení 049 ju vypočúvala v Bronwyninej vínnej pivnici.
+- Bronwyn v sedení 049 oznámila družine, že Patrina prevzala titul Čierneho prúta a velenie Šedých rúk. (049)
 - Nie je známe, kam sa dostala ani či prežila. Eladrini, ktorí predtým bojovali po jej boku, sa obrátili proti nej; Gorim usúdil, že sa dostali spod jej vplyvu, no spôsob ich predchádzajúceho ovládania nie je potvrdený. Gorim sa domnieval, že jej zvláštna bariéra môže byť darom od Entropie; ide o jeho interpretáciu. (077)
 
 ## Priebeh
 
 - **Marpenoth 2nd, 1499 DR:** Ako veliteľka Šedých plášťov zaútočila na družinu pri Čiernoprútovej veži. Družina ju zneškodnila a odviedla so sebou. (048)
-- **Marpenoth 2nd, 1499 DR:** Pri vypočúvaní ju družina identifikovala ako Patrinu Velikovnu. Uviedla, že prevzala velenie nad Šedými rukami a povinnosti Čierneho prúta a odvolala Ulkoriu. Po vypočúvaní ju Tristan odniesol a nechal pri odpadkoch. (049)
+- **Marpenoth 2nd, 1499 DR:** Družina vypočula Bronwyn, ktorá oznámila, že Patrina Velikovna prevzala velenie nad Šedými rukami a titul Čierneho prúta. (049)
 - **Marpenoth 5th, 1499 DR:** Osobne dohliadala na plnenie rozkazov v oblasti Chrámu Lolth a pohybovala sa so svojou osobnou strážou. Družina sa pred ňou skryla; Patrina si ju nevšimla. (074)
 - **Marpenoth 5th, 1499 DR:** Dorazila do chrámu s približne desaťčlennou skupinou, vytvorila nový vstup cez južnú stenu a uväznila Arastu v Silovej klietke. Boj s družinou pokračoval aj na konci sedenia. (076)
 - **Marpenoth 5th, 1499 DR:** Počas pokračujúceho boja bola vážne zranená. Po privolaní pomoci svojej patrónky ju pohltila trhlina v realite, ktorá sa následne zavrela. Jej ďalší osud a miesto pobytu nie sú známe. (077)
@@ -36,7 +35,7 @@ Elfka. Podľa Gorimovho zápisu je starou známou Kaltena a Tristana z Barovie.
 
 - **Kalten a Tristan:** Podľa Gorimovho zápisu je ich starou známou z Barovie.
 - **Šedé ruky:** Podľa vlastnej výpovede po zmiznutí Vajry prevzala ich velenie.
-- **Čierny prút:** Podľa vlastnej výpovede prevzala povinnosti spojené s týmto úradom; nie je potvrdené, že získala samotnú magickú palicu.
+- **Čierny prút:** Podľa informácie, ktorú sprostredkovala Bronwyn, Patrina prevzala titul a povinnosti spojené s úradom. Fyzickú magickú palicu nevlastnila. (049)
 
 ## Postoj k družine
 

@@ -13,7 +13,7 @@ Podľa informácií oznámených na porade v Marpenoth 7th, 1499 DR Alathene, Se
 
 ## Opis
 
-Ďalšie informácie o jej vzhľade, postavení alebo rodine nie sú uvedené.
+V sedení 060 Gorim na okamih prehliadol ilúziu stareny a cez jej obraz uvidel rozpadávajúce sa telo niečoho, čo malo byť už dlho po smrti. Povaha tela ani jeho skutočná podoba nie sú známe; ide o Gorimovo pozorovanie. (060)
 
 ## Čo vieme
 

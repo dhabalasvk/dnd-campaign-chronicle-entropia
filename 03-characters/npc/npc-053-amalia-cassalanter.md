@@ -1,10 +1,10 @@
-# Amalia
+# Amalia Cassalanter
 
 - **ID:** npc-053
 - **Kategória:** minor
 - **Skupina:** Thann, spiklenci a rody
 - **Stav:** neznáma
-- **Rola:** Victorova manželka, nepríčetná
+- **Rola:** Victoroova manželka, matka detí Cassalanterovcov
 - **Prvý výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)
 
 ## Súhrn
@@ -18,7 +18,6 @@ Podľa Trillasa zostala vo Vile mesačný svit. Bola nepríčetná a často hyst
 ## Čo vieme
 
 - Podľa Gorimovej spomienky sa spolu s Victorem zúčastnila recepcie na Kolbišti triumfu. Na recepcii sa pohybovali vo vlastnej spoločnosti.
-- Má s Victorom dvoch synov a jednu dcéru; mená detí nie sú známe.
 - Victoro uviedol, že s Amaliou mali tri deti: najstaršieho Oswalda a ďalšie dve deti, Terencia a Elzerinu. Tvrdil, že Oswaldo sa premenil na reťazového diabla a Terencio s Elzerinou zomreli a po smrti sa v dome prejavovali ako duchovia. Tieto informácie pochádzajú z Victoroovej výpovede a nie sú nezávisle overené.
 
 ## Priebeh

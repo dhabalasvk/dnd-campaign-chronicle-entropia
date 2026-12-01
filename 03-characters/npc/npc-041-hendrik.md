@@ -2,7 +2,7 @@
 
 - **ID:** npc-041
 - **Kategória:** minor
-- **Skupina:** Hostinec Brechajúci démon a Averno
+- **Skupina:** Hostinec Brechajúci démon
 - **Stav:** mŕtvy
 - **Rola:** Vodca dobrodruhov z Baldurovej brány
 - **Prvý výskyt:** Sedenie 032

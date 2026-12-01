@@ -31,7 +31,7 @@ Sedení: 106; bez herného dňa v časovej osi: 0.
 | 021 | [Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md) | 22.07.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
 | 022 | [Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md) | 28.07.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
 | 023 | [Najzapascovanejšia chodba v tejto sfére existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md) | 04.08.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
-| 024 | [Inkubus Sorikin & Solar Adimus](../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md) | 12.08.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
+| 024 | [Inkubus Sorikin & Solar Adimus](../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md) | 12.08.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
 | 025 | [Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md) | 01.09.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
 | 026 | [Fejková Tasha a konfrontácia s Aštarot](../02-corrected-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md) | 07.09.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md) |
 | 027 | [Zrada Aštarot a službička pre Tashu](../02-corrected-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md) | 17.09.2021 | [Eleint 25th, 1499 DR](dates/1499-eleint-25.md), [Eleint 26th, 1499 DR](dates/1499-eleint-26.md) |

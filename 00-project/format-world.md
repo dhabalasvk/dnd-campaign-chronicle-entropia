@@ -17,7 +17,7 @@ General rules: `rules.md`. Files: `04-world/hlbina.md`, `locations.md`, `faction
 ```markdown
 ### Title
 
-- **Stav:** Potvrdené | Tvrdenie | Domnienka | Neznáme | Rozpor | Potvrdené používateľom (optionally `; short note`)
+- **Stav:** Potvrdené | Tvrdenie | Domnienka | Neznáme | Rozpor
 - **Popis:** only what the sessions support; claims and conclusions attributed to who made them
 - **Ďalšie polia:** as needed (Vedenie, Vzťah k družine, Tvrdenia, História, Súvisiace)
 

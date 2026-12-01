@@ -33,11 +33,8 @@ Evidence labels (use them consistently in structured records):
 | **Domnienka** | suspicion, theory or interpretation held by a character or the party |
 | **Neznáme** | not established by the available notes |
 | **Rozpor** | conflicting accounts that cannot currently be reconciled |
-| **Potvrdené používateľom** | stated or confirmed by the user outside the session notes; always with the date |
 
 Never use **Potvrdené** for rumours, NPC claims or player-character theories unless other source material independently confirms them.
-
-User-confirmed information (**Potvrdené používateľom**): use it only when the user explicitly states or confirms the fact in the conversation. Record the date ("upresnenie používateľa DD. MM. YYYY") and, if the user named it, the session it belongs to. Never create such a statement yourself and never extend it beyond what the user said. List every such record in the PR description. In records it counts as confirmed; its source is the user, not a session note.
 
 Conflicts and contradictions: never resolve silently. Preserve both versions with their source references, describe the conflict neutrally, do not pick a version without evidence, and flag it for the user. Distinguish a change in circumstances from a genuine contradiction only when the notes make that clear; otherwise flag it. Keep uncertain identities as separate entries.
 

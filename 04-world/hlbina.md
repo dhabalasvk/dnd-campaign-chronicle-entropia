@@ -12,7 +12,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 | Prvé záhady, Eleint 21–23 | Slávnosť Deň blyštivých mečov na Kolbišti triumfu. Ulkoria Kameňodreň dá Gorimovi povolenie čarovať. V obchode Tajuplné tajomstvá nájdu zavraždeného Kasvina a Balorovu lebku. Elminster oznámi, že teleportácia je takmer nemožná. Muž ovládaný Uriasom varuje družinu. | [21](../05-timeline/dates/1499-eleint-21.md), [22](../05-timeline/dates/1499-eleint-22.md), [23](../05-timeline/dates/1499-eleint-23.md) |
 | Dom sklárskeho majstra, Eleint 24 | Pod domom sklárskeho majstra sú stoky, Kraken a Illithidi pri zelenej vode. Šedé ruky družinu zatknú; Vajra ju pošle do Hádu pomôcť Čiernemu prútu. | [24](../05-timeline/dates/1499-eleint-24.md) |
 | Družina v Háde, Eleint 25 – Marpenoth 1 | Hlbina sa vníma len sprostredkovane: podľa Uriama Šedé ruky zajali Agralaka. | [25](../05-timeline/dates/1499-eleint-25.md)–[Marpenoth 1](../05-timeline/dates/1499-marpenoth-01.md) |
-| Návrat do tmy, Marpenoth 2 | Hlbina je v neprirodzenej tme, Vajra a Elminster zmizli, družinu obviňujú zo sprisahania. Šedé ruky vedie Patrina Velikovna. Bronwyn hlási stenu temnoty z východu. Stopy vedú ku Corylusovi Thannovi a k Vile Cassalanter, kde je Vajra zachránená a Gorim obnoví moc Čierneho prúta. | [Marpenoth 2](../05-timeline/dates/1499-marpenoth-02.md) |
+| Návrat do tmy, Marpenoth 2 | Hlbina je v neprirodzenej tme, Vajra a Elminster zmizli, družinu obviňujú zo sprisahania. Šedé ruky podľa informácie, ktorú Bronwyn sprostredkovala v sedení 049, prevzala Patrina Velikovna. Bronwyn hlási stenu temnoty z východu. Stopy vedú ku Corylusovi Thannovi a k Vile Cassalanter, kde je Vajra zachránená a Gorim obnoví moc Čierneho prúta. | [Marpenoth 2](../05-timeline/dates/1499-marpenoth-02.md) |
 | Odpor, Marpenoth 3 | Selunina skúška v Dome mesiaca. Porada U Trollej lebky dohodne odpor proti Thannovi; Garda zaútočí, družina unikne stokami. Astris prizná spoluprácu s Thannom. | [Marpenoth 3](../05-timeline/dates/1499-marpenoth-03.md) |
 | Pod Hlbinskou horou, Marpenoth 4 | Podmorské tunely (Sahuagini, Maridi), drowská strážnica a oslobodenie Keptola. | [Marpenoth 4](../05-timeline/dates/1499-marpenoth-04.md) |
 | Pád Agralaka, Marpenoth 5 | Chrám Lolth (Arasta, Patrina zmizne v trhline), Dragomir Silmar, prienik do Hlbinského hradu. Agralak je porazený a Elminster oslobodený. Z tmy sa ozve Entropia a vyšle draka Chronepsisa. Laeral je oslobodená, Thann podľa Vajry zajatý. Mythal pri útoku vydrží. Kalten zomrie a ožije pri obrade v Pokladnici hviezd. | [Marpenoth 5](../05-timeline/dates/1499-marpenoth-05.md) |
@@ -72,7 +72,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 
 - **Stav:** Potvrdené; existencia a základné postavenie podľa Gorimovho zápisu
 - **Popis:** Bojovníci podliehajúci Vajre Safahr, nazývaní aj Šedé plášte; Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou. Zatkli družinu po dome sklárskeho majstra (018) a podľa Uriama zajali Agralaka (020).
-- **Vedenie:** Patrina Velikovna tvrdila v sedení 049, že po zmiznutí Vajry prevzala velenie; Kalten (074) tvrdil, že je teraz oficiálne Čiernym prútom. Patrina zmizla v trhline v Chráme Lolth (077). Člen Kansaldi Ohnivé oko (v sedení 018 Billeas) tvrdil, že jeho družina vstúpila do tunelov z kobiek pod hradom. Kapitánka Kara zahynula v Chráme Lolth (075).
+- **Vedenie:** Bronwyn v sedení 049 oznámila, že Patrina Velikovna prevzala velenie Šedých rúk a titul Čierneho prúta; Patrina však nevlastnila fyzickú palicu (049). Patrina zmizla v trhline v Chráme Lolth (077). Člen Kansaldi Ohnivé oko (v sedení 018 Billeas) tvrdil, že jeho družina vstúpila do tunelov z kobiek pod hradom. Kapitánka Kara zahynula v Chráme Lolth (075).
 - **Vzťah k družine:** nepriateľský pri zatknutí a v Chráme Lolth (018, 048, 075); po návrate Vajry (086) konajú s ňou proti Thannovi.
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 020 – Kubickou kockou do basy](../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../02-corrected-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md); [Sedenie 086 – Ako zachrániť Kaltena?](../02-corrected-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)</sub>
@@ -80,14 +80,14 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Bedlivý rád strážcov a magikov
 
 - **Stav:** Potvrdené; existencia; časť informácií sprostredkovaná postavami
-- **Popis:** Inštitúcia, v ktorej sa vybavuje povolenie na používanie mágie. Šéfkou je podľa Bronwyn Ulkoria Kameňodreň, ktorá Gorimovi povolenie udelila. Podľa Patriny Ulkoriu odvolala (049); nie je potvrdené, že Patrina je novou hlavou rádu. Ulkoria sa v sedeniach 062–063 a 106 objavuje ako šéfka.
+- **Popis:** Inštitúcia, v ktorej sa vybavuje povolenie na používanie mágie. Šéfkou je podľa Bronwyn Ulkoria Kameňodreň, ktorá Gorimovi povolenie udelila. Bronwyn v sedení 049 oznámila, že Patrina prevzala titul Čierneho prúta; jej vzťah k vedeniu Bedlivého rádu a prípadné odvolanie Ulkorie nie sú potvrdené. Ulkoria sa v sedeniach 062–063 a 106 objavuje ako šéfka.
 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 088 – Elminsterova rada](../02-corrected-sessions/088-08.10.2023-Elminsterova_rada.md)</sub>
 
 ### Úrad Čierneho prúta
 
 - **Stav:** Potvrdené; samostatná organizácia nie je doložená
-- **Popis:** Čierny prút je palica a odznak postavenia nositeľa, spojený s ovládaním pohyblivých sôch. Vajra bola poslednou známou nositeľkou a Samark jej predchodcom. Patrina tvrdila (049), že prevzala povinnosti Čierneho prúta; nie je potvrdené, že získala samotnú palicu. Pozri [Čierny prút](items.md#čierny-prút).
+- **Popis:** Čierny prút je palica a odznak postavenia nositeľa, spojený s ovládaním pohyblivých sôch. Vajra bola poslednou známou nositeľkou a Samark jej predchodcom. Bronwyn v sedení 049 oznámila, že Patrina prevzala úrad a povinnosti Čierneho prúta, nie však fyzickú palicu (049). Fyzický predmet držal Victoro Cassalanter a po jeho získaní ho družina odovzdala Vajre (052–053). Pozri [Čierny prút](items.md#čierny-prút).
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)</sub>
 
