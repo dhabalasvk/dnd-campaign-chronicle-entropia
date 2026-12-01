@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Skupina:** Tasha a veža v Háde
 - **Stav:** neznáma
-- **Rola:** Démonka, ktorá sa predstavila ako Aštarot
+- **Rola:** Marilith z Veže v Háde
 - **Prvý výskyt:** Sedenie 026
 
 ## Súhrn
@@ -13,7 +13,7 @@ Po tom, čo ju družina prepustila, sama napadla Tristana pri pokuse družiny un
 
 ## Opis
 
-Démonka typu marilith: hadovité telo, šesť rúk držiacich meče a chvost, ktorým počas boja znehybňovala Tristana.
+Je to Marilith: hadovité telo, šesť rúk držiacich meče a chvost, ktorým počas boja znehybňovala Tristana.
 
 ## Čo vieme
 

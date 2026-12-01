@@ -2,14 +2,14 @@
 
 - **ID:** npc-051
 - **Kategória:** major
-- **Skupina:** Entropia a Illithidi
+- **Skupina:** Služobníci Entropie
 - **Stav:** zajatý
 - **Rola:** Hlavný protivník v Hlbine; zajatý Šedými rukami
 - **Prvý výskyt:** Sedenie 020 (spomenutý)
 
 ## Súhrn
 
-V Marpenoth 5th, 1499 DR ho Šedé ruky na čele s Vajrou zajali živého v podzemí pod Hlbinským palácom. Pri pokuse o útek použil viacero magických prostriedkov, no Vajra a jej čarodeji všetky jeho kúzla zrušili protizaklínadlami. (086) Laeral v sedení 084 uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. (084)
+Laeral uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. (084) V Marpenoth 5th, 1499 DR ho Šedé ruky na čele s Vajrou zajali živého v podzemí pod Hlbinským palácom keď sa snažil zrušiť Agaironov Mythal. (086)
 
 ## Opis
 

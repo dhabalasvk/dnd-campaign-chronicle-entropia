@@ -10,7 +10,7 @@
   - 023–025: Za sochou Demogorgona našla skrytý komplex s riadiacou miestnosťou a tromi celami: Solar (Adimus), lich Ssazaram a mäsovitá bytosť s očami. Solar odmietol spoluprácu a na vrchole veže ho zabili strážcovia Iggwilv; licha družina nechala odísť.
   - 024: Sorikin priznal, že je inkubus a príbeh o elfovi a Tormovom paladinovi vymyslel.
   - 026: Za závesom našla družina staré Simulacrum Tashy (podľa Ssazarama). Démonka Aštarot ju napadla, po prehre sa vzdala a družina ju prepustila.
-  - 027: Aštarot (podľa vlastných slov Aštarot) napadla Tristana a podľa Gorima priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní Uriasa výmenou za Dráp Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona do dvoch dní; družine pridelilo Sorikina.
+  - 027: Aštarot napadla Tristana a podľa Gorima priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní Uriasa výmenou za Dráp Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona do dvoch dní; družine pridelilo Sorikina.
   - 029–031: Družina zachránila chlapca Svenda Halfdansona, ktorého sa ujala ako sprievodcu, porazila Narzugona a zistila, že Sorikinom sa vydával lich Ssazaram, ktorý skutočného Sorikina zavraždil. Ssazarama ponechala pod dohľadom.
   - 032–035: V hostinci Brechajúci démon stretla Toka, Harumana (výprava z Avernu), Aslaug, Hendrika a skupinu z Podtemna pod Ruagom Alendarom. Po rokovaní o Drápe Ruagova skupina zaútočila; nad hostincom sa objavila loď Illithidov.
   - 036–039: V troskách lode družina našla Dráp Revenancera v truhlici, unikla linnormom a zmocnila sa Harumanovho kočiara, zasväteného Zariel (pozri [thread-019](thread-019-zariel-kociar-a-haruman.md)).

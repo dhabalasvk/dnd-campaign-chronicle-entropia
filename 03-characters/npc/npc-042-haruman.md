@@ -2,7 +2,7 @@
 
 - **ID:** npc-042
 - **Kategória:** important
-- **Skupina:** Hostinec Brechajúci démon a Averno
+- **Skupina:** Hostinec Brechajúci démon
 - **Stav:** neznámy
 - **Rola:** Vodca výpravy z Avernu
 - **Prvý výskyt:** Sedenie 033

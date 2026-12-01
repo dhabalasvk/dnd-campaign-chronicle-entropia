@@ -72,7 +72,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 
 - **Stav:** Potvrdené; existencia a základné postavenie podľa Gorimovho zápisu
 - **Popis:** Bojovníci podliehajúci Vajre Safahr, nazývaní aj Šedé plášte; Šedá sila je podľa Gorimovho zápisu ich elitnou odnožou. Zatkli družinu po dome sklárskeho majstra (018) a podľa Uriama zajali Agralaka (020).
-- **Vedenie:** Bronwyn v sedení 049 oznámila, že Patrina Velikovna prevzala velenie Šedých rúk a titul Čierneho prúta; Patrina však nevlastnila fyzickú palicu (049; potvrdené používateľom; upresnenie používateľa 01. 12. 2026). Patrina zmizla v trhline v Chráme Lolth (077). Člen Kansaldi Ohnivé oko (v sedení 018 Billeas) tvrdil, že jeho družina vstúpila do tunelov z kobiek pod hradom. Kapitánka Kara zahynula v Chráme Lolth (075).
+- **Vedenie:** Bronwyn v sedení 049 oznámila, že Patrina Velikovna prevzala velenie Šedých rúk a titul Čierneho prúta; Patrina však nevlastnila fyzickú palicu (049). Patrina zmizla v trhline v Chráme Lolth (077). Člen Kansaldi Ohnivé oko (v sedení 018 Billeas) tvrdil, že jeho družina vstúpila do tunelov z kobiek pod hradom. Kapitánka Kara zahynula v Chráme Lolth (075).
 - **Vzťah k družine:** nepriateľský pri zatknutí a v Chráme Lolth (018, 048, 075); po návrate Vajry (086) konajú s ňou proti Thannovi.
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 020 – Kubickou kockou do basy](../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../02-corrected-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md); [Sedenie 086 – Ako zachrániť Kaltena?](../02-corrected-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)</sub>
@@ -87,7 +87,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Úrad Čierneho prúta
 
 - **Stav:** Potvrdené; samostatná organizácia nie je doložená
-- **Popis:** Čierny prút je palica a odznak postavenia nositeľa, spojený s ovládaním pohyblivých sôch. Vajra bola poslednou známou nositeľkou a Samark jej predchodcom. Bronwyn v sedení 049 oznámila, že Patrina prevzala úrad a povinnosti Čierneho prúta, nie však fyzickú palicu (049; potvrdené používateľom; upresnenie používateľa 01. 12. 2026). Fyzický predmet držal Victoro Cassalanter a po jeho získaní ho družina odovzdala Vajre (052–053). Pozri [Čierny prút](items.md#čierny-prút).
+- **Popis:** Čierny prút je palica a odznak postavenia nositeľa, spojený s ovládaním pohyblivých sôch. Vajra bola poslednou známou nositeľkou a Samark jej predchodcom. Bronwyn v sedení 049 oznámila, že Patrina prevzala úrad a povinnosti Čierneho prúta, nie však fyzickú palicu (049). Fyzický predmet držal Victoro Cassalanter a po jeho získaní ho družina odovzdala Vajre (052–053). Pozri [Čierny prút](items.md#čierny-prút).
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)</sub>
 

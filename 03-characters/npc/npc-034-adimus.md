@@ -13,7 +13,7 @@ Zahynul na vrchole neznámej veže v Háde. Družina vystúpila na vrchol po jeh
 
 ## Opis
 
-Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala v jednej z väzenských ciel neznámej veže v Háde. V samotnom texte sedenia sa jej meno uvádza ako Adimus; podoba Admus sa nachádzala v staršom názve súboru sedenia 024.
+Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala v jednej z väzenských ciel neznámej veže v Háde.
 
 ## Čo vieme
 

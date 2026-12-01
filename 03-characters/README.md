@@ -22,7 +22,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 |---|---|---|---|---|
 | npc-001 | [Vran](npc/npc-001-vran.md) | major | živý | Spoločník družiny; po pobyte v ríši Entropie pod vplyvom Shar |
 | npc-022 | [Zaryx](npc/npc-022-zaryx.md) | important | živý | Quasit, Gorimov familiár |
-| npc-023 | [Asperius](npc/npc-023-asperius.md) | important | neznámy | Prebudená esencia v Kaltenovom meči |
+| npc-023 | [Asperius](npc/npc-023-asperius.md) | important | v držbe Kaltena | Prebudená esencia v Kaltenovom meči |
 | npc-038 | [Svend Halfdanson](npc/npc-038-svend-halfdanson.md) | important | živý | Chlapec zachránený v osade, sprievodca družiny |
 | npc-040 | [Aslaug](npc/npc-040-aslaug.md) | important | živá | Búrková obryňa, spojenkyňa družiny |
 | npc-046 | [Mualio, Osamelý lovec](npc/npc-046-mualio.md) | minor | živý | Goliáš, lovec cestujúci s družinou |
@@ -70,7 +70,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | npc-059 | [Arasta Davidovich](npc/npc-059-arasta-davidovich.md) | important | uväznená | Veľkňažka Lolth v podobe pavúčice |
 | npc-062 | [Solomon Bleskavec](npc/npc-062-solomon-bleskavec.md) | minor | zadržaný | Vrah vojačky, Xanatharov agent |
 
-### Entropia a Illithidi
+### Služobníci Entropie
 
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
@@ -88,13 +88,13 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | npc-033 | [Sorikin](npc/npc-033-sorikin.md) | important | mŕtvy | Inkubus, vydával sa za elfa |
 | npc-034 | [Adimus](npc/npc-034-adimus.md) | minor | mŕtvy | Emisár Kelemvora uväznený v Háde |
 | npc-035 | [Ssazaram](npc/npc-035-ssazaram.md) | important | zničený | Lich z veže, vydieral družinu |
-| npc-036 | [Aštarot](npc/npc-036-astarot.md) | important | neznáma | Démonka, ktorá sa predstavila ako Aštarot |
+| npc-036 | [Aštarot](npc/npc-036-astarot.md) | important | neznáma | Marilith z Veže v Háde |
 | npc-037 | [Simulacrum Tashy](npc/npc-037-simulacrum-tashy.md) | important | neznáme | Staré Simulacrum Tashy |
 | npc-047 | [Čiernonoc](npc/npc-047-ciernonoc.md) | minor | živý | Quasit, herold Iggwilv |
 | npc-048 | [Ľadopád](npc/npc-048-ladopad.md) | minor | neznámy | Démonický drak pod citadelou |
 | npc-049 | [Neznáma elfská kňažka](npc/npc-049-nezname-elfske-knazstvo.md) | minor | mŕtva | Zmrzačená elfská kňažka v mučiarni |
 
-### Hostinec Brechajúci démon a Averno
+### Hostinec Brechajúci démon
 
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|

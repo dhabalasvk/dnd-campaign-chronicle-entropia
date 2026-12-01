@@ -2,7 +2,7 @@
 
 - **ID:** npc-043
 - **Kategória:** important
-- **Skupina:** Hostinec Brechajúci démon a Averno
+- **Skupina:** Hostinec Brechajúci démon
 - **Stav:** mŕtvy
 - **Rola:** Drow, vodca skupiny z Podtemna
 - **Prvý výskyt:** Sedenie 033
