@@ -145,76 +145,76 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 
 | Meno | ID | Skupina |
 |---|---|---|
-| Agralak | npc-031 | Entropia a Illithidi |
-| Alathene Mesačný svit | npc-012 | Obyvatelia a spojenci v meste |
-| Amalia | npc-053 | Thann, spiklenci a rody |
-| Arasta Davidovich | npc-059 | Thann, spiklenci a rody |
-| Aslaug | npc-040 | Spoločníci a spojenci družiny |
-| Astris Všetečná | npc-024 | Thann, spiklenci a rody |
-| Beatry | npc-004 | Thann, spiklenci a rody |
-| Bronwyn | npc-002 | Obyvatelia a spojenci v meste |
-| Caladorn Cassalanter | npc-055 | Thann, spiklenci a rody |
-| Corylus Thann | npc-051 | Thann, spiklenci a rody |
-| Del | npc-009 | Obyvatelia a spojenci v meste |
-| Dellov otec (meno neznáme) | npc-027 | Obyvatelia a spojenci v meste |
-| Diana | npc-056 | Obyvatelia a spojenci v meste |
-| Dragomir Silmar | npc-060 | Vedenie a obrana Hlbiny |
-| Draven | npc-026 | Obyvatelia a spojenci v meste |
-| Durnan | npc-018 | Obyvatelia a spojenci v meste |
-| Elminster | npc-014 | Vedenie a obrana Hlbiny |
-| Halaster | npc-069 | Halaster a jeho sústava |
-| Haruman | npc-042 | Hostinec Brechajúci démon a Averno |
-| Hendrik | npc-041 | Hostinec Brechajúci démon a Averno |
-| Illina Draslen | npc-029 | Entropia a Illithidi |
-| Kansaldi Ohnivé oko | npc-032 | Vedenie a obrana Hlbiny |
-| Kara | npc-061 | Vedenie a obrana Hlbiny |
-| Kasvin Čiernoruký | npc-021 | Staré záhady a jednorazové postavy |
-| Kelan | npc-063 | Vedenie a obrana Hlbiny |
-| Keptolo | npc-064 | Božstvá a vyššie mocnosti |
-| Keresta Delvingstone | npc-066 | Shar, Selune a Podhorie |
-| Kiaransalee | npc-065 | Božstvá a vyššie mocnosti |
-| Korith Isken | npc-005 | Staré záhady a jednorazové postavy |
-| Kragan | npc-006 | Staré záhady a jednorazové postavy |
-| Kraken | npc-028 | Staré záhady a jednorazové postavy |
-| Krvavé vtelenie Kiaransalee | npc-045 | Božstvá a vyššie mocnosti |
-| Krásavec Tok | npc-039 | Hostinec Brechajúci démon a Averno |
-| Laeral Striebroruká | npc-015 | Vedenie a obrana Hlbiny |
-| Liam | npc-008 | Obyvatelia a spojenci v meste |
-| Lorinth | npc-030 | Shar, Selune a Podhorie |
-| Marilith (tvrdí, že je Aštarot) | npc-036 | Tasha a veža v Háde |
-| Methrammar Aerasumeus | npc-020 | Vedenie a obrana Hlbiny |
-| Mualio, Osamelý lovec | npc-046 | Spoločníci a spojenci družiny |
-| Naneatha Suaril | npc-057 | Obyvatelia a spojenci v meste |
-| Natasha aka Tasha aka Iggwilv | npc-025 | Tasha a veža v Háde |
-| Neznáma elfská kňažka | npc-049 | Tasha a veža v Háde |
-| Neznámy honosne odetý elf z Myth Eithné | npc-007 | Staré záhady a jednorazové postavy |
-| Oswaldo Cassalanter | npc-054 | Thann, spiklenci a rody |
-| Patrina Velikovna | npc-050 | Thann, spiklenci a rody |
-| Portia Dzuth | npc-068 | Spoločníci a spojenci družiny |
-| Ruago Alendar | npc-043 | Hostinec Brechajúci démon a Averno |
-| Samark | npc-017 | Vedenie a obrana Hlbiny |
-| Servilius | npc-070 | Halaster a jeho sústava |
-| Simulacrum Tashy | npc-037 | Tasha a veža v Háde |
-| Solar Admus | npc-034 | Tasha a veža v Háde |
-| Solomon Bleskavec | npc-062 | Thann, spiklenci a rody |
-| Sorikin | npc-033 | Tasha a veža v Háde |
-| Ssazaram | npc-035 | Tasha a veža v Háde |
-| Stefen | npc-019 | Obyvatelia a spojenci v meste |
-| Svend Halfdanson | npc-038 | Spoločníci a spojenci družiny |
-| Ulkoria Kameňodreň | npc-016 | Vedenie a obrana Hlbiny |
-| Umbraxakar | npc-067 | Shar, Selune a Podhorie |
-| Uriam | npc-003 | Obyvatelia a spojenci v meste |
-| Urias | npc-011 | Tasha a veža v Háde |
-| Vajra Safahr | npc-010 | Vedenie a obrana Hlbiny |
-| Vanrak | npc-013 | Shar, Selune a Podhorie |
-| Victoro Cassalanter | npc-052 | Thann, spiklenci a rody |
-| Vran | npc-001 | Spoločníci a spojenci družiny |
-| Xanarius | npc-023 | Staré záhady a jednorazové postavy |
-| Xanathar | npc-058 | Thann, spiklenci a rody |
-| Zariel | npc-044 | Božstvá a vyššie mocnosti |
-| Zaryx | npc-022 | Staré záhady a jednorazové postavy |
-| Čiernonoc | npc-047 | Tasha a veža v Háde |
-| Ľadopád | npc-048 | Tasha a veža v Háde |
+| [Agralak](npc/npc-031-agralak.md) | npc-031 | Entropia a Illithidi |
+| [Alathene Mesačný svit](npc/npc-012-alathene-mesacny-svit.md) | npc-012 | Obyvatelia a spojenci v meste |
+| [Amalia](npc/npc-053-amalia.md) | npc-053 | Thann, spiklenci a rody |
+| [Arasta Davidovich](npc/npc-059-arasta-davidovich.md) | npc-059 | Thann, spiklenci a rody |
+| [Aslaug](npc/npc-040-aslaug.md) | npc-040 | Spoločníci a spojenci družiny |
+| [Astris Všetečná](npc/npc-024-astris-vsetecna.md) | npc-024 | Thann, spiklenci a rody |
+| [Beatry](npc/npc-004-beatry.md) | npc-004 | Thann, spiklenci a rody |
+| [Bronwyn](npc/npc-002-bronwyn.md) | npc-002 | Obyvatelia a spojenci v meste |
+| [Caladorn Cassalanter](npc/npc-055-caladorn-cassalanter.md) | npc-055 | Thann, spiklenci a rody |
+| [Corylus Thann](npc/npc-051-corylus-thann.md) | npc-051 | Thann, spiklenci a rody |
+| [Del](npc/npc-009-del.md) | npc-009 | Obyvatelia a spojenci v meste |
+| [Dellov otec (meno neznáme)](npc/npc-027-dellov-otec.md) | npc-027 | Obyvatelia a spojenci v meste |
+| [Diana](npc/npc-056-diana.md) | npc-056 | Obyvatelia a spojenci v meste |
+| [Dragomir Silmar](npc/npc-060-dragomir-silmar.md) | npc-060 | Vedenie a obrana Hlbiny |
+| [Draven](npc/npc-026-draven.md) | npc-026 | Obyvatelia a spojenci v meste |
+| [Durnan](npc/npc-018-durnan.md) | npc-018 | Obyvatelia a spojenci v meste |
+| [Elminster](npc/npc-014-elminster.md) | npc-014 | Vedenie a obrana Hlbiny |
+| [Halaster](npc/npc-069-halaster.md) | npc-069 | Halaster a jeho sústava |
+| [Haruman](npc/npc-042-haruman.md) | npc-042 | Hostinec Brechajúci démon a Averno |
+| [Hendrik](npc/npc-041-hendrik.md) | npc-041 | Hostinec Brechajúci démon a Averno |
+| [Illina Draslen](npc/npc-029-illina-draslen.md) | npc-029 | Entropia a Illithidi |
+| [Kansaldi Ohnivé oko](npc/npc-032-billeas.md) | npc-032 | Vedenie a obrana Hlbiny |
+| [Kara](npc/npc-061-kara.md) | npc-061 | Vedenie a obrana Hlbiny |
+| [Kasvin Čiernoruký](npc/npc-021-kasvin-ciernoruky.md) | npc-021 | Staré záhady a jednorazové postavy |
+| [Kelan](npc/npc-063-kelan.md) | npc-063 | Vedenie a obrana Hlbiny |
+| [Keptolo](npc/npc-064-keptolo.md) | npc-064 | Božstvá a vyššie mocnosti |
+| [Keresta Delvingstone](npc/npc-066-keresta-delvingstone.md) | npc-066 | Shar, Selune a Podhorie |
+| [Kiaransalee](npc/npc-065-kiaransalee.md) | npc-065 | Božstvá a vyššie mocnosti |
+| [Korith Isken](npc/npc-005-korith-isken.md) | npc-005 | Staré záhady a jednorazové postavy |
+| [Kragan](npc/npc-006-kragan.md) | npc-006 | Staré záhady a jednorazové postavy |
+| [Kraken](npc/npc-028-kraken.md) | npc-028 | Staré záhady a jednorazové postavy |
+| [Krvavé vtelenie Kiaransalee](npc/npc-045-krvave-vtelenie-kiaransalee.md) | npc-045 | Božstvá a vyššie mocnosti |
+| [Krásavec Tok](npc/npc-039-krasavec-tok.md) | npc-039 | Hostinec Brechajúci démon a Averno |
+| [Laeral Striebroruká](npc/npc-015-laeral-striebroruka.md) | npc-015 | Vedenie a obrana Hlbiny |
+| [Liam](npc/npc-008-liam.md) | npc-008 | Obyvatelia a spojenci v meste |
+| [Lorinth](npc/npc-030-lorinth.md) | npc-030 | Shar, Selune a Podhorie |
+| [Marilith (tvrdí, že je Aštarot)](npc/npc-036-marilith.md) | npc-036 | Tasha a veža v Háde |
+| [Methrammar Aerasumeus](npc/npc-020-methrammar-aerasumeus.md) | npc-020 | Vedenie a obrana Hlbiny |
+| [Mualio, Osamelý lovec](npc/npc-046-mualio.md) | npc-046 | Spoločníci a spojenci družiny |
+| [Naneatha Suaril](npc/npc-057-naneatha-suaril.md) | npc-057 | Obyvatelia a spojenci v meste |
+| [Natasha aka Tasha aka Iggwilv](npc/npc-025-tasha-iggwylv.md) | npc-025 | Tasha a veža v Háde |
+| [Neznáma elfská kňažka](npc/npc-049-nezname-elfske-knazstvo.md) | npc-049 | Tasha a veža v Háde |
+| [Neznámy honosne odetý elf z Myth Eithné](npc/npc-007-neznamy-elf-z-myth-eithne.md) | npc-007 | Staré záhady a jednorazové postavy |
+| [Oswaldo Cassalanter](npc/npc-054-oswaldo-cassalanter.md) | npc-054 | Thann, spiklenci a rody |
+| [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | npc-050 | Thann, spiklenci a rody |
+| [Portia Dzuth](npc/npc-068-portia-dzuth.md) | npc-068 | Spoločníci a spojenci družiny |
+| [Ruago Alendar](npc/npc-043-ruago-alendar.md) | npc-043 | Hostinec Brechajúci démon a Averno |
+| [Samark](npc/npc-017-samark.md) | npc-017 | Vedenie a obrana Hlbiny |
+| [Servilius](npc/npc-070-servilius.md) | npc-070 | Halaster a jeho sústava |
+| [Simulacrum Tashy](npc/npc-037-simulacrum-tashy.md) | npc-037 | Tasha a veža v Háde |
+| [Solar Admus](npc/npc-034-solar-admus.md) | npc-034 | Tasha a veža v Háde |
+| [Solomon Bleskavec](npc/npc-062-solomon-bleskavec.md) | npc-062 | Thann, spiklenci a rody |
+| [Sorikin](npc/npc-033-sorikin.md) | npc-033 | Tasha a veža v Háde |
+| [Ssazaram](npc/npc-035-ssazaram.md) | npc-035 | Tasha a veža v Háde |
+| [Stefen](npc/npc-019-stefen.md) | npc-019 | Obyvatelia a spojenci v meste |
+| [Svend Halfdanson](npc/npc-038-svend-halfdanson.md) | npc-038 | Spoločníci a spojenci družiny |
+| [Ulkoria Kameňodreň](npc/npc-016-ulkoria-kamenodren.md) | npc-016 | Vedenie a obrana Hlbiny |
+| [Umbraxakar](npc/npc-067-umbraxakar.md) | npc-067 | Shar, Selune a Podhorie |
+| [Uriam](npc/npc-003-uriam.md) | npc-003 | Obyvatelia a spojenci v meste |
+| [Urias](npc/npc-011-urias.md) | npc-011 | Tasha a veža v Háde |
+| [Vajra Safahr](npc/npc-010-vajra-safahr.md) | npc-010 | Vedenie a obrana Hlbiny |
+| [Vanrak](npc/npc-013-vanrak.md) | npc-013 | Shar, Selune a Podhorie |
+| [Victoro Cassalanter](npc/npc-052-victoro-cassalanter.md) | npc-052 | Thann, spiklenci a rody |
+| [Vran](npc/npc-001-vran.md) | npc-001 | Spoločníci a spojenci družiny |
+| [Xanarius](npc/npc-023-xanarius.md) | npc-023 | Staré záhady a jednorazové postavy |
+| [Xanathar](npc/npc-058-xanathar.md) | npc-058 | Thann, spiklenci a rody |
+| [Zariel](npc/npc-044-zariel.md) | npc-044 | Božstvá a vyššie mocnosti |
+| [Zaryx](npc/npc-022-zaryx.md) | npc-022 | Staré záhady a jednorazové postavy |
+| [Čiernonoc](npc/npc-047-ciernonoc.md) | npc-047 | Tasha a veža v Háde |
+| [Ľadopád](npc/npc-048-ladopad.md) | npc-048 | Tasha a veža v Háde |
 
 ## Pravidlá registra
 

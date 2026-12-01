@@ -2,21 +2,81 @@
   "_napoveda": "Obrázky patria do priečinka site/images/. Najprv ich pridaj do 'images' (id -> súbor, alt, popis), potom do 'places' urči, na ktorej stránke sa zobrazia. Jeden súbor môže byť na viacerých stránkach. Podrobnosti: site/NAVOD.md.",
   "folder": "images",
   "images": {
-    "vajra-safahr": {
-      "file": "npc/vajra-safahr.webp",
-      "alt": "Vajtra Safahr"
+    "agralak": {
+      "file": "npc/agralak.webp",
+      "alt": "Agralak"
+    },
+    "arasta-davidovich": {
+      "file": "npc/arasta-davidovich.webp",
+      "alt": "Arasta Davidovich"
+    },
+    "durnan": {
+      "file": "npc/durnan.webp",
+      "alt": "Durnan"
+    },
+    "elminster-aumar": {
+      "file": "npc/elminster-aumar.webp",
+      "alt": "Elminster Aumar"
     },
     "halaster-14": {
       "file": "npc/halaster-14.webp",
       "alt": "Halaster Čiernoplášť"
     },
+    "halaster-blackcloak": {
+      "file": "npc/halaster-blackcloak.webp",
+      "alt": "Halaster Čiernoplášť"
+    },
+    "keptolo": {
+      "file": "npc/keptolo.webp",
+      "alt": "Keptolo"
+    },
     "keresta-delvingstone": {
       "file": "npc/keresta-delvingstone.webp",
       "alt": "Keresta Delvingstone"
     },
+    "kiaransalee": {
+      "file": "npc/kiaransalee.webp",
+      "alt": "Kiaransalee"
+    },
+    "laeral-silverhand": {
+      "file": "npc/laeral-silverhand.webp",
+      "alt": "Laeral Striebroruká"
+    },
+    "methrammar-aerasumeus": {
+      "file": "npc/methrammar-aerasumeus.webp",
+      "alt": "Methrammar Aerasumeus"
+    },
     "old-man-catafalc": {
       "file": "npc/old-man-catafalc.webp",
       "alt": "Starec na katafalku"
+    },
+    "patrina-velikovna": {
+      "file": "npc/patrina-velikovna.webp",
+      "alt": "Patrina Velikovna"
+    },
+    "portia-dzuth": {
+      "file": "npc/portia-dzuth.webp",
+      "alt": "Portia Dzuth"
+    },
+    "tasha": {
+      "file": "npc/tasha.webp",
+      "alt": "Tasha"
+    },
+    "ulkoria-stonemarrow": {
+      "file": "npc/ulkoria-stonemarrow.webp",
+      "alt": "Ulkoria Kameňodreň"
+    },
+    "vajra-safahr": {
+      "file": "npc/vajra-safahr.webp",
+      "alt": "Vajtra Safahr"
+    },
+    "xanathar": {
+      "file": "npc/xanathar.webp",
+      "alt": "Xanathar"
+    },
+    "zariel": {
+      "file": "npc/zariel.webp",
+      "alt": "Zariel"
     },
     "bone-behemoth": {
       "file": "monster/bone-behemoth.webp",
@@ -57,8 +117,88 @@
   },
   "places": [
     {
+      "page": "03-characters/npc/npc-031-*.md",
+      "image": "agralak",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-059-*.md",
+      "image": "arasta-davidovich",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-018-*.md",
+      "image": "durnan",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-014-*.md",
+      "image": "elminster-aumar",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-069-*.md",
+      "image": "halaster-blackcloak",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-064-*.md",
+      "image": "keptolo",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-066-*.md",
+      "image": "keresta-delvingstone",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-065-*.md",
+      "image": "kiaransalee",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-015-*.md",
+      "image": "laeral-silverhand",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-020-*.md",
+      "image": "methrammar-aerasumeus",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-050-*.md",
+      "image": "patrina-velikovna",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-068-*.md",
+      "image": "portia-dzuth",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-025-*.md",
+      "image": "tasha",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-016-*.md",
+      "image": "ulkoria-stonemarrow",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-010-*.md",
       "image": "vajra-safahr",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-058-*.md",
+      "image": "xanathar",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-044-*.md",
+      "image": "zariel",
       "where": "portrait"
     },
     {
