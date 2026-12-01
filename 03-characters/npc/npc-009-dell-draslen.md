@@ -26,8 +26,8 @@ Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okol
 
 ## Vzťahy
 
-- **Illina Draslen:** matka.
-- **Dellov otec (meno neznáme):** otec.
+- **[Illina Draslen](npc-029-illina-draslen.md):** matka.
+- **[Dellov otec (meno neznáme)](npc-027-dellov-otec.md):** otec.
 - Rodinné vzťahy a kanonické meno Dell Draslen: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
 
 ## Postoj k družine

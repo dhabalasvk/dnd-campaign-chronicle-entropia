@@ -24,7 +24,7 @@ V sedeniach 041–042 sa prejavila ako krvavé, levitujúce kostrové vtelenie z
 - Vzduch v okolí vtelenia zhustol a následne ho vírivý vzduch roztrhal na kusy. Pôvod tohto javu nie je známy. (042)
 - Družina rozpoznala nehmotnú postavu pri polnočnom obrade ako Kiaransalee. Jej útok vážne zranil Kaltena. (089)
 - Po zásahu svetelného lúča jej výkriky ustali; Gorim sa domnieva, že bola zničená, ale zápis nepotvrdzuje jej definitívnu smrť. (089)
-- Totožnosť krvavého vtelenia a nehmotnej podoby je Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
+- Totožnosť krvavého vtelenia a nehmotnej podoby: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
 
 ## Priebeh
 

@@ -33,9 +33,7 @@ Manželka sklárskeho cechmajstra. Podľa Gorimovho pozorovania zjavne ovládala
 - **Dellov otec (meno neznáme):** Jeho manželka. Bol hlavou cechu sklárov a zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
 - **Cech sklárov:** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
-## Vzťahy
-
-- **Dell Draslen:** Jej syn. Rodinný vzťah: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
+- **[Dell Draslen](npc-009-dell-draslen.md):** jej syn. Rodinný vzťah: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
 
 ## Postoj k družine
 

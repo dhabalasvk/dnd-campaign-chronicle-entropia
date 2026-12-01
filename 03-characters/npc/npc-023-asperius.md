@@ -32,8 +32,8 @@ Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke 
 
 ## Vzťahy
 
-- **Kasvin Čiernoruký:** Podľa Xanariovho tvrdenia vyextrahoval jeho esenciu z dýky.
-- **Urias:** Xanarius tvrdil, že Urias dal extrakciu vykonať; Gorim jeho dôveryhodnosť spochybňoval.
+- **Kasvin Čiernoruký:** Podľa Asperiusovho tvrdenia vyextrahoval jeho esenciu z dýky.
+- **Urias:** Asperius tvrdil, že Urias dal extrakciu vykonať; Gorim jeho dôveryhodnosť spochybňoval.
 
 ## Postoj k družine
 

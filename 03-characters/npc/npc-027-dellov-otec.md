@@ -27,7 +27,7 @@ Dellov otec a hlava cechu sklárov. Jeho meno ani ďalšie osobné údaje nie s�
 
 ## Vzťahy
 
-- **Dell Draslen:** Jeho syn. (013; rodinný vzťah: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026)
+- **[Dell Draslen](npc-009-dell-draslen.md):** jeho syn. (013; rodinný vzťah: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026)
 - Účasť ďalších členov cechu na útoku nie je potvrdená.
 - **Neznáma „pani“:** Pred útokom vyhlásil, že družina sa jej už nebude pliesť do cesty. Jej totožnosť ani vzťah k nemu nie sú známe.
 
