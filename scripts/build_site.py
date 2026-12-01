@@ -628,7 +628,7 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .meta{color:var(--muted);font-size:.9rem;margin:-.6rem 0 1rem}
 .toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.5rem .9rem;margin:1rem 0;font-size:.92rem}.toc summary{cursor:pointer;font-weight:600}.toc ul{margin:.4rem 0}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
-footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+footer{max-width:65rem;margin:0 0 0 max(0px,calc((100vw - 84rem)/2 + 19rem));padding:1.2rem 2rem 2rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
@@ -640,7 +640,7 @@ h2,h3{clear:both}
  .layout{display:block}
  nav#side{display:none;position:fixed;inset:3.1rem 0 0 0;z-index:15;height:auto;left:0;right:0;bottom:0;border:0;width:auto}
  body.menu nav#side{display:block}#menu{display:inline-block}
- main{padding:1rem 1rem 2.5rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
+ main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
  header.top .brand small{display:none}
 }
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
