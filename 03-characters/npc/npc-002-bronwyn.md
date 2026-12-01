@@ -20,7 +20,7 @@ Družina zistila, že medzi zmluvami s diablom nájdenými v krypte Cassalantero
 - **Eleint 22nd, 1499 DR:** Gorim, Kalten a Tristan ju navštívili a požiadali ju o odporúčanie pre Ulkoriu. Bronwyn im napísala zapečatený list, s ktorým sa družina následne vybrala do sídla Bedlivého rádu. (008)
 - **Eleint 24th, 1499 DR:** Odporučila družine svojho priateľa, alchymistu Dravena, kvôli nákupu magického vybavenia a lektvarov. Súhlasila tiež, že za 5-percentný poplatok popredá šperky, ktoré družina nazhromaždila. Nie je potvrdené, že predaj už uskutočnila. (013)
 - **Marpenoth 2nd, 1499 DR:** Po návrate družiny z Hádu ju prijala v Podivnej minulosti a informovala ju o stannom práve, obvineniach voči družine, odmene za jej dolapenie, povinnostiach mágov s povolením na čarovanie, neprítomnosti hlbinských predstaviteľov a Agralakovi. Potvrdila tiež, že Červené šatky pôsobili v meste už pred krízou. (048)
-- **Marpenoth 2nd, 1499 DR:** Pri ďalšom rozhovore informovala družinu o postupujúcej stene temnoty na východe, nezvestných oddieloch, odchode obyvateľov z mesta a nábore do gardy a medzi mágov. Oznámila tiež, že Patrina Velikovna prevzala titul Čierneho prúta a velenie Šedých rúk; fyzickú palicu Patrina nevlastnila. (049; potvrdené používateľom; upresnenie používateľa 01. 12. 2026) Súhlasila, že družine požičia povoz a pripraví ho na nenápadný presun. (049)
+- **Marpenoth 2nd, 1499 DR:** Pri ďalšom rozhovore informovala družinu o postupujúcej stene temnoty na východe, nezvestných oddieloch, odchode obyvateľov z mesta a nábore do gardy a medzi mágov. Oznámila tiež, že Patrina Velikovna prevzala titul Čierneho prúta a velenie Šedých rúk. (049) Súhlasila, že družine požičia povoz a pripraví ho na nenápadný presun. (049)
 
 ## Priebeh
 
