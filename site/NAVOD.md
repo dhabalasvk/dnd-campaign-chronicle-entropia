@@ -66,7 +66,17 @@ Obrázky sú **len na webe**: ležia v `site/images/` a priraďujú sa v `site/i
   - Ak je odsek položkou zoznamu, obrázok sa vloží za **celý zoznam** (a pri `before-text` pred celý zoznam), nie doprostred.
   - Ak sa úryvok nenájde (napríklad po oprave textu v zápise), skript vypíše varovanie a obrázok sa nezobrazí. Po úprave zápisov preto spusti `python scripts/build_site.py` a pozri varovania.
   - Obrázok sa teda neviaže na číslo riadku, ale na text; presun odsekov ho nepokazí, zmena samotného úryvku áno.
-- **`size`:** `small`, `medium`, `large` (štandard) alebo `full`; `align`: `left`, `center`, `right`. **`caption`** a **`alt`** môžeš pri umiestnení prepísať.
+- **Obrázok vľavo od bloku s opisom:** `"where": "left-of-fields:úryvok textu"` umiestni obrázok vedľa celého bloku vlastností (napríklad bloku `Stav / Popis / História`). Úryvok slúži na nájdenie správneho bloku; môže byť z ľubovoľného jeho poľa. Príklad:
+
+  ```json
+  {"page": "04-world/items.md", "image": "cierny-prut", "where": "left-of-fields:Palica a odznak úradu Čierneho prúta", "size": "medium", "caption": "Čierny prút"}
+  ```
+
+  - Obrázok sa zobrazí vľavo a celý blok vlastností vpravo; blok zostane jeden celok.
+  - Cieľom musí byť blok vlastností vytvorený z označených odrážok (napríklad `**Stav:**`, `**Popis:**`, `**História:**`). Samostatný odsek ani bežný zoznam sa týmto spôsobom necieli.
+  - Ak úryvok nájde viac blokov, použije sa prvý a skript vypíše varovanie; konkrétny výskyt možno vybrať cez `"occurrence": 2` atď.
+  - Na úzkych obrazovkách sa obrázok presunie nad text, aby zostal čitateľný.
+- **`size`:** `small`, `medium`, `large` alebo `full`; pri `left-of-fields` určuje šírku obrázka v ľavom stĺpci. Pri ostatných spôsoboch umiestnenia platia doterajšie veľkosti a zarovnanie: `align` `left`, `center`, `right`. **`caption`** a **`alt`** môžeš pri umiestnení prepísať.
 - Obrázok klikom otvoríš vo veľkom. Súbor, ktorý nie je nikde použitý, sa na web nedostane a skript to vypíše ako poznámku. Chyby (chýbajúci súbor, neznáme id, sekcia sa nenašla) vypíše ako varovanie.
 
 ## Čo sa upravuje kde
