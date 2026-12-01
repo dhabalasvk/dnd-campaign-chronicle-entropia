@@ -43,7 +43,14 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Obrana a bezpečnosť
 
 - **Stav:** Tvrdenie; časť údajov sprostredkovaná, nezávisle neoverená
-- **Sochy:** v meste je sedem vysokých sôch sahuagínov; jedna má sto stôp a podľa informácií, ktoré mal Gorim, ožije na obranu mesta. Vytvoril ich podľa týchto informácií Khelben Arunsun. Ovláda ich Čierny prút (pozri [Čierny prút](items.md#čierny-prút)).
+- **Sochy:** v meste je sedem takzvaných Kráčajúcich sôch; vysokých aj sto stôp a v prípade ohrozenia mesta ich [Čierny prút](../03-characters/npc/npc-010-vajra-safahr.md) vie oživiť a povolať na obranu mesta. Vytvoril ich Khelben Arunsun. Menovite sú to:
+  - Ctihodný rytier,
+  - Grif,
+  - Jastrabí muž,
+  - Lapač bohov,
+  - Sahuagin pokorný,
+  - Veľký opilec,
+  - Zasnená dáma
 - **Hliadky:** mesto strážia jazdci na grifoch a Garda. Podľa porady v sedení 088 je bežný stav gardy okolo desaťtisíc vojakov a mesto vie vyzbrojiť približne stotisíc ľudí; ide o oznámené údaje.
 - **Mythal:** podľa Elminstera chráni Hlbinu Agaironov Mythal (pozri [Agaironov Mythal](lore.md#agaironov-mythal)). V sedení 087 vydržal útok Chronepsisa; v sedení 106 sa ho nedarí stabilizovať dlhšie než pár sekúnd.
 - **Stena temnoty:** od sedenia 049 sa k mestu približuje stena temnoty z východu; v sedení 106 ho obklopuje zo všetkých strán vrátane mora (pozri [Entropia](lore.md#entropia-jej-väzenie-a-vojna-krvi)).
@@ -145,14 +152,15 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Hlbinský palác
 
 - **Stav:** Potvrdené
-- **Popis:** Centrum miestnej byrokracie a sídlo Laeral, odlišné od hradu. Elminstera tam podľa Vajry pozvali a odvtedy ho nikto nevidel (055). V sedení 083 bol v paláci nájdený mŕtvy Methrammar a v prijímacej sieni sedela neidentifikovaná žena na tróne; jej totožnosť nie je známa.
+- **Popis:** Centrum miestnej byrokracie a sídlo Laeral, odlišné od hradu. Síce nie je taký rozľahlý a na prvý pohľad patrný ako Hlbinský hrad na Hlbinskej hore, ale je omnoho lepšie prispôsobený na vládnutie v dobe mieru. Nie je tak opevnený ale o to pohodlnejší a okázalejšie zdobený. Disponuje veľkým množstvom sál, ktoré sú využívané vládnymi predstaviteľmi, cechmajtrami, sľachtou na rôzne zhromaždenia a ceremónie. Taktiež zväčša slúži na jednanie či už s niektorým zo Zahalených lordov, alebo Otvoreným lordom, k čomu pravdepodobne príde v audienčnej sále paláca, v ktorej stojí starobylý, ale skromný trón na ktorý takmer pred 500 rokmi zasadol Agairon a ustanovil vládu v Hlbine takou, aká je teraz, postavená na jednom otvorenom a ostatných zahalených lordoch.
+             Avšak rovnako ako Hlbinský hrad, aj palác je strážený Mestskou strážou a nie Mestskou hliadkou, keďže sa jedná o miesto vlády Hlbiny. Elminstera tam podľa Vajry pozvali a odvtedy ho nikto nevidel (055). V sedení 083 bol v paláci nájdený mŕtvy Methrammar a v prijímacej sieni sedela neidentifikovaná žena na tróne; jej totožnosť nie je známa.
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [Sedenie 083 – Smer palác](../02-corrected-sessions/083-27.07.2023-Smer_palac.md)</sub>
 
 ### Hlbinský hrad
 
 - **Stav:** Potvrdené; vnútorné pomery pozorovala družina
-- **Popis:** Hrad s kobkami a väzením. Vojnový štáb si vyhradil tri veže s vlastnou gardou a tajnými konvojmi (078). Družina vstúpila s Dragomirom Silmarom do pivníc (078), prezrela hrad Trebbeho okom (079), porazila Agralaka v jednej z veží a oslobodila Elminstera (081–082). Z kobiek vedie tajná cesta cez Hlbinskú horu a tajná šachta do Podhoria, ktorú dal vybudovať Caladorn pre prípad útoku na Halastera; v sedení 090 družina našla v kobkách skryté dvere so schodiskom do Podhoria.
+- **Popis:** Je to majestátna pevnosť vypínajúca sa na ostrohu Hlbinskej hory pozerajúc sa na mesto pod ním.  Množstvo veží a vežičiek vyrastajúcich z masívu hradu s farebnými zástavami na ich vrcholoch sa dajú veľmi dobre pozorovať zo vzdialenosti mnohých kilometrov. Hradby, na niektorých miestach vysoké takmer 100 stôp a hrubé v priemere 60 stôp pôsobia dojmom, že v dávných časoch museli byť určite vybudované za pomoci mágie a traduje sa, že tieto sú aj opradené mágiou aby nikdy nemohli byť rozborené. Jediná cesta do hradu je príkra aj keď sa do svahu Hlbinskej hory šplhá cikcakovito, a v pravidelných rozostupch je chránená mohutnými vežami. Pod hradom sú obrovské sklady potravín, ktoré by mali v prípade potreby vystačiť 50 000 ľuďom aspoň 10 dní. V hrade sa tiež nachádzajú hlboké studne vedúce až k zásobám čistej pitnej vody hlboko pod Hlbinskou horou. Taktiež sa tu nachádza väzenie a temnice pre tých najťažších zločincov, ktoré sú schopné poňať 600 väzňov. O ochranu hradu sa stále stará 1500 členov Mestskej gardy popri členoch Mestskej stráže, ktorý pravidelne v stovkách trénujú na rozľahlom hradnom nádvorí. Tiež sa tu nachádzajú stajne so stovkou bojových koní. Na hradbách a baštách hliadkujú desiatky vojakov a kušijníkov podpodporovaný v každom okamihu minimálne dvoma majistrami mágie. Veže chrániace samotnú bránu do hrady majú tú česť niesť pozostatky niekoľkých zločincov odsúdených za hrdelné zločiny na, nie príliš časté tresty smrti obesením. Hrad sa začal stavať v roky 963 a bol dostavaný o 11 rokov neskôr. V tých časoch sa ešte o masívnych kamenných hradbách, chrániacich celé (takmer) mesto neuvažovalo. Hrad s kobkami a väzením. Vojnový štáb si vyhradil tri veže s vlastnou gardou a tajnými konvojmi (078). Družina vstúpila s Dragomirom Silmarom do pivníc (078), prezrela hrad Trebbeho okom (079), porazila Agralaka v jednej z veží a oslobodila Elminstera (081–082). Z kobiek vedie tajná cesta cez Hlbinskú horu a tajná šachta do Podhoria, ktorú dal vybudovať Caladorn pre prípad útoku na Halastera; v sedení 090 družina našla v kobkách skryté dvere so schodiskom do Podhoria.
 
   <sub>Zdroj: [Sedenie 065 – Od zlodejov cez hradby do boja pod hladinou mora](../02-corrected-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md); [Sedenie 078 – Xanatharove machinácie](../02-corrected-sessions/078-05.06.2023-Xanatharove_machinacie.md); [Sedenie 079 – Sedmokráskyna identita a plán útoku na hrad](../02-corrected-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>
 
@@ -180,15 +188,25 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)</sub>
 
-### Hostince a krčmy
+## Hostince a krčmy
+
+### Zívajúci portál
+
+- **Stav:** Potvrdené
+- **Popis:** krčma dobrodruhov s otvorom do Podhoria; majiteľ Durnan ju podľa Gorima prevádzkuje dvesto rokov (007).
+
+  <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+
+### Ostatné hostince, krčmy a výčapy
 
 - **Stav:** Potvrdené
 - **Zlomený drevec:** hostinec, v ktorom sa družina ubytovala po príchode (005).
-- **Zívajúci portál:** krčma dobrodruhov s otvorom do Podhoria; majiteľ Durnan ju podľa Gorima prevádzkuje dvesto rokov (007).
 - **U červenookej sovy, Gunárova taverna, Veľký opilec:** hostince, v ktorých sa družina ubytovala alebo rozprávala (007–011).
 - **U Trollej lebky:** zanedbaná zatĺkaná budova s tavernou (062); podľa Tristanovej spomienky kedysi patrila Ulkorii a neskôr Lifovi. Dejisko porady (063).
 
-  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 062 – Nočná prechádzka do Trollej lebky](../02-corrected-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [Sedenie 063 – Porada v Trollej lebke](../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)</sub>
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 062 – Nočná prechádzka do Trollej lebky](../02-corrected-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [Sedenie 063 – Porada v Trollej lebke](../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)</sub>
+
+## Ďalšie miesta
 
 ### Tajuplné tajomstvá
 
@@ -247,3 +265,13 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 - **Popis:** Rozsiahle podzemie pod Hlbinou. Vedie doň otvor v Zívajúcom portáli a tajná cesta z hradu. Podľa Alathene (061) sa na osemnástom obzore nachádzajú Vanrakova skaza a Chrám noci. Pozri [Chrám noci](locations.md#chrám-noci).
 
   <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>
+
+## Kráčajúce sochy
+
+### Ctihodný rytier
+### Grif
+### Jastrabí muž
+### Lapač bohov
+### Sahuagin pokorný
+### Veľký opilec
+### Zasnená dáma
