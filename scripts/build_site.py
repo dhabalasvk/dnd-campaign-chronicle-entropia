@@ -620,7 +620,7 @@ pre{background:var(--code);padding:.8rem;border-radius:8px;overflow:auto}
 th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left;vertical-align:top}th{background:var(--side)}
 tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparent)}
 .fields{margin:.8rem 0;border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
-.field{display:grid;grid-template-columns:11.5rem 1fr;gap:.2rem 1rem;padding:.5rem .9rem;border-top:1px solid var(--line)}.field:first-child{border-top:0}
+.field{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:.2rem 1rem;padding:.5rem .9rem;border-top:1px solid var(--line)}.field:first-child{border-top:0}
 .fl{font-weight:700;color:var(--muted);font-size:.9rem}.fv>ul,.fv>ol{margin:.2rem 0;padding-left:1.2rem}
 .src{font-size:.8rem;color:var(--muted);margin:.4rem 0 1.2rem;padding-left:.7rem;border-left:3px solid var(--line)}.src a{color:var(--muted);text-decoration:underline dotted}
 .dateline{font-weight:700;color:var(--accent);margin:1.6rem 0 .3rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:1.02rem}
@@ -634,8 +634,13 @@ footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(19rem + 2rem)
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
 .fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
 .fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
+.fig-side-layout{display:flex;align-items:flex-start;gap:1rem;margin:1rem 0}
+.fig-side-image{flex:0 0 14rem;max-width:40%;margin:0}
+.fig-side-image img{width:100%;height:auto}
+.fig-side-small{flex-basis:10rem}.fig-side-medium{flex-basis:14rem}.fig-side-large{flex-basis:18rem}.fig-side-full{flex-basis:22rem}
+.fig-side-content{flex:1;min-width:0}.fig-side-content .fields{margin:0}
 h2,h3{clear:both}
-@media (max-width:40rem){.fig-portrait{float:none;width:100%;max-width:18rem;margin:1rem 0}}
+@media (max-width:40rem){.fig-portrait{float:none;width:100%;max-width:18rem;margin:1rem 0}.fig-side-layout{flex-direction:column}.fig-side-image{flex-basis:auto;width:min(100%,18rem);max-width:100%}}
 @media (max-width:60rem){
  .layout{display:block}
  nav#side{display:none;position:fixed;inset:3.1rem 0 0 0;z-index:15;height:auto;left:0;right:0;bottom:0;border:0;width:auto}
@@ -758,6 +763,26 @@ def list_end(page_html: str, pos: int, end: int) -> int:
     return i
 
 
+def find_fields_blocks(page_html: str, snippet: str):
+    """Return complete rendered .fields containers containing the normalized snippet."""
+    want = _norm_text(snippet)
+    out = []
+    if not want:
+        return out
+    for start in re.finditer(r'<div class="fields">', page_html):
+        depth = 0
+        end = None
+        for tag in re.finditer(r'</?div\b[^>]*>', page_html[start.start():], re.I):
+            token = tag.group(0)
+            depth += -1 if token.startswith("</") else 1
+            if depth == 0:
+                end = start.start() + tag.end()
+                break
+        if end is not None and want in _norm_text(page_html[start.start():end]):
+            out.append((start.start(), end))
+    return out
+
+
 def apply_images(site: Site, out_dir: Path):
     """Insert images configured in site/images.json (kept outside the chronicle files, so they are never a source for AI)."""
     p = ROOT / "site" / "images.json"
@@ -789,20 +814,37 @@ def apply_images(site: Site, out_dir: Path):
             site.warnings.append("site/images.json: no page matches %s (image '%s')" % (pats, iid))
             continue
         where = (pl.get("where") or "top").strip()
-        size = pl.get("size") or ("small" if where == "portrait" else "large")
+        size = pl.get("size") or ("small" if where == "portrait" else "medium" if where.startswith("left-of-fields:") else "large")
         align = pl.get("align", "")
         alt = html.escape(pl.get("alt") or info.get("alt") or "", quote=True)
         cap = pl.get("caption", info.get("caption", ""))
         for pg in matched:
             rel = quote(posixpath.relpath("images/" + info["file"], posixpath.dirname(pg.out) or "."), safe="/.-_~()")
-            cls = ["fig", "fig-" + size]
+            cls = ["fig", "fig-side-image", "fig-side-" + size] if where.startswith("left-of-fields:") else ["fig", "fig-" + size]
             if where == "portrait":
                 cls.append("fig-portrait")
-            if align in ("left", "center", "right"):
+            if align in ("left", "center", "right") and not where.startswith("left-of-fields:"):
                 cls.append("fig-" + align)
             fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
                 " ".join(cls), rel, rel, alt, "<figcaption>%s</figcaption>" % html.escape(cap) if cap else "")
-            if where in ("top", "portrait"):
+            if where.startswith("left-of-fields:"):
+                snippet = where[len("left-of-fields:"):].strip()
+                found = find_fields_blocks(pg.html, snippet)
+                if not found:
+                    site.warnings.append("site/images.json: no fields block containing '%s' on %s (image '%s')" % (snippet[:50], pg.src, iid))
+                    continue
+                occ = int(pl.get("occurrence", 1))
+                if len(found) > 1 and "occurrence" not in pl:
+                    site.warnings.append("site/images.json: '%s' occurs in %d fields blocks of %s; using the first (add a longer text or set occurrence to N)"
+                                         % (snippet[:40], len(found), pg.src))
+                if not 1 <= occ <= len(found):
+                    site.warnings.append("site/images.json: occurrence %d does not exist for '%s' on %s (%d found)" % (occ, snippet[:40], pg.src, len(found)))
+                    continue
+                st, en = found[occ - 1]
+                block = pg.html[st:en]
+                layout = '<div class="fig-side-layout">%s<div class="fig-side-content">%s</div></div>' % (fig, block)
+                pg.html = pg.html[:st] + layout + pg.html[en:]
+            elif where in ("top", "portrait"):
                 new, n = re.subn(r'(</h1>(?:\s*<p class="meta">.*?</p>)?)', lambda m: m.group(1) + fig, pg.html, count=1)
                 pg.html = new if n else fig + pg.html
             elif where == "bottom":
@@ -844,7 +886,7 @@ def apply_images(site: Site, out_dir: Path):
                         cut = k if k >= 0 else st
                 pg.html = pg.html[:cut] + "\n" + fig + "\n" + pg.html[cut:]
             else:
-                site.warnings.append("site/images.json: unknown 'where' value '%s' (use top, portrait, bottom, after:<heading>, after-text:<text> or before-text:<text>)" % where)
+                site.warnings.append("site/images.json: unknown 'where' value '%s' (use top, portrait, bottom, after:<heading>, after-text:<text>, before-text:<text> or left-of-fields:<text>)" % where)
                 continue
         used.add(info["file"])
     for f in used:
