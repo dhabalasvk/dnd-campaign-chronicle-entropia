@@ -620,7 +620,7 @@ pre{background:var(--code);padding:.8rem;border-radius:8px;overflow:auto}
 th,td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left;vertical-align:top}th{background:var(--side)}
 tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparent)}
 .fields{margin:.8rem 0;border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
-.field{display:grid;grid-template-columns:11.5rem 1fr;gap:.2rem 1rem;padding:.5rem .9rem;border-top:1px solid var(--line)}.field:first-child{border-top:0}
+.field{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:.2rem 1rem;padding:.5rem .9rem;border-top:1px solid var(--line)}.field:first-child{border-top:0}
 .fl{font-weight:700;color:var(--muted);font-size:.9rem}.fv>ul,.fv>ol{margin:.2rem 0;padding-left:1.2rem}
 .src{font-size:.8rem;color:var(--muted);margin:.4rem 0 1.2rem;padding-left:.7rem;border-left:3px solid var(--line)}.src a{color:var(--muted);text-decoration:underline dotted}
 .dateline{font-weight:700;color:var(--accent);margin:1.6rem 0 .3rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:1.02rem}
