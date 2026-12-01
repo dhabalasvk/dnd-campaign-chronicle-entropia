@@ -29,14 +29,14 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 |---|---|---|---|---|---|
 | [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinth, Shadar-kai a tajomný zadávateľ | Aktívna | 106 | 2.2 KiB | Elminster oznámil (106), že Lorinth a jeho Shadar-kai sa stiahli; družina poverila Vrana, aby ich vyhľadal a požiadal o… |
 | [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrak, Chrám noci a avatar Shar | Otvorená | 104 | 3.2 KiB | Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran… |
-| [thread-018](threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) | Kaltenova záchrana a Keptolov nárok | Otvorená | 093 | 2.5 KiB | Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý … |
+| [thread-018](threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) | Kaltenova záchrana a Keptolov nárok | Otvorená | 093 | 2.7 KiB | Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý … |
 
 ## Vláda a spiklenci v Hlbine
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-020](threads/thread-020-xanathar-a-zlodejsky-cech.md) | Xanathar a Zlodejský cech | Aktívna | 106 | 1.8 KiB | Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nie je známe (106). Rada neposkytla vysvetlenie; družina poveril… |
-| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Corylus Thann a prevrat v Hlbine | Otvorená | 106 | 4.1 KiB | Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa V… |
+| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Corylus Thann a prevrat v Hlbine | Otvorená | 106 | 4.3 KiB | Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa V… |
 | [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 060 | 2.5 KiB | Victoro zahynul v rodinnej krypte (055); družina zničila sochu Asmodea a prerušila zaklínanie. Osud detí (Oswaldo, ďalš… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom | Otvorená | 085 | 1.9 KiB | Bronwyn utiekla pred zákonom (062); jej pobyt nie je známy. Družina odovzdala jej zmluvu Naneathe Suaril a požiadala o … |
 | [thread-017](threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) | Sedmokráska a varovanie pred nebezpečenstvom | Otvorená | 080 | 2.1 KiB | Beatry zomrela (080) a z jej tela vyšiel chápadlovitý tvor. Kto alebo čo je „Sedmokráska“, nie je známe. |
@@ -46,6 +46,6 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 071 | 1.9 KiB | Obchod bol vyplienený a majiteľ Kasvin Čiernoruký zavraždený a predtým mučený (009). Kto útok vykonal, nie je známe; Ka… |
+| [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 071 | 2.0 KiB | Obchod bol vyplienený a majiteľ Kasvin Čiernoruký zavraždený a predtým mučený (009). Kto útok vykonal, nie je známe; Ka… |
 | [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 1.0 KiB | Cech prekladateľov odovzdal družine preklad so slovami „koleno“, „prach“, „lízať“ a „entropia“. Odosielateľ prekladu an… |
 | [thread-011](threads/thread-011-unik-z-domu-dellovych-rodicov.md) | Únik z domu Dellových rodičov | Uzavretá | 014 | 0.9 KiB | Družina získala späť vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Pátranie po tom, čo sa v dome dialo,… |
