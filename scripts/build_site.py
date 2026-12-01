@@ -823,7 +823,7 @@ def apply_images(site: Site, out_dir: Path):
             cls = ["fig", "fig-side-image", "fig-side-" + size] if where.startswith("left-of-fields:") else ["fig", "fig-" + size]
             if where == "portrait":
                 cls.append("fig-portrait")
-            if align in ("left", "center", "right"):
+            if align in ("left", "center", "right") and not where.startswith("left-of-fields:"):
                 cls.append("fig-" + align)
             fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
                 " ".join(cls), rel, rel, alt, "<figcaption>%s</figcaption>" % html.escape(cap) if cap else "")
