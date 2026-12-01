@@ -31,12 +31,51 @@ Obe služby vedia zostaviť web priamo z privátneho repozitára a majú bezplat
 
 Heslo alebo prihlásenie na stránku je u nich väčšinou platená funkcia; verejná adresa bez indexovania je zadarmo.
 
+## Obrázky
+
+Obrázky sú **len na webe**: ležia v `site/images/` a priraďujú sa v `site/images.json`. Nie sú v `02-` až `06-`, takže ich AI pri práci s kronikou nevidí a nič v zápisoch sa kvôli nim nemení.
+
+1. Skopíruj súbor do `site/images/` (odporúčam JPG alebo WebP, do približne 300 KB; generátor obrázky nezmenšuje).
+2. V `site/images.json` pridaj obrázok do `images` (jedno **id** = jeden fyzický súbor) a umiestni ho v `places`.
+
+```json
+{
+  "images": {
+    "mapa": {"file": "mapa-hlbiny.jpg", "alt": "Mapa Hlbiny", "caption": "Mapa Hlbiny"},
+    "vajra": {"file": "vajra.jpg", "alt": "Vajra Safahr"}
+  },
+  "places": [
+    {"page": "04-world/hlbina.md",                  "image": "mapa",  "where": "top", "size": "large"},
+    {"page": "04-world/locations.md",               "image": "mapa",  "where": "after:Hád", "size": "medium"},
+    {"page": "03-characters/npc/npc-010-*.md",      "image": "vajra", "where": "portrait"}
+  ]
+}
+```
+
+- **Jeden obrázok na viacerých miestach:** rovnaké `image` použiješ vo viacerých riadkoch `places` alebo zadáš viac stránok naraz: `"page": ["04-world/hlbina.md", "05-timeline/timeline-short.md"]`. Súbor sa na web skopíruje raz.
+- **`page`:** cesta súboru v repozitári, môže mať hviezdičku (`03-characters/npc/npc-010-*.md`).
+- **`where`:** `top` (pod nadpisom), `portrait` (malý obrázok vpravo hore, pre postavy), `bottom` (na konci) alebo `after:Názov sekcie` (za nadpisom sekcie, presne ako je v súbore).
+- **Za konkrétny riadok (odsek alebo položku zoznamu):** `"where": "after-text:úryvok textu"` vloží obrázok **za** odsek, ktorý obsahuje daný úryvok; `"before-text:úryvok"` ho vloží **pred** neho. Príklad:
+
+  ```json
+  {"page": "02-corrected-sessions/026-*.md", "image": "cela", "where": "after-text:Gorim sa zobudil v cele", "size": "medium", "caption": "Cela"}
+  ```
+
+  - Stačí **krátky, ale jedinečný úryvok** z textu (aj z jeho stredu). Nezáleží na veľkých a malých písmenách ani na diakritike. Hľadá sa v zobrazenom texte, takže tučné písmo, odkazy ani `&nbsp;` nevadia.
+  - Ak sa úryvok nachádza vo viacerých odsekoch, použije sa prvý a skript to vypíše ako varovanie. Vtedy pridaj dlhší úryvok alebo `"occurrence": 2` (druhý výskyt), `3` atď.
+  - Ak je odsek položkou zoznamu, obrázok sa vloží za **celý zoznam** (a pri `before-text` pred celý zoznam), nie doprostred.
+  - Ak sa úryvok nenájde (napríklad po oprave textu v zápise), skript vypíše varovanie a obrázok sa nezobrazí. Po úprave zápisov preto spusti `python scripts/build_site.py` a pozri varovania.
+  - Obrázok sa teda neviaže na číslo riadku, ale na text; presun odsekov ho nepokazí, zmena samotného úryvku áno.
+- **`size`:** `small`, `medium`, `large` (štandard) alebo `full`; `align`: `left`, `center`, `right`. **`caption`** a **`alt`** môžeš pri umiestnení prepísať.
+- Obrázok klikom otvoríš vo veľkom. Súbor, ktorý nie je nikde použitý, sa na web nedostane a skript to vypíše ako poznámku. Chyby (chýbajúci súbor, neznáme id, sekcia sa nenašla) vypíše ako varovanie.
+
 ## Čo sa upravuje kde
 
 | Chcem zmeniť | Kde |
 |---|---|
 | názov, podnázov, pätičku | `site/site.json` |
 | úvodnú stránku | `site/home.md` |
+| obrázky | `site/images/` a `site/images.json` |
 | čo sa publikuje | `include` a `exclude_files` v `site/site.json` |
 | vzhľad | konštanta `CSS` v `scripts/build_site.py` |
 | povoliť indexovanie vyhľadávačmi | `"noindex": false` v `site/site.json` |
