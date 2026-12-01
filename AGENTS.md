@@ -22,6 +22,7 @@ Do not read the whole repository or all of `00-project/`. Load only what the rou
 
 - Open `01-source-sessions/` and `02-corrected-sessions/` only for the sessions the task is about.
 - Do not read registers end to end. Use `grep` and the index files (`04-world/INDEX.md`, `06-campaign/INDEX.md`; regenerate with `python scripts/build_indexes.py`), then read only the needed block (world files) or the needed thread files (`06-campaign/threads/thread-NNN-*.md`). Never open all thread files. Find an NPC with `grep` in `03-characters/README.md` and open only that profile.
+- `site/` (home page, images, build settings of the public website) is presentation only: do not read it, do not update it and do not treat it as a source; `scripts/build_site.py` and `.github/workflows/pages.yml` publish the website.
 - Do not check links, IDs, dates or source immutability by reading files. Run `python scripts/validate.py`.
 - To find the in-world day of a session use `grep NNN 05-timeline/SESSIONS.md`, then open only that date document (and the matching day in `timeline-short.md`).
 - Compare a source session with its corrected copy using `python scripts/session_diff.py NNN`, not by reading both files.

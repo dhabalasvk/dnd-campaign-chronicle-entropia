@@ -1,0 +1,161 @@
+{
+  "_napoveda": "Obrázky patria do priečinka site/images/. Najprv ich pridaj do 'images' (id -> súbor, alt, popis), potom do 'places' urči, na ktorej stránke sa zobrazia. Jeden súbor môže byť na viacerých stránkach. Podrobnosti: site/NAVOD.md.",
+  "folder": "images",
+  "images": {
+    "vajra-safahr": {
+      "file": "npc/vajra-safahr.webp",
+      "alt": "Vajtra Safahr"
+    },
+    "halaster-14": {
+      "file": "npc/halaster-14.webp",
+      "alt": "Halaster Čiernoplášť"
+    },
+    "keresta-delvingstone": {
+      "file": "npc/keresta-delvingstone.webp",
+      "alt": "Keresta Delvingstone"
+    },
+    "old-man-catafalc": {
+      "file": "npc/old-man-catafalc.webp",
+      "alt": "Starec na katafalku"
+    },
+    "bone-behemoth": {
+      "file": "monster/bone-behemoth.webp",
+      "alt": "Kostený behemoth"
+    },
+    "halaster-fish": {
+      "file": "monster/halaster-fish.webp",
+      "alt": "Zmutovaná ryba"
+    },
+    "umbraxakar": {
+      "file": "monster/umbraxakar.webp",
+      "alt": "Umbraxakar"
+    },
+    "vorvolaka": {
+      "file": "monster/vorvolaka.webp",
+      "alt": "Vorvolaka"
+    },
+    "halaster-experiment": {
+      "file": "halaster-experiment.webp",
+      "alt": "Halasterov experiment"
+    },
+    "halaster-hallway": {
+      "file": "halaster-hallway.webp",
+      "alt": "Chodba v 23. obzore"
+    },
+    "halaster-statue": {
+      "file": "halaster-statue.webp",
+      "alt": "Halasterova socha"
+    },
+    "matrix-halaster-statue": {
+      "file": "matrix-halaster-statue.webp",
+      "alt": "Socha Halastera pri jazierku"
+    },
+    "onyx-throne": {
+      "file": "onyx-throne.webp",
+      "alt": "Onyxový trón"
+    }
+  },
+  "places": [
+    {
+      "page": "03-characters/npc/npc-010-*.md",
+      "image": "vajra-safahr",
+      "where": "portrait"
+    },
+    {
+      "page": "02-corrected-sessions/103-*.md",
+      "image": "halaster-statue",
+      "where": "after-text:Zablyslo sa nám pred očami",
+      "size": "large",
+      "align": "center",
+      "caption": "Halasterova socha v prijímacej sieni 23. obzoru"
+    },
+    {
+      "page": "02-corrected-sessions/103-*.md",
+      "image": "halaster-hallway",
+      "where": "after-text:Opatrne som nakukol dnu",
+      "size": "large",
+      "align": "center",
+      "caption": "Chodba s dverami v nekonečnej slučke"
+    },
+    {
+      "page": "02-corrected-sessions/103-*.md",
+      "image": "halaster-experiment",
+      "where": "after-text:Miestnosť niesla stopy práce",
+      "size": "large",
+      "align": "center",
+      "caption": "Starý mág sústreďujúci sa na stabilizáciu orbu"
+    },
+    {
+      "page": "02-corrected-sessions/103-*.md",
+      "image": "halaster-14",
+      "where": "after-text:Radšej sme ho už ďalej nevyrušovali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Starý vyziabnutý čadodej"
+    },
+    {
+      "page": "02-corrected-sessions/099-*.md",
+      "image": "vorvolaka",
+      "where": "after-text:Rozhodne sme na jeho sluhov",
+      "size": "medium",
+      "align": "center",
+      "caption": "Vorvolaka"
+    },
+    {
+      "page": "02-corrected-sessions/099-*.md",
+      "image": "bone-behemoth",
+      "where": "after-text:Z kostí ale potom povstali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Kostený behemoth"
+    },
+    {
+      "page": "02-corrected-sessions/099-*.md",
+      "image": "old-man-catafalc",
+      "where": "after-text:Najväčšiu pozornosť ale vzbudil",
+      "size": "medium",
+      "align": "center",
+      "caption": "Starec na katafalku"
+    },
+    {
+      "page": "02-corrected-sessions/098-*.md",
+      "image": "matrix-halaster-statue",
+      "where": "after-text:Všetci sme sa objavili v záhrade",
+      "size": "large",
+      "align": "center",
+      "caption": "Socha Halastera v záhrade"
+    },
+    {
+      "page": "02-corrected-sessions/098-*.md",
+      "image": "halaster-fish",
+      "where": "after-text:Keď sme kráčali po mostíku cez vodu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zmutovaná ryba z jazierka"
+    },
+    {
+      "page": "02-corrected-sessions/096-*.md",
+      "image": "umbraxakar",
+      "where": "after-text:Zdalo sa, že rozzúrený drak sa každú chvíľu chystá vzlietnuť.",
+      "size": "medium",
+      "align": "center",
+      "caption": "Rozzúrený Umbraxakar"
+    },
+    {
+      "page": "02-corrected-sessions/096-*.md",
+      "image": "onyx-throne",
+      "where": "after-text:Tristan sa preto presunul k dverám",
+      "size": "large",
+      "align": "center",
+      "caption": "Onyxový trón"
+    },
+    {
+      "page": "02-corrected-sessions/094-*.md",
+      "image": "keresta-delvingstone",
+      "where": "after-text:Z diaľky sa však ozval aj ženský hlas",
+      "size": "medium",
+      "align": "center",
+      "caption": "Keresta"
+    }
+  ]
+}

@@ -15,7 +15,9 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import fnmatch
 import html
+import html.entities
 import json
 import os
 import posixpath
@@ -37,6 +39,8 @@ DEFAULTS = {
                        "05-timeline/timeline.md": ["Pravidlá"]},
     "dir_redirects": {"06-campaign/threads": "06-campaign/INDEX.md", "05-timeline/dates": "05-timeline/timeline.md"},
     "noindex": True,
+    "session_list_format": "{num} – {title}",
+    "session_heading_format": "Sedenie {num} – {title}",
     "drop_paragraphs_containing": ["build_indexes.py", "scripts/", "grep"],
     "footer": "Kronika vychádza zo zápisov hráčov; tvrdenia postáv sú označené ako tvrdenia.",
 }
@@ -76,6 +80,7 @@ def fold(s: str) -> str:
 DATE_PARA = re.compile(r"^[^\W\d_]+(?: [^\W\d_]+)*(?: \d{1,2}(?:st|nd|rd|th))?, \d{4} DR(?: \([^)]*\))?$")
 LABELED = re.compile(r"^\*\*([^*]+?):\*\*\s*(.*)$", re.S)
 SRC_LINE = re.compile(r"^\s*<sub>Zdroj:")
+INDENT_START = re.compile(r"^(?:\s*(?:&nbsp;|&ensp;|&emsp;|&#160;|&#xA0;|&#8194;|&#8195;)|[\u00a0\u2002\u2003])", re.I)
 
 
 # ------------------------------------------------------------------------------------------ pages
@@ -100,6 +105,7 @@ class Site:
         self.warnings = []
         self.errors = []
         self.anchor_checks = []
+        self.notes = []
 
     # ---------------------------------------------------------------- link resolution
     def href(self, cur: Page, url: str):
@@ -168,6 +174,9 @@ class Site:
             i += 1
         s = "".join(out)
         s = html.escape(s, quote=False)
+        # HTML entities written in the Markdown (e.g. &nbsp; used for indentation) stay entities
+        s = re.sub(r"&amp;(#\d{1,6};|#[xX][0-9a-fA-F]{1,6};|[A-Za-z][A-Za-z0-9]{1,31};)",
+                   lambda m: "&" + m.group(1) if (m.group(1)[0] == "#" or m.group(1) in html.entities.html5) else m.group(0), s)
         s = re.sub(r"&lt;(/?)(sub|sup|b|i|em|strong)&gt;", r"<\1\2>", s)
         s = re.sub(r"&lt;br\s*/?&gt;", "<br>", s)
         s = re.sub(r"\*\*(?=\S)(.+?)(?<=\S)\*\*", r"<strong>\1</strong>", s)
@@ -272,11 +281,11 @@ class Site:
             para, j = [], i
             while j < n and lines[j].strip() and not re.match(r"^(#{1,6})\s", lines[j]) and not SRC_LINE.match(lines[j]) \
                     and not re.match(r"^\s*([-*+]|\d+[.)])\s+", lines[j]) and not lines[j].startswith(">") \
-                    and not re.match(r"^\s*(```|~~~)", lines[j]):
-                para.append(lines[j].strip())
+                    and not re.match(r"^\s*(```|~~~)", lines[j]) and (j == i or not INDENT_START.match(lines[j])):
+                para.append(lines[j].strip(" \t"))
                 j += 1
             if not para:
-                para, j = [line.strip()], i + 1
+                para, j = [line.strip(" \t")], i + 1
             out.append(("p", " ".join(para)))
             i = j
         return out
@@ -303,6 +312,8 @@ class Site:
                 h.append('<h%d id="%s">%s<a class="anchor" href="#%s" aria-label="odkaz na sekciu">#</a></h%d>' % (lvl, html.escape(sid), self.inline(txt, cur), html.escape(sid), lvl))
             elif t == "src":
                 inner = re.sub(r"^<sub>(.*)</sub>$", r"\1", nd[1])
+                fmt = self.cfg["session_list_format"]
+                inner = re.sub(r"\[Sedenie (\d{3}) – ([^\]]*)\]", lambda m: "[" + fmt.format(num=m.group(1), title=m.group(2)) + "]", inner)
                 h.append('<p class="src">%s</p>' % self.inline(inner, cur))
             elif t == "list":
                 h.append(self.render_list(nd, cur))
@@ -480,7 +491,8 @@ def prepare(site: Site):
             if lines and lines[first].startswith("# "):
                 lines = lines[:first] + lines[first + 1:]
             pg.meta = {"num": num, "date": "%s. %s. %s" % (int(m.group(2)), int(m.group(3)), m.group(4)) if m else ""}
-            lines = ["# Sedenie %s – %s" % (num, title), ""] + lines
+            pg.meta["title"] = title
+            lines = ["# " + cfg["session_heading_format"].format(num=num, title=title), ""] + lines
         pg.text = "\n".join(lines)
 
 
@@ -493,6 +505,8 @@ def build_pages(site: Site):
                 pg.title = plain(nd[2])
                 break
         pg.title = pg.title or Path(pg.src).stem
+        if pg.kind == "session" and pg.meta.get("num"):
+            pg.title = site.cfg["session_list_format"].format(num=pg.meta["num"], title=pg.meta.get("title") or pg.title)
         pg.html = site.render(nodes, pg)
         txt = re.sub(r"<[^>]+>", " ", pg.html)
         pg.plain_text = re.sub(r"\s+", " ", html.unescape(txt)).strip()
@@ -578,10 +592,20 @@ header.top .brand small{display:block;font-weight:400;font-size:.7rem;color:var(
 #results b{color:var(--accent)}#results small{display:block;color:var(--muted);font-size:.78rem}#results mark{background:var(--hl);color:inherit}
 .layout{display:grid;grid-template-columns:19rem minmax(0,1fr);max-width:84rem;margin:0 auto}
 nav#side{position:sticky;top:3.4rem;align-self:start;height:calc(100vh - 3.4rem);overflow:auto;padding:1rem .8rem 2rem;background:var(--side);border-right:1px solid var(--line);font-size:.92rem;line-height:1.4}
-nav#side ul{list-style:none;margin:0;padding-left:.9rem}nav#side>ul{padding-left:0}
-nav#side li{margin:.1rem 0}nav#side details>summary{cursor:pointer;padding:.12rem 0;color:var(--fg)}
-nav#side summary a,nav#side li>a{color:var(--fg)}nav#side a.cur{color:var(--accent);font-weight:700}
-nav#side summary{font-weight:600}nav#side details details>summary{font-weight:400}
+nav#side ul{list-style:none;margin:0;padding:0}
+nav#side ul ul{margin:.1rem 0 .25rem .6rem;padding-left:.7rem;border-left:1px solid var(--line)}
+nav#side li{margin:.1rem 0}
+nav#side li>a{display:block;position:relative;padding:.14rem .4rem .14rem 1.1rem;border-radius:5px;color:var(--fg);line-height:1.35}
+nav#side li>a::before{content:"•";position:absolute;left:.4rem;top:.14rem;color:var(--muted)}
+nav#side li>a:hover,nav#side summary:hover{background:color-mix(in srgb,var(--accent) 10%,transparent);text-decoration:none}
+nav#side details>summary{list-style:none;cursor:pointer;position:relative;padding:.14rem .4rem .14rem 1.1rem;border-radius:5px;font-weight:600;color:var(--fg);line-height:1.35}
+nav#side details>summary::-webkit-details-marker{display:none}
+nav#side details>summary::before{content:"▸";position:absolute;left:.3rem;top:.14rem;color:var(--muted);font-size:.85em}
+nav#side details[open]>summary::before{content:"▾"}
+nav#side summary a{color:var(--fg)}nav#side summary a:hover{text-decoration:none}
+nav#side details details>summary{font-weight:500}
+nav#side a.cur{color:var(--accent);font-weight:700}nav#side li>a.cur{background:var(--hl)}
+nav#side>ul>li>a{padding-left:.4rem;font-weight:600}nav#side>ul>li>a::before{display:none}
 main{padding:1.4rem 2rem 3rem;min-width:0}
 article{max-width:50rem}
 .crumbs{font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
@@ -605,7 +629,13 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.5rem .9rem;margin:1rem 0;font-size:.92rem}.toc summary{cursor:pointer;font-weight:600}.toc ul{margin:.4rem 0}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
-.top-links{display:none}
+.fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
+.fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
+.fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
+.fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
+h2,h3{clear:both}
+@media (max-width:40rem){.fig-portrait{float:none;width:100%;max-width:18rem;margin:1rem 0}}
 @media (max-width:60rem){
  .layout{display:block}
  nav#side{display:none;position:fixed;inset:3.1rem 0 0 0;z-index:15;height:auto;border:0;width:100%}
@@ -695,6 +725,138 @@ def page_html(site: Site, pg: Page, nav, prev_next):
        "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built}
 
 
+def _norm_text(h: str) -> str:
+    t = re.sub(r"<[^>]+>", " ", h)
+    t = html.unescape(t).replace("\u00a0", " ")
+    return re.sub(r"\s+", " ", fold(t)).strip()
+
+
+def find_blocks(page_html: str, snippet: str):
+    """Rendered paragraphs and list items (leaf items) whose text contains `snippet` (case and diacritics ignored).
+    Returns [(start, end)] of the block in the page HTML, in document order."""
+    want = _norm_text(snippet)
+    out = []
+    if not want:
+        return out
+    for m in re.finditer(r'<p(?:\s[^>]*)?>.*?</p>|<li>(?:(?!<li>|</li>).)*</li>', page_html, re.S):
+        if want in _norm_text(m.group(0)):
+            out.append((m.start(), m.end(), m.group(0).startswith("<li")))
+    return out
+
+
+def list_end(page_html: str, pos: int, end: int) -> int:
+    """End position of the outermost list that contains the item ending at `end` (a figure must not sit inside a <ul>)."""
+    before = page_html[:pos]
+    depth = len(re.findall(r"<(?:ul|ol)[\s>]", before)) - len(re.findall(r"</(?:ul|ol)>", before))
+    i = end
+    while depth > 0:
+        m = re.compile(r"<(?:ul|ol)[\s>]|</(?:ul|ol)>").search(page_html, i)
+        if not m:
+            return len(page_html)
+        depth += -1 if m.group(0).startswith("</") else 1
+        i = m.end()
+    return i
+
+
+def apply_images(site: Site, out_dir: Path):
+    """Insert images configured in site/images.json (kept outside the chronicle files, so they are never a source for AI)."""
+    p = ROOT / "site" / "images.json"
+    if not p.exists():
+        return
+    try:
+        cfg = json.loads(read(p))
+    except ValueError as e:
+        site.warnings.append("site/images.json is not valid JSON: %s" % e)
+        return
+    images = {k: v for k, v in (cfg.get("images") or {}).items() if not k.startswith("_") and isinstance(v, dict)}
+    folder = ROOT / "site" / cfg.get("folder", "images")
+    used = set()
+    for pl in cfg.get("places") or []:
+        if not isinstance(pl, dict):
+            continue
+        iid = pl.get("image")
+        info = images.get(iid)
+        if not info or not info.get("file"):
+            site.warnings.append("site/images.json: unknown image id '%s' in 'places'" % iid)
+            continue
+        if not (folder / info["file"]).exists():
+            site.warnings.append("site/images.json: file %s/%s does not exist (image '%s')" % (folder.name, info["file"], iid))
+            continue
+        pats = pl.get("page")
+        pats = [pats] if isinstance(pats, str) else list(pats or [])
+        matched = [pg for pg in site.pages.values() if any(fnmatch.fnmatch(pg.src, pat) for pat in pats)]
+        if not matched:
+            site.warnings.append("site/images.json: no page matches %s (image '%s')" % (pats, iid))
+            continue
+        where = (pl.get("where") or "top").strip()
+        size = pl.get("size") or ("small" if where == "portrait" else "large")
+        align = pl.get("align", "")
+        alt = html.escape(pl.get("alt") or info.get("alt") or "", quote=True)
+        cap = pl.get("caption", info.get("caption", ""))
+        for pg in matched:
+            rel = quote(posixpath.relpath("images/" + info["file"], posixpath.dirname(pg.out) or "."), safe="/.-_~()")
+            cls = ["fig", "fig-" + size]
+            if where == "portrait":
+                cls.append("fig-portrait")
+            if align in ("left", "center", "right"):
+                cls.append("fig-" + align)
+            fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
+                " ".join(cls), rel, rel, alt, "<figcaption>%s</figcaption>" % html.escape(cap) if cap else "")
+            if where in ("top", "portrait"):
+                new, n = re.subn(r'(</h1>(?:\s*<p class="meta">.*?</p>)?)', lambda m: m.group(1) + fig, pg.html, count=1)
+                pg.html = new if n else fig + pg.html
+            elif where == "bottom":
+                pg.html += "\n" + fig
+            elif where.startswith("after:"):
+                want = where[6:].strip().casefold()
+                hit = next((h for h in pg.headings if h[1].casefold() == want), None)
+                if not hit:
+                    site.warnings.append("site/images.json: heading '%s' not found on %s" % (where[6:].strip(), pg.src))
+                    continue
+                new, n = re.subn(r'(<h(\d) id="%s">.*?</h\2>)' % re.escape(html.escape(hit[2])), lambda m: m.group(1) + fig, pg.html, count=1)
+                if not n:
+                    site.warnings.append("site/images.json: could not place the image after '%s' on %s" % (hit[1], pg.src))
+                    continue
+                pg.html = new
+            elif where.startswith(("after-text:", "before-text:")):
+                mode, _, snippet = where.partition(":")
+                snippet = snippet.strip()
+                found = find_blocks(pg.html, snippet)
+                if not found:
+                    site.warnings.append("site/images.json: no paragraph containing '%s' on %s (image '%s')" % (snippet[:50], pg.src, iid))
+                    continue
+                occ = int(pl.get("occurrence", 1))
+                if len(found) > 1 and "occurrence" not in pl:
+                    site.warnings.append("site/images.json: '%s' occurs in %d paragraphs of %s; using the first (add a longer text or \"occurrence\": N)"
+                                         % (snippet[:40], len(found), pg.src))
+                if not 1 <= occ <= len(found):
+                    site.warnings.append("site/images.json: occurrence %d does not exist for '%s' on %s (%d found)" % (occ, snippet[:40], pg.src, len(found)))
+                    continue
+                st, en, in_list = found[occ - 1]
+                if mode == "after-text":
+                    cut = list_end(pg.html, st, en) if in_list else en
+                else:
+                    cut = st
+                    if in_list:
+                        before = pg.html[:st]
+                        # before the whole list that contains the item
+                        k = max(before.rfind("<ul"), before.rfind("<ol"))
+                        cut = k if k >= 0 else st
+                pg.html = pg.html[:cut] + "\n" + fig + "\n" + pg.html[cut:]
+            else:
+                site.warnings.append("site/images.json: unknown 'where' value '%s' (use top, portrait, bottom, after:<heading>, after-text:<text> or before-text:<text>)" % where)
+                continue
+        used.add(info["file"])
+    for f in used:
+        dest = out_dir / "images" / f
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(folder / f, dest)
+    if folder.exists():
+        unused = sorted(x.relative_to(folder).as_posix() for x in folder.rglob("*")
+                        if x.is_file() and not x.name.startswith(".") and x.relative_to(folder).as_posix() not in used)
+        site.notes = ["image not placed anywhere (ignored): %s" % u for u in unused]
+
+
 def build(out_dir: Path, strict: bool):
     cfg = load_config()
     site = Site(cfg, out_dir)
@@ -711,6 +873,7 @@ def build(out_dir: Path, strict: bool):
     (out_dir / "assets").mkdir(parents=True)
     (out_dir / "assets" / "style.css").write_text(CSS, encoding="utf-8")
     (out_dir / "assets" / "site.js").write_text(JS, encoding="utf-8")
+    apply_images(site, out_dir)
     (out_dir / "assets" / "nav.js").write_text("window.NAV=%s;" % json.dumps(nav, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")
     if cfg.get("noindex"):
@@ -749,6 +912,8 @@ def main():
         if w not in seen:
             seen.add(w)
             print("WARNING  " + w)
+    for nline in site.notes:
+        print("note     " + nline)
     size = sum(f.stat().st_size for f in out.rglob("*") if f.is_file())
     print("\nbuilt %d pages into %s (%.1f MiB); %d warning(s)" % (len(site.pages), out, size / 1048576.0, len(seen)))
     return 1 if (a.strict and seen) else 0
