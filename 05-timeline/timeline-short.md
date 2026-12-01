@@ -96,7 +96,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 ## [Marpenoth 2nd, 1499 DR](dates/1499-marpenoth-02.md) – Hlbina pod Thannom
 
 - Družina sa Kubickou bránou vrátila do Hlbiny, kocka explodovala. Hlbina bola v neprirodzenej tme, družina obvinená zo sprisahania a **Vajra** aj **Elminster** zmizli. **Svend** zostal pod **Bronwynou** ochranou. Stena temnoty postupuje z východu. (048–049)
-- Podľa informácií, ktoré **Bronwyn** oznámila družine, **Patrina Velikovna** prevzala velenie Šedých rúk a titul Čierneho prúta, nie však fyzickú palicu (049; potvrdené používateľom; upresnenie používateľa 01. 12. 2026). Družinu s **Astris** prepadli kláštorní vrahovia pracujúci pre **Corylusa Thanna**. Stopy viedli k Vile Cassalanter. (049–051)
+- Podľa informácií, ktoré **Bronwyn** oznámila družine, **Patrina Velikovna** prevzala velenie Šedých rúk a titul Čierneho prúta (049). Družinu s **Astris** prepadli kláštorní vrahovia pracujúci pre **Corylusa Thanna**. Stopy viedli k Vile Cassalanter. (049–051)
 - Vo Vile Cassalanter našla družina **Vajru** (únos na **Thannov** pokyn). **Victoro** a **Amalia** Cassalanter boli zapojení do Asmodeovho kultu. Družina získala fyzický Čierny prút; **Gorim** zrušil väzbu duší v lintirovej tyči a moc Čierneho prúta sa obnovila. Vila sa rozpadla. (052–056)
 - **Alathene** sľúbila úkryt výmenou za preverenie osudu **Vanraka**. Stoky viedli do labyrintu a do veže Selune. (056–058)
 

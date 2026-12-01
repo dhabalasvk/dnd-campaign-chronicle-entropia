@@ -13,7 +13,7 @@ V sedení 041 sa z Ruagovho tela vynorilo jej krvavé vtelenie, ktoré v sedení
 
 ## Opis
 
-V sedeniach 041–042 sa prejavila ako krvavé, levitujúce kostrové vtelenie zahalené krvavou hmlou, ktoré sa objavilo po roztrhaní Ruagovho tela. Toto vtelenie bolo označované aj ako Krvavá panna a krvavý avatar Kiaransalee. V sedení 089 sa zjavila ako nehmotná postava v ochrannej kocke. Obe podoby sú totožnou bytosťou Kiaransalee (potvrdené používateľom; upresnenie používateľa 01. 12. 2026).
+V sedeniach 041–042 sa prejavila ako krvavé, levitujúce kostrové vtelenie zahalené krvavou hmlou, ktoré sa objavilo po roztrhaní Ruagovho tela. Toto vtelenie bolo označované aj ako Krvavá panna a krvavý avatar Kiaransalee. V sedení 089 sa zjavila ako nehmotná postava v ochrannej kocke.
 
 ## Čo vieme
 
