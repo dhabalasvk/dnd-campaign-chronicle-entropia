@@ -772,7 +772,7 @@ def find_fields_blocks(page_html: str, snippet: str):
     for start in re.finditer(r'<div class="fields">', page_html):
         depth = 0
         end = None
-        for tag in re.finditer(r'</?div\\b[^>]*>', page_html[start.start():], re.I):
+        for tag in re.finditer(r'</?div\b[^>]*>', page_html[start.start():], re.I):
             token = tag.group(0)
             depth += -1 if token.startswith("</") else 1
             if depth == 0:
