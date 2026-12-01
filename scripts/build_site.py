@@ -835,7 +835,7 @@ def apply_images(site: Site, out_dir: Path):
                     continue
                 occ = int(pl.get("occurrence", 1))
                 if len(found) > 1 and "occurrence" not in pl:
-                    site.warnings.append("site/images.json: '%s' occurs in %d fields blocks of %s; using the first (add a longer text or \\"occurrence\\": N)"
+                    site.warnings.append("site/images.json: '%s' occurs in %d fields blocks of %s; using the first (add a longer text or set occurrence to N)"
                                          % (snippet[:40], len(found), pg.src))
                 if not 1 <= occ <= len(found):
                     site.warnings.append("site/images.json: occurrence %d does not exist for '%s' on %s (%d found)" % (occ, snippet[:40], pg.src, len(found)))
