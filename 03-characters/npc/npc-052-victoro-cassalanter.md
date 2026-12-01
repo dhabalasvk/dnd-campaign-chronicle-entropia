@@ -37,7 +37,7 @@ Poloelf.
 
 ## Vzťahy
 
-- **Amalia:** manželka.
+- **Amalia Cassalanter:** manželka.
 - **Caladorn Cassalanter:** jeho otec. Duch Caladorna sa družine predstavil v rodinnej krypte a potvrdil ich príbuzenský vzťah. Caladorn bol bývalým Otvoreným lordom. (055)
 - **Rod Thannovcov:** Gorim uviedol historickú blízkosť oboch rodov. V súčasnosti nepozoroval Victora a Amaliu v spoločnosti Corylusa Thanna; táto okolnosť sama osebe nedokazuje konflikt.
 

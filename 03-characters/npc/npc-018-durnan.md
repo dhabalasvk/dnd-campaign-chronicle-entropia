@@ -1,8 +1,8 @@
 # Durnan
 
 - **ID:** npc-018
-- **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Kategória:** important
+- **Skupina:** Vedenie a obrana Hlbiny
 - **Stav:** živý
 - **Rola:** Majiteľ Zívajúceho portálu, zástupca Červených šatiek
 - **Prvý výskyt:** Sedenie 007 (spomenutý)

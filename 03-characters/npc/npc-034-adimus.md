@@ -1,11 +1,10 @@
-# Solar Admus
+# Adimus
 
 - **ID:** npc-034
 - **Kategória:** minor
 - **Skupina:** Tasha a veža v Háde
 - **Stav:** mŕtvy
-- **Rola:** Solar uväznený v Háde
-- **Iné mená:** Adimus (takto je meno uvedené v texte sedenia); Solar
+- **Rola:** Emisár Kelemvora uväznený v Háde
 - **Prvý výskyt:** Sedenie 024
 
 ## Súhrn
@@ -14,7 +13,7 @@ Zahynul na vrchole neznámej veže v Háde. Družina vystúpila na vrchol po jeh
 
 ## Opis
 
-Solar so spálenými krídlami, ktorého družina pozorovala v jednej z väzenských ciel neznámej veže v Háde. Jeho meno sa v názve zdrojového sedenia uvádza ako **Admus**, v samotnom texte ako **Adimus**.
+Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala v jednej z väzenských ciel neznámej veže v Háde. V samotnom texte sedenia sa jej meno uvádza ako Adimus; podoba Admus sa nachádza iba v názve súboru sedenia 024.
 
 ## Čo vieme
 

@@ -24,7 +24,7 @@ V Marpenoth 7th, 1499 DR spolu s Elminsterom a Vajrou pracovala na Mythale, ktor
 
 - **Eleint 20th, 1499 DR:** Bronwyn povedala Kaltenovi a Tristanovi, že Ulkoria je jej dobrou známou a šéfkou Bedlivého rádu strážcov a magikov. (006)
 - **Eleint 22nd, 1499 DR:** Prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí Gorim získal povolenie na používanie mágie v Hlbine. (008)
-- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna počas vypočúvania uviedla, že Ulkoriu odvolala. (049)
+- **Marpenoth 2nd, 1499 DR:** Bronwyn družine oznámila, že Patrina Velikovna prevzala titul Čierneho prúta. Vypočúvanou osobou bola Bronwyn, nie Patrina; postavenie Ulkorie nebolo týmto vyjadrením zmenené ani potvrdené. (049; potvrdené používateľom; upresnenie používateľa 01. 12. 2026)
 - **Marpenoth 3rd, 1499 DR:** Na rokovaní U Trollej lebky uviedla, že mnohí mágovia sú proti svojej vôli nútení pracovať pre Thannov režim a že by jej na zavolanie poskytli magickú podporu. Podľa jej vysvetlenia by mágovia nedokázali účinne zaútočiť na Hlbinský hrad pre jeho antimagické hradby. (063)
 - **Marpenoth 5th, 1499 DR:** Durnan uviedol, že je s ňou v kontakte a môže jej poslať správu s pozvaním do paláca po zotmení. (085)
 - **Marpenoth 5th, 1499 DR:** Zúčastnila sa večernej porady v Hlbinskom paláci. Uviedla, že v Hlbine pôsobí takmer dvetisíc používateľov mágie a že Bedlivý rád má mechanizmus, ktorým ich môže prinútiť zapojiť sa do obrany mesta. (088)

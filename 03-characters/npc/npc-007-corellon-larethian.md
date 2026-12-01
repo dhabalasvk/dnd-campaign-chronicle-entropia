@@ -1,10 +1,10 @@
-# Neznámy honosne odetý elf z Myth Eithné
+# Corellon Larethian
 
 - **ID:** npc-007
 - **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Skupina:** Božstvá a vyššie mocnosti
 - **Stav:** neznámy
-- **Rola:** Pán Myth Eithné, poslal družinu do Hlbiny
+- **Rola:** Elfský boh; podľa družiny pán Myth Eithné
 - **Prvý výskyt:** Sedenie 002
 
 ## Súhrn
@@ -13,7 +13,7 @@ Pomocou jednorožca preniesol družinu do Hlbiny; jeho ďalší stav nie je zná
 
 ## Opis
 
-Honosne odetý elf. Jeho meno družine neoznámil.
+Honosne odetý elf. Jeho meno družine neoznámil. V sedení 009 ho družina podľa sochy v Seldarinskom chráme identifikovala ako Corellona Larethiana; ide o záver družiny, nie o nezávisle potvrdenú totožnosť.
 
 ## Čo vieme
 
@@ -31,8 +31,4 @@ Honosne odetý elf. Jeho meno družine neoznámil.
 
 **Naklonený** – Poďakoval družine, požehnal ju a pomohol jej dostať sa do Hlbiny.
 
-## Otvorené otázky
-
-- Je to Corellon Larethian, ako naznačuje socha v Seldarinskom chráme?
-
-  <sub>Zdroj: [Sedenie 002 – Myth Eithné](../../02-corrected-sessions/002-03.01.2021-Myth_Eithne.md)</sub>
+  <sub>Zdroj: [Sedenie 002 – Myth Eithné](../../02-corrected-sessions/002-03.01.2021-Myth_Eithne.md); [Sedenie 009 – Tajuplné tajomstvá](../../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>

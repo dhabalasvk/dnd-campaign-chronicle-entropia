@@ -2,7 +2,7 @@
 
 - **ID:** npc-017
 - **Kategória:** minor
-- **Skupina:** Vedenie a obrana Hlbiny
+- **Skupina:** Staré záhady a jednorazové postavy
 - **Stav:** mŕtvy
 - **Rola:** Predchádzajúci Čierny prút, Vajrin učeň
 - **Iné mená:** Predchádzajúci Čierny prút

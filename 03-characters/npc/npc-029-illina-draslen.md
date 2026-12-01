@@ -33,6 +33,10 @@ Manželka sklárskeho cechmajstra. Podľa Gorimovho pozorovania zjavne ovládala
 - **Dellov otec (meno neznáme):** Jeho manželka. Bol hlavou cechu sklárov a zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
 - **Cech sklárov:** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
+## Vzťahy
+
+- **Dell Draslen:** Jej syn. Rodinný vzťah: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
+
 ## Postoj k družine
 
 **Nepriateľský** – Použila proti družine nekrotickú mágiu a po oživení sa jej vyhrážala. Posledný doložený postoj je nepriateľský.
@@ -42,4 +46,4 @@ Manželka sklárskeho cechmajstra. Podľa Gorimovho pozorovania zjavne ovládala
 - Komu slúžila a kto sú mocní spojenci, ktorými sa vyhrážala?
 - Čo sa s ňou stalo vo väzení v hrade?
 
-  <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [Sedenie 020 – Kubickou kockou do basy](../../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
+  <sub>Zdroj: [Sedenie 013 – Prekvapenie pri večeri](../../02-corrected-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [Sedenie 020 – Kubickou kockou do basy](../../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>

@@ -7,6 +7,9 @@ Kanonické tvary mien, názvov a predmetov, ktoré sa opakujú v kronike. Zázna
 | Kanonický tvar | Zakázané varianty (kontroluje validate.py) | Poznámka |
 |---|---|---|
 | Iggwilv | Iggwylv, Iggwilw | Súbor `npc-025-tasha-iggwylv.md` sa nepremenúva (stabilný odkaz). V sedeniach sa vyskytujú obe podoby. |
+| Dell Draslen | Del | Nesprávna skrátená podoba v starších záznamoch; zdrojové sedenia si ponechávajú pôvodný zápis. |
+| Asperius | | V sedení 010 sa esencia predstavila ako Xanarius; po vypití krvi démona sa v sedení 047 prebudila ako Asperius. V záznamoch 03–06 sa používa kanonické meno Asperius. |
+| Adimus | Admus | „Admus“ je preklep v názve súboru sedenia 024; text sedenia používa Adimus. Zdrojové názvy súborov zostávajú nezmenené. |
 | Aštarot | Astarot | „Astarot“ je len v názvoch súborov sedení (bez diakritiky). |
 | Dráp Revenancera | Pazúr, Pazúra, Pazúru, Pazúrom | V sedení 027 sa predmet nazýva „Pazúr Revenancera“. Že ide o ten istý predmet ako Dráp, potvrdil používateľ 30. 11. 2026; v záznamoch sa používa len „Dráp“ (sedenia v `02-corrected-sessions/` si názov ponechávajú). |
 | Brechajúci démon | | Sedenie 027 hovorí „U Chechtajúceho démona“ ako o tvrdení Simulacra; totožnosť s hostincom z 031 zápis výslovne neuvádza. Neslučovať bez potvrdenia. |

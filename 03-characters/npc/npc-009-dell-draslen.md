@@ -1,10 +1,10 @@
-# Del
+# Dell Draslen
 
 - **ID:** npc-009
 - **Kategória:** minor
 - **Skupina:** Obyvatelia a spojenci v meste
 - **Stav:** neznámy
-- **Rola:** Učeň veže, Dellov syn sklárskeho majstra
+- **Rola:** Syn sklárskeho majstra a Illiny Draslen
 - **Prvý výskyt:** Sedenie 003
 
 ## Súhrn
@@ -13,16 +13,22 @@ Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okol
 
 ## Čo vieme
 
-- Uriam ho identifikoval ako Dela.
+- Uriam ho identifikoval ako Della.
 - Keď ho družina Eleint 20th, 1499 DR opäť stretla pri vstupe do Čiernoprútovej veže, ukázalo sa, že jeho predchádzajúce bezvedomie spôsobila iba reakcia na šok a strach; podľa Gorimovho zápisu mu nikto v skutočnosti neublížil.
 - Nie je známe, kde sa nachádzal počas následného útoku ani čo sa s ním stalo potom. (013)
 
 ## Priebeh
 
-- **Eleint 19th, 1499 DR:** Družina ho našla v bezvedomí na prvom poschodí Čiernoprútovej veže. Kalten ho prebral liečivým dotykom; po prebudení si Del nepamätal nič zo svojho života ani vlastné meno. Uriam a Beatry pri ňom zostali. (003)
-- **Eleint 20th, 1499 DR:** Pri vstupe do Čiernoprútovej veže družinu uviedol k Vajre. Gorim zaznamenal, že Delovo predchádzajúce bezvedomie bolo dôsledkom šoku a strachu, nie fyzického ublíženia. (006)
-- **Eleint 23rd, 1499 DR:** Pri odchode družiny z Čiernoprútovej veže ju Del zastavil a pozval na nasledujúci deň k svojim rodičom na večeru. (011)
+- **Eleint 19th, 1499 DR:** Družina ho našla v bezvedomí na prvom poschodí Čiernoprútovej veže. Kalten ho prebral liečivým dotykom; po prebudení si Dell nepamätal nič zo svojho života ani vlastné meno. Uriam a Beatry pri ňom zostali. (003)
+- **Eleint 20th, 1499 DR:** Pri vstupe do Čiernoprútovej veže družinu uviedol k Vajre. Gorim zaznamenal, že Dellovo predchádzajúce bezvedomie bolo dôsledkom šoku a strachu, nie fyzického ublíženia. (006)
+- **Eleint 23rd, 1499 DR:** Pri odchode družiny z Čiernoprútovej veže ju Dell zastavil a pozval na nasledujúci deň k svojim rodičom na večeru. (011)
 - **Eleint 24th, 1499 DR:** Na večeri u rodičov bol rád, že družinu vidí, no v prítomnosti rodičov stratil reč a vytratil sa. Jeho ďalší osud nie je známy. (013)
+
+## Vzťahy
+
+- **Illina Draslen:** matka.
+- **Dellov otec (meno neznáme):** otec.
+- Rodinné vzťahy a kanonické meno Dell Draslen: Potvrdené používateľom; upresnenie používateľa 01. 12. 2026.
 
 ## Postoj k družine
 

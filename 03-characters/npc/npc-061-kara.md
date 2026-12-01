@@ -2,7 +2,7 @@
 
 - **ID:** npc-061
 - **Kategória:** minor
-- **Skupina:** Vedenie a obrana Hlbiny
+- **Skupina:** Staré záhady a jednorazové postavy
 - **Stav:** mŕtva
 - **Rola:** Kapitánka Šedých rúk
 - **Prvý výskyt:** Sedenie 075

@@ -26,7 +26,7 @@ Najstaršie dieťa Victora a Amalie Cassalanterovcov.
 
 ## Vzťahy
 
-- **Amalia:** matka.
+- **Amalia Cassalanter:** matka.
 
 ## Postoj k družine
 

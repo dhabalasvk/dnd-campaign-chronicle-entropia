@@ -35,7 +35,7 @@ Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. 
 - **Eleint 20th, 1499 DR:** Stretol sa s družinou u Vajry Safahr. Vypočul si informácie o entitách z Barovie a Gorimov prepis neznámeho jazyka. Neskôr sa s Gorimom vybral do Zdroja znalostí. (006)
 - **Eleint 23rd, 1499 DR:** Družine sprostredkoval informácie o teleportačnej kríze, čiernej sfére na mieste Jantárového chrámu a svojom neúspešnom pokuse spojiť sa s Mordenkainenom. Pri porovnaní textu na démonovej schránke s *Demonomiconom* súhlasil s Tristanovým záverom o rovnakom rukopise. Tashu/Iggwilv označil za autorku knihy a osobu, ktorá démona spútala; podporil zámer družiny vyhľadať ju. (011)
 - **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminsterovo miesto pobytu nie je známe. (048)
-- **Marpenoth 2nd, 1499 DR:** Patrina Velikovna uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. (049)
+- **Marpenoth 2nd, 1499 DR:** Bronwyn uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. (049)
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Sprostredkovala protichodné správy o jeho možnom vypočúvaní lichom alebo smrti. (055)
 - **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Elminstera v magickej kopule spolu s Agralakom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; kopula čerpala energiu z naružovelého prášku. (081)
 - **Marpenoth 5th, 1499 DR:** Družina zničila bariéru a oslobodila Elminstera. Po prebudení sa s Kaltenovou pomocou postavil a poskytol družine informácie o Agralakovi, Chronepsisovi a Agaironovom Mythale. (082)

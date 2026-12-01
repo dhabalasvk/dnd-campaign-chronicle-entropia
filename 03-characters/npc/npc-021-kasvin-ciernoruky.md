@@ -19,7 +19,7 @@ Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafú
 
 - Podľa Zaryxa bol majiteľom obchodu Tajuplné tajomstvá.
 - Podľa Zaryxovho svedectva útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
-- Podľa Xanariovho tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval Xanariovu esenciu z dýky. Xanarius uviedol, že to bol test pred niečím väčším.
+- Podľa Asperiovho tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval Asperiovu esenciu z dýky. Asperius uviedol, že to bol test pred niečím väčším.
 - V jeho pracovni družina našla stránku, ktorú Gorim identifikoval ako súčasť Manuálu golemov.
 - Družina našla jeho telo v sklade obchodu a odniesla ho do Čiernoprútovej veže. S Kasvinom sa osobne nestretla.
 

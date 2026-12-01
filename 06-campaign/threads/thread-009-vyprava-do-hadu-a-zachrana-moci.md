@@ -9,8 +9,8 @@
   - 021–022: V cele s permanentnou zónou ticha družina prekonala strážneho Dretcha, preskúmala mučiareň, porazila strážcov a zachránila Sorikina.
   - 023–025: Za sochou Demogorgona našla skrytý komplex s riadiacou miestnosťou a tromi celami: Solar (Adimus), lich Ssazaram a mäsovitá bytosť s očami. Solar odmietol spoluprácu a na vrchole veže ho zabili strážcovia Iggwilv; licha družina nechala odísť.
   - 024: Sorikin priznal, že je inkubus a príbeh o elfovi a Tormovom paladinovi vymyslel.
-  - 026: Za závesom našla družina staré Simulacrum Tashy (podľa Ssazarama). Démonka Marilith ju napadla, po prehre sa vzdala a družina ju prepustila.
-  - 027: Marilith (podľa vlastných slov Aštarot) napadla Tristana a podľa Gorima priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní Uriasa výmenou za Dráp Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona do dvoch dní; družine pridelilo Sorikina.
+  - 026: Za závesom našla družina staré Simulacrum Tashy (podľa Ssazarama). Démonka Aštarot ju napadla, po prehre sa vzdala a družina ju prepustila.
+  - 027: Aštarot (podľa vlastných slov Aštarot) napadla Tristana a podľa Gorima priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní Uriasa výmenou za Dráp Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona do dvoch dní; družine pridelilo Sorikina.
   - 029–031: Družina zachránila chlapca Svenda Halfdansona, ktorého sa ujala ako sprievodcu, porazila Narzugona a zistila, že Sorikinom sa vydával lich Ssazaram, ktorý skutočného Sorikina zavraždil. Ssazarama ponechala pod dohľadom.
   - 032–035: V hostinci Brechajúci démon stretla Toka, Harumana (výprava z Avernu), Aslaug, Hendrika a skupinu z Podtemna pod Ruagom Alendarom. Po rokovaní o Drápe Ruagova skupina zaútočila; nad hostincom sa objavila loď Illithidov.
   - 036–039: V troskách lode družina našla Dráp Revenancera v truhlici, unikla linnormom a zmocnila sa Harumanovho kočiara, zasväteného Zariel (pozri [thread-019](thread-019-zariel-kociar-a-haruman.md)).
@@ -18,12 +18,12 @@
   - 043–044: Kočiar havaroval po útoku linnormov. Družina pokračovala pešo k Tashinej citadele a na audienciu mala čakať sedem dní; Čiernonoc sa predstavil ako herold Iggwilv.
   - 046–048: Družina odovzdala Dráp Iggwilv. Tasha sa k Entropii vyjadrila (pozri [thread-013](thread-013-temnota-postupujuca-z-vychodu.md)), obrom pomoc proti démonom odmietla; Aslaug sa rozhodla bojovať. Kaltenov meč sa prebudil ako Asperius (047). Po návrate do Hlbiny Kubická brána explodovala (048).
 - **Tvrdenia a domnienky:**
-  - 026: Marilith tvrdila, že skutočná Tasha je pol storočia preč a veži vládne jej klon; podľa nej môže byť Tasha v skrytom sídle Masku. Družina to neoverila.
+  - 026: Aštarot tvrdila, že skutočná Tasha je pol storočia preč a veži vládne jej klon; podľa nej môže byť Tasha v skrytom sídle Masku. Družina to neoverila.
   - 022–024: Sorikinove príbehy o minulosti a Tashinom konaní sú jeho tvrdenia, aj keď druhé podal v Zóne pravdy.
   - 044: Simulacrum sa Kaltenovi počas odpočinku vyhrážalo kvôli Drápu; neskôr nastúpila skutočná Iggwilv.
 - **Nevyriešené:**
   - Je hostinec U Chechtajúceho démona z 027 ten istý ako Brechajúci démon? Zápis to nepotvrdzuje.
-  - Je Marilithin príbeh o Tashinom odchode a sídle Masku pravdivý?
+  - Je Aštarotin príbeh o Tashinom odchode a sídle Masku pravdivý?
   - Čo sa stalo s Harumanovou výpravou po havárii kočiara (pozri [thread-019](thread-019-zariel-kociar-a-haruman.md))?
-- **Súvisiace záznamy:** [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Sorikin](../../03-characters/npc/npc-033-sorikin.md); [Marilith](../../03-characters/npc/npc-036-marilith.md); [Simulacrum Tashy](../../03-characters/npc/npc-037-simulacrum-tashy.md); [Tasha/Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md); [Svend Halfdanson](../../03-characters/npc/npc-038-svend-halfdanson.md); [Haruman](../../03-characters/npc/npc-042-haruman.md); [Krásavec Tok](../../03-characters/npc/npc-039-krasavec-tok.md); [Aslaug](../../03-characters/npc/npc-040-aslaug.md); [Hendrik](../../03-characters/npc/npc-041-hendrik.md); [Brechajúci démon](../../04-world/locations.md#hostinec-brechajúci-démon); [Kubická brána](../../04-world/items.md#kubická-brána)
+- **Súvisiace záznamy:** [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Sorikin](../../03-characters/npc/npc-033-sorikin.md); [Aštarot](../../03-characters/npc/npc-036-astarot.md); [Simulacrum Tashy](../../03-characters/npc/npc-037-simulacrum-tashy.md); [Tasha/Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md); [Svend Halfdanson](../../03-characters/npc/npc-038-svend-halfdanson.md); [Haruman](../../03-characters/npc/npc-042-haruman.md); [Krásavec Tok](../../03-characters/npc/npc-039-krasavec-tok.md); [Aslaug](../../03-characters/npc/npc-040-aslaug.md); [Hendrik](../../03-characters/npc/npc-041-hendrik.md); [Brechajúci démon](../../04-world/locations.md#hostinec-brechajúci-démon); [Kubická brána](../../04-world/items.md#kubická-brána)
 - **Zdroje:** sedenia 019–027, 029–044, 046–048 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

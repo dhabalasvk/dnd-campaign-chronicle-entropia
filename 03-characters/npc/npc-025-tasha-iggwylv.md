@@ -1,11 +1,11 @@
-# Natasha aka Tasha aka Iggwilv
+# Tasha
 
 - **ID:** npc-025
 - **Kategória:** major
 - **Skupina:** Tasha a veža v Háde
 - **Stav:** živá
-- **Rola:** Iggwilv, autorka Demonomiconu, pani Hádu
-- **Iné mená:** Natasha; Tasha; Iggwilv
+- **Rola:** Autorka Demonomiconu, pani Hádu
+- **Iné mená:** Natasha; Iggwilv
 - **Prvý výskyt:** Sedenie 011 (spomenutá)
 
 ## Súhrn
