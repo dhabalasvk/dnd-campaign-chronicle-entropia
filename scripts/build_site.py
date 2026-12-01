@@ -591,7 +591,7 @@ header.top .brand small{display:block;font-weight:400;font-size:.7rem;color:var(
 #results a:hover{background:var(--side);text-decoration:none}
 #results b{color:var(--accent)}#results small{display:block;color:var(--muted);font-size:.78rem}#results mark{background:var(--hl);color:inherit}
 .layout{display:grid;grid-template-columns:19rem minmax(0,1fr);max-width:84rem;margin:0 auto}
-nav#side{position:sticky;top:3.4rem;align-self:start;height:calc(100vh - 3.4rem);overflow:auto;padding:1rem .8rem 2rem;background:var(--side);border-right:1px solid var(--line);font-size:.92rem;line-height:1.4}
+nav#side{position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:19rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--side);border-right:1px solid var(--line);font-size:.92rem;line-height:1.4}
 nav#side ul{list-style:none;margin:0;padding:0}
 nav#side ul ul{margin:.1rem 0 .25rem .6rem;padding-left:.7rem;border-left:1px solid var(--line)}
 nav#side li{margin:.1rem 0}
@@ -606,7 +606,7 @@ nav#side summary a{color:var(--fg)}nav#side summary a:hover{text-decoration:none
 nav#side details details>summary{font-weight:500}
 nav#side a.cur{color:var(--accent);font-weight:700}nav#side li>a.cur{background:var(--hl)}
 nav#side>ul>li>a{padding-left:.4rem;font-weight:600}nav#side>ul>li>a::before{display:none}
-main{padding:1.4rem 2rem 3rem;min-width:0}
+main{grid-column:2;padding:1.4rem 2rem 3rem;min-width:0}
 article{max-width:50rem}
 .crumbs{font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
 h1{font-size:2rem;line-height:1.2;margin:.2rem 0 1rem;color:var(--accent)}
@@ -638,7 +638,7 @@ h2,h3{clear:both}
 @media (max-width:40rem){.fig-portrait{float:none;width:100%;max-width:18rem;margin:1rem 0}}
 @media (max-width:60rem){
  .layout{display:block}
- nav#side{display:none;position:fixed;inset:3.1rem 0 0 0;z-index:15;height:auto;border:0;width:100%}
+ nav#side{display:none;position:fixed;inset:3.1rem 0 0 0;z-index:15;height:auto;left:0;right:0;bottom:0;border:0;width:auto}
  body.menu nav#side{display:block}#menu{display:inline-block}
  main{padding:1rem 1rem 2.5rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
  header.top .brand small{display:none}
