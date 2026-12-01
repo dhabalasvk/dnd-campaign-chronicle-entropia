@@ -13,7 +13,7 @@ Zahynul na vrchole neznámej veže v Háde. Družina vystúpila na vrchol po jeh
 
 ## Opis
 
-Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala v jednej z väzenských ciel neznámej veže v Háde. V samotnom texte sedenia sa jej meno uvádza ako Adimus; podoba Admus sa nachádza iba v názve súboru sedenia 024.
+Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala v jednej z väzenských ciel neznámej veže v Háde. V samotnom texte sedenia sa jej meno uvádza ako Adimus; podoba Admus sa nachádzala v staršom názve súboru sedenia 024.
 
 ## Čo vieme
 
@@ -41,4 +41,4 @@ Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala
 
 - Bolo jeho tvrdenie o službe Kelemvorovi pravdivé?
 
-  <sub>Zdroj: [Sedenie 024 – Inkubus Sorikin & Solar Adimus](../../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Admus.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
+  <sub>Zdroj: [Sedenie 024 – Inkubus Sorikin & Solar Adimus](../../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
