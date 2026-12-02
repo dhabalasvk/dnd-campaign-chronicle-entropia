@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Podľa Gorimovho zápisu ho Ssazaram zavraždil počas boja v osade v Háde a následne prevzal jeho identitu. Družina sa o jeho smrti dozvedela až pri odhalení Ssazarama v hostinci Brechajúci démon.
+Podľa Gorimovho zápisu ho Ssazaram zavraždil počas boja v osade v Háde a následne prevzal jeho identitu. Družina sa o jeho smrti dozvedela až pri odhalení Ssazarama v hostinci U Brechajúceho démona.
 
 ## Opis
 
@@ -38,7 +38,7 @@ Jeho telo bolo vážne zohavené; mal vylúpené oči a odrezané uši. Presný 
 - **Eleint 25th, 1499 DR:** Po oslobodení mäsovitej bytosti ho Tristan niesol na ramenách počas úteku z väzenskej časti veže. (025)
 - **Eleint 25th, 1499 DR:** Simulacrum Tashy poskytlo Sorikina družine ako pomoc pri orientácii počas cesty cez zasnežený horský terén. (027)
 - **Eleint 26th, 1499 DR:** Počas pochodu bol Sorikin s družinou. Jeho telo sa podľa Gorima nezvyčajne rýchlo zotavovalo, narástli mu krídla a prijal podobu statného muža v najlepších rokoch. Tristan mu poskytol staré šaty. (028)
-- **Eleint 27th, 1499 DR:** Podľa Ssazaramovho priznania bol Sorikin zavraždený počas boja v osade v Háde. Ssazaram následne prevzal jeho identitu a vystupoval v jeho podobe. Družina sa o tom dozvedela až v hostinci Brechajúci démon. (031)
+- **Eleint 27th, 1499 DR:** Podľa Ssazaramovho priznania bol Sorikin zavraždený počas boja v osade v Háde. Ssazaram následne prevzal jeho identitu a vystupoval v jeho podobe. Družina sa o tom dozvedela až v hostinci U Brechajúceho démona. (031)
 
 ## Vzťahy
 

@@ -2,14 +2,14 @@
 
 - **ID:** npc-039
 - **Kategória:** important
-- **Skupina:** Hostinec Brechajúci démon
+- **Skupina:** Hostinec U Brechajúceho démona
 - **Stav:** živý
-- **Rola:** Hostinský Brechajúceho démona
+- **Rola:** Hostinský U Brechajúceho démona
 - **Prvý výskyt:** Sedenie 031
 
 ## Súhrn
 
-Hostinský v Brechajúcom démonovi v Háde. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
+Hostinský v hostinci U Brechajúceho démona v Háde. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
 
 ## Opis
 
@@ -31,7 +31,7 @@ Hostinský v Brechajúcom démonovi v Háde. V sedení 043 usporiadal tryznu za 
 
 ## Priebeh
 
-- **Eleint 27th, 1499 DR:** Družina sa s ním stretla v hostinci Brechajúci démon. Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. (031)
+- **Eleint 27th, 1499 DR:** Družina sa s ním stretla v hostinci U Brechajúceho démona. Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. (031)
 - **Eleint 27th, 1499 DR:** Rozprával družine o svojom pôvode a hostinci, identifikoval symbol Zariel a opísal skupinu démonov ubytovanú v hostinci. Neskôr ho Gorim našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. (032)
 - **Eleint 27th, 1499 DR:** Predviedol príbeh o Tashinom živote. Rozprávanie malo na poslucháčov taký silný účinok, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú známe. (033)
 - **Eleint 28th, 1499 DR:** Jeho nemŕtvi služobníci sa zapojili do boja pod vplyvom Drápu Revenancera. Tok sa ich pokúšal zastaviť; po boji ho Dráp na chvíľu hypnoticky zaujal. (042)

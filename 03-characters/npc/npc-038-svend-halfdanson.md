@@ -29,10 +29,10 @@ Chlapec vo veku približne dvanásť rokov.
 
 ## Priebeh
 
-- **Eleint 27th, 1499 DR:** Družina ho našla v zrube pri pozostatkoch jeho otca a ďalších členov loveckej výpravy. Po ošetrení a prijatí do družiny sa ponúkol, že ju bezpečne dovedie k hostincu Brechajúci démon. (030)
+- **Eleint 27th, 1499 DR:** Družina ho našla v zrube pri pozostatkoch jeho otca a ďalších členov loveckej výpravy. Po ošetrení a prijatí do družiny sa ponúkol, že ju bezpečne dovedie k hostincu U Brechajúceho démona. (030)
 - **Eleint 27th, 1499 DR:** Pokračoval v sprevádzaní družiny. Keď sa počas snehovej búrky nedokázal zorientovať, požiadal Tristana o pomoc. Družina následne našla správny smer pomocou rituálu Spojenia s prírodou. (031)
 - **Eleint 28th, 1499 DR:** Ssazaram oznámil, že Svenda uväznil kúzlom, a požadoval Dráp Revenancera výmenou za jeho prepustenie. (040)
-- **Eleint 28th, 1499 DR:** Po splnení podmienky uväznenia odovzdaním Drápu Revenancera sa Svend objavil pred hostincom Brechajúci démon. Bol dezorientovaný a zmätený, ale inak zdravý; družina ho odviedla do tepla. (042)
+- **Eleint 28th, 1499 DR:** Po splnení podmienky uväznenia odovzdaním Drápu Revenancera sa Svend objavil pred hostincom U Brechajúceho démona. Bol dezorientovaný a zmätený, ale inak zdravý; družina ho odviedla do tepla. (042)
 - **Eleint 28th, 1499 DR:** Mualio sa mu po vypočutí osudu jeho osady pokľaknutím ospravedlnil a ponúkol mu svoje služby. (043)
 - **Eleint 29th, 1499 DR:** Po havárii kočiara ho Mualio niesol na chrbte cez snehovú búrku smerom k Tashinej pevnosti. (043)
 - **Eleint 29th, 1499 DR:** Pokračoval s družinou cez snehovú víchricu; Aslaug ho niesla na ramenách až k Tashinej citadele. (044)

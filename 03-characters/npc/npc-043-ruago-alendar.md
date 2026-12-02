@@ -2,18 +2,18 @@
 
 - **ID:** npc-043
 - **Kategória:** important
-- **Skupina:** Hostinec Brechajúci démon
+- **Skupina:** Hostinec U Brechajúceho démona
 - **Stav:** mŕtvy
 - **Rola:** Drow, vodca skupiny z Podtemna
 - **Prvý výskyt:** Sedenie 033
 
 ## Súhrn
 
-Zomrel v hostinci Brechajúci démon v sedení 041, keď jeho telo počas desivej premeny roztrhala bytosť, ktorá sa z neho vydrala von.
+Zomrel v hostinci U Brechajúceho démona v sedení 041, keď jeho telo počas desivej premeny roztrhala bytosť, ktorá sa z neho vydrala von.
 
 ## Opis
 
-Drow, vodca skupiny z Podtemna podľa kontextu stretnutia v hostinci Brechajúci démon.
+Drow, vodca skupiny z Podtemna podľa kontextu stretnutia v hostinci U Brechajúceho démona.
 
 ## Čo vieme
 

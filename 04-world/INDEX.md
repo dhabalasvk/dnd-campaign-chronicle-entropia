@@ -15,7 +15,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Agaironov Mythal | Mágia a magické javy | lore.md | 63-69 | Tvrdenie; informácie od Elminstera |
 | Aurinax a Hlbinská pokladnica | Mágia a magické javy | lore.md | 70-76 | Tvrdenie; informácie od Elminstera |
 | Balorova lebka (železná lebka) | Artefakty hlavnej línie | items.md | 22-28 | Odovzdaná do Čiernoprútovej veže; ďalší… |
-| Bedlivý rád strážcov a magikov | Skupiny v meste | hlbina.md | 87-93 | Potvrdené; existencia; časť informácií … |
+| Bdelý rád magikov a strážcov | Skupiny v meste | hlbina.md | 87-93 | Potvrdené; existencia; časť informácií … |
 | Božstvá a mocnosti | Svet, božstvá a mocnosti | lore.md | 21-32 | Tvrdenie; väčšina údajov od Gorima, Kep… |
 | Cech prekladateľov a tlmočníkov | Skupiny v meste | hlbina.md | 122-128 | Potvrdené; existencia |
 | Cech sklárov | Skupiny v meste | hlbina.md | 115-121 | Potvrdené; existencia; rozsah činnosti … |
@@ -35,7 +35,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Hlbinská výprava a organizácia, ktorá vyslala Uriama | Pôvodné a neznáme skupiny | factions.md | 7-13 | Potvrdené; existencia; názov a ciele ne… |
 | Hlbinský hrad | Miesta v meste | hlbina.md | 160-166 | Potvrdené; vnútorné pomery pozorovala d… |
 | Hlbinský palác | Miesta v meste | hlbina.md | 152-159 | Potvrdené |
-| Hostinec Brechajúci démon | Hád | locations.md | 49-56 | Potvrdené; navštívený družinou; vlastní… |
+| Hostinec U Brechajúceho démona | Hád | locations.md | 49-56 | Potvrdené; navštívený družinou; vlastní… |
 | Hád a Barovia | Svet, božstvá a mocnosti | lore.md | 14-20 | Tvrdenie; informácie od Elminstera a So… |
 | Illithidi a splodenci hviezd | Tvory a hrozby | lore.md | 100-106 | Tvrdenie; Lorinth a Gorim |
 | Jantárový chrám | Pred príchodom do Hlbiny | locations.md | 15-21 | Tvrdenie; poloha podľa Elminstera |

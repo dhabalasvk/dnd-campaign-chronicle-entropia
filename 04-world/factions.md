@@ -1,6 +1,6 @@
 # Skupiny mimo Hlbiny
 
-Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej Hlbine (Šedé ruky, Zlodejský cech, Červené šatky, Bedlivý rád, cechy, Temný úsvit, Tieňové dýky) sú v [hlbina.md](hlbina.md#skupiny-v-meste). Podozrenie družiny na príslušnosť niekoho ku skupine nie je dôkazom členstva.
+Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej Hlbine (Šedé ruky, Zlodejský cech, Červené šatky, Bdelý rád, cechy, Temný úsvit, Tieňové dýky) sú v [hlbina.md](hlbina.md#skupiny-v-meste). Podozrenie družiny na príslušnosť niekoho ku skupine nie je dôkazom členstva.
 
 ## Pôvodné a neznáme skupiny
 
@@ -39,6 +39,6 @@ Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej Hlbine (�
 ### Skupina z Podtemna
 
 - **Stav:** Potvrdené; existencia a stretnutia; pôvod a ciele neznáme
-- **Popis:** Pod vedením drowa Ruaga Alendara ([profil](../03-characters/npc/npc-043-ruago-alendar.md)) prišla do hostinca Brechajúci démon rokovať o výmene Drápu Revenancera za knihu; po neúspechu zaútočila (033–034). Členmi boli drowka, duergar, gith, flind a vlkodlaci s obojkami. Kronikársky záznam uvádza, že Ruaga a jeho ľudí zotročili Illithidi. Ruago zmizol; neskôr sa na jeho mieste objavilo vtelenie Kiaransalee (041–042).
+- **Popis:** Pod vedením drowa Ruaga Alendara ([profil](../03-characters/npc/npc-043-ruago-alendar.md)) prišla do hostinca U Brechajúceho démona rokovať o výmene Drápu Revenancera za knihu; po neúspechu zaútočila (033–034). Členmi boli drowka, duergar, gith, flind a vlkodlaci s obojkami. Kronikársky záznam uvádza, že Ruaga a jeho ľudí zotročili Illithidi. Ruago zmizol; neskôr sa na jeho mieste objavilo vtelenie Kiaransalee (041–042).
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávania a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 041 – Ako sa Ssazaram prepočítal](../02-corrected-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>

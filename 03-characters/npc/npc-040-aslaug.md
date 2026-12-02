@@ -21,9 +21,9 @@ V sedení 047 sa dozvedela, že Tasha obrom neposkytne pomoc a poskytne im najvi
 
 ## Priebeh
 
-- **Eleint 27th, 1499 DR:** V hostinci Brechajúci démon sa družine predstavila a vysvetlila problém svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc. (032)
+- **Eleint 27th, 1499 DR:** V hostinci U Brechajúceho démona sa družine predstavila a vysvetlila problém svojho klanu s Tashou. Družina prisľúbila, že zváži pomoc. (032)
 - **Eleint 27th, 1499 DR:** Družina jej potvrdila, že sa jej pokúsi pomôcť, a požiadala ju o sprostredkovanie stretnutia s Tashou. Aslaug napokon súhlasila aj s podporou družiny v prípadnom konflikte v hostinci. (033)
-- **Eleint 27th, 1499 DR:** Bojovala na streche hostinca Brechajúci démon a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. (034)
+- **Eleint 27th, 1499 DR:** Bojovala na streche hostinca U Brechajúceho démona a spolu s Hendrikovými mužmi zahnala zvyšok Ruagovej skupiny na ústup. (034)
 - **Eleint 27th, 1499 DR:** Počas pokračujúceho boja na streche hostinca sa Aslaug snažila vytvoriť otvor v streche a pokračovala v boji proti zvyškom Ruagovej skupiny. Jej ďalší osud po odlete lietajúcej lode nie je známy. (035)
 - **Eleint 28th, 1499 DR:** Požadovala Dráp Revenancera pre seba a svoj ľud. Keď pozdvihla meč proti Ssazaramovi, družina ju zadržala, aby sa mohla poradiť. (041)
 - **Eleint 28th, 1499 DR:** Pomáhala družine v boji proti vteleniu Kiaransalee. Po vyhlásení Krvavej žatvy zaútočila na Gorima pod vplyvom tejto moci. (042)

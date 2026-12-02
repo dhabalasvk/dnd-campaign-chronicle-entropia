@@ -28,9 +28,9 @@ Lich väznený v jednej z ciel neznámej veže v Háde. Pri stretnutí s družin
 ## Priebeh
 
 - **Eleint 25th, 1499 DR:** Družina ho oslobodila z cely v neznámej veži v Háde. Ssazaram porozprával svoj príbeh o Larlochovi a Maskovi a ponúkol sa, že sa pridá k družine na ceste k Iggwilv. Družina ponuku odmietla a nechala ho opustiť vežu samostatne. (025)
-- **Eleint 27th, 1499 DR:** Sledoval družinu do osady v Háde, zavraždil Sorikina a prevzal jeho identitu. Družina ho odhalila v hostinci Brechajúci démon a súhlasila, že sa k nej pridá pod dohľadom, pod podmienkou, že nechá Svenda na pokoji. (031)
-- **Eleint 27th, 1499 DR:** Počas konfliktu v hostinci Brechajúci démon dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula. (034)
-- **Eleint 28th, 1499 DR:** Pri príchode družiny k hostincu Brechajúci démon požadoval Dráp Revenancera výmenou za prepustenie Svenda, ktorého podľa vlastných slov uväznil kúzlom. (040)
+- **Eleint 27th, 1499 DR:** Sledoval družinu do osady v Háde, zavraždil Sorikina a prevzal jeho identitu. Družina ho odhalila v hostinci U Brechajúceho démona a súhlasila, že sa k nej pridá pod dohľadom, pod podmienkou, že nechá Svenda na pokoji. (031)
+- **Eleint 27th, 1499 DR:** Počas konfliktu v hostinci U Brechajúceho démona dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula. (034)
+- **Eleint 28th, 1499 DR:** Pri príchode družiny k hostincu U Brechajúceho démona požadoval Dráp Revenancera výmenou za prepustenie Svenda, ktorého podľa vlastných slov uväznil kúzlom. (040)
 - **Eleint 28th, 1499 DR:** Zaparkoval kočiar v stajni hostinca, postaral sa o nočné mory, priznal agresívny zásah do Ruagovej mysle a po zásahu družiny upadol do bezvedomia. (041)
 - **Eleint 28th, 1499 DR:** Družina ho preniesla cez Kubickú bránu do Hlbiny. Gorim mu pred Čiernoprútovou vežou rozdrvil lebku; telo je zničené, možnosť neskoršej regenerácie pri filaktérii zostáva neznáma. (042)
 
