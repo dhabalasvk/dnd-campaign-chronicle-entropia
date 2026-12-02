@@ -30,7 +30,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 
 ## [Eleint 22nd, 1499 DR](dates/1499-eleint-22.md) – Ulkoria a pátranie po Tajuplných tajomstvách
 
-- **Ulkoria** Kameňodreň, šéfka Bedlivého rádu strážcov a magikov, sa ukázala ako **Gorimova** vzdialená príbuzná; **Gorim** od nej získal povolenie čarovať v Hlbine. (008)
+- **Ulkoria** Kameňodreň, šéfka Bdelého rádu magikov a strážcov, sa ukázala ako **Gorimova** vzdialená príbuzná; **Gorim** od nej získal povolenie čarovať v Hlbine. (008)
 - Družina odovzdala Cechu prekladateľov prepis cudzej reči a začala pátrať po presúvajúcom sa obchode Tajuplné tajomstvá. Elf z Myth Eithné bol podľa sochy v Seldarinskom chráme Corellon Larethian, najvyšší elfský boh. (009)
 
 ## [Eleint 23rd, 1499 DR](dates/1499-eleint-23.md) – Tajuplné tajomstvá, Tasha a Urias
@@ -53,17 +53,17 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 - **Uriam** oznámil (sprostredkovane), že Šedé ruky zajali **Agralaka**. Družina cez Kubickú bránu vstúpila do Hádu a ocitla sa v cele **Tashinej** veže. (020)
 - V mučiarni zachránila elfa **Sorikina**; v sedení 024 priznal, že je inkubus a príbeh o sebe vymyslel. Tri väzenské cely obsahovali **Solara** (**Adimusa**), licha **Ssazarama** a mäsovitú bytosť. Lich dostal voľnosť odísť, **Solara** na vrchole veže zabili strážcovia **Iggwilv**. (021–025)
 - Za závesom našla družina staré Simulacrum **Tashy** (podľa **Ssazarama**), nie skutočnú **Iggwilv**. Démonka **Marilith**, ktorá sa označila za **Aštarot**, tvrdila, že **Tasha** je preč a veži vládne jej klon; môže byť v skrytom sídle Masku. Družina ju prepustila. (026)
-- **Marilith** napadla **Tristana** a podľa **Gorima** priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní **Uriasa** výmenou za získanie Drápu Revenancera od vyslancov kultu v hostinci U Chechtajúceho démona, a to do dvoch dní. Družina prenocovala v Leomundovej chatke. (027)
+- **Marilith** napadla **Tristana** a podľa **Gorima** priviedla posily; Simulacrum ich odohnalo. Ponúklo pomoc pri hľadaní **Uriasa** výmenou za získanie Drápu Revenancera od vyslancov kultu v hostinci U Brechajúceho démona, a to do dvoch dní. Družina prenocovala v Leomundovej chatke. (027)
 
 ## [Eleint 26th, 1499 DR](dates/1499-eleint-26.md) – zostup z hôr
 
 - Družina zostupovala zasneženým terénom; **Kaltenov** pegas sa vo vzduchu neudržal. **Sorikin** podľa **Gorima** rýchlo regeneroval a narástli mu krídla. Družina odpočívala v chatke. (027–028)
 
-## [Eleint 27th, 1499 DR](dates/1499-eleint-27.md) – hostinec Brechajúci démon
+## [Eleint 27th, 1499 DR](dates/1499-eleint-27.md) – hostinec U Brechajúceho démona
 
 - V osade zahnala družina trollov a zachránila chlapca **Svenda Halfdansona**, ktorého otec zahynul; **Svend** sa stal jej sprievodcom. Družina sa dohodla, že Dráp Revenancera najprv získa a až potom rozhodne, či ho odovzdá Simulacru. (029–030)
 - Družina porazila Narzugona, diabla na nočnej more. Zistila, že **Sorikinom** sa celý čas vydával lich **Ssazaram**, ktorý **Sorikina** zavraždil. Ponechala ho pod dohľadom, ak neublíži **Svendovi**. (030–031)
-- V hostinci Brechajúci démon sa hostinský Krásavec **Tok** predstavil ako pôvodom zo Stratenej nevinnosti. **Haruman**, vodca výpravy z Avernu, vyhlásil družinu za nepriateľa pre zabitie Narzugona. Družina sa spriatelila s búrkovou obryňou **Aslaug** a **Hendrikom**, dobrodruhom z Baldurovej brány. (031–033)
+- V hostinci U Brechajúceho démona sa hostinský Krásavec **Tok** predstavil ako pôvodom zo Stratenej nevinnosti. **Haruman**, vodca výpravy z Avernu, vyhlásil družinu za nepriateľa pre zabitie Narzugona. Družina sa spriatelila s búrkovou obryňou **Aslaug** a **Hendrikom**, dobrodruhom z Baldurovej brány. (031–033)
 - **Ruago Alendar**, vodca skupiny z Podtemna, rokoval o výmene Drápu za knihu. Po odmietnutí jeho skupina zaútočila. Nad hostincom sa objavila Spelljammer, loď Illithidov, ktorí podľa záznamu zotročili Ruaga a jeho ľudí. **Ruago** zmizol. (033–034)
 - Družina (Svetlonoši) zničila mozog lode, ktorá sa zrútila. V troskách našla Dráp Revenancera v truhlici, unikla linnormom a zmocnila sa **Harumanovho** lietajúceho kočiara, zasväteného **Zariel**. (035–039)
 - **Kalten** sa dotkol hlavy na oltári v kočiari; podľa jeho vlastných slov s ním komunikovala **Zariel**, ktorá chce Dráp pre ochranu pred Entitou zo Strahdovej ríše a ponúka légiu diablov. Simulacrum **Tashy** sa **Kaltenovi** vyhrážalo kvôli Drápu. (039–040)

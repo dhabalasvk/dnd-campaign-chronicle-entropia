@@ -8,7 +8,7 @@
   - 013–016: Pri večeri u Dellových rodičov družina zistila, že dom ukrýva stoky; pod ním našla Krakena, chuulov, zmutované humanoidné bytosti a dusivé spóry.
   - 017: V jaskyni stretla Illithidov, lady Illinu Draslen a väzňov čakajúcich na premenu. Illina zahynula; Kalten ju oživil zvitkom a vypočul, no neprezradila, komu slúži. Družina oslobodila väzňov. Gorim cez Trebbeho oko videl pri zelenej vode prastarého Illithida s knihou.
   - 020: Podľa Uriama Šedé ruky zaútočili na Illithidovo hniezdo a zajali Agralaka aj Illinu; Bronwyn v 048 potvrdila odvedenie Agralaka na výsluch (sprostredkované správy).
-  - 034–037: Nad hostincom Brechajúci démon sa objavila loď Illithidov; podľa kronikárskeho záznamu zotročili Ruaga a jeho ľudí. Družina zničila mozog lode a ona sa zrútila.
+  - 034–037: Nad hostincom U Brechajúceho démona sa objavila loď Illithidov; podľa kronikárskeho záznamu zotročili Ruaga a jeho ľudí. Družina zničila mozog lode a ona sa zrútila.
   - 081–082: V Agralakovej veži vykonával Agralak rituál nad Elminsterom v magickej kopule. Družina Agralaka porazila, jeho telo sa rozpadlo; Elminster bol oslobodený.
   - 083: Dragomir oznámil, že Agralak zničil myseľ takmer šesťsto vojakov.
 - **Tvrdenia a domnienky:**

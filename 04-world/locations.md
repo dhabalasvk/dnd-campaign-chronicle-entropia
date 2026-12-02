@@ -46,11 +46,10 @@ Miesta, ktoré ležia mimo mesta Hlbina; všetko o samotnom meste, jeho štvrtia
 
   <sub>Zdroj: [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [Sedenie 045 – Na potulkách tajomným hradom v Háde](../02-corrected-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [Sedenie 046 – Audiencia u Iggwilv](../02-corrected-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
 
-### Hostinec Brechajúci démon
+### Hostinec U Brechajúceho démona
 
 - **Stav:** Potvrdené; navštívený družinou; vlastník a širšie pomery neznáme
 - **Popis:** Hostinec v Háde obohnaný palisádou, s nemŕtvymi sluhami a kočiarom na šesťzáprah. Hostinský Krásavec Tok tvrdí, že pochádza zo Stratenej nevinnosti, hostia neplatia a nemŕtvych sluhov získal výmenou za službu. V pivnici sa družina stretla s Harumanom (vodca [výpravy z Avernu](factions.md#výprava-z-avernu)) a s Ruagom Alendarom ([skupina z Podtemna](factions.md#skupina-z-podtemna)), ktorý rokoval o výmene Drápu za knihu. Po neúspešnom rokovaní skupina zaútočila (034); Kalten zabil kerbera, Ssazaram dezintegroval jednu z Loup Garou, Ruago zmizol. Nad hostincom sa objavila loď Illithidov, ktorú družina zničila (pozri [Illithidi](lore.md#illithidi-a-splodenci-hviezd)).
-- **Názov:** sedenie 027 hovorí o hostinci „U Chechtajúceho démona“ (podľa Simulacra Tashy); totožnosť s týmto hostincom zápis výslovne nepotvrdzuje.
 
   <sub>Zdroj: [Sedenie 028 – Na ceste k Brechajúcemu démonovi](../02-corrected-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [Sedenie 032 – Rozhovory u démona (nie s démonmi)](../02-corrected-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [Sedenie 033 – Ťažké vyjednávania a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)</sub>
 

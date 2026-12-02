@@ -27,7 +27,7 @@ Pri stretnutí v sedení 027 však podľa Gorima pôsobilo v dobrom mentálnom z
 
 ## Priebeh
 
-- **Eleint 25th, 1499 DR:** Simulacrum sa stretlo s družinou, prikázalo démonom odísť a ponúklo pomoc pri hľadaní Uriasa výmenou za získanie Drápu Revenancera. Družine poskytlo Sorikina ako pomoc pri orientácii a určilo dvojdňovú lehotu na cestu do hostinca U Chechtajúceho démona. (027)
+- **Eleint 25th, 1499 DR:** Simulacrum sa stretlo s družinou, prikázalo démonom odísť a ponúklo pomoc pri hľadaní Uriasa výmenou za získanie Drápu Revenancera. Družine poskytlo Sorikina ako pomoc pri orientácii a určilo dvojdňovú lehotu na cestu do hostinca U Brechajúceho démona. (027)
 
 ## Vzťahy
 

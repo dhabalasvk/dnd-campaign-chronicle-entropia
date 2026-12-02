@@ -35,7 +35,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | npc-010 | [Vajra Safahr](npc/npc-010-vajra-safahr.md) | major | živá | Majsterka Čiernoprútovej veže, nositeľka Čierneho prúta |
 | npc-014 | [Elminster](npc/npc-014-elminster.md) | major | živý | Ochranca Hlbiny, spojenec družiny |
 | npc-015 | [Laeral Striebroruká](npc/npc-015-laeral-striebroruka.md) | major | živá | Vládkyňa Hlbiny |
-| npc-016 | [Ulkoria Kameňodreň](npc/npc-016-ulkoria-kamenodren.md) | important | živá | Šéfka Bedlivého rádu, Gorimova príbuzná |
+| npc-016 | [Ulkoria Kameňodreň](npc/npc-016-ulkoria-kamenodren.md) | important | živá | Šéfka Bdelého rádu, Gorimova príbuzná |
 | npc-018 | [Durnan](npc/npc-018-durnan.md) | important | živý | Majiteľ Zívajúceho portálu, zástupca Červených šatiek |
 | npc-020 | [Methrammar Aerasumeus](npc/npc-020-methrammar-aerasumeus.md) | minor | mŕtvy | Laeralin synovec, psionik |
 | npc-032 | [Kansaldi Ohnivé oko](npc/npc-032-billeas.md) | minor | živý | Člen Šedých rúk, bojoval po boku družiny |
@@ -95,11 +95,11 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | npc-048 | [Ľadopád](npc/npc-048-ladopad.md) | minor | neznámy | Démonický drak pod citadelou |
 | npc-049 | [Neznáma elfská kňažka](npc/npc-049-nezname-elfske-knazstvo.md) | minor | mŕtva | Zmrzačená elfská kňažka v mučiarni |
 
-### Hostinec Brechajúci démon
+### Hostinec U Brechajúceho démona
 
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
-| npc-039 | [Krásavec Tok](npc/npc-039-krasavec-tok.md) | important | živý | Hostinský Brechajúceho démona |
+| npc-039 | [Krásavec Tok](npc/npc-039-krasavec-tok.md) | important | živý | Hostinský U Brechajúceho démona |
 | npc-041 | [Hendrik](npc/npc-041-hendrik.md) | minor | mŕtvy | Vodca dobrodruhov z Baldurovej brány |
 | npc-042 | [Haruman](npc/npc-042-haruman.md) | important | neznámy | Vodca výpravy z Avernu |
 | npc-043 | [Ruago Alendar](npc/npc-043-ruago-alendar.md) | important | mŕtvy | Drow, vodca skupiny z Podtemna |
@@ -169,8 +169,8 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | [Durnan](npc/npc-018-durnan.md) | npc-018 | Vedenie a obrana Hlbiny |
 | [Elminster](npc/npc-014-elminster.md) | npc-014 | Vedenie a obrana Hlbiny |
 | [Halaster](npc/npc-069-halaster.md) | npc-069 | Halaster a jeho sústava |
-| [Haruman](npc/npc-042-haruman.md) | npc-042 | Hostinec Brechajúci démon a Averno |
-| [Hendrik](npc/npc-041-hendrik.md) | npc-041 | Hostinec Brechajúci démon a Averno |
+| [Haruman](npc/npc-042-haruman.md) | npc-042 | Hostinec U Brechajúceho démona |
+| [Hendrik](npc/npc-041-hendrik.md) | npc-041 | Hostinec U Brechajúceho démona |
 | [Illina Draslen](npc/npc-029-illina-draslen.md) | npc-029 | Entropia a Illithidi |
 | [Kansaldi Ohnivé oko](npc/npc-032-billeas.md) | npc-032 | Vedenie a obrana Hlbiny |
 | [Kara](npc/npc-061-kara.md) | npc-061 | Staré záhady a jednorazové postavy |
@@ -182,7 +182,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | [Korith Isken](npc/npc-005-korith-isken.md) | npc-005 | Staré záhady a jednorazové postavy |
 | [Kragan](npc/npc-006-kragan.md) | npc-006 | Staré záhady a jednorazové postavy |
 | [Kraken](npc/npc-028-kraken.md) | npc-028 | Staré záhady a jednorazové postavy |
-| [Krásavec Tok](npc/npc-039-krasavec-tok.md) | npc-039 | Hostinec Brechajúci démon a Averno |
+| [Krásavec Tok](npc/npc-039-krasavec-tok.md) | npc-039 | Hostinec U Brechajúceho démona |
 | [Ľadopád](npc/npc-048-ladopad.md) | npc-048 | Tasha a veža v Háde |
 | [Laeral Striebroruká](npc/npc-015-laeral-striebroruka.md) | npc-015 | Vedenie a obrana Hlbiny |
 | [Liam](npc/npc-008-liam.md) | npc-008 | Obyvatelia a spojenci v meste |
@@ -194,7 +194,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | [Oswaldo Cassalanter](npc/npc-054-oswaldo-cassalanter.md) | npc-054 | Thann, spiklenci a rody |
 | [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | npc-050 | Entropia a Illithidi |
 | [Portia Dzuth](npc/npc-068-portia-dzuth.md) | npc-068 | Spoločníci a spojenci družiny |
-| [Ruago Alendar](npc/npc-043-ruago-alendar.md) | npc-043 | Hostinec Brechajúci démon a Averno |
+| [Ruago Alendar](npc/npc-043-ruago-alendar.md) | npc-043 | Hostinec U Brechajúceho démona |
 | [Samark](npc/npc-017-samark.md) | npc-017 | Staré záhady a jednorazové postavy |
 | [Servilius](npc/npc-070-servilius.md) | npc-070 | Halaster a jeho sústava |
 | [Simulacrum Tashy](npc/npc-037-simulacrum-tashy.md) | npc-037 | Tasha a veža v Háde |

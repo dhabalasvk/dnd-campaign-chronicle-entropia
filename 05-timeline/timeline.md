@@ -19,7 +19,7 @@ Dalšie pohľady na os: [skrátená verzia](timeline-short.md) (len dôležité 
 - [Eleint 24th, 1499 DR – dom sklárskeho majstra a stoky](dates/1499-eleint-24.md)
 - [Eleint 25th, 1499 DR – výprava do Tashinej veže v Háde a dohoda so Simulacrom Tashy](dates/1499-eleint-25.md)
 - [Eleint 26th, 1499 DR – zostup z hôr a pochod k hostincu](dates/1499-eleint-26.md)
-- [Eleint 27th, 1499 DR – cesta k hostincu Brechajúci démon, boj o hostinec a únos kočiara](dates/1499-eleint-27.md)
+- [Eleint 27th, 1499 DR – cesta k hostincu U Brechajúceho démona, boj o hostinec a únos kočiara](dates/1499-eleint-27.md)
 - [Eleint 28th, 1499 DR – Ssazaramovo ultimátum a stretnutie s Mualiom](dates/1499-eleint-28.md)
 - [Eleint 29th, 1499 DR – prenasledovanie linnormami a havária kočiara](dates/1499-eleint-29.md)
 - [Eleint 30th, 1499 DR – prieskum Tashinej citadely](dates/1499-eleint-30.md)

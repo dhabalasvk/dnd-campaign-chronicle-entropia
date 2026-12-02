@@ -26,7 +26,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 - **Laeral Striebroruká:** vládkyňa Hlbiny so sídlom v [Hlbinskom paláci](#hlbinský-palác). Podľa vlastných slov bola pod mentálnym vplyvom Agralaka; družina ju v sedení 084 vymanila z mentálneho väzenia.
 - **Vajra Safahr:** majsterka [Čiernoprútovej veže](#čiernoprútova-veža) a nositeľka Čierneho prúta. Podľa Gorimovho zápisu má na starosti aj mágiu a obranu mesta; podliehajú jej [Šedé ruky](#šedé-ruky).
 - **Elminster:** podľa Gorimovho zápisu Ochranca Hlbiny. Zmizol pred návratom družiny (048) a bol väznený Agralakom; oslobodený v sedení 082.
-- **Ulkoria Kameňodreň:** šéfka [Bedlivého rádu strážcov a magikov](#bedlivý-rád-strážcov-a-magikov).
+- **Ulkoria Kameňodreň:** šéfka [Bdelého rádu magikov a strážcov](#bdelý-rád-magikov-a-strážcov).
 - **Corylus Thann:** podľa Kaltena si prisvojil titul Ochrancu Hlbiny (082); podľa Vajry ho Šedé ruky zajali živého (086). Jeho výsluch nie je zaznamenaný.
 - **Rada (106):** Laeral, Elminster, Vajra a siedmi zahalení lordi; totožnosť lordov nie je známa.
 
@@ -84,10 +84,10 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 020 – Kubickou kockou do basy](../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../02-corrected-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md); [Sedenie 086 – Ako zachrániť Kaltena?](../02-corrected-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md)</sub>
 
-### Bedlivý rád strážcov a magikov
+### Bdelý rád magikov a strážcov
 
 - **Stav:** Potvrdené; existencia; časť informácií sprostredkovaná postavami
-- **Popis:** Inštitúcia, v ktorej sa vybavuje povolenie na používanie mágie. Šéfkou je podľa Bronwyn Ulkoria Kameňodreň, ktorá Gorimovi povolenie udelila. Bronwyn v sedení 049 oznámila, že Patrina prevzala titul Čierneho prúta; jej vzťah k vedeniu Bedlivého rádu a prípadné odvolanie Ulkorie nie sú potvrdené. Ulkoria sa v sedeniach 062–063 a 106 objavuje ako šéfka.
+- **Popis:** Inštitúcia, v ktorej sa vybavuje povolenie na používanie mágie. Šéfkou je podľa Bronwyn Ulkoria Kameňodreň, ktorá Gorimovi povolenie udelila. Bronwyn v sedení 049 oznámila, že Patrina prevzala titul Čierneho prúta; jej vzťah k vedeniu Bdelého rádu a prípadné odvolanie Ulkorie nie sú potvrdené. Ulkoria sa v sedeniach 062–063 a 106 objavuje ako šéfka.
 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 088 – Elminsterova rada](../02-corrected-sessions/088-08.10.2023-Elminsterova_rada.md)</sub>
 
@@ -195,13 +195,26 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 - **Stav:** Potvrdené
 - **Popis:** krčma dobrodruhov s otvorom do Podhoria; majiteľ Durnan ju podľa Gorima prevádzkuje dvesto rokov (007).
 
-  <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md)
+  <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
+
+### Zlomený drevec
+
+- **Stav:** Potvrdené
+- **Popis:** hostinec, v ktorom sa družina ubytovala po príchode (005). Dá sa tu nájsť dobrá spoločnosť pre dobrodružné typy. Keďže sa nachádza vo vychytenej vilovej štvrti, tak ubytovanie tu nachádzajú prevažne úspešní dobrodruhovia. Interiér svojim výzorom úspešne napodobňuje hrubý vzhľad opevnených hostincov na okrajoch divočiny, bez rizika vpádu goblinov, orkov, alebo iných nepríjemností. Rovnako ako doterných zvedavcov, pretože miestne drsné typy si potrpia na svoj pokoj.
+
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
+
+### U červenookej sovy
+
+- **Stav:** Potvrdené
+- **Popis:** Súčasne pohodlné, nezaujímavé a priateľské miesto, kde sa stretávajú obyvatelia z okolia. Ľudia hneď od dverí zdravia priateľov cez celý lokál, jedlo a pitie je príjemné (aj keď nie úžasné), a cudzinci si môžu v pokoji posedieť pri jednom, alebo dvoch korbeloch. Jedlo je silne korenené. Neusporiadaná stará drevená budova vyzerá, akoby každú chvíľu mala spadnúť do ulice, ale tak už vyzerá 40 rokov, ako vás halasne presvedčovali miestny patróni. (007–011).
+
+  <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
 ### Ostatné hostince, krčmy a výčapy
 
 - **Stav:** Potvrdené
-- **Zlomený drevec:** hostinec, v ktorom sa družina ubytovala po príchode (005).
-- **U červenookej sovy, Gunárova taverna, Veľký opilec:** hostince, v ktorých sa družina ubytovala alebo rozprávala (007–011).
+- **Gunárova taverna, Veľký opilec:** hostince, v ktorých sa družina ubytovala alebo rozprávala (007–011).
 - **U Trollej lebky:** zanedbaná zatĺkaná budova s tavernou (062); podľa Tristanovej spomienky kedysi patrila Ulkorii a neskôr Lifovi. Dejisko porady (063).
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 062 – Nočná prechádzka do Trollej lebky](../02-corrected-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [Sedenie 063 – Porada v Trollej lebke](../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)</sub>
@@ -269,9 +282,29 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ## Kráčajúce sochy
 
 ### Ctihodný rytier
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Grif
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Jastrabí muž
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Lapač bohov
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Sahuagin pokorný
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Veľký opilec
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Zasnená dáma
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
