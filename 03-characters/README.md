@@ -48,11 +48,11 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | npc-002 | [Bronwyn](npc/npc-002-bronwyn.md) | important | nezvestná | Trpaslíčia kontakt družiny, zmluva s Asmodeom |
 | npc-003 | [Uriam](npc/npc-003-uriam.md) | important | živý | Uriasov syn, sprievodca družiny v Hlbine |
 | npc-008 | [Liam](npc/npc-008-liam.md) | minor | mŕtvy | Učeň Čiernoprútovej veže zabitý pri útoku |
-| npc-009 | [Dell Draslen](npc/npc-009-dell-draslen.md) | minor | neznámy | Syn sklárskeho majstra a Illiny Draslen |
+| npc-009 | [Dell Draslen](npc/npc-009-dell-draslen.md) | minor | neznámy | Syn Deliusa Draslena a Illiny Draslen |
 | npc-012 | [Alathene Mesačný svit](npc/npc-012-alathene-mesacny-svit.md) | major | živá | Pani Vily mesačný svit, spojenkyňa družiny |
 | npc-019 | [Stefen](npc/npc-019-stefen.md) | minor | neznámy | Návštevník Zívajúceho portálu s informáciami |
 | npc-026 | [Draven](npc/npc-026-draven.md) | minor | živý | Alchymista, Bronwynin priateľ |
-| npc-027 | [Dellov otec (meno neznáme)](npc/npc-027-dellov-otec.md) | minor | mŕtvy | Hlava cechu sklárov zabitá Kaltenom |
+| npc-027 | [Delius Draslen](npc/npc-027-delius-draslen.md) | minor | mŕtvy | Hlava cechu sklárov zabitá Kaltenom |
 | npc-056 | [Diana](npc/npc-056-diana.md) | minor | mŕtva | Služobnica Selune, skúšky v mesačnom labyrinte |
 | npc-057 | [Naneatha Suaril](npc/npc-057-naneatha-suaril.md) | important | živá | Predstavená Domu mesiaca |
 
@@ -162,7 +162,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | [Corylus Thann](npc/npc-051-corylus-thann.md) | npc-051 | Entropia a Illithidi |
 | [Čiernonoc](npc/npc-047-ciernonoc.md) | npc-047 | Tasha a veža v Háde |
 | [Dell Draslen](npc/npc-009-dell-draslen.md) | npc-009 | Obyvatelia a spojenci v meste |
-| [Dellov otec (meno neznáme)](npc/npc-027-dellov-otec.md) | npc-027 | Obyvatelia a spojenci v meste |
+| [Delius Draslen](npc/npc-027-delius-draslen.md) | npc-027 | Obyvatelia a spojenci v meste |
 | [Diana](npc/npc-056-diana.md) | npc-056 | Obyvatelia a spojenci v meste |
 | [Dragomir Silmar](npc/npc-060-dragomir-silmar.md) | npc-060 | Vedenie a obrana Hlbiny |
 | [Draven](npc/npc-026-draven.md) | npc-026 | Obyvatelia a spojenci v meste |

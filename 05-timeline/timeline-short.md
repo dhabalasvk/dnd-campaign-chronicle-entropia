@@ -42,7 +42,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 
 ## [Eleint 24th, 1499 DR](dates/1499-eleint-24.md) – dom sklárskeho majstra, stoky a rozhodnutie ísť do Hádu
 
-- Pri večeri u **Dellových** rodičov napadol družinu **Dellov** otec, hlava cechu sklárov, so služobníkmi. Dom bol plný posadnutých a deformovaných bytostí z prázdnoty. V brnení bojovala **Beatry**, ktorú družina omráčila. (013–014)
+- Pri večeri u **Dellových** rodičov napadol družinu **Delius Draslen**, Dellov otec a hlava cechu sklárov, so služobníkmi. Dom bol plný posadnutých a deformovaných bytostí z prázdnoty. V brnení bojovala **Beatry**, ktorú družina omráčila. (013–014)
 - Stopy viedli do stôk. Pri oltári vyvolala družina **Krakena**, ktorý jej povedal, že v podzemí vypukol konflikt medzi skupinami (jeho tvrdenie). Družina odniesla strieborný roh a iounský kameň, utekala pred chuulmi a zmutovanými humanoidmi. (015–016)
 - V jaskyni našla Illithidov, lady **Illinu Draslen** a väzňov čakajúcich na premenu. **Gorim** usúdil, že za premenami stojí prastarý Illithid pri zelenej vode. (017)
 - Shadar-kai **Lorinth** tvrdil, že slaadi a Illithidi slúžia **Agralakovi** a že ho proti nim poveril tajomný zadávateľ. Potom družinu zatkli Šedé ruky. (018)

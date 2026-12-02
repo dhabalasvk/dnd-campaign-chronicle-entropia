@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Skupina:** Služobníci Entropie
 - **Stav:** väznená (sprostredkovane)
-- **Rola:** Nekromantka, manželka sklárskeho cechmajstra
+- **Rola:** Nekromantka, manželka Deliusa Draslena
 - **Iné mená:** Lady Illina
 - **Prvý výskyt:** Sedenie 017
 
@@ -30,7 +30,7 @@ Manželka sklárskeho cechmajstra. Podľa Gorimovho pozorovania zjavne ovládala
 
 ## Vzťahy
 
-- **Dellov otec (meno neznáme):** Jeho manželka. Bol hlavou cechu sklárov a zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
+- **Delius Draslen:** Jej manžel, hlava cechu sklárov; zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
 - **Cech sklárov:** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
 - **[Dell Draslen](npc-009-dell-draslen.md):** jej syn.

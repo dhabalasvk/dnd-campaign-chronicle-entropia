@@ -27,7 +27,7 @@ Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okol
 ## Vzťahy
 
 - **[Illina Draslen](npc-029-illina-draslen.md):** matka.
-- **[Dellov otec (meno neznáme)](npc-027-dellov-otec.md):** otec.
+- **[Delius Draslen](npc-027-delius-draslen.md):** otec.
 
 ## Postoj k družine
 
