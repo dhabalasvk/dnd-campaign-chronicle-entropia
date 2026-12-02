@@ -50,6 +50,14 @@
       "file": "npc/astris.webp",
       "alt": "Astris Všetečná"
     },
+    "corylus-thann": {
+      "file": "npc/corylus-thann.webp",
+      "alt": "Corylus Thann"
+    },
+    "dell-draslen": {
+      "file": "npc/dell-draslen.webp",
+      "alt": "Dell Draslen"
+    },
     "durnan": {
       "file": "npc/durnan.webp",
       "alt": "Durnan"
@@ -69,6 +77,14 @@
     "halaster-blackcloak": {
       "file": "npc/halaster-blackcloak.webp",
       "alt": "Halaster Čiernoplášť"
+    },
+    "illyna-draslen": {
+      "file": "npc/illyna-draslen.webp",
+      "alt": "Illyna Draslen"
+    },
+    "kasvin-ciernoruky": {
+      "file": "npc/kasvin-ciernoruky.webp",
+      "alt": "Kasvin Čiernoruký"
     },
     "keptolo": {
       "file": "npc/keptolo.webp",
@@ -90,6 +106,10 @@
       "file": "npc/laeral-silverhand.webp",
       "alt": "Laeral Striebroruká"
     },
+    "lorinth": {
+      "file": "npc/lorinth.webp",
+      "alt": "Lorinth"
+    },
     "methrammar-aerasumeus": {
       "file": "npc/methrammar-aerasumeus.webp",
       "alt": "Methrammar Aerasumeus"
@@ -109,6 +129,10 @@
     "tasha": {
       "file": "npc/tasha.webp",
       "alt": "Tasha"
+    },
+    "trillas": {
+      "file": "npc/trillas.webp",
+      "alt": "Trillas"
     },
     "ulkoria-stonemarrow": {
       "file": "npc/ulkoria-stonemarrow.webp",
@@ -186,6 +210,10 @@
       "file": "halaster-statue.webp",
       "alt": "Halasterova socha"
     },
+    "chained-keptolo": {
+      "file": "chained-keptolo.webp",
+      "alt": "Uväznený kostlivec"
+    },
     "matrix-halaster-statue": {
       "file": "matrix-halaster-statue.webp",
       "alt": "Socha Halastera pri jazierku"
@@ -231,6 +259,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Jaskyňa so svetielkujúcim machom"
+    },
+    {
+      "page": "02-corrected-sessions/071-*.md",
+      "image": "chained-keptolo",
+      "where": "after-text:Bol to kostlivec.",
+      "size": "medium",
+      "align": "center",
+      "caption": "Spútaný kostlivec"
     },
     {
       "page": "02-corrected-sessions/103-*.md",
@@ -347,6 +383,14 @@
       "caption": "Pravá podoba Alathene Mesačný svit"
     },
     {
+      "page": "03-characters/npc/npc-012-*.md",
+      "image": "trillas",
+      "where": "after-text:Jej komorníkom je Trillas.",
+      "size": "small",
+      "align": "center",
+      "caption": "Komorník Trillas"
+    },
+    {
       "page": "03-characters/npc/npc-059-*.md",
       "image": "arasta-davidovich",
       "where": "portrait"
@@ -365,6 +409,16 @@
       "caption": "Astrisin vílí drak Jaxl"
     },
     {
+      "page": "03-characters/npc/npc-051-*.md",
+      "image": "corylus-thann",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-009-*.md",
+      "image": "dell-draslen",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-018-*.md",
       "image": "durnan",
       "where": "portrait"
@@ -377,6 +431,16 @@
     {
       "page": "03-characters/npc/npc-069-*.md",
       "image": "halaster-blackcloak",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-029-*.md",
+      "image": "illyna-draslen",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-021-*.md",
+      "image": "kasvin-ciernoruky",
       "where": "portrait"
     },
     {
@@ -402,6 +466,11 @@
     {
       "page": "03-characters/npc/npc-015-*.md",
       "image": "laeral-silverhand",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-030-*.md",
+      "image": "lorinth",
       "where": "portrait"
     },
     {

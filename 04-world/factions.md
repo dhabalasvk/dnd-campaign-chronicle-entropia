@@ -1,6 +1,6 @@
 # Skupiny mimo Hlbiny
 
-Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej Hlbine (Šedé ruky, Zlodejský cech, Červené šatky, Bdelý rád, cechy, Temný úsvit, Tieňové dýky) sú v [hlbina.md](hlbina.md#skupiny-v-meste). Podozrenie družiny na príslušnosť niekoho ku skupine nie je dôkazom členstva.
+Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej Hlbine (Šedé ruky, Zlodejský cech, Červené šatky, Bdelý rád, cechy, Temný úsvit) sú v [hlbina.md](hlbina.md#skupiny-v-meste). Podozrenie družiny na príslušnosť niekoho ku skupine nie je dôkazom členstva.
 
 ## Pôvodné a neznáme skupiny
 

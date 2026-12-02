@@ -15,6 +15,8 @@ Podľa informácií oznámených na porade v Marpenoth 7th, 1499 DR Alathene, Se
 
 V sedení 060 Gorim na okamih prehliadol ilúziu stareny a cez jej obraz uvidel rozpadávajúce sa telo niečoho, čo malo byť už dlho po smrti. Povaha tela ani jeho skutočná podoba nie sú známe; ide o Gorimovo pozorovanie. (060)
 
+Jej komorníkom je Trillas.
+
 ## Čo vieme
 
 - Dav ju obviňoval z paktovania sa so zlom, no Gorim nezaznamenal žiadne konkrétne dôkazy ani podrobnosti obvinenia. Samotné obvinenie preto nie je potvrdením jej konania.

@@ -13,7 +13,9 @@ V Marpenoth 7th, 1499 DR spolu s Elminsterom a Ulkoriou pracovala na Mythale, kt
 
 ## Opis
 
-Gorim si všimol tmavú farbu jej pokožky. Ďalšie fyzické detaily v zápise nie sú uvedené.
+Pochádza z Tethyru. Bola to nadaná kúzelníčka, ktorá prišla do Čiernoprútovej veže študovať cudziu mágiu avšak zamilovala sa do vtedajšieho Čierneho prútu Samarka, ktorý jej lásku opätoval a vybral si ju za svojho nástupcu. Samark bol však zavraždený Khondarom Naomalom, vodcom Bdelého rádu magikov a strážcov v Hlbine. Následne uniesol Vajru a mučil ju, aby z nej dostal tajomstvá palice Čierného prútu. Nakoniec prelomil ochrany Čiernoprútovej veže, zvrhol Lordov Hlbiny a nastolil vládu mágov. Vajru sa však podarilo oslobodiť a tá vyvolala spektrálnych psov Čierneho lovu, ktorý nakoniec Khondara roztrhali.
+
+Od tohto okamihu je oficiálnym Čiernym prútom, aj keď jej nízky vek (36 rokov) je stále tŕňom v oku mnohým mágom v Hlbine na čele s Otvoreným lordom Laeral Striebrorukou.
 
 ## Čo vieme
 

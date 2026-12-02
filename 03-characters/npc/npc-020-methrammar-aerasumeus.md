@@ -13,7 +13,9 @@ Zomrel Marpenoth 5th, 1499 DR pred prijímacou sieňou Hlbinského paláca na n�
 
 ## Opis
 
-Synovec Laeral Striebrorukej, muž s mnohými titulmi a podľa Gorimovho zápisu údajne jeden z najlepších bojovníkov Faerûnu. Je jedným z najsilnejších psionikov na kontinente, ako vyplynulo z rozhovoru po súboji.
+Je to syn Alustriel Striebrorukej, pán Striebroluny a Striebornej hranice, a teda synovec Laeral Striebrorukej. Podľa mnohých sa jedná o jedného z najlepších šermiarov, aký kedy chodili po Faerûne a nachádza sa v takej spoločnosti ako sú napríklad Harmel Artru, Loaros Hammarandar, Ember Tsartaera, Skoam Marlgrask, alebo Drizzt Do'Urden.
+
+Je tiež jedným z najsilnejších psionikov na kontinente, ako vyplynulo z rozhovoru po súboji.
 
 ## Čo vieme
 

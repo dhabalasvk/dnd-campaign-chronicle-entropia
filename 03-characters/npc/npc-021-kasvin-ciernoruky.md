@@ -13,6 +13,8 @@ Mŕtvy; telo našla družina v sklade Tajuplných tajomstiev.
 
 ## Opis
 
+Dlhoročný majiteľ presláveného Hlbinského obchodu s magickými predmetmi (známejšieho ako Čarodejné drobnosti z Baldurovej brány) Tajuplné tajomstvá. Svoju prezývku dostal podľa čiernych rúk od vyhne, alebo rôznych materiálov s ktorými pracoval.
+
 Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafúknuté; všetky telesné otvory mal zapchaté.
 
 ## Čo vieme

@@ -131,16 +131,10 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Temný úsvit
 
 - **Stav:** Tvrdenie; opísala ju Vajra
-- **Popis:** Podľa Vajry skupina shadar-kai uctievajúcich Shar, ktorá ju ukrývala v stokách; Vajra im nedôveruje a obáva sa, že plánujú privolať avatara Shar. Družina sa s nimi priamo nestretla.
+- **Vedenie:** Lorinth
+- **Popis:** Skupina shadar-kai uctievajúcich Shar, ukrývajúci sa v stokách; Vajra im nedôveruje a obáva sa, že plánujú privolať avatara Shar. Podľa Xanathara s nimi bojovali jeho ľudia v stokách o územie (078). Ich jednotlivé bunky sa navzájom nepoznajú, aby nemohli zradiť druhov a správy si odovzdávajú typicky prostredníctvom mŕtvych schránok.
 
-  <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)</sub>
-
-### Tieňové dýky
-
-- **Stav:** Tvrdenie; uvádza ich Xanathar
-- **Popis:** Uctievači Shar, s ktorými podľa Xanathara bojovali jeho ľudia v stokách o územie (078). Rozsah skupiny ani vedenie nie sú známe.
-
-  <sub>Zdroj: [Sedenie 078 – Xanatharove machinácie](../02-corrected-sessions/078-05.06.2023-Xanatharove_machinacie.md)</sub>
+  <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [Sedenie 078 – Xanatharove machinácie](../02-corrected-sessions/078-05.06.2023-Xanatharove_machinacie.md)</sub>
 
 ## Miesta v meste
 
@@ -251,7 +245,8 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Tajuplné tajomstvá
 
 - **Stav:** Potvrdené; osud majiteľa a obchodu neznámy
-- **Popis:** Podľa sprostredkovaných informácií sa obchod magicky presúva. Družina ho našla v sedení 009 podľa magickej stopy: prázdne vitríny, krv, šípky z pasce a zavraždený gnóm, ktorého Zaryx označil za majiteľa Kasvina Čiernorukého. Z jeho tela sa vynoril démon, ktorého družina porazila (010). Pozri [Prepadnutie Tajuplných tajomstiev](../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md).
+- **Vedenie:** Kasvin Čiernoruký
+- **Popis:** Preslávený Hlbinský obchod s magickými predmetmi. Špecialita tohto obchodu bolo to, že sa magicky premiestňoval po Hlbine a bolo veľmi obtiažne ho nájsť, pretože akoby odpudzoval svojich potenciálnych zákazníkov. O to viac dobrodruhov sa ho snažilo nájsť a nechať si vyrobiť magické predmety od Kasvina. Družina ho našla v sedení 009 podľa magickej stopy: prázdne vitríny, krv, šípky z pasce a zavraždený gnóm, ktorého Zaryx označil za majiteľa Kasvina Čiernorukého. Z jeho tela sa vynoril démon, ktorého družina porazila (010). Pozri [Prepadnutie Tajuplných tajomstiev](../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md).
 
   <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)</sub>
 
