@@ -6,6 +6,30 @@
       "file": "item/blackstaff.webp",
       "alt": "Čierny prút"
     },
+    "myth-eithne": {
+      "file": "location/myth-eithne.webp",
+      "alt": "Myth Eithne"
+    },
+    "bone-behemoth": {
+      "file": "monster/bone-behemoth.webp",
+      "alt": "Kostený behemoth"
+    },
+    "halaster-fish": {
+      "file": "monster/halaster-fish.webp",
+      "alt": "Zmutovaná ryba"
+    },
+    "hollow-knight": {
+      "file": "monster/hollow-knight.webp",
+      "alt": "Medzihviezdny bojovník"
+    },
+    "umbraxakar": {
+      "file": "monster/umbraxakar.webp",
+      "alt": "Umbraxakar"
+    },
+    "vorvolaka": {
+      "file": "monster/vorvolaka.webp",
+      "alt": "Vorvolaka"
+    },
     "agralak": {
       "file": "npc/agralak.webp",
       "alt": "Agralak"
@@ -58,6 +82,10 @@
       "file": "npc/kiaransalee.webp",
       "alt": "Kiaransalee"
     },
+    "korith-isken": {
+      "file": "npc/korith-isken.webp",
+      "alt": "Korith Isken"
+    },
     "laeral-silverhand": {
       "file": "npc/laeral-silverhand.webp",
       "alt": "Laeral Striebroruká"
@@ -97,22 +125,6 @@
     "zariel": {
       "file": "npc/zariel.webp",
       "alt": "Zariel"
-    },
-    "bone-behemoth": {
-      "file": "monster/bone-behemoth.webp",
-      "alt": "Kostený behemoth"
-    },
-    "halaster-fish": {
-      "file": "monster/halaster-fish.webp",
-      "alt": "Zmutovaná ryba"
-    },
-    "umbraxakar": {
-      "file": "monster/umbraxakar.webp",
-      "alt": "Umbraxakar"
-    },
-    "vorvolaka": {
-      "file": "monster/vorvolaka.webp",
-      "alt": "Vorvolaka"
     },
     "god-catcher": {
       "file": "waterdeep/god-catcher.webp",
@@ -188,6 +200,30 @@
     }
   },
   "places": [
+    {
+      "page": "02-corrected-sessions/001-*.md",
+      "image": "hollow-knight",
+      "where": "after-text:Žiaľ, nepredvídateľná teleportačná",
+      "size": "medium",
+      "align": "center",
+      "caption": "Medzihviezdny bojovník"
+    },
+    {
+      "page": "02-corrected-sessions/002-*.md",
+      "image": "myth-eithne",
+      "where": "after-text:Keď sme prišli k bráne",
+      "size": "large",
+      "align": "center",
+      "caption": "Magický pokoj v Myth Eithné"
+    },
+    {
+      "page": "02-corrected-sessions/002-*.md",
+      "image": "korith-isken",
+      "where": "after-text:Oblečený v plátovej zbroji",
+      "size": "medium",
+      "align": "center",
+      "caption": "Korith Isken"
+    },
     {
       "page": "02-corrected-sessions/066-*.md",
       "image": "marid-cave",
@@ -356,6 +392,11 @@
     {
       "page": "03-characters/npc/npc-065-*.md",
       "image": "kiaransalee",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-005-*.md",
+      "image": "korith-isken",
       "where": "portrait"
     },
     {
