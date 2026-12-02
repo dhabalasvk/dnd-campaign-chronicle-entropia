@@ -1,0 +1,35 @@
+# Delius Draslen
+
+- **ID:** npc-027
+- **Kategória:** minor
+- **Skupina:** Obyvatelia a spojenci v meste
+- **Stav:** mŕtvy
+- **Rola:** Hlava cechu sklárov zabitá Kaltenom
+- **Prvý výskyt:** Sedenie 013
+
+## Súhrn
+
+Hlava cechu sklárov a otec Della Draslena; posledný známy stav je mŕtvy. (013)
+
+## Čo vieme
+
+- Rozsah jeho vplyvu v cechu ani účasť ďalších členov cechu na útoku proti družine nie sú potvrdené. (013)
+
+## Priebeh
+
+- **Eleint 24th, 1499 DR:** Hostil družinu na večeri vo svojom dome. Počas večere dal družinu spútať a zaútočil na ňu spolu so služobníkmi. Vyhlásil, že sa už nebude pliesť jeho panej do cesty. Kalten ho počas následného boja zabil. (013)
+
+## Vzťahy
+
+- **[Dell Draslen](npc-009-dell-draslen.md):** syn.
+- **[Illina Draslen](npc-029-illina-draslen.md):** manželka.
+
+## Postoj k družine
+
+**Nepriateľský** – Osobne dal družinu spútať a zaútočil na ňu. (013)
+
+## Otvorené otázky
+
+- Kto bola jeho „pani“ a čo bolo dôvodom útoku? Súvisiace pátranie: [thread-011](../../06-campaign/threads/thread-011-unik-z-domu-dellovych-rodicov.md).
+
+  <sub>Zdroj: [Sedenie 013 – Prekvapenie pri večeri](../../02-corrected-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)</sub>

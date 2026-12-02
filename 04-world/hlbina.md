@@ -115,7 +115,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Cech sklárov
 
 - **Stav:** Potvrdené; existencia; rozsah činnosti neznámy
-- **Popis:** Dellov otec je jeho hlavou. Dom sklárskeho majstra ukrýval vstup do stôk a posadnuté bytosti (013–014).
+- **Popis:** [Delius Draslen](../03-characters/npc/npc-027-delius-draslen.md) je hlavou cechu. Dom sklárskeho majstra ukrýval vstup do stôk a posadnuté bytosti (013–014).
 
   <sub>Zdroj: [Sedenie 013 – Prekvapenie pri večeri](../02-corrected-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)</sub>
 

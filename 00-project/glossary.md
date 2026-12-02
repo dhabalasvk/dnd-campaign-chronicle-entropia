@@ -8,6 +8,7 @@ Kanonické tvary mien, názvov a predmetov, ktoré sa opakujú v kronike. Zázna
 |---|---|---|
 | Iggwilv | Iggwylv, Iggwilw | Súbor `npc-025-tasha-iggwylv.md` sa nepremenúva (stabilný odkaz). V sedeniach sa vyskytujú obe podoby. |
 | Dell Draslen | Del | Nesprávna skrátená podoba v starších záznamoch; zdrojové sedenia si ponechávajú pôvodný zápis. |
+| Delius Draslen | | Otec Della a sklársky cechmajster; meno potvrdil používateľ. V opravených sedeniach zostáva pôvodné označenie postavy. |
 | Asperius | | V sedení 010 sa esencia predstavila ako Xanarius; po vypití krvi démona sa v sedení 047 prebudila ako Asperius. V záznamoch 03–06 sa používa kanonické meno Asperius. |
 | Adimus | Admus | „Admus“ je preklep v názve súboru sedenia 024; text sedenia používa Adimus. Zdrojové názvy súborov zostávajú nezmenené. |
 | Aštarot | Astarot | „Astarot“ je len v názvoch súborov sedení (bez diakritiky). |
