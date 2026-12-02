@@ -76,6 +76,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 |---|---|---|---|---|
 | npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka sklárskeho cechmajstra |
 | npc-031 | [Agralak](npc/npc-031-agralak.md) | major | porazený | Illithid, hlavný nepriateľ v hrade |
+| npc-045 | [Chronepsis](npc/npc-045-chronepsis.md) | major | neznámy | Greatwyrm, ničiteľ v službách Entropie |
 | npc-050 | [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | important | neznáma | Veliteľka Šedých rúk; prevzala titul Čierneho prúta |
 | npc-051 | [Corylus Thann](npc/npc-051-corylus-thann.md) | major | zajatý | Hlavný protivník v Hlbine; zajatý Šedými rukami |
 
@@ -156,6 +157,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | [Beatry](npc/npc-004-beatry.md) | npc-004 | Thann, spiklenci a rody |
 | [Bronwyn](npc/npc-002-bronwyn.md) | npc-002 | Obyvatelia a spojenci v meste |
 | [Caladorn Cassalanter](npc/npc-055-caladorn-cassalanter.md) | npc-055 | Thann, spiklenci a rody |
+| [Chronepsis](npc/npc-045-chronepsis.md) | npc-045 | Služobníci Entropie |
 | [Corellon Larethian](npc/npc-007-corellon-larethian.md) | npc-007 | Božstvá a vyššie mocnosti |
 | [Corylus Thann](npc/npc-051-corylus-thann.md) | npc-051 | Entropia a Illithidi |
 | [Čiernonoc](npc/npc-047-ciernonoc.md) | npc-047 | Tasha a veža v Háde |
