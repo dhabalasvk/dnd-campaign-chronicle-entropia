@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Skupina:** Obyvatelia a spojenci v meste
 - **Stav:** neznámy
-- **Rola:** Syn sklárskeho majstra a Illiny Draslen
+- **Rola:** Syn Deliusa Draslena a Illiny Draslen
 - **Prvý výskyt:** Sedenie 003
 
 ## Súhrn
@@ -13,7 +13,6 @@ Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okol
 
 ## Čo vieme
 
-- Uriam ho identifikoval ako Della.
 - Keď ho družina Eleint 20th, 1499 DR opäť stretla pri vstupe do Čiernoprútovej veže, ukázalo sa, že jeho predchádzajúce bezvedomie spôsobila iba reakcia na šok a strach; podľa Gorimovho zápisu mu nikto v skutočnosti neublížil.
 - Nie je známe, kde sa nachádzal počas následného útoku ani čo sa s ním stalo potom. (013)
 

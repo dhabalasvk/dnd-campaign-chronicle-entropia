@@ -74,7 +74,7 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
-| npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka sklárskeho cechmajstra |
+| npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka Deliusa Draslena |
 | npc-031 | [Agralak](npc/npc-031-agralak.md) | major | porazený | Illithid, hlavný nepriateľ v hrade |
 | npc-045 | [Chronepsis](npc/npc-045-chronepsis.md) | major | neznámy | Greatwyrm, ničiteľ v službách Entropie |
 | npc-050 | [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | important | neznáma | Veliteľka Šedých rúk; prevzala titul Čierneho prúta |
@@ -161,8 +161,8 @@ Kategóriu prehodnocuj podľa vývoja kampane (pozri `00-project/format-npc.md`)
 | [Corellon Larethian](npc/npc-007-corellon-larethian.md) | npc-007 | Božstvá a vyššie mocnosti |
 | [Corylus Thann](npc/npc-051-corylus-thann.md) | npc-051 | Entropia a Illithidi |
 | [Čiernonoc](npc/npc-047-ciernonoc.md) | npc-047 | Tasha a veža v Háde |
-| [Dell Draslen](npc/npc-009-dell-draslen.md) | npc-009 | Obyvatelia a spojenci v meste |
 | [Delius Draslen](npc/npc-027-delius-draslen.md) | npc-027 | Obyvatelia a spojenci v meste |
+| [Dell Draslen](npc/npc-009-dell-draslen.md) | npc-009 | Obyvatelia a spojenci v meste |
 | [Diana](npc/npc-056-diana.md) | npc-056 | Obyvatelia a spojenci v meste |
 | [Dragomir Silmar](npc/npc-060-dragomir-silmar.md) | npc-060 | Vedenie a obrana Hlbiny |
 | [Draven](npc/npc-026-draven.md) | npc-026 | Obyvatelia a spojenci v meste |

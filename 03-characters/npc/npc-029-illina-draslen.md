@@ -30,7 +30,7 @@ Manželka Deliusa Draslena. Podľa Gorimovho pozorovania zjavne ovládala čiern
 
 ## Vzťahy
 
-- **Delius Draslen:** Jej manžel, hlava cechu sklárov; zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
+- **[Delius Draslen](npc-027-delius-draslen.md):** Jej manžel, hlava cechu sklárov; zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
 - **Cech sklárov:** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
 - **[Dell Draslen](npc-009-dell-draslen.md):** jej syn.
