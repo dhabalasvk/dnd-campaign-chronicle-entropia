@@ -11,6 +11,10 @@
 
 Podľa Elminstera sa v Marpenoth 7th, 1499 DR Lorinth a jeho Shadar-kai stiahli a prestali pomáhať vedeniu Hlbiny. Ich dôvod, miesto pobytu a ďalší postup nie sú známe.
 
+## Opis
+
+Vodca Shadar-kai pracujúcich v Hlbine.
+
 ## Čo vieme
 
 - Spolu so svojimi druhmi pripravil v tuneloch pascu na slaadov, ktorá podľa jeho slov nevyšla podľa plánu.

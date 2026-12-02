@@ -75,7 +75,6 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Tasha, Iggwilv a Demonomicon | Entropia a Tasha | lore.md | 44-51 | Tvrdenie; informácie od Elminstera, Ľad… |
 | Tashina citadela | Hád | locations.md | 41-48 | Potvrdené; navštívená družinou; poloha … |
 | Temný úsvit | Skupiny v meste | hlbina.md | 131-137 | Tvrdenie; opísala ju Vajra |
-| Tieňové dýky | Skupiny v meste | hlbina.md | 138-144 | Tvrdenie; uvádza ich Xanathar |
 | Tvory a služobníci prázdnoty | Pôvodné a neznáme skupiny | factions.md | 14-21 | Potvrdené; existencia a stretnutia; pôv… |
 | Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 107-115 | Tvrdenie; identifikácie sú Gorimove, Ka… |
 | Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 91-99 | Tvrdenie; identifikácie sú Gorimove |

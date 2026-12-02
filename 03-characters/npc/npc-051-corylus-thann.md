@@ -9,11 +9,13 @@
 
 ## Súhrn
 
+Súčasná hlava starého a zámožného Hlbinského šľachtického rodu, ktorý zbohatol na výrobe a predaji vína a postupne svoje aktivity diverzifikuje. 
+
 Laeral uviedla, že počas jej mentálneho väzenia bol jediným radcom, ktorému dôverovala. (084) V Marpenoth 5th, 1499 DR ho Šedé ruky na čele s Vajrou zajali živého v podzemí pod Hlbinským palácom keď sa snažil zrušiť Agaironov Mythal. (086)
 
 ## Opis
 
-Vzhľad ani ďalšie osobné charakteristiky nie sú známe.
+Corylus zdá sa nedisponuje takými vysokými morálnymi štandardami ako jeho predkovia (spomeňme napr. Danilla Thanna), ale tieto zdá sa nahradila ctižiadostivosť. V každom prípade odvtedy, ako sa za podivných okolností stal hlavou rodu vo veľmi mladom veku (iba týždeň po dovŕšení plnoletosti) stihol rodinné majetky niekoľkonásobne rozmnožiť a z bohatého rodu spravil jeden z najvplyvnejších rodov v Hlbine.
 
 ## Čo vieme
 

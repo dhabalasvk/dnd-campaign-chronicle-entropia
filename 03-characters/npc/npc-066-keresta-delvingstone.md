@@ -11,6 +11,12 @@
 
 V sedení 096 sa Keresta obrátila proti Shar a pomohla družine v boji proti Umbraxakarovi. Po jeho smrti nad ním smútila; keď Kalten použil slnečné svetlo, utiekla zo siene. Jej ďalšie miesto pobytu ani postoj k družine nie sú známe.
 
+## Opis
+
+Keresta je oddaná služobnica Shar, až fanatická a práve preto sa vzoprela jej príkazom. Obávala sa, že jej pani sa ženie do záhuby, preto sa rozhodla chrániť ju aj proti jej vôli s vidinou toho, že nakoniec bude odmenená.
+
+V Vanrakovej skaze získala moc po tom, čo jej pán Vanrak spáchal od zúfalstva samovraždu.
+
 ## Čo vieme
 
 - Zajatý kultista Shar v sedení 093 uviedol, že Keresta Delvingstone vedie skupinu kultistov v Chráme noci. Rozsah jej autority vtedy nebol známy.

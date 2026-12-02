@@ -14,7 +14,11 @@ V Marpenoth 7th, 1499 DR predsedala spolu s Elminsterom a Vajrou porade o obrane
 
 ## Opis
 
-V zápise je označená aj titulom Odhalený lord.
+Nositeľka titulu Odhalený lord.
+
+Narodila sa roku 765 a mala 6 sestier pričom všetky boli slávne čarodejky a boli známe ako Sedem sestier. V mladosti po smrti jej matky bola ona aj so svojimi ďalšími setrami na čas v opatere Elminstra, kým nedosiahnu dospelosť. Vtedy, keď jej sestry „Starého mudrca“ opustili, ona sa rozhodla s ním zostať a stala sa jeho učedníčkou. Už vo svojich 41 rokoch sa stala samozvanou kúzelníčkou/kráľovnou vlastnej ríše a jej meno sa spojilo s mnohými hrdinskými činmi (porazenie Veľkej kabaly lichov v meste Illusk, magický súboj s vlastnou sestrou, ktorá si nárokovala jej kráľovstvo, lásky a straty).
+
+Tri desaťročia viedla vlastnú družinu dobrodruhov, ale nakoniec padla do osídel licha Aumvora Nesmrteľného z ktorých ju zachránil Khelben Arunsun, ktorý ju zo sebou priviedol do Hlbiny a stali sa nerozlučnými. Kolovalo o nich mnoho príbehov podľa ktorých si ju Khelben zotročil, alebo ona jeho, ale oni tieto vždy ignorovali a nevyjadrovala sa k nim ani keď už Khelbena nebolo. Ten jej po sebe zanechal dve deti, dvojčatá (syna (neskôr sa stal prvým Čiernym prútom) a dcéru).
 
 ## Čo vieme
 

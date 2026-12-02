@@ -13,6 +13,12 @@ V Marpenoth 5th, 1499 DR sa zúčastnil večernej porady v Hlbinskom paláci. Od
 
 ## Opis
 
+Majiteľ a prevádzkovateľ Zívajúceho portálu, najpreslávenejšieho podniku v Hlbine a asi aj na celom Mečovom pobreží.
+
+Napriek tomu, že vyzerá ako muž v stredných rokoch, ktorý má najlepšie roky už za sebou, Durnan je chytrý a stále sa vie oháňať mečom, keď je to potrebné. Nerád rozpráva o svojej minulosti a neodhaľuje nič z svojej minulosti dobrodruha.
+
+Svoj slávny meč Grimvault si drží po ruke, zavesený za barom a nebojí sa ho použiť ak je to potrebné.
+
 Podľa Gorimovho zápisu sa z Podhoria vrátil so značným majetkom a krčmu prevádzkuje už dvesto rokov.
 
 ## Čo vieme

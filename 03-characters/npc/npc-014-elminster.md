@@ -13,7 +13,13 @@ V Marpenoth 7th, 1499 DR spolu s Vajrou a Ulkoriou pracoval na stabilizácii Myt
 
 ## Opis
 
-Velemág, ktorého činy sú podľa Gorimovho zápisu známe po celom Faerûne. Podľa informácie zaznamenanej Gorimom zastáva úlohu Ochrancu Hlbiny.
+Velemág a v podstate o najznámejšia osoba na celom Faerûne. Objavuje sa v príbehoch starých stovky rokov ako neúnavných ochranca Ríší. Výzor má starého muža so šedivými vlasmi aj bradou, hrubým hlasom a bodavým pozorným pohľadom a orlím nosom. Často svoj vzhľad menil podľa situácie a čo si od neho vyžadovala, ale zvyčajne nosí obyčajné, aj keď často exotické, oblečenie a neodmysliteľne sa s ním spája Večne dymiaca fajka a červený plášť.
+
+Elminster môže pôsobiť na ľudí rôzne, či už vážne, strašidelne, arogantne, okúzľujúco alebo múdro a dobre naložene. Je to prirodzený herec, ktorý sa dokáže prezentovať tak ako potrebuje alebo ako si vyžaduje situácia. Avšak zväčša iba jeho blízky priatelia a osoby, ktoré ho poznajú veľmi dlho môžu uvidieť skutočnú hĺbku jeho charakteru.
+
+V spánku hlasno chrápe, ale dokáže to magicky potlačiť, keď tým ruší priateľov. Traduje sa o ňom, že je skúsený s ihlou a niťou a tiež, že je zlý jazdec na koni. Tiež sa hovorí, že bol schopný prekonať ochrany Čiernoprútovej veže a teleportovať sa priamo do nej o čom Khelben často hovoril, že nikto iný by toho nebol schopný.
+
+Momentálne zastáva rolu Ochrancu Hlbiny, titul náležiaci veliteľovi Mestskej stráže v Hlbine. Túto rolu na seba vzal aby pomohol Laeral, keďže v minulosti ju vychovával.
 
 ## Čo vieme
 

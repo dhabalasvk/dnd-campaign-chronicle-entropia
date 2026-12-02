@@ -11,6 +11,14 @@
 
 V Marpenoth 7th, 1499 DR spolu s Elminsterom a Vajrou pracovala na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu. Jeho moc sa im zatiaľ nedarilo stabilizovať na dlhšie než niekoľko sekúnd.
 
+## Opis
+
+Arcimág a predstavená Bdelého rádu magikov a strážcov. Svojho času riadila hostinec U Trollej lebky po tom, ako upokojila ducha jeho pôvodného majiteľa poloelfa Lifa (momentálne už poltergeista Lifa). Z neho sa následne na čas stalo zaujímavé spestrenie tohto podniku.
+
+Vlastní štítového strážcu, ktorý sa od nej nikdy nehne a má prezívku „Gargoyl“, kvôli tomu, že jej tvár vyzerá stále ako zmrazená v zachmúrenej grimase.
+
+Pochádza z prastarého trpasličieho klanu, v súčasnosti žijúcemu na ďalekom severe v Ironmasku. Tento klan je známy aj Gorimovi - je to jeden z tých, ktorý žili v Horách Šedých štítov, rovnako ako Gorim v Halagare.
+
 ## Čo vieme
 
 - Podľa vlastných slov mala sliz pod kontrolou a požiadala družinu, aby jej pomohla zničiť ho.
