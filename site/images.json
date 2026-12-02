@@ -10,9 +10,21 @@
       "file": "npc/agralak.webp",
       "alt": "Agralak"
     },
+    "alathene-fake": {
+      "file": "npc/alathene-fake.webp",
+      "alt": "Alathene - maska"
+    },
+    "alathene-true": {
+      "file": "npc/alathene-true.webp",
+      "alt": "Alathene - Pravá podoba"
+    },
     "arasta-davidovich": {
       "file": "npc/arasta-davidovich.webp",
       "alt": "Arasta Davidovich"
+    },
+    "astris": {
+      "file": "npc/astris.webp",
+      "alt": "Astris Všetečná"
     },
     "durnan": {
       "file": "npc/durnan.webp",
@@ -21,6 +33,10 @@
     "elminster-aumar": {
       "file": "npc/elminster-aumar.webp",
       "alt": "Elminster Aumar"
+    },
+    "faerie-dragon": {
+      "file": "npc/faerie-dragon.webp",
+      "alt": "Vílí drak Jaxl"
     },
     "halaster-14": {
       "file": "npc/halaster-14.webp",
@@ -118,6 +134,10 @@
       "file": "waterdeep/honorable-knight.webp",
       "alt": "Ctihodný rytier"
     },
+    "house-of-the-moon": {
+      "file": "waterdeep/house-of-the-moon.webp",
+      "alt": "Dom mesiaca"
+    },
     "lady-dreaming": {
       "file": "waterdeep/lady-dreaming.webp",
       "alt": "Zasnená dáma"
@@ -125,6 +145,10 @@
     "sahuagin-humbled": {
       "file": "waterdeep/sahuagin-humbled.webp",
       "alt": "Sahuagin pokorný"
+    },
+    "trollskull-manor": {
+      "file": "waterdeep/trollskull-manor.webp",
+      "alt": "U Trollej lebky"
     },
     "waterdeep-castle": {
       "file": "waterdeep/waterdeep-castle.webp",
@@ -274,9 +298,35 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-012-*.md",
+      "image": "alathene-fake",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-012-*.md",
+      "image": "alathene-true",
+      "where": "after-text:V sedení 060 Gorim",
+      "size": "medium",
+      "align": "center",
+      "caption": "Pravá podoba Alathene Mesačný svit"
+    },
+    {
       "page": "03-characters/npc/npc-059-*.md",
       "image": "arasta-davidovich",
       "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-024-*.md",
+      "image": "astris",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-024-*.md",
+      "image": "faerie-dragon",
+      "where": "after-text:Elfka, ktorá v Hlbine pôsobí",
+      "size": "medium",
+      "align": "center",
+      "caption": "Astrisin vílí drak Jaxl"
     },
     {
       "page": "03-characters/npc/npc-018-*.md",
@@ -373,6 +423,13 @@
     },
     {
       "page": "04-world/hlbina.md",
+      "image": "house-of-the-moon",
+      "where": "after:Dom mesiaca",
+      "size": "medium",
+      "align": "center"
+    },
+    {
+      "page": "04-world/hlbina.md",
       "image": "great-drunkard",
       "where": "after:Veľký opilec",
       "size": "medium"
@@ -400,6 +457,13 @@
       "image": "lady-dreaming",
       "where": "after:Zasnená dáma",
       "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina.md",
+      "image": "trollskull-manor",
+      "where": "after:U Trollej lebky",
+      "size": "large",
+      "align": "center"
     },
     {
       "page": "04-world/hlbina.md",

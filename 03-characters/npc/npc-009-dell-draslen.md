@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okolnosti nie sú známe.
+Študent Vajry Safahr v Čiernoprútovej veži. Eleint 23rd, 1499 DR pozval družinu na večeru k svojim rodičom; ďalšie okolnosti nie sú známe.
 
 ## Čo vieme
 

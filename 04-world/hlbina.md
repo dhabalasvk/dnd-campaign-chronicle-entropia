@@ -87,7 +87,9 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Bdelý rád magikov a strážcov
 
 - **Stav:** Potvrdené; existencia; časť informácií sprostredkovaná postavami
-- **Popis:** Inštitúcia, v ktorej sa vybavuje povolenie na používanie mágie. Šéfkou je podľa Bronwyn Ulkoria Kameňodreň, ktorá Gorimovi povolenie udelila. Bronwyn v sedení 049 oznámila, že Patrina prevzala titul Čierneho prúta; jej vzťah k vedeniu Bdelého rádu a prípadné odvolanie Ulkorie nie sú potvrdené. Ulkoria sa v sedeniach 062–063 a 106 objavuje ako šéfka.
+- **Vedenie:** Ulkoria Kameňodreň
+- **Popis:** Inštitúcia, v ktorej sa vybavuje povolenie na používanie mágie. Rád vybudoval najväčšiu a najlepšiu magickú univerzitu v meste a od tých čias, každý záujemca musí pri prijatí zložiť sľub, že ak bude Hlbina v ohrození, tak sa zapojí do jej obrany dobrovoľne a bez nároku na odmenu. Od tých čias sú tieto prísahy skôr formálne, keďže Hlbina už dlho nemusela čeliť reálnej hrozbe z vonku, ale ešte zostáva v pamäti, ako sa členovia rádu 100 rokov dozadu postavili besneniu Kráčajúcich sôch, keď sa zbláznili a začali devastovať mesto, keď ich aj veľké množstvo zomrelo, keďže tieto sochy sa ukázali ako veľmi odolné na mágiu.
+- **Vývoj:** Ulkoria Kameňodreň udelila Gorimovi povolenie na používanie mágie. Bronwyn v sedení 049 oznámila, že Patrina prevzala titul Čierneho prúta; jej vzťah k vedeniu Bdelého rádu a prípadné odvolanie Ulkorie nie sú potvrdené. Ulkoria sa v sedeniach 062–063 a 106 objavuje ako šéfka.
 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 088 – Elminsterova rada](../02-corrected-sessions/088-08.10.2023-Elminsterova_rada.md)</sub>
 
@@ -152,8 +154,7 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 ### Hlbinský palác
 
 - **Stav:** Potvrdené
-- **Popis:** Centrum miestnej byrokracie a sídlo Laeral, odlišné od hradu. Síce nie je taký rozľahlý a na prvý pohľad patrný ako Hlbinský hrad na Hlbinskej hore, ale je omnoho lepšie prispôsobený na vládnutie v dobe mieru. Nie je tak opevnený ale o to pohodlnejší a okázalejšie zdobený. Disponuje veľkým množstvom sál, ktoré sú využívané vládnymi predstaviteľmi, cechmajtrami, sľachtou na rôzne zhromaždenia a ceremónie. Taktiež zväčša slúži na jednanie či už s niektorým zo Zahalených lordov, alebo Otvoreným lordom, k čomu pravdepodobne príde v audienčnej sále paláca, v ktorej stojí starobylý, ale skromný trón na ktorý takmer pred 500 rokmi zasadol Agairon a ustanovil vládu v Hlbine takou, aká je teraz, postavená na jednom otvorenom a ostatných zahalených lordoch.
-             Avšak rovnako ako Hlbinský hrad, aj palác je strážený Mestskou strážou a nie Mestskou hliadkou, keďže sa jedná o miesto vlády Hlbiny. Elminstera tam podľa Vajry pozvali a odvtedy ho nikto nevidel (055). V sedení 083 bol v paláci nájdený mŕtvy Methrammar a v prijímacej sieni sedela neidentifikovaná žena na tróne; jej totožnosť nie je známa.
+- **Popis:** Centrum miestnej byrokracie a sídlo Laeral, odlišné od hradu. Síce nie je taký rozľahlý a na prvý pohľad patrný ako Hlbinský hrad na Hlbinskej hore, ale je omnoho lepšie prispôsobený na vládnutie v dobe mieru. Nie je tak opevnený ale o to pohodlnejší a okázalejšie zdobený. Disponuje veľkým množstvom sál, ktoré sú využívané vládnymi predstaviteľmi, cechmajtrami, sľachtou na rôzne zhromaždenia a ceremónie. Taktiež zväčša slúži na jednanie či už s niektorým zo Zahalených lordov, alebo Otvoreným lordom, k čomu pravdepodobne príde v audienčnej sále paláca, v ktorej stojí starobylý, ale skromný trón na ktorý takmer pred 500 rokmi zasadol Agairon a ustanovil vládu v Hlbine takou, aká je teraz, postavená na jednom otvorenom a ostatných zahalených lordoch. Avšak rovnako ako Hlbinský hrad, aj palác je strážený Mestskou strážou a nie Mestskou hliadkou, keďže sa jedná o miesto vlády Hlbiny. Elminstera tam podľa Vajry pozvali a odvtedy ho nikto nevidel (055). V sedení 083 bol v paláci nájdený mŕtvy Methrammar a v prijímacej sieni sedela neidentifikovaná žena na tróne; jej totožnosť nie je známa.
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [Sedenie 083 – Smer palác](../02-corrected-sessions/083-27.07.2023-Smer_palac.md)</sub>
 
@@ -178,21 +179,31 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 087 – Prepadnutie v Kolbišti triumfu](../02-corrected-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)</sub>
 
-### Chrámy a svätyne
+## Chrámy a svätyne
+
+### Dom mesiaca
+
+- **Stav:** Potvrdené
+- **Vedenie:** Predstavená Naneatha Suaril
+- **Popis:** Veľký chrám Selune pri Vile mesačný svit, štyri poschodia, približne 25 metrov, čierny granit s bielym obložením. Kupola hlavnej veže aj menších vežičiek pobitá zlatom a rovnako zlaté sú aj polmesiace, ktorými sú vyzdobené vrcholky týchto veží a vežičiek.<br>Chrám Selune je ako najuctievanejšie božstvo v Hlbine bohatý a vôbec sa tým netají.Z tohto bohatstva vyplýva aj množsto rytierov/paladinov, ktorých si chrám vydržiava (061).
+
+  <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)</sub>
+
+### Ostatné chrámy a svätyne
 
 - **Stav:** Potvrdené
 - **Sieň spravodlivosti:** chrám Tyra; Kalten ho navštívil (005).
 - **Seldarinský chrám:** chrám elfských božstiev; podľa sochy je elf z Myth Eithné Corellon Larethian (009).
 - **Zdroj znalostí:** chrám Oghmy (006).
-- **Dom mesiaca:** veľký chrám Selune pri Vile mesačný svit, štyri poschodia, približne 25 metrov, čierny granit s bielym obložením; predstavenou je Naneatha Suaril (061).
 
-  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md)</sub>
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
 ## Hostince a krčmy
 
 ### Zívajúci portál
 
 - **Stav:** Potvrdené
+- **Vedenie:** Durnan
 - **Popis:** krčma dobrodruhov s otvorom do Podhoria; majiteľ Durnan ju podľa Gorima prevádzkuje dvesto rokov (007).
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
@@ -211,15 +222,31 @@ Vysokoúrovňový prehľad toho, čo sa v Hlbine odohralo, podľa časovej osi. 
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
+### U Trollej lebky
+
+- **Stav:** Potvrdené
+- **Popis:** Kedysi známa Hlbinská taverna, ktorá však má za sebou veľmi pohnutú históriu a v súčasnosti sa jedná o opustené, rozpadajúce sa sídlo s veľmi zlou povesťou u miestnych obyvateľov. (062); podľa Tristanovej spomienky kedysi patrila Ulkorii a neskôr Lifovi.
+- **Vývoj:** Odohrala sa tu porada družiny s Vajrou, Ulkoriou, Alathene, Astris, Durnanom a vzdialene Xanatharom (063). Poradu prerušil útok stráží (064).
+
+  <sub>Zdroj: [Sedenie 062 – Nočná prechádzka do Trollej lebky](../02-corrected-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [Sedenie 063 – Porada v Trollej lebke](../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../02-corrected-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)</sub>
+
 ### Ostatné hostince, krčmy a výčapy
 
 - **Stav:** Potvrdené
 - **Gunárova taverna, Veľký opilec:** hostince, v ktorých sa družina ubytovala alebo rozprávala (007–011).
-- **U Trollej lebky:** zanedbaná zatĺkaná budova s tavernou (062); podľa Tristanovej spomienky kedysi patrila Ulkorii a neskôr Lifovi. Dejisko porady (063).
 
-  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 062 – Nočná prechádzka do Trollej lebky](../02-corrected-sessions/062-22.11.2022-Nocna_prechadzka_do_Trollej_lebky.md); [Sedenie 063 – Porada v Trollej lebke](../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md)</sub>
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)</sub>
 
 ## Ďalšie miesta
+
+### Starožitníctvo Podivná minulosť
+
+- **Stav:** Potvrdené
+- **Vedenie:** Bronwyn
+- **Popis:** Vychytené starožitníctvo v Hlbine. Obchod sa nachádza na širokej ulici v Hradnej štvrti s častými hliadkami.
+- **Vývoj:** Družina sa sem uchýlila počas návratu do mesta na Marpenoth 2nd, 1499 DR, keď sa ukrývala pred hliadkami. Vo vínnej pivnici družina vypočúvala zajatú veliteľku Šedých plášťov (049).
+
+  <sub>Zdroj: [Sedenie 048 – Vrelé uvítanie v Hlbine](../02-corrected-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)</sub>
 
 ### Tajuplné tajomstvá
 
