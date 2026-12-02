@@ -14,7 +14,7 @@ Po smrti ju Kalten nechal oživiť zvitkom kúzla oživenia. Podľa informácie 
 
 ## Opis
 
-Manželka sklárskeho cechmajstra. Podľa Gorimovho pozorovania zjavne ovládala čiernu mágiu. Jej ďalšie osobné údaje a vzhľad nie sú opísané.
+Manželka Deliusa Draslena. Podľa Gorimovho pozorovania zjavne ovládala čiernu mágiu. Jej ďalšie osobné údaje a vzhľad nie sú opísané.
 
 ## Čo vieme
 
