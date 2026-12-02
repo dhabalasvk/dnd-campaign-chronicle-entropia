@@ -9,6 +9,8 @@
 
 ## Súhrn
 
+Elfka, ktorá v Hlbine pôsobí ako investigatívny novinár na voľnej nohe, ktorý hľadá každú senzáciu. Keď sa s postavami stretla, pracovala na prípade strácajúcich sa ľudí v Severnej a Morskej štvrti. Dozvedela sa o problémoch postáv s Uriasom a za to, že počká kým s touto informáciou víde von ak bude mať prísun čerstvých informácií od postáv. S vílím drakom Jaxl-om je nerozlučná.
+
 Po výsluchu v Zóne pravdy priznala dlhodobú spoluprácu s Corylusom Thannom a prezradenie miesta stretnutia U Trollej lebky. Družina ju odovzdala Zlodejskému cechu; jej ďalší osud nie je známy.
 
 ## Čo vieme
