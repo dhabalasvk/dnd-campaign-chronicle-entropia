@@ -13,7 +13,7 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 | [thread-019](threads/thread-019-zariel-kociar-a-haruman.md) | Zariel, kočiar a Haruman | Otvorená | 106 | 1.9 KiB | Zariel (podľa Kaltenovho sprostredkovania, 040) ponúka légiu diablov výmenou za Dráp Revenancera. Dráp družina odovzdal… |
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a moc Čierneho prúta | Uzavretá | 067 | 3.3 KiB | Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneh… |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Uzavretá | 012 | 1.3 KiB | Epizóda je súčasťou línie thread-001. Muž bol podľa družiny očarovaný Uriasom; jeho spomienky sa podľa zápisov neskúmal… |
-| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a Dráp Revenancera | Uzavretá | 048 | 4.6 KiB | Družina cez Kubickú bránu vstúpila do Tashinej veže (020), dohodla sa so Simulacrom Tashy (027), v hostinci U Brechajúce … |
+| [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a Dráp Revenancera | Uzavretá | 048 | 4.6 KiB | Družina cez Kubickú bránu vstúpila do Tashinej veže (020), dohodla sa so Simulacrom Tashy (027), v hostinci U Brechajúc… |
 
 ## Entropia a jej služobníci
 
