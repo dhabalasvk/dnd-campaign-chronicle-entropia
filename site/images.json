@@ -6,9 +6,33 @@
       "file": "item/blackstaff.webp",
       "alt": "Čierny prút"
     },
+    "mask-prison-tower": {
+      "file": "location/mask-prison-tower.webp",
+      "alt": "Maskova väzenská veža"
+    },
     "myth-eithne": {
       "file": "location/myth-eithne.webp",
       "alt": "Myth Eithne"
+    },
+    "u-brechajuceho-demona": {
+      "file": "location/u-brechajuceho-demona.webp",
+      "alt": "U Brechajúceho démona"
+    },
+    "selune-symbol": {
+      "file": "lore/selune-symbol.webp",
+      "alt": "Symbol Selune"
+    },
+    "shar-symbol": {
+      "file": "lore/shar-symbol.webp",
+      "alt": "Symbol Shar"
+    },
+    "siamorph-symbol": {
+      "file": "lore/siamorph-symbol.webp",
+      "alt": "Symbol Siamorf"
+    },
+    "yggdrasil": {
+      "file": "lore/yggdrasil.webp",
+      "alt": "Yggdrasil"
     },
     "bone-behemoth": {
       "file": "monster/bone-behemoth.webp",
@@ -49,6 +73,10 @@
     "astris": {
       "file": "npc/astris.webp",
       "alt": "Astris Všetečná"
+    },
+    "cassalanter-crest": {
+      "file": "npc/cassalanter-crest.webp",
+      "alt": "Erb rodu Cassalanter"
     },
     "corylus-thann": {
       "file": "npc/corylus-thann.webp",
@@ -102,6 +130,10 @@
       "file": "npc/korith-isken.webp",
       "alt": "Korith Isken"
     },
+    "krasavec-tok": {
+      "file": "npc/krasavec-tok.webp",
+      "alt": "Krásavec Tok"
+    },
     "laeral-silverhand": {
       "file": "npc/laeral-silverhand.webp",
       "alt": "Laeral Striebroruká"
@@ -126,13 +158,33 @@
       "file": "npc/portia-dzuth.webp",
       "alt": "Portia Dzuth"
     },
+    "simulacrum-tasha": {
+      "file": "npc/simulacrum-tasha.webp",
+      "alt": "Simulacrum Tashy"
+    },
     "tasha": {
       "file": "npc/tasha.webp",
       "alt": "Tasha"
     },
+    "thann-crest": {
+      "file": "npc/thann-crest.webp",
+      "alt": "Erb rodu Thann"
+    },
+    "tok-undead-servant": {
+      "file": "npc/tok-undead-servant.webp",
+      "alt": "Tokov nemŕtvy sluha"
+    },
     "trillas": {
       "file": "npc/trillas.webp",
       "alt": "Trillas"
+    },
+    "twins": {
+      "file": "npc/twins.webp",
+      "alt": "Jedno z dvojčiat"
+    },
+    "twins-transformed": {
+      "file": "npc/twins-transformed.webp",
+      "alt": "Jedno z dvojčiat po premene"
     },
     "ulkoria-stonemarrow": {
       "file": "npc/ulkoria-stonemarrow.webp",
@@ -142,6 +194,10 @@
       "file": "npc/vajra-safahr.webp",
       "alt": "Vajtra Safahr"
     },
+    "victoro-cassalanter": {
+      "file": "npc/victoro-cassalanter.webp",
+      "alt": "Victoro Cassalanter"
+    },
     "xanathar": {
       "file": "npc/xanathar.webp",
       "alt": "Xanathar"
@@ -149,6 +205,10 @@
     "zariel": {
       "file": "npc/zariel.webp",
       "alt": "Zariel"
+    },
+    "city-watch": {
+      "file": "waterdeep/city-watch.webp",
+      "alt": "Mestská hliadka"
     },
     "god-catcher": {
       "file": "waterdeep/god-catcher.webp",
@@ -251,6 +311,62 @@
       "size": "medium",
       "align": "center",
       "caption": "Korith Isken"
+    },
+    {
+      "page": "02-corrected-sessions/006-*.md",
+      "image": "shar-symbol",
+      "where": "after-text:Cestou späť do Čiernoprútovej veže",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zvláštne tetovanie na špehovej ruke"
+    },
+    {
+      "page": "02-corrected-sessions/031-*.md",
+      "image": "u-brechajuceho-demona",
+      "where": "after-text:Podľa stôp v snehu to vyzeralo",
+      "size": "large",
+      "align": "center",
+      "caption": "Cieľ našej cesty - hostinec U Brechajúceho démona"
+    },
+    {
+      "page": "02-corrected-sessions/033-*.md",
+      "image": "twins",
+      "where": "after-text:Pri vstupe jedna zo slúžiacich zombíí",
+      "size": "small",
+      "align": "center",
+      "caption": "Jedno z podivných dvojčiat"
+    },
+    {
+      "page": "02-corrected-sessions/034-*.md",
+      "image": "twins-transformed",
+      "where": "after-text:Na Ruagovu výzvu preliala",
+      "size": "medium",
+      "align": "center",
+      "caption": "Z dvojčiat sa vykľuli vlkodlaci"
+    },
+    {
+      "page": "02-corrected-sessions/037-*.md",
+      "image": "yggdrasil",
+      "where": "after-text:Nastal čas opustiť loď.",
+      "size": "large",
+      "align": "center",
+      "caption": "Yggdrasil - Strom života, Strom sveta"
+    },
+    {
+      "page": "02-corrected-sessions/054-*.md",
+      "image": "siamorph-symbol",
+      "where": "after-text:Kaltenovi v tomto všetkom",
+      "size": "medium",
+      "align": "center",
+      "caption": "Symbol Siamorf na podlahe"
+    },
+    {
+      "page": "02-corrected-sessions/057-*.md",
+      "image": "selune-symbol",
+      "where": "after-text:Teraz sme sa všetci zamysleli",
+      "size": "medium",
+      "align": "center",
+      "caption": "Symbol Selune na kamenných dverách"
     },
     {
       "page": "02-corrected-sessions/066-*.md",
@@ -414,6 +530,14 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-051-*.md",
+      "image": "thann-crest",
+      "where": "after-text:Corylus zdá sa nedisponuje",
+      "size": "small",
+      "align": "center",
+      "caption": "Erb rodu Thann"
+    },
+    {
       "page": "03-characters/npc/npc-009-*.md",
       "image": "dell-draslen",
       "where": "portrait"
@@ -464,6 +588,19 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-039-*.md",
+      "image": "krasavec-tok",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-039-*.md",
+      "image": "tok-undead-servant",
+      "where": "after-text:Bachratý, guľatolíci človek",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jeden z Tokových nemŕtvych služobníkov"
+    },
+    {
       "page": "03-characters/npc/npc-015-*.md",
       "image": "laeral-silverhand",
       "where": "portrait"
@@ -489,6 +626,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-037-*.md",
+      "image": "simulacrum-tasha",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-025-*.md",
       "image": "tasha",
       "where": "portrait"
@@ -504,6 +646,19 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-052-*.md",
+      "image": "victoro-cassalanter",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-052-*.md",
+      "image": "cassalanter-crest",
+      "where": "after-text:Poloelf, hlava rodu Cassalanterov.",
+      "size": "small",
+      "align": "center",
+      "caption": "Erb rodu Cassalanter"
+    },
+    {
       "page": "03-characters/npc/npc-058-*.md",
       "image": "xanathar",
       "where": "portrait"
@@ -514,10 +669,11 @@
       "where": "portrait"
     },
     {
-      "page": "04-world/items.md",
-      "image": "blackstaff",
-      "where": "left-of-fields:Palica a odznak úradu Čierneho prúta",
-      "size": "medium"
+      "page": "04-world/hlbina.md",
+      "image": "city-watch",
+      "where": "after:Obrana a bezpečnosť",
+      "size": "large",
+      "align": "center"
     },
     {
       "page": "04-world/hlbina.md",
@@ -594,6 +750,47 @@
       "image": "yawning-portal",
       "where": "after:Zívajúci portál",
       "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "blackstaff",
+      "where": "left-of-fields:Palica a odznak úradu Čierneho prúta",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/locations.md",
+      "image": "mask-prison-tower",
+      "where": "after:Maskova väzenská veža",
+      "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/locations.md",
+      "image": "u-brechajuceho-demona",
+      "where": "after:Hostinec U Brechajúceho démona",
+      "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/lore.md",
+      "image": "shar-symbol",
+      "where": "left-of-fields:Mocné božstvo, známa ako",
+      "size": "medium",
+      "caption": "Symbol Shar"
+    },
+    {
+      "page": "04-world/lore.md",
+      "image": "selune-symbol",
+      "where": "left-of-fields:Prastará bohyňa mesiaca",
+      "size": "medium",
+      "caption": "Symbol Selune"
+    },
+    {
+      "page": "04-world/lore.md",
+      "image": "yggdrasil",
+      "where": "after:Yggdrasil",
+      "size": "medium",
       "align": "center"
     }
   ]
