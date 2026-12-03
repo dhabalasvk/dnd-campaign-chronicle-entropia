@@ -29,10 +29,10 @@ Miesta, ktoré ležia mimo mesta Hlbina; všetko o samotnom meste, jeho štvrtia
 
 ## Hád
 
-### Neznáma veža v Háde
+### Maskova väzenská veža
 
 - **Stav:** Potvrdené; navštívená družinou; poloha, názov a vlastník neznáme
-- **Popis:** Veľká kamenná veža na skalnom brale, do ktorej sa družina dostala Kubickou bránou a ocitla sa v cele s permanentnou zónou ticha a silovou bariérou. Nasleduje mučiareň (tu zachránili Sorikina) a miestnosť so sochou Demogorgona; po jej otočení sa objavila brána s ochrannými runami a za ňou skrytý komplex: chodba s pascami, riadiaca miestnosť s panelom ovládajúcim pasce a väzenské cely a tri cely so Solarom, lichom a mäsovitou bytosťou.
+- **Popis:** Veľká veža postavená z čierneho kameňa stojaca na skalnom brale, do ktorej sa družina dostala Kubickou bránou a ocitla sa v cele s permanentnou zónou ticha a silovou bariérou. Päť podzemných podlaží slúžilo ako väzenie, čím hlbšie, tým mocnejších bytostí. Z piatich nadzemných podlaží, kedysi slúžiacich ako pohodlne zariadené komnaty pre stráže, zostali len ruiny. Nasleduje mučiareň (tu zachránili Sorikina) a miestnosť so sochou Demogorgona; po jej otočení sa objavila brána s ochrannými runami a za ňou skrytý komplex: chodba s pascami, riadiaca miestnosť s panelom ovládajúcim pasce a väzenské cely a tri cely so Solarom, lichom a mäsovitou bytosťou.
 - **Vrchol:** po vypustení väzňov a boji so strážcami Iggwilv družina našla za závesom Simulacrum Tashy (podľa Ssazarama) a obelisk vyrastajúci z pentagramu (025–026). Marilith, ktorá sa označila za Aštarot, tvrdila, že Tasha je pol storočia preč, veži vládne jej klon a veža bola Maskovým žalárom; sídlo Masku má byť magicky skryté. Je to jej tvrdenie.
 - **Poznámka:** nepotvrdzuje sa, že Tasha vežu vlastní. Pozri [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md).
 
@@ -41,15 +41,17 @@ Miesta, ktoré ležia mimo mesta Hlbina; všetko o samotnom meste, jeho štvrtia
 ### Tashina citadela
 
 - **Stav:** Potvrdené; navštívená družinou; poloha neznáma
+- **Vedenie:** Tasha
 - **Popis:** Čierna citadela Iggwilv, k ktorej vedie most so sochami amorfných tvorov. Družinu privítal quasit Čiernonoc (herold Iggwilv) a pridelil jej luxusnú vežu; audienciu skrátil z ôsmich dní na sedem (jeho tvrdenia). Gorim preskúmal obrovskú jaskyňu s hniezdom drakov, kde sídli Ľadopád (podľa neho ho vytvorila Tasha), mučiareň s obrami, elfskú kňažku, ktorá tvrdila, že ju Tasha mučila, a knižnicu s 480 214 zväzkami (údaj Arcanalotha). V sedení 046 družina absolvovala audienciu (Dráp odovzdaný, Urias odsúdený).
-- **Nie je to ten istý objekt ako** [Neznáma veža v Háde](#neznáma-veža-v-háde), kde je staré Simulacrum Tashy.
 
   <sub>Zdroj: [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [Sedenie 045 – Na potulkách tajomným hradom v Háde](../02-corrected-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [Sedenie 046 – Audiencia u Iggwilv](../02-corrected-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
 
 ### Hostinec U Brechajúceho démona
 
 - **Stav:** Potvrdené; navštívený družinou; vlastník a širšie pomery neznáme
-- **Popis:** Hostinec v Háde obohnaný palisádou, s nemŕtvymi sluhami a kočiarom na šesťzáprah. Hostinský Krásavec Tok tvrdí, že pochádza zo Stratenej nevinnosti, hostia neplatia a nemŕtvych sluhov získal výmenou za službu. V pivnici sa družina stretla s Harumanom (vodca [výpravy z Avernu](factions.md#výprava-z-avernu)) a s Ruagom Alendarom ([skupina z Podtemna](factions.md#skupina-z-podtemna)), ktorý rokoval o výmene Drápu za knihu. Po neúspešnom rokovaní skupina zaútočila (034); Kalten zabil kerbera, Ssazaram dezintegroval jednu z Loup Garou, Ruago zmizol. Nad hostincom sa objavila loď Illithidov, ktorú družina zničila (pozri [Illithidi](lore.md#illithidi-a-splodenci-hviezd)).
+- **Vedenie:** Krásavec Tok
+- **Popis:** Hostinec v Háde obohnaný palisádou, s nemŕtvymi sluhami. Pôsobí dojmom horskej chaty postavenej tak, aby vydržala besnenie živlov a aj besnenie príšer, pretože je obohnaná solídnou palisádou z kmeňov okolo rastúcich borovíc, ktoré prežijú aj všadeprítomnú vlhkosť. Taverne dal meno zmršený vývesný štít, ktorý mal zobrazovať zavýjajúceho démona, ale tento bol vytvorený tak nešťastne, že démon pôsobí dojmom, že breše do ničoty, pretože stojí na všetkých štyroch a s pasívnym, až znudeným výrazom a otvorenou tlamou hľadí pred seba.
+- **Vývoj:** V pivnici sa družina stretla s Harumanom (vodca [výpravy z Avernu](factions.md#výprava-z-avernu)) a s Ruagom Alendarom ([skupina z Podtemna](factions.md#skupina-z-podtemna)), ktorý rokoval o výmene Drápu za knihu. Po neúspešnom rokovaní skupina zaútočila (034); Kalten zabil kerbera, Ssazaram dezintegroval jednu z Loup Garou, Ruago zmizol. Nad hostincom sa objavila loď Illithidov, ktorú družina zničila (pozri [Illithidi](lore.md#illithidi-a-splodenci-hviezd)).
 
   <sub>Zdroj: [Sedenie 028 – Na ceste k Brechajúcemu démonovi](../02-corrected-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [Sedenie 032 – Rozhovory u démona (nie s démonmi)](../02-corrected-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [Sedenie 033 – Ťažké vyjednávania a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)</sub>
 

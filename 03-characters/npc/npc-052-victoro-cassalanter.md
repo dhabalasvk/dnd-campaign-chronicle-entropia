@@ -13,7 +13,7 @@ Victoro zahynul v rodinnej krypte pod Vilou Cassalanter po tom, čo na seba a dr
 
 ## Opis
 
-Poloelf.
+Poloelf, hlava rodu Cassalanterov.
 
 ## Čo vieme
 

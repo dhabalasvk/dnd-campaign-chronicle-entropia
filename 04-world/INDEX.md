@@ -52,7 +52,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Morská štvrť, prístav a priekopa | Ďalšie miesta | hlbina.md | 253-259 | Tvrdenie; zmiznutia podľa Astris nie sú… |
 | Myth Eithné | Pred príchodom do Hlbiny | locations.md | 22-29 | Potvrdené miesto; charakteristika mesta… |
 | Mágia, teleportácia a ochrany | Mágia a magické javy | lore.md | 54-62 | Potvrdené pozorovania; väčšina výkladov… |
-| Neznáma veža v Háde | Hád | locations.md | 32-40 | Potvrdené; navštívená družinou; poloha,… |
+| Maskova väzenská veža | Hád | locations.md | 32-40 | Potvrdené; navštívená družinou; poloha,… |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina.md | 43-59 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina.md | 35-42 | Tvrdenie; Gorimovo pozorovanie |
 | Odznak hliadky Hlbiny | Predmety družiny | items.md | 88-94 | U Gorima, Kaltena a Tristana |

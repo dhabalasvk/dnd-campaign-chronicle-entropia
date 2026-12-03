@@ -13,7 +13,7 @@ Hostinský v hostinci U Brechajúceho démona v Háde. V sedení 043 usporiadal 
 
 ## Opis
 
-Človek, ktorého Gorim opisuje ako bachratého a guľatolíceho. Pôsobil ako archetypálny krčmár, čo Gorim považoval za pozoruhodné vzhľadom na miesto, v ktorom sa hostinec nachádza.
+Bachratý, guľatolíci človek, ktorý pochádza zo Stratenej nevinnosti. Pôsobil ako archetypálny krčmár, čo Gorim považoval za pozoruhodné vzhľadom na miesto, v ktorom sa hostinec nachádza. Ako sluhov využíva nemŕtvych.
 
 ## Čo vieme
 
