@@ -27,7 +27,11 @@ Miesta, ktoré ležia mimo mesta Hlbina; všetko o samotnom meste, jeho štvrtia
 
   <sub>Zdroj: [Sedenie 002 – Myth Eithné](../02-corrected-sessions/002-03.01.2021-Myth_Eithne.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
-## Hád
+## Hádes
+
+Je pokrytý hustou a víriaciou šedou hmlou, ktorá všetko okamžite nasýti svojou vlhkosťou. Tento svet nie je zničený ako iné nižšie pláne, čo je možno spôsobené práve touto hmlou, v ktorej sa zle bojuje, ale stále tu číhajú nebezpečenstvá. Od ľadových vlkov cez trolov k nočným bosorkám a obrom.
+
+Táto pláň sa podobá na severské časti materiálnej sféry s hustými lesmi a šírymi oceánmi slanej vody, všetko v odtieňoch šedej. Žiadna farba na tejto pláni nevydrží, vysáva farbu z látok, krvi a aj z duší tých, čo nezomreli v boji, ale v posteli.
 
 ### Maskova väzenská veža
 

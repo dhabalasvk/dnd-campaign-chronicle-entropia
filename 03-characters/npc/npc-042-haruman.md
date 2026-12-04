@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Vodca výpravy z Avernu; po udalostiach sedenia 038 sa nachádzal pri vraku Spelljammeru. Podľa pozorovania Tristanovej sovičky odišiel s časťou svojej výpravy preskúmať havarovanú loď.
+Vodca výpravy z Avernu; po udalostiach sedenia 038 sa nachádzal pri vraku Nautiloidu. Podľa pozorovania Tristanovej sovičky odišiel s časťou svojej výpravy preskúmať havarovanú loď.
 
 ## Opis
 
@@ -27,7 +27,7 @@ Mohutná postava zakutá v plátovej zbroji.
 ## Priebeh
 
 - **Eleint 27th, 1499 DR:** Družina sa s ním stretla v pivnici hostinca U Brechajúceho démona. Po priznaní zabitia Narzugona vyhlásil družinu za svojho nepriateľa a odišiel so svojimi ľuďmi. (033)
-- **Eleint 27th, 1499 DR:** Tristanova sovička ho spozorovala pri lietajúcom kočiari. Neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Spelljammer. (038)
+- **Eleint 27th, 1499 DR:** Tristanova sovička ho spozorovala pri lietajúcom kočiari. Neskôr odišiel s časťou svojej výpravy preskúmať havarovaný Nautiloid. (038)
 - **Eleint 27th, 1499 DR:** Gorim uviedol, že Harumanova výprava sa takmer dostala ku kočiaru, ktorý družina uniesla. Gorim usúdil, že Haruman prišiel o svojho pobočníka, ďalších členov výpravy a kočiar; ďalší osud Harumana nie je známy. (039)
 - **Eleint 27th, 1499 DR:** Podľa Kaltenovho sprostredkovania Zariel poverila Harumana získaním Drápu Revenancera, no Haruman zlyhal. Okolnosti ani dôvod zlyhania nie sú známe. (040)
 - **Eleint 29th, 1499 DR:** Družina ho spozorovala sedieť na hlave gigantickej matky linnormov, ktorá ju prenasledovala. Gorim usúdil, že ju Haruman získal na svoju stranu; spôsob ich vzťahu zostáva neznámy. (043)
