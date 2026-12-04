@@ -11,10 +11,10 @@ Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili 
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
 
-### Hád a Barovia
+### Hádes a Barovia
 
 - **Stav:** Tvrdenie; informácie od Elminstera a Sorikina
-- Podľa Elminstera sa Tasha/Iggwilv zdržiava v Háde a venuje sa démonológii; Kubická brána družinu zaviedla do bývalej [Maskovej väzenskej veže](locations.md#maskova-väzenská-veža). Sorikin tvrdil, že obyvatelia prírodnej sféry v tejto krajine vydržia len niekoľko mesiacov; je to jeho tvrdenie. O Barovii a tamojších väznených entitách rozprávali družine Kalten, Tristan a Gorim (006); úplný opis zápisy neuvádzajú.
+- **Popis:** Podľa Elminstera sa Tasha/Iggwilv zdržiava v Háde a venuje sa démonológii; Kubická brána družinu zaviedla do bývalej [Maskovej väzenskej veže](locations.md#maskova-väzenská-veža). Sorikin tvrdil, že obyvatelia prírodnej sféry v tejto krajine vydržia len niekoľko mesiacov; je to jeho tvrdenie. O Barovii a tamojších väznených entitách rozprávali družine Kalten, Tristan a Gorim (006); úplný opis zápisy neuvádzajú.
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [Sedenie 028 – Na ceste k Brechajúcemu démonovi](../02-corrected-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)</sub>
 
@@ -128,9 +128,16 @@ Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili 
 ### Illithidi a splodenci hviezd
 
 - **Stav:** Tvrdenie; Lorinth a Gorim
-- Lorinth tvrdil (018), že slaadi slúžia Agralakovi a že existujú ďalší podobní Illithidi s nebezpečnými plánmi. V sedení 017 Gorim cez Trebbeho oko videl pri zelenej vode prastarého Illithida s knihou a usúdil, že je za premeny väzňov zodpovedný; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. Spelljammer Illithidov nad hostincom U Brechajúceho démona družina zničila (035); Spelljammer a mozog lode pozri [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). Pozri [Agralak a Illithidi](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md).
+- Lorinth tvrdil (018), že slaadi slúžia Agralakovi a že existujú ďalší podobní Illithidi s nebezpečnými plánmi. V sedení 017 Gorim cez Trebbeho oko videl pri zelenej vode prastarého Illithida s knihou a usúdil, že je za premeny väzňov zodpovedný; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. Nautiloid Illithidov nad hostincom U Brechajúceho démona družina zničila (035); Nautiloid a mozog lode pozri [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). Pozri [Agralak a Illithidi](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md).
 
   <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+
+### Nautiloid
+
+- **Stav:** Tvrdenie; Lorinth a Gorim
+- **Popis:** placeholder
+
+  <sub>Zdroj: [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Tvory podzemia Hlbinskej hory
 
@@ -144,6 +151,6 @@ Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili 
 ### Linnormy a Hád
 
 - **Stav:** Tvrdenie; Gorimove identifikácie
-- **Linnormy (036–044):** po havárii Spelljammeru Sovička pozorovala obrovského dvojhlavého linnorma, neskôr menšieho, ktorý vošiel do vraku; linnormy prenasledovali družinu a v sedení 043 zničili kočiar. Gorim ich opísal ako prastaré a nebezpečné, porovnateľné s najmocnejšími drakmi. **Yggdrasil a Nidhogg (037):** siluetu stromu na horizonte Gorim identifikoval ako Yggdrasil s koreňmi požieranými hadom Nidhoggom (linnormy sú podľa neho jeho potomstvo); družina videla len siluetu.
+- **Linnormy (036–044):** po havárii Nautiloidu Sovička pozorovala obrovského dvojhlavého linnorma, neskôr menšieho, ktorý vošiel do vraku; linnormy prenasledovali družinu a v sedení 043 zničili kočiar. Gorim ich opísal ako prastaré a nebezpečné, porovnateľné s najmocnejšími drakmi. **Yggdrasil a Nidhogg (037):** siluetu stromu na horizonte Gorim identifikoval ako Yggdrasil s koreňmi požieranými hadom Nidhoggom (linnormy sú podľa neho jeho potomstvo); družina videla len siluetu.
 
   <sub>Zdroj: [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [Sedenie 043 – S Linnormami za pätami](../02-corrected-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)</sub>

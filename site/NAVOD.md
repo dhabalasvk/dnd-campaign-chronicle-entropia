@@ -79,6 +79,32 @@ Obrázky sú **len na webe**: ležia v `site/images/` a priraďujú sa v `site/i
 - **`size`:** `small`, `medium`, `large` alebo `full`; pri `left-of-fields` určuje šírku obrázka v ľavom stĺpci. Pri ostatných spôsoboch umiestnenia platia doterajšie veľkosti a zarovnanie: `align` `left`, `center`, `right`. **`caption`** a **`alt`** môžeš pri umiestnení prepísať.
 - Obrázok klikom otvoríš vo veľkom. Súbor, ktorý nie je nikde použitý, sa na web nedostane a skript to vypíše ako poznámku. Chyby (chýbajúci súbor, neznáme id, sekcia sa nenašla) vypíše ako varovanie.
 
+### Zarovnanie popisu obrázka
+
+Parameter `caption_align` určuje zarovnanie textu popisu obrázka. Je nezávislý od parametra `align`, ktorý určuje zarovnanie samotného obrázka.
+
+Podporované hodnoty:
+
+- `left` – zarovnanie doľava
+- `center` – zarovnanie na stred (predvolená hodnota)
+- `right` – zarovnanie doprava
+
+Ak parameter `caption_align` neuvedieš, popis sa automaticky zarovná na stred.
+
+Príklad:
+
+```json
+{
+  "page": "02-corrected-sessions/046-*.md",
+  "image": "tasha",
+  "where": "after-text:Konečne sme vstúpili do hlavnej",
+  "size": "medium",
+  "align": "center",
+  "caption": "Iggwilv so zástupmi démonov",
+  "caption_align": "left"
+}
+```
+
 ## Čo sa upravuje kde
 
 | Chcem zmeniť | Kde |

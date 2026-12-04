@@ -6,6 +6,10 @@
       "file": "item/blackstaff.webp",
       "alt": "Čierny prút"
     },
+    "hades": {
+      "file": "location/hades.webp",
+      "alt": "Hádes"
+    },
     "mask-prison-tower": {
       "file": "location/mask-prison-tower.webp",
       "alt": "Maskova väzenská veža"
@@ -17,6 +21,14 @@
     "u-brechajuceho-demona": {
       "file": "location/u-brechajuceho-demona.webp",
       "alt": "U Brechajúceho démona"
+    },
+    "kiaransalee-symbol": {
+      "file": "lore/kiaransalee-symbol.webp",
+      "alt": "Symbol Kiaransalee"
+    },
+    "nautiloid": {
+      "file": "lore/nautiloid.webp",
+      "alt": "Nautiloid"
     },
     "selune-symbol": {
       "file": "lore/selune-symbol.webp",
@@ -70,6 +82,14 @@
       "file": "npc/arasta-davidovich.webp",
       "alt": "Arasta Davidovich"
     },
+    "aslaug": {
+      "file": "npc/aslaug.webp",
+      "alt": "Aslaug"
+    },
+    "asperius": {
+      "file": "npc/asperius.webp",
+      "alt": "Asperius"
+    },
     "astris": {
       "file": "npc/astris.webp",
       "alt": "Astris Všetečná"
@@ -78,6 +98,10 @@
       "file": "npc/cassalanter-crest.webp",
       "alt": "Erb rodu Cassalanter"
     },
+    "corellon-larethian": {
+      "file": "npc/corellon-larethian.webp",
+      "alt": "Corellon Larethian"
+    },
     "corylus-thann": {
       "file": "npc/corylus-thann.webp",
       "alt": "Corylus Thann"
@@ -85,6 +109,10 @@
     "dell-draslen": {
       "file": "npc/dell-draslen.webp",
       "alt": "Dell Draslen"
+    },
+    "dragomir-silmar": {
+      "file": "npc/dragomir-silmar.webp",
+      "alt": "Dragomir Silmar"
     },
     "durnan": {
       "file": "npc/durnan.webp",
@@ -98,6 +126,10 @@
       "file": "npc/faerie-dragon.webp",
       "alt": "Vílí drak Jaxl"
     },
+    "gorim-belharest": {
+      "file": "npc/gorim-belharest.webp",
+      "alt": "Gorim Belharest"
+    },
     "halaster-14": {
       "file": "npc/halaster-14.webp",
       "alt": "Halaster Čiernoplášť"
@@ -106,9 +138,17 @@
       "file": "npc/halaster-blackcloak.webp",
       "alt": "Halaster Čiernoplášť"
     },
-    "illyna-draslen": {
-      "file": "npc/illyna-draslen.webp",
-      "alt": "Illyna Draslen"
+    "illina-draslen": {
+      "file": "npc/illina-draslen.webp",
+      "alt": "Illina Draslen"
+    },
+    "kalten-berrian": {
+      "file": "npc/kalten-berrian.webp",
+      "alt": "Kalten Berrian"
+    },
+    "kansaldi-fire-eyes": {
+      "file": "npc/kansaldi-fire-eyes.webp",
+      "alt": "Kansaldi Ohnivé oko"
     },
     "kasvin-ciernoruky": {
       "file": "npc/kasvin-ciernoruky.webp",
@@ -146,6 +186,10 @@
       "file": "npc/methrammar-aerasumeus.webp",
       "alt": "Methrammar Aerasumeus"
     },
+    "mualio-lonehunter": {
+      "file": "npc/mualio-lonehunter.webp",
+      "alt": "Mualio, Osamelý lovec"
+    },
     "old-man-catafalc": {
       "file": "npc/old-man-catafalc.webp",
       "alt": "Starec na katafalku"
@@ -162,6 +206,10 @@
       "file": "npc/simulacrum-tasha.webp",
       "alt": "Simulacrum Tashy"
     },
+    "svend-halfdanson": {
+      "file": "npc/svend-halfdanson.webp",
+      "alt": "Svend Hafldanson"
+    },
     "tasha": {
       "file": "npc/tasha.webp",
       "alt": "Tasha"
@@ -177,6 +225,10 @@
     "trillas": {
       "file": "npc/trillas.webp",
       "alt": "Trillas"
+    },
+    "tristan": {
+      "file": "npc/tristan.webp",
+      "alt": "Tristan"
     },
     "twins": {
       "file": "npc/twins.webp",
@@ -205,6 +257,10 @@
     "zariel": {
       "file": "npc/zariel.webp",
       "alt": "Zariel"
+    },
+    "zaryx": {
+      "file": "npc/zaryx.webp",
+      "alt": "Zaryx"
     },
     "city-watch": {
       "file": "waterdeep/city-watch.webp",
@@ -313,12 +369,164 @@
       "caption": "Korith Isken"
     },
     {
+      "page": "02-corrected-sessions/002-*.md",
+      "image": "corellon-larethian",
+      "where": "after-text:Na druhý deň ráno nás",
+      "size": "medium",
+      "align": "center",
+      "caption": "Že by nás vyprevádzalo elfie božstvo?"
+    },
+    {
+      "page": "02-corrected-sessions/003-*.md",
+      "image": "vajra-safahr",
+      "where": "after-text:Vajra Safahr – velemág",
+      "size": "medium",
+      "align": "center",
+      "caption": "Vajra Safarh - Čierny prút"
+    },
+    {
+      "page": "02-corrected-sessions/004-*.md",
+      "image": "sahuagin-humbled",
+      "where": "after-text:Aké podivuhodné mesto!",
+      "size": "large",
+      "align": "center",
+      "caption": "Obrovská socha Sahuagina"
+    },
+    {
+      "page": "02-corrected-sessions/005-*.md",
+      "image": "alathene-fake",
+      "where": "after-text:Už sme boli pomaly na odchode",
+      "size": "medium",
+      "align": "center",
+      "caption": "Alathene Mesačný svit"
+    },
+    {
+      "page": "02-corrected-sessions/006-*.md",
+      "image": "dell-draslen",
+      "where": "after-text:Po pokojnej noci strávenej",
+      "size": "small",
+      "align": "center",
+      "caption": "Študent Dell"
+    },
+    {
+      "page": "02-corrected-sessions/006-*.md",
+      "image": "elminster-aumar",
+      "where": "after-text:U Vajry sme stretli nečakaného hosťa",
+      "size": "medium",
+      "align": "center",
+      "caption": "Elminster Aumar - najslávnejší čarodej Faerûnu"
+    },
+    {
+      "page": "02-corrected-sessions/006-*.md",
+      "image": "waterdeep-palace",
+      "where": "after-text:Pred druhou hodinou sme",
+      "size": "medium",
+      "align": "center",
+      "caption": "Hlbinský palác"
+    },
+    {
+      "page": "02-corrected-sessions/006-*.md",
+      "image": "laeral-silverhand",
+      "where": "after-text:Laeral nás podrobila hodiny",
+      "size": "medium",
+      "align": "center",
+      "caption": "Laeral Striebroruká - Otvorený lord Hlbiny"
+    },
+    {
       "page": "02-corrected-sessions/006-*.md",
       "image": "shar-symbol",
       "where": "after-text:Cestou späť do Čiernoprútovej veže",
-      "size": "medium",
+      "size": "small",
       "align": "center",
       "caption": "Zvláštne tetovanie na špehovej ruke"
+    },
+    {
+      "page": "02-corrected-sessions/007-*.md",
+      "image": "yawning-portal",
+      "where": "after-text:Vajra okamžite súhlasila",
+      "size": "large",
+      "align": "center",
+      "caption": "Pestrá spoločnosť v Zívajúcom portáli"
+    },
+    {
+      "page": "02-corrected-sessions/007-*.md",
+      "image": "corylus-thann",
+      "where": "after-text:Poobede, keď sme už boli dosť hladní",
+      "size": "small",
+      "align": "center",
+      "caption": "Corylus Thann - jeden z najmocnejších šľachticov Hlbiny"
+    },
+    {
+      "page": "02-corrected-sessions/007-*.md",
+      "image": "methrammar-aerasumeus",
+      "where": "after-text:Laeral krátko na to adresovala",
+      "size": "small",
+      "align": "center",
+      "caption": "Princ Methrammar Aerasumeus - náš súper v priateľskom súboji"
+    },
+    {
+      "page": "02-corrected-sessions/008-*.md",
+      "image": "ulkoria-stonemarrow",
+      "where": "after-text:Už keď sme sa približovali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ulkoria Kameňodreň - šéfka Bdelého rádu magikov a strážcov"
+    },
+    {
+      "page": "02-corrected-sessions/010-*.md",
+      "image": "zaryx",
+      "where": "after-text:Už sme sa pomaly chystali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Quasit Zaryx"
+    },
+    {
+      "page": "02-corrected-sessions/011-*.md",
+      "image": "astris",
+      "where": "after-text:Na ceste zo Zdroja znalostí",
+      "size": "medium",
+      "align": "center",
+      "caption": "Astris Všetečná"
+    },
+    {
+      "page": "02-corrected-sessions/017-*.md",
+      "image": "illina-draslen",
+      "where": "after-text:V jaskyni sme si okrem",
+      "size": "small",
+      "align": "center",
+      "caption": "Illina Draslen"
+    },
+    {
+      "page": "02-corrected-sessions/018-*.md",
+      "image": "lorinth",
+      "where": "after-text:Po boji bol čas na rozhovor",
+      "size": "small",
+      "align": "center",
+      "caption": "Lorinth - vodca Shadar-kai"
+    },
+    {
+      "page": "02-corrected-sessions/026-*.md",
+      "image": "simulacrum-tasha",
+      "where": "after-text:Za ním sa sála ešte viac",
+      "size": "medium",
+      "align": "center",
+      "caption": "Tasha?"
+    },
+    {
+      "page": "02-corrected-sessions/027-*.md",
+      "image": "hades",
+      "where": "after-text:Akonáhle sme sa ocitli vonku",
+      "size": "large",
+      "align": "center",
+      "caption": "Nevľúdna krajina Hádu"
+    },
+    {
+      "page": "02-corrected-sessions/030-*.md",
+      "image": "svend-halfdanson",
+      "where": "after-text:Ten, hneď ako sa skončil boj",
+      "size": "small",
+      "align": "center",
+      "caption": "Zachránený Svend"
     },
     {
       "page": "02-corrected-sessions/031-*.md",
@@ -327,6 +535,22 @@
       "size": "large",
       "align": "center",
       "caption": "Cieľ našej cesty - hostinec U Brechajúceho démona"
+    },
+    {
+      "page": "02-corrected-sessions/031-*.md",
+      "image": "krasavec-tok",
+      "where": "after-text:V hospode (jej vývesný štít",
+      "size": "medium",
+      "align": "center",
+      "caption": "Krásavec Tok nás víta vo svojej taverne"
+    },
+    {
+      "page": "02-corrected-sessions/032-*.md",
+      "image": "aslaug",
+      "where": "after-text:Zistili sme, že sa volá Aslaug",
+      "size": "medium",
+      "align": "center",
+      "caption": "Búrková obryňa Aslaug"
     },
     {
       "page": "02-corrected-sessions/033-*.md",
@@ -345,12 +569,52 @@
       "caption": "Z dvojčiat sa vykľuli vlkodlaci"
     },
     {
+      "page": "02-corrected-sessions/034-*.md",
+      "image": "nautiloid",
+      "where": "after-text:Vonku ich čakal spektákl",
+      "size": "large",
+      "align": "center",
+      "caption": "Desivý illithidský Nautiloid"
+    },
+    {
       "page": "02-corrected-sessions/037-*.md",
       "image": "yggdrasil",
       "where": "after-text:Nastal čas opustiť loď.",
       "size": "large",
       "align": "center",
       "caption": "Yggdrasil - Strom života, Strom sveta"
+    },
+    {
+      "page": "02-corrected-sessions/041-*.md",
+      "image": "kiaransalee-symbol",
+      "where": "after-text:Len čo prišiel k sebe",
+      "size": "small",
+      "align": "center",
+      "caption": "Tetovanie na Ruagovej hrudi"
+    },
+    {
+      "page": "02-corrected-sessions/041-*.md",
+      "image": "mualio-lonehunter",
+      "where": "after-text:A do toho všetkého",
+      "size": "medium",
+      "align": "center",
+      "caption": "\"Len nejaký horal\""
+    },
+    {
+      "page": "02-corrected-sessions/046-*.md",
+      "image": "tasha",
+      "where": "after-text:Konečne sme vstúpili do hlavnej",
+      "size": "medium",
+      "align": "center",
+      "caption": "Iggwilv so zástupmi démonov"
+    },
+    {
+      "page": "02-corrected-sessions/052-*.md",
+      "image": "victoro-cassalanter",
+      "where": "after-text:Ja som zatiaľ zbehol",
+      "size": "medium",
+      "align": "center",
+      "caption": "Victoro Cassalanter"
     },
     {
       "page": "02-corrected-sessions/054-*.md",
@@ -369,6 +633,38 @@
       "caption": "Symbol Selune na kamenných dverách"
     },
     {
+      "page": "02-corrected-sessions/060-*.md",
+      "image": "alathene-true",
+      "where": "after-text:Vidiac veľkosť jej obety",
+      "size": "medium",
+      "align": "center",
+      "caption": "Pod maskou starenky Alathene ukrýva svoju pravá podobu"
+    },
+    {
+      "page": "02-corrected-sessions/061-*.md",
+      "image": "house-of-the-moon",
+      "where": "after-text:Všetci sme sa zahalili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Dom mesiaca - najväčší chrám Selune v Hlbine"
+    },
+    {
+      "page": "02-corrected-sessions/062-*.md",
+      "image": "trollskull-manor",
+      "where": "after-text:Keď náš pohľad konečne padol",
+      "size": "medium",
+      "align": "center",
+      "caption": "Nevľúdny hostinec U Trollej lebky"
+    },
+    {
+      "page": "02-corrected-sessions/063-*.md",
+      "image": "durnan",
+      "where": "after-text:Ten nakoniec uznal",
+      "size": "medium",
+      "align": "center",
+      "caption": "Durnan, nečakaný vodca Červených šatiek"
+    },
+    {
       "page": "02-corrected-sessions/066-*.md",
       "image": "marid-cave",
       "where": "after-text:Po chvíli sme dospeli",
@@ -377,12 +673,140 @@
       "caption": "Jaskyňa so svetielkujúcim machom"
     },
     {
+      "page": "02-corrected-sessions/070-*.md",
+      "image": "kansaldi-fire-eyes",
+      "where": "after-text:Vo dverách sa objavil chlap",
+      "size": "medium",
+      "align": "center",
+      "caption": "Nepríčetný albín s kopijou"
+    },
+    {
       "page": "02-corrected-sessions/071-*.md",
       "image": "chained-keptolo",
       "where": "after-text:Bol to kostlivec.",
       "size": "medium",
       "align": "center",
       "caption": "Spútaný kostlivec"
+    },
+    {
+      "page": "02-corrected-sessions/071-*.md",
+      "image": "keptolo",
+      "where": "after-text:Kalten mu stále nedôveroval",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zregenerovaný Keptolo"
+    },
+    {
+      "page": "02-corrected-sessions/074-*.md",
+      "image": "dragomir-silmar",
+      "where": "after-text:Priblížili sme sa k pozíciám velenia",
+      "size": "medium",
+      "align": "center",
+      "caption": "Impozantný Dragomir Silmar"
+    },
+    {
+      "page": "02-corrected-sessions/074-*.md",
+      "image": "patrina-velikovna",
+      "where": "after-text:Všade navôkol vládol chaos",
+      "size": "medium",
+      "align": "center",
+      "caption": "Patrina Velikovna"
+    },
+    {
+      "page": "02-corrected-sessions/074-*.md",
+      "image": "arasta-davidovich",
+      "where": "after-text:Pred nami sa otvorila",
+      "size": "medium",
+      "align": "center",
+      "caption": "Desivá Arasta v podobe obrovského pavúka"
+    },
+    {
+      "page": "02-corrected-sessions/081-*.md",
+      "image": "agralak",
+      "where": "after-text:Nebol preč dlho.",
+      "size": "medium",
+      "align": "center",
+      "caption": "Agralak - jeden zo štyroch jazdcov Entropie"
+    },
+    {
+      "page": "02-corrected-sessions/089-*.md",
+      "image": "kiaransalee",
+      "where": "after-text:Keptolo sa tiež trochu upokojil",
+      "size": "medium",
+      "align": "center",
+      "caption": "Pomstychtivá Kiaransalee"
+    },
+    {
+      "page": "02-corrected-sessions/094-*.md",
+      "image": "keresta-delvingstone",
+      "where": "after-text:Z diaľky sa však ozval aj ženský hlas",
+      "size": "medium",
+      "align": "center",
+      "caption": "Keresta"
+    },
+    {
+      "page": "02-corrected-sessions/096-*.md",
+      "image": "umbraxakar",
+      "where": "after-text:Zdalo sa, že rozzúrený drak sa každú chvíľu chystá vzlietnuť.",
+      "size": "medium",
+      "align": "center",
+      "caption": "Rozzúrený Umbraxakar"
+    },
+    {
+      "page": "02-corrected-sessions/096-*.md",
+      "image": "onyx-throne",
+      "where": "after-text:Tristan sa preto presunul k dverám",
+      "size": "large",
+      "align": "center",
+      "caption": "Onyxový trón"
+    },
+    {
+      "page": "02-corrected-sessions/097-*.md",
+      "image": "portia-dzuth",
+      "where": "after-text:Konečne sme sa navzájom predstavili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zachránená Portia Dzuth"
+    },
+    {
+      "page": "02-corrected-sessions/098-*.md",
+      "image": "matrix-halaster-statue",
+      "where": "after-text:Všetci sme sa objavili v záhrade",
+      "size": "large",
+      "align": "center",
+      "caption": "Socha Halastera v záhrade"
+    },
+    {
+      "page": "02-corrected-sessions/098-*.md",
+      "image": "halaster-fish",
+      "where": "after-text:Keď sme kráčali po mostíku cez vodu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zmutovaná ryba z jazierka"
+    },
+    {
+      "page": "02-corrected-sessions/099-*.md",
+      "image": "vorvolaka",
+      "where": "after-text:Rozhodne sme na jeho sluhov",
+      "size": "medium",
+      "align": "center",
+      "caption": "Vorvolaka"
+    },
+    {
+      "page": "02-corrected-sessions/099-*.md",
+      "image": "bone-behemoth",
+      "where": "after-text:Z kostí ale potom povstali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Kostený behemoth"
+    },
+    {
+      "page": "02-corrected-sessions/099-*.md",
+      "image": "old-man-catafalc",
+      "where": "after-text:Najväčšiu pozornosť ale vzbudil",
+      "size": "small",
+      "align": "center",
+      "caption": "Starec na katafalku"
     },
     {
       "page": "02-corrected-sessions/103-*.md",
@@ -417,68 +841,22 @@
       "caption": "Starý vyziabnutý čadodej"
     },
     {
-      "page": "02-corrected-sessions/099-*.md",
-      "image": "vorvolaka",
-      "where": "after-text:Rozhodne sme na jeho sluhov",
-      "size": "medium",
-      "align": "center",
-      "caption": "Vorvolaka"
+      "page": "03-characters/party.md",
+      "image": "gorim-belharest",
+      "where": "left-of-fields:Halagare bol približne tisíc rokov",
+      "size": "medium"
     },
     {
-      "page": "02-corrected-sessions/099-*.md",
-      "image": "bone-behemoth",
-      "where": "after-text:Z kostí ale potom povstali",
-      "size": "medium",
-      "align": "center",
-      "caption": "Kostený behemoth"
+      "page": "03-characters/party.md",
+      "image": "kalten-berrian",
+      "where": "left-of-fields:paladin Lamiusa",
+      "size": "medium"
     },
     {
-      "page": "02-corrected-sessions/099-*.md",
-      "image": "old-man-catafalc",
-      "where": "after-text:Najväčšiu pozornosť ale vzbudil",
-      "size": "medium",
-      "align": "center",
-      "caption": "Starec na katafalku"
-    },
-    {
-      "page": "02-corrected-sessions/098-*.md",
-      "image": "matrix-halaster-statue",
-      "where": "after-text:Všetci sme sa objavili v záhrade",
-      "size": "large",
-      "align": "center",
-      "caption": "Socha Halastera v záhrade"
-    },
-    {
-      "page": "02-corrected-sessions/098-*.md",
-      "image": "halaster-fish",
-      "where": "after-text:Keď sme kráčali po mostíku cez vodu",
-      "size": "medium",
-      "align": "center",
-      "caption": "Zmutovaná ryba z jazierka"
-    },
-    {
-      "page": "02-corrected-sessions/096-*.md",
-      "image": "umbraxakar",
-      "where": "after-text:Zdalo sa, že rozzúrený drak sa každú chvíľu chystá vzlietnuť.",
-      "size": "medium",
-      "align": "center",
-      "caption": "Rozzúrený Umbraxakar"
-    },
-    {
-      "page": "02-corrected-sessions/096-*.md",
-      "image": "onyx-throne",
-      "where": "after-text:Tristan sa preto presunul k dverám",
-      "size": "large",
-      "align": "center",
-      "caption": "Onyxový trón"
-    },
-    {
-      "page": "02-corrected-sessions/094-*.md",
-      "image": "keresta-delvingstone",
-      "where": "after-text:Z diaľky sa však ozval aj ženský hlas",
-      "size": "medium",
-      "align": "center",
-      "caption": "Keresta"
+      "page": "03-characters/party.md",
+      "image": "tristan",
+      "where": "left-of-fields:Kavanova kopija",
+      "size": "medium"
     },
     {
       "page": "03-characters/npc/npc-031-*.md",
@@ -512,6 +890,16 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-040-*.md",
+      "image": "aslaug",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-023-*.md",
+      "image": "asperius",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-024-*.md",
       "image": "astris",
       "where": "portrait"
@@ -523,6 +911,11 @@
       "size": "medium",
       "align": "center",
       "caption": "Astrisin vílí drak Jaxl"
+    },
+    {
+      "page": "03-characters/npc/npc-007-*.md",
+      "image": "corellon-larethian",
+      "where": "portrait"
     },
     {
       "page": "03-characters/npc/npc-051-*.md",
@@ -543,6 +936,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-060-*.md",
+      "image": "dragomir-silmar",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-018-*.md",
       "image": "durnan",
       "where": "portrait"
@@ -559,7 +957,12 @@
     },
     {
       "page": "03-characters/npc/npc-029-*.md",
-      "image": "illyna-draslen",
+      "image": "illina-draslen",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-032-*.md",
+      "image": "kansaldi-fire-eyes",
       "where": "portrait"
     },
     {
@@ -581,6 +984,14 @@
       "page": "03-characters/npc/npc-065-*.md",
       "image": "kiaransalee",
       "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-065-*.md",
+      "image": "kiaransalee-symbol",
+      "where": "after-text:levitujúce kostrové vtelenie",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol Kiaransalee"
     },
     {
       "page": "03-characters/npc/npc-005-*.md",
@@ -616,6 +1027,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-046-*.md",
+      "image": "mualio-lonehunter",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-050-*.md",
       "image": "patrina-velikovna",
       "where": "portrait"
@@ -628,6 +1044,11 @@
     {
       "page": "03-characters/npc/npc-037-*.md",
       "image": "simulacrum-tasha",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-038-*.md",
+      "image": "svend-halfdanson",
       "where": "portrait"
     },
     {
@@ -666,6 +1087,11 @@
     {
       "page": "03-characters/npc/npc-044-*.md",
       "image": "zariel",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-022-*.md",
+      "image": "zaryx",
       "where": "portrait"
     },
     {
@@ -759,6 +1185,19 @@
       "size": "medium"
     },
     {
+      "page": "04-world/items.md",
+      "image": "asperius",
+      "where": "left-of-fields:Obojručný meč, do ktorého prešla esencia",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/locations.md",
+      "image": "hades",
+      "where": "after:Hádes",
+      "size": "large",
+      "align": "center"
+    },
+    {
       "page": "04-world/locations.md",
       "image": "mask-prison-tower",
       "where": "after:Maskova väzenská veža",
@@ -769,6 +1208,13 @@
       "page": "04-world/locations.md",
       "image": "u-brechajuceho-demona",
       "where": "after:Hostinec U Brechajúceho démona",
+      "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/lore.md",
+      "image": "nautiloid",
+      "where": "after:Nautiloid",
       "size": "large",
       "align": "center"
     },

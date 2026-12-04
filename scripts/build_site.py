@@ -628,9 +628,10 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .meta{color:var(--muted);font-size:.9rem;margin:-.6rem 0 1rem}
 .toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.5rem .9rem;margin:1rem 0;font-size:.92rem}.toc summary{cursor:pointer;font-weight:600}.toc ul{margin:.4rem 0}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
+.pager-top{margin:0 0 1.5rem;padding:0 0 1rem;border-top:0;border-bottom:1px solid var(--line);}
 footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(19rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
-.fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem}
+.fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
 .fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
 .fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
@@ -708,11 +709,14 @@ def page_html(site: Site, pg: Page, nav, prev_next):
             '<li style="margin-left:%dem"><a href="#%s">%s</a></li>' % ((h[0] - 2) * 1, html.escape(h[2]), html.escape(h[1])) for h in hs)
         body = re.sub(r"(</h1>(?:<p class=\"meta\">.*?</p>)?)", r"\1" + toc.replace("\\", "\\\\"), body, count=1)
     pager = ""
+    pager_top = ""
     if prev_next:
         p, n = prev_next
         a = '<a href="%s">← %s</a>' % (quote(posixpath.relpath(p.out, posixpath.dirname(pg.out) or "."), safe="/.-_~()"), html.escape(p.title)) if p else "<span></span>"
         b = '<a href="%s">%s →</a>' % (quote(posixpath.relpath(n.out, posixpath.dirname(pg.out) or "."), safe="/.-_~()"), html.escape(n.title)) if n else "<span></span>"
         pager = '<div class="pager">%s%s</div>' % (a, b)
+
+    pager_top = pager.replace('class="pager"', 'class="pager pager-top"')
     title = cfg["title"] if pg.kind == "home" else "%s · %s" % (pg.title, cfg["title"])
     built = datetime.datetime.now(datetime.timezone.utc).strftime("%-d. %-m. %Y") if os.name != "nt" else datetime.datetime.now().strftime("%d. %m. %Y")
     return """<!doctype html>
@@ -722,12 +726,12 @@ def page_html(site: Site, pg: Page, nav, prev_next):
 <header class="top"><button id="menu" aria-label="Menu">☰ Menu</button><a class="brand" href="%(root)sindex.html">%(site)s<small>%(sub)s</small></a>
 <div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div></header>
 <div class="layout"><nav id="side" aria-label="Navigácia"></nav>
-<main><article>%(crumbs)s%(body)s%(pager)s</article></main></div>
+<main><article>%(crumbs)s%(pager_top)s%(body)s%(pager)s</article></main></div>
 <footer>%(footer)s · Aktualizované %(built)s</footer>
 <script src="%(root)sassets/nav.js"></script><script src="%(root)sassets/site.js"></script>
 </body></html>
 """ % {"lang": cfg["language"], "title": html.escape(title), "root": rootp, "out": pg.out, "site": html.escape(cfg["title"]),
-       "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built}
+       "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "pager_top": pager_top, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built}
 
 
 def _norm_text(h: str) -> str:
@@ -818,6 +822,12 @@ def apply_images(site: Site, out_dir: Path):
         align = pl.get("align", "")
         alt = html.escape(pl.get("alt") or info.get("alt") or "", quote=True)
         cap = pl.get("caption", info.get("caption", ""))
+        caption_align = pl.get("caption_align", "center")
+        if caption_align not in ("left", "center", "right"):
+            site.warnings.append(
+                "site/images.json: invalid caption_align '%s' (use left, center or right)" % caption_align
+            )
+            caption_align = "center"
         for pg in matched:
             rel = quote(posixpath.relpath("images/" + info["file"], posixpath.dirname(pg.out) or "."), safe="/.-_~()")
             cls = ["fig", "fig-side-image", "fig-side-" + size] if where.startswith("left-of-fields:") else ["fig", "fig-" + size]
@@ -826,7 +836,8 @@ def apply_images(site: Site, out_dir: Path):
             if align in ("left", "center", "right") and not where.startswith("left-of-fields:"):
                 cls.append("fig-" + align)
             fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
-                " ".join(cls), rel, rel, alt, "<figcaption>%s</figcaption>" % html.escape(cap) if cap else "")
+                " ".join(cls), rel, rel, alt,
+                '<figcaption style="text-align:%s">%s</figcaption>' % (caption_align, html.escape(cap)) if cap else "")
             if where.startswith("left-of-fields:"):
                 snippet = where[len("left-of-fields:"):].strip()
                 found = find_fields_blocks(pg.html, snippet)

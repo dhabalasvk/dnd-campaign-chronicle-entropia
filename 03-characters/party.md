@@ -37,7 +37,7 @@ Kalten a Tristan prišli na Faerûn zo sveta Asterion s odlišným panteónom; L
 ## Tristan
 
 - **Pôvod:** spolu s Kaltenom z Asterionu (005).
-- **Vybavenie:** Kavanova kopija je jeho primárna zbraň; v 010 do nej na krátky čas prešla esencia Xanaria, v 070 po porážke Scuma absorbovala jeho životnú energiu. Strieborný prsteň neviditeľnosti z vraku Spelljammeru si družina vzala späť od Svenda; Tristan sa s ním zlaďoval od 049 a v 086 zlaďovanie ukončil. V 086 sa začal zlaďovať s Tetovaním krvavej zúrivosti (dokončenie nepotvrdené). *Helm of Brilliance* bola zničená pri výbuchu v Chráme Lolth (075). Po zrkadlovom portáli sa začal zlaďovať so Sintilmornom (098).
+- **Vybavenie:** Kavanova kopija je jeho primárna zbraň; v 010 do nej na krátky čas prešla esencia Xanaria, v 070 po porážke Scuma absorbovala jeho životnú energiu. Strieborný prsteň neviditeľnosti z vraku Nautiloidu si družina vzala späť od Svenda; Tristan sa s ním zlaďoval od 049 a v 086 zlaďovanie ukončil. V 086 sa začal zlaďovať s Tetovaním krvavej zúrivosti (dokončenie nepotvrdené). *Helm of Brilliance* bola zničená pri výbuchu v Chráme Lolth (075). Po zrkadlovom portáli sa začal zlaďovať so Sintilmornom (098).
 - **Sovička:** používa ju na prieskum a pozerá sa jej očami (005, 017, 020, 038); v 076 ju neviditeľný tiefling zabil magickým výbojom a Tristan sa o tom dozvedel mentálnym spojením; rituálom si ju v 090 privolal znova.
 - **Spojenie s prírodou:** v sedení 031 ním našiel budovy a správny smer.
 - **Kniha posilovania:** v 027 si od Simulacra Tashy vypýtal povolenie vziať ju z veže.
