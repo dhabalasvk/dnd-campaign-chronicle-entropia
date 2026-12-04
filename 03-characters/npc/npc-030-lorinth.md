@@ -2,7 +2,7 @@
 
 - **ID:** npc-030
 - **Kategória:** important
-- **Skupina:** Shar, Selune a Podhorie
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** neznámy
 - **Rola:** Shadar-kai, uctievač Shar
 - **Prvý výskyt:** Sedenie 018

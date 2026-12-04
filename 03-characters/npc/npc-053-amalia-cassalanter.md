@@ -2,7 +2,7 @@
 
 - **ID:** npc-053
 - **Kategória:** minor
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Protivníci v Hlbine
 - **Stav:** neznáma
 - **Rola:** Victoroova manželka, matka detí Cassalanterovcov
 - **Prvý výskyt:** Sedenie 051 (spomenutá); Sedenie 052 (stretnutie)

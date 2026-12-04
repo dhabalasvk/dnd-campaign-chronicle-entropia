@@ -2,7 +2,7 @@
 
 - **ID:** npc-027
 - **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Služobníci Entropie
 - **Stav:** mŕtvy
 - **Rola:** Hlava cechu sklárov zabitá Kaltenom
 - **Prvý výskyt:** Sedenie 013

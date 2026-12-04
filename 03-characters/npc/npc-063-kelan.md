@@ -2,7 +2,7 @@
 
 - **ID:** npc-063
 - **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Skupina:** Minoritné postavy
 - **Stav:** živý
 - **Rola:** Seržant hlbinských vojakov, svedok o žene s kvetom
 - **Prvý výskyt:** Sedenie 079

@@ -2,7 +2,7 @@
 
 - **ID:** npc-054
 - **Kategória:** minor
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Minoritné postavy
 - **Stav:** neznámy
 - **Rola:** Cassalanterovo dieťa, podľa Victora reťazový diabol
 - **Prvý výskyt:** Sedenie 054 (spomenutý)

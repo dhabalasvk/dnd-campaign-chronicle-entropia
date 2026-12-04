@@ -2,7 +2,7 @@
 
 - **ID:** npc-028
 - **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** neznámy
 - **Rola:** Príšera zo stôk
 - **Prvý výskyt:** Sedenie 015

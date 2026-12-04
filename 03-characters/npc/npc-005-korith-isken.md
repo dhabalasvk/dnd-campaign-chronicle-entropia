@@ -2,7 +2,7 @@
 
 - **ID:** npc-005
 - **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Skupina:** Minoritné postavy
 - **Stav:** neznámy
 - **Rola:** Baelnorn, strážca Myth Eithné
 - **Iné mená:** Baelnorn (označenie, ktorým ho identifikoval Gorim)

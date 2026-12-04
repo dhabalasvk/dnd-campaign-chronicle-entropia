@@ -2,7 +2,7 @@
 
 - **ID:** npc-013
 - **Kategória:** important
-- **Skupina:** Shar, Selune a Podhorie
+- **Skupina:** Podhorie
 - **Stav:** neznámy
 - **Rola:** Predok Alathene, odpadlík k Shar; osud neznámy
 - **Prvý výskyt:** Sedenie 005 (spomenutý)

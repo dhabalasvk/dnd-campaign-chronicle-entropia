@@ -2,7 +2,7 @@
 
 - **ID:** npc-055
 - **Kategória:** minor
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Minoritné postavy
 - **Stav:** duch
 - **Rola:** Duch bývalého Otvoreného lorda
 - **Prvý výskyt:** Sedenie 055

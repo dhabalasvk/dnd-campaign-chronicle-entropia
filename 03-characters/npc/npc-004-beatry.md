@@ -2,7 +2,7 @@
 
 - **ID:** npc-004
 - **Kategória:** important
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** mŕtva
 - **Rola:** Bojovníčka z veže, premenená; zomrela v hrade
 - **Prvý výskyt:** Sedenie 001

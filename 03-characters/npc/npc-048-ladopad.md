@@ -2,7 +2,7 @@
 
 - **ID:** npc-048
 - **Kategória:** minor
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** neznámy
 - **Rola:** Démonický drak pod citadelou
 - **Prvý výskyt:** Sedenie 044 (spozorovaný); Sedenie 045 (predstavil sa)

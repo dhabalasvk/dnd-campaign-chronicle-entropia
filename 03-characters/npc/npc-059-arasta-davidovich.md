@@ -2,7 +2,7 @@
 
 - **ID:** npc-059
 - **Kategória:** important
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** uväznená
 - **Rola:** Veľkňažka Lolth v podobe pavúčice
 - **Prvý výskyt:** Sedenie 069 (meno na podstavci sochy)

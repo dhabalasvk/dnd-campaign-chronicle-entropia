@@ -2,7 +2,7 @@
 
 - **ID:** npc-011
 - **Kategória:** major
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** neznámy
 - **Rola:** Hlavný protivník; odsúdený Iggwilv, osud neznámy
 - **Prvý výskyt:** Sedenie 004 (spomenutý)

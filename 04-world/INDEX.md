@@ -74,7 +74,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Starožitníctvo Podivná minulosť | Ďalšie miesta | hlbina.md | 237-245 | Potvrdené |
 | Stoky pod Hlbinou | Pod mestom | hlbina.md | 277-283 | Potvrdené; rozsah neznámy |
 | Stratená nevinnosť | Hádes | locations.md | 62-68 | Tvrdenie; uvádza ju iba Tok |
-| Strieborný prsteň z vraku Nautiloidu | Predmety družiny | items.md | 81-87 | U Tristana; zlaďovanie ukončené v seden… |
+| Prsteň neviditeľnosti | Predmety družiny | items.md | 81-87 | U Tristana; zlaďovanie ukončené v seden… |
 | Tajuplné tajomstvá | Ďalšie miesta | hlbina.md | 246-253 | Potvrdené; osud majiteľa a obchodu nezn… |
 | Tasha, Iggwilv a Demonomicon | Entropia a Tasha | lore.md | 72-79 | Tvrdenie; informácie od Elminstera, Ľad… |
 | Tashina citadela | Hádes | locations.md | 45-52 | Potvrdené; navštívená družinou; poloha … |

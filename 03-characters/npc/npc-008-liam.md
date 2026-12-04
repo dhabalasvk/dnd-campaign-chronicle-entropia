@@ -2,7 +2,7 @@
 
 - **ID:** npc-008
 - **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Minoritné postavy
 - **Stav:** mŕtvy
 - **Rola:** Učeň Čiernoprútovej veže zabitý pri útoku
 - **Prvý výskyt:** Sedenie 003

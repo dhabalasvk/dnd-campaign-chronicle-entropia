@@ -2,7 +2,7 @@
 
 - **ID:** npc-034
 - **Kategória:** minor
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** mŕtvy
 - **Rola:** Emisár Kelemvora uväznený v Háde
 - **Prvý výskyt:** Sedenie 024

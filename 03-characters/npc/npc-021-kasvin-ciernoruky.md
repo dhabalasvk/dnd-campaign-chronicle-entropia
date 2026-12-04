@@ -2,7 +2,7 @@
 
 - **ID:** npc-021
 - **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** mŕtvy
 - **Rola:** Majiteľ Tajuplných tajomstiev, zavraždený gnóm
 - **Prvý výskyt:** Sedenie 010

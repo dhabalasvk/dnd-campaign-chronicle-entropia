@@ -14,7 +14,7 @@
 
   <sub>Zdroj: [Sedenie 074 – Dohoda s Dragomirom](../../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)</sub>
 
-- V Chrámu Lolth družina zaútočila na Šedé ruky a ich spojencov. Pri implózii zahynuli traja odvedenci pridelení k družine – **Malek**, **Osted** a **Uric** – a v boji zahynula kapitánka Šedých rúk **Kara** a ďalší protivníci; **Tristanova** prilba *Helm of Brilliance* sa pri uvoľnení zostávajúcej energie zničila. Družina porazila väčšinu nepriateľov, niekoľko strelcov sa vzdalo a viacerí protivníci unikli.
+- V Chrámu Lolth družina zaútočila na Šedé ruky a ich spojencov. Pri implózii zahynuli traja odvedenci pridelení k družine – **Malek**, **Osted** a **Uric** – a v boji zahynula kapitánka Šedých rúk **Kara** a ďalší protivníci; **Tristanova** Trblietavá prilba sa pri uvoľnení zostávajúcej energie zničila. Družina porazila väčšinu nepriateľov, niekoľko strelcov sa vzdalo a viacerí protivníci unikli.
 - Po boji **Arasta** vysvetlila družine, že nemôže opustiť chrám, pretože udržiava zatvorenú trhlinu do medzipriestoru. Podľa jej slov trhlina vedie do priestoru medzi svetmi, kde sa nachádza armáda Entropie; jej pôvod spojila s dávnym zúrivým besnením. Ide o **Arastino** tvrdenie, ktoré družina nezávisle neoverila. Na **Kaltenovu** žiadosť súhlasila, že zastaví útoky svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup a obrancovia to krátko nato oslavovali.
 
   <sub>Zdroj: [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../../02-corrected-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)</sub>

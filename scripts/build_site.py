@@ -600,7 +600,7 @@ nav#side li>a::before{content:"•";position:absolute;left:.4rem;top:.14rem;colo
 nav#side li>a:hover,nav#side summary:hover{background:color-mix(in srgb,var(--accent) 10%,transparent);text-decoration:none}
 nav#side details>summary{list-style:none;cursor:pointer;position:relative;padding:.14rem .4rem .14rem 1.1rem;border-radius:5px;font-weight:600;color:var(--fg);line-height:1.35}
 nav#side details>summary::-webkit-details-marker{display:none}
-nav#side details>summary::before{content:"▸";position:absolute;left:.3rem;top:.14rem;color:var(--muted);font-size:.85em}
+nav#side details>summary::before{content:"▸";position:absolute;left:.2rem;top:.05rem;color:var(--muted);font-size:1.2em;font-weight:700;line-height:1.35;}
 nav#side details[open]>summary::before{content:"▾"}
 nav#side summary a{color:var(--fg)}nav#side summary a:hover{text-decoration:none}
 nav#side details details>summary{font-weight:500}

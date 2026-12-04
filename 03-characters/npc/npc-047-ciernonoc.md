@@ -2,7 +2,7 @@
 
 - **ID:** npc-047
 - **Kategória:** minor
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** živý
 - **Rola:** Quasit, herold Iggwilv
 - **Prvý výskyt:** Sedenie 044

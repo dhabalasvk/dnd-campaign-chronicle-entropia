@@ -2,7 +2,7 @@
 
 - **ID:** npc-038
 - **Kategória:** important
-- **Skupina:** Spoločníci a spojenci družiny
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** živý
 - **Rola:** Chlapec zachránený v osade, sprievodca družiny
 - **Prvý výskyt:** Sedenie 030
@@ -22,7 +22,7 @@ Chlapec vo veku približne dvanásť rokov.
 - Svend opísal trollov a ich barbarských spojencov ako ľudožrútov, ktorí sa zaujímali najmä o mäso obetí a ich veci odhadzovali na kopu.
 - Svend sa podľa vlastných slov nemohol vrátiť domov, pretože by bol ďalším hladným krkom, o ktorý sa treba starať.
 - Svend považuje Tashu za legendu.
-- V sedení 049 mala družina pri sebe strieborný prsteň neviditeľnosti, ktorý predtým zostal u Svenda; vzala si ho späť a Tristan sa s ním začal zlaďovať.
+- V sedení 049 mala družina pri sebe Prsteň neviditeľnosti, ktorý predtým zostal u Svenda; vzala si ho späť a Tristan sa s ním začal zlaďovať.
 - V sedení 043 si vypočul Mualiovo ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov.
 - Po Aslauginom odchode v sedení 047 Kaltenovi povedal, že jej želá, aby zachránila svoj ľud. Vyjadril želanie čo najskôr odísť z Hádu a povedal, že by sa chcel stať dobrodruhom. Družina sa dohodla, že mu po úspešnom návrate založí v Hlbine fond a umožní mu vyučiť sa za hrdinu; ide o plán, ktorý zatiaľ neuskutočnila.
 - Počas rozhovoru o Tashinom Simulacre a Drápe Revenancera počúval s otvorenými ústami. Kaltenovo posledné rozhrešenie mŕtvym ho dojalo a na Kaltena sa pozeral s nábožnou úctou.

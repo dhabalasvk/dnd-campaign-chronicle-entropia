@@ -2,7 +2,7 @@
 
 - **ID:** npc-069
 - **Kategória:** major
-- **Skupina:** Halaster a jeho sústava
+- **Skupina:** Podhorie
 - **Stav:** neznámy
 - **Rola:** Čarodej, majiteľ umelej sústavy
 - **Iné mená:** Čiernoplášť (označenie použité v zápise)

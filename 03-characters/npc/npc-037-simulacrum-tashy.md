@@ -2,7 +2,7 @@
 
 - **ID:** npc-037
 - **Kategória:** important
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** neznáme
 - **Rola:** Staré Simulacrum Tashy
 - **Iné mená:** Simulacrum (označenie použité Ssazaramom); falošná Tasha (označenie používané Gorimom); klon (označenie použité Marilith, ktoré Gorim používa aj opisne)

@@ -2,7 +2,7 @@
 
 - **ID:** npc-012
 - **Kategória:** major
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Vedenie a obrana Hlbiny
 - **Stav:** živá
 - **Rola:** Pani Vily mesačný svit, spojenkyňa družiny
 - **Prvý výskyt:** Sedenie 004

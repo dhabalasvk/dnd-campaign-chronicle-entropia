@@ -2,7 +2,7 @@
 
 - **ID:** npc-003
 - **Kategória:** important
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** živý
 - **Rola:** Uriasov syn, sprievodca družiny v Hlbine
 - **Prvý výskyt:** Sedenie 001

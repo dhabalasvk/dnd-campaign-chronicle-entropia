@@ -2,7 +2,7 @@
 
 - **ID:** npc-026
 - **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** živý
 - **Rola:** Alchymista, Bronwynin priateľ
 - **Prvý výskyt:** Sedenie 013

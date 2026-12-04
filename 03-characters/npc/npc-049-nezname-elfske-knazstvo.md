@@ -2,7 +2,7 @@
 
 - **ID:** npc-049
 - **Kategória:** minor
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** mŕtva
 - **Rola:** Zmrzačená elfská kňažka v mučiarni
 - **Prvý výskyt:** Sedenie 045

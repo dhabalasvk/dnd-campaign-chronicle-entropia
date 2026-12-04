@@ -2,7 +2,7 @@
 
 - **ID:** npc-041
 - **Kategória:** minor
-- **Skupina:** Hostinec U Brechajúceho démona
+- **Skupina:** Hádes
 - **Stav:** mŕtvy
 - **Rola:** Vodca dobrodruhov z Baldurovej brány
 - **Prvý výskyt:** Sedenie 032

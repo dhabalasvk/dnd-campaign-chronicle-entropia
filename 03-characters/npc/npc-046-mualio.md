@@ -2,7 +2,7 @@
 
 - **ID:** npc-046
 - **Kategória:** minor
-- **Skupina:** Spoločníci a spojenci družiny
+- **Skupina:** Hádes
 - **Stav:** živý
 - **Rola:** Goliáš, lovec cestujúci s družinou
 - **Iné mená:** Osamelý lovec

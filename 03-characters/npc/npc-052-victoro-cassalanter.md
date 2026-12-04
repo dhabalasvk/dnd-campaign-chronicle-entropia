@@ -2,7 +2,7 @@
 
 - **ID:** npc-052
 - **Kategória:** important
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Protivníci v Hlbine
 - **Stav:** mŕtvy
 - **Rola:** Hlava rodu Cassalanter, uzavrel pakt s diablom
 - **Prvý výskyt:** Sedenie 051 (spomenutý); Sedenie 052 (stretnutie)
