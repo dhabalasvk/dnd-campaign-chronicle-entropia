@@ -3,8 +3,8 @@
 Hráčske postavy:
 
  - **Gorim** (trpasličí kúzelník, rozprávač kroniky)
- - **Kalten** (paladin)
- - **Tristan** (barbar)
+ - **Kalten** (poloelf, paladin Lamiusa)
+ - **Tristan** (človek, barbar)
  
 Nie sú v [registri postáv](README.md). Údaje vychádzajú zo zápisov a z výslovných upresnení používateľa.
 
@@ -12,16 +12,18 @@ Gorimove závery a Kaltenove či Tristanove tvrdenia sú označené ako ich vyja
 
 ## Prehľad
 
-| Postava | Povolanie | Pôvod | Aktuálny stav (po sedení 106) |
-|---|---|---|---|
-| **Gorim** | kúzelník, trpaslík | Halagar (väznený asi tisíc rokov) | organizuje obranu Hlbiny; pracuje na Mythale |
-| **Kalten** | paladin Lamiusa | svet Asterion | obnovuje podporu chrámov |
-| **Tristan** | barbar | svet Asterion | organizuje civilnú obranu |
+| Postava | Aktuálny stav (po sedení 106) |
+|---|---|
+| **Gorim** | organizuje obranu Hlbiny; pracuje na Mythale |
+| **Kalten** | obnovuje podporu chrámov |
+| **Tristan** | organizuje civilnú obranu |
 
 Kalten a Tristan prišli na Faerûn zo sveta Asterion s odlišným panteónom; Lamius na Faerûne neexistuje (005).
 
 ## Gorim
 
+- **Rasa a presvedčenie:** Horský trpaslík, Zákonný neutrál
+- **Povolanie:** Kúzelník 19 (Bojová mágia), Bojovník 1
 - **Pôvod:** V Halagare bol približne tisíc rokov väznený kúzlom *Uväznenie*; družina ho vyslobodila pred udalosťami kroniky (001). [Ulkoria Kameňodreň](../03-characters/npc/npc-016-ulkoria-kamenodren.md) je jeho vzdialená príbuzná, jej predkovia podľa jeho zápisu siahajú do Halagaru (008). O svojom mŕtvom klane uvažoval po odchode z [veže v Háde](../04-world/locations.md#maskova-väzenská-veža); podrobnosti zápis neuvádza (027).
 - **Vybavenie:** Prsteň voľnej akcie vlastnil už pred kampaňou. Žezlo štyroch mesiacov získal v Pokladnici hviezd, naviazal sa naň a ukončil naviazanie na Rubín bojového mága (059). Rajin plášť od Zlodejského cechu mu umožňuje dýchať pod vodou (065). Plátovú zbroj s citrínmi dostal od Servilia; podľa jeho kúzla *Určenie* je magicky zodolnená a raz denne umožňuje zoslať *Maják nádeje*. Adamantiovú zbroj a magickú knihu sa vzdal, ich osud nie je známy (103). Pozri [register predmetov](../04-world/items.md).
 - **[Zaryx](../03-characters/npc/npc-022-zaryx.md):** Gorimov familiár a quasit. Po výbuchu pasce sa nevrátil živý, no Gorim ho opätovne privolal; Zaryx bol traumatizovaný a Gorim mu dovolil sadnúť si na plece (091).
@@ -31,6 +33,8 @@ Kalten a Tristan prišli na Faerûn zo sveta Asterion s odlišným panteónom; L
 
 ## Kalten
 
+- **Rasa a presvedčenie:** Poloelf, Neutrálne dobro
+- **Povolanie:** Paladin 16 (Prísaha oddanosti), Bojovník 4 (Šampión)
 - **Pôvod a viera:** Paladin Lamiusa, povôdne zo sveta Asterion (005). Kvôli oživeniu temnými entitami v predchádzajúcej kampani má zraniteľnosť voči ohňu a odolnosť voči chladu (023). Následkom udalosti z predchádzajúcej kampane nevrhá tieň.
 - **Vybavenie:** Obojručný meč, do ktorého prešla esencia, ktorá sa pôvodne predstavila ako Xanarius; po napití krvi porazeného démona sa prebudila ako [Asperius](../03-characters/npc/npc-023-asperius.md) a Gorim identifikoval jeho vlastnosti ako vlastnosti Svätého pomstiteľa (047). Plášť klamu prevzal od [Dravena](../03-characters/npc/npc-026-draven.md) ako zálohu za dlh. Pozri [Kaltenov meč](../04-world/items.md#kaltenov-meč-asperius).
 - **Kontakt so Zariel:** Podľa vlastných slov s ním v sedení 040 cez hlavu na oltári komunikovala [Zariel](../03-characters/npc/npc-044-zariel.md); odolal jej tlaku.
@@ -41,6 +45,8 @@ Kalten a Tristan prišli na Faerûn zo sveta Asterion s odlišným panteónom; L
 
 ## Tristan
 
+- **Rasa a presvedčenie:** Človek, Chaotické dobro
+- **Povolanie:** Barbar 16 (Cesta totemového bojovníka), Bojovník 4 (Taktik)
 - **Pôvod:** Spolu s Kaltenom prišiel z Asterionu (005). Následkom udalosti z predchádzajúcej kampane nevrhá tieň.
 - **Vybavenie:** Kavanova kopija bola jeho primárna zbraň, aktuálne sa zladil so Sintilmornom (098). Vlastní [Prsteň neviditeľnosti](../04-world/items.md#prteň-neviditeľnosti) z vraku Nautiloidu (na čas požičaný Svendovi), ale nie je s ním zladený. V 086 sa zladil s Tetovaním krvavej zúrivosti. Trblietavá prilba bola zničená pri výbuchu v Chráme Lolth (075). V 027 si od [Simulacra Tashy](../03-characters/npc/npc-037-simulacrum-tashy.md) vypýtal povolenie vziať si Knihu posilovania z veže; v 047 dokončil jej štúdium. 
 - **Sovička:** Je to jeho familiár, používa ju na prieskum a pozerá sa jej očami (005, 017, 020, 038); v 076 ju neviditeľný tiefling zabil magickým výbojom a Tristan sa o tom dozvedel mentálnym spojením; rituálom si ju v 090 privolal znova.
