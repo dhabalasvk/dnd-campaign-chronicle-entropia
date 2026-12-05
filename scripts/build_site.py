@@ -934,7 +934,7 @@ def apply_images(site: Site, out_dir: Path):
                     figures.append(fig)
                 gallery = '<div class="fig-gallery" data-image-group="%s">%s</div>' % (
                     html.escape(str(group), quote=True), "".join(figures))
-                pg.html = pg.html[:cut] + "\\n" + gallery + "\\n" + pg.html[cut:]
+                pg.html = pg.html[:cut] + "\n" + gallery + "\n" + pg.html[cut:]
 
             if valid_group:
                 used.update(item["file"] for item in group_images)
