@@ -2,7 +2,7 @@
 
 - **ID:** npc-025
 - **Kategória:** major
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** živá
 - **Rola:** Autorka Demonomiconu, pani Hádu
 - **Iné mená:** Natasha; Iggwilv

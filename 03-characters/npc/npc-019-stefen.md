@@ -2,7 +2,7 @@
 
 - **ID:** npc-019
 - **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Minoritné postavy
 - **Stav:** neznámy
 - **Rola:** Návštevník Zívajúceho portálu s informáciami
 - **Prvý výskyt:** Sedenie 007

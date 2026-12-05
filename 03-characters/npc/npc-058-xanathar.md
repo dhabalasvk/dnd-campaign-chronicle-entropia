@@ -2,7 +2,7 @@
 
 - **ID:** npc-058
 - **Kategória:** important
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Protivníci v Hlbine
 - **Stav:** nezvestný
 - **Rola:** Šéf Zlodejského cechu
 - **Iné mená:** Hovorca biednych a prehliadaných

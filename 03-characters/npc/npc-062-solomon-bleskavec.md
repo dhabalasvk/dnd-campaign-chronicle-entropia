@@ -2,7 +2,7 @@
 
 - **ID:** npc-062
 - **Kategória:** minor
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Protivníci v Hlbine
 - **Stav:** zadržaný
 - **Rola:** Vrah vojačky, Xanatharov agent
 - **Prvý výskyt:** Sedenie 078

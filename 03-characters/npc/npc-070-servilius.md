@@ -2,7 +2,7 @@
 
 - **ID:** npc-070
 - **Kategória:** important
-- **Skupina:** Halaster a jeho sústava
+- **Skupina:** Podhorie
 - **Stav:** živý
 - **Rola:** Správca Halasterovej sústavy
 - **Prvý výskyt:** Sedenie 100 (spomenutý zajatými goblinmi a hobgoblinmi)

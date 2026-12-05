@@ -2,7 +2,7 @@
 
 - **ID:** npc-035
 - **Kategória:** important
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** zničený
 - **Rola:** Lich z veže, vydieral družinu
 - **Prvý výskyt:** Sedenie 025

@@ -7,7 +7,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `hlbina.md` - 333 riadkov, 41 záznamov
 - `locations.md` - 96 riadkov, 10 záznamov
 - `factions.md` - 45 riadkov, 5 záznamov
-- `items.md` - 118 riadkov, 13 záznamov
+- `items.md` - 119 riadkov, 13 záznamov
 - `lore.md` - 157 riadkov, 18 záznamov
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
@@ -47,7 +47,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Lapač bohov | Kráčajúce sochy | hlbina.md | 319-322 |  |
 | Linnormy a Hád | Tvory a hrozby | lore.md | 151-157 | Tvrdenie; Gorimove identifikácie |
 | Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 15-21 | Bez čarovnej moci; u Maridov Yomoda a G… |
-| Magické predmety získané v Hlbine a Podhorí | Predmety družiny | items.md | 95-106 | U družiny alebo jej členov; podrobnosti… |
+| Magické predmety získané v Hlbine a Podhorí | Predmety družiny | items.md | 96-107 | U družiny alebo jej členov; podrobnosti… |
 | Mask | Svet, božstvá a mocnosti | lore.md | 47-53 | Tvrdenie; väčšina údajov od Gorima, Kep… |
 | Maskova väzenská veža | Hádes | locations.md | 36-44 | Potvrdené; navštívená družinou; poloha,… |
 | Minulosť mesta | Správa, spoločnosť a obrana | hlbina.md | 68-76 | Tvrdenie; rozprávanie Vajry, Uriama a G… |
@@ -57,14 +57,15 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Nautiloid | Tvory a hrozby | lore.md | 135-141 | Tvrdenie; Lorinth a Gorim |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina.md | 43-60 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina.md | 35-42 | Tvrdenie; Gorimovo pozorovanie |
-| Odznak hliadky Hlbiny | Predmety družiny | items.md | 88-94 | U Gorima, Kaltena a Tristana |
+| Odznak hliadky Hlbiny | Predmety družiny | items.md | 89-95 | U Gorima, Kaltena a Tristana |
 | Ostatné chrámy a svätyne | Chrámy a svätyne | hlbina.md | 187-195 | Potvrdené |
 | Ostatné hostince, krčmy a výčapy | Hostince a krčmy | hlbina.md | 228-234 | Potvrdené |
 | Podhorie | Pod mestom | hlbina.md | 298-304 | Tvrdenie; opis obzorov podľa Alathene |
 | Podhorie | Podhorie a Halasterove priestory | locations.md | 71-77 | Tvrdenie; opis obzorov podľa Alathene |
 | Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina.md | 61-67 | Tvrdenie; Gorimov zápis a Ulkoria |
-| Predmety z Hádu a z podzemia | Predmety družiny | items.md | 107-118 | Rôzne; pozri jednotlivé položky |
+| Predmety z Hádu a z podzemia | Predmety družiny | items.md | 108-119 | Rôzne; pozri jednotlivé položky |
 | Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 61-71 | Rôzne; pozri jednotlivé položky |
+| Prteň neviditeľnosti | Predmety družiny | items.md | 81-88 | U Tristana; zlaďovanie ukončené v seden… |
 | Pôvod Kaltena a Tristana | Svet, božstvá a mocnosti | lore.md | 7-13 | Tvrdenie; rozprávanie postáv |
 | Sahuagin pokorný | Kráčajúce sochy | hlbina.md | 323-326 |  |
 | Selune | Svet, božstvá a mocnosti | lore.md | 33-39 | Tvrdenie; väčšina údajov od Gorima, Kep… |
@@ -74,7 +75,6 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Starožitníctvo Podivná minulosť | Ďalšie miesta | hlbina.md | 237-245 | Potvrdené |
 | Stoky pod Hlbinou | Pod mestom | hlbina.md | 277-283 | Potvrdené; rozsah neznámy |
 | Stratená nevinnosť | Hádes | locations.md | 62-68 | Tvrdenie; uvádza ju iba Tok |
-| Strieborný prsteň z vraku Nautiloidu | Predmety družiny | items.md | 81-87 | U Tristana; zlaďovanie ukončené v seden… |
 | Tajuplné tajomstvá | Ďalšie miesta | hlbina.md | 246-253 | Potvrdené; osud majiteľa a obchodu nezn… |
 | Tasha, Iggwilv a Demonomicon | Entropia a Tasha | lore.md | 72-79 | Tvrdenie; informácie od Elminstera, Ľad… |
 | Tashina citadela | Hádes | locations.md | 45-52 | Potvrdené; navštívená družinou; poloha … |

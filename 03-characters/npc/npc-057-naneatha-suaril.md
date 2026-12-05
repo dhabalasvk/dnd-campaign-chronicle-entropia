@@ -2,7 +2,7 @@
 
 - **ID:** npc-057
 - **Kategória:** important
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** živá
 - **Rola:** Predstavená Domu mesiaca
 - **Prvý výskyt:** Sedenie 061

@@ -2,7 +2,7 @@
 
 - **ID:** npc-032
 - **Kategória:** minor
-- **Skupina:** Vedenie a obrana Hlbiny
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** živý
 - **Rola:** Člen Šedých rúk, bojoval po boku družiny
 - **Iné mená:** Billeas

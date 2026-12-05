@@ -2,7 +2,7 @@
 
 - **ID:** npc-006
 - **Kategória:** minor
-- **Skupina:** Staré záhady a jednorazové postavy
+- **Skupina:** Minoritné postavy
 - **Stav:** neznámy
 - **Rola:** Opitý človek z Myth Eithné
 - **Prvý výskyt:** Sedenie 002

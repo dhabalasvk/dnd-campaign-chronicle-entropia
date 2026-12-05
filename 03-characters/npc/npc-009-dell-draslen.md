@@ -2,7 +2,7 @@
 
 - **ID:** npc-009
 - **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Obyvatelia a spojenci v Hlbine
 - **Stav:** neznámy
 - **Rola:** Syn Deliusa Draslena a Illiny Draslen
 - **Prvý výskyt:** Sedenie 003

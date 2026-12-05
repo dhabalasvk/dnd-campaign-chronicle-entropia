@@ -2,7 +2,7 @@
 
 - **ID:** npc-042
 - **Kategória:** important
-- **Skupina:** Hostinec U Brechajúceho démona
+- **Skupina:** Hádes
 - **Stav:** neznámy
 - **Rola:** Vodca výpravy z Avernu
 - **Prvý výskyt:** Sedenie 033

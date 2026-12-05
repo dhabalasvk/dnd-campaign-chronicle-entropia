@@ -2,7 +2,7 @@
 
 - **ID:** npc-039
 - **Kategória:** important
-- **Skupina:** Hostinec U Brechajúceho démona
+- **Skupina:** Hádes
 - **Stav:** živý
 - **Rola:** Hostinský U Brechajúceho démona
 - **Prvý výskyt:** Sedenie 031

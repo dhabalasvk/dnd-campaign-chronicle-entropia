@@ -2,7 +2,7 @@
 
 - **ID:** npc-056
 - **Kategória:** minor
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Minoritné postavy
 - **Stav:** mŕtva
 - **Rola:** Služobnica Selune, skúšky v mesačnom labyrinte
 - **Prvý výskyt:** Sedenie 058

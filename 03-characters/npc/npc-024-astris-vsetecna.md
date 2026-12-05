@@ -2,7 +2,7 @@
 
 - **ID:** npc-024
 - **Kategória:** important
-- **Skupina:** Thann, spiklenci a rody
+- **Skupina:** Protivníci v Hlbine
 - **Stav:** neznáma
 - **Rola:** Novinárka; priznala spoluprácu s Thannom
 - **Prvý výskyt:** Sedenie 011

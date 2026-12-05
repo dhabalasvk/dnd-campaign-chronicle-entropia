@@ -2,7 +2,7 @@
 
 - **ID:** npc-002
 - **Kategória:** important
-- **Skupina:** Obyvatelia a spojenci v meste
+- **Skupina:** Protivníci v Hlbine
 - **Stav:** nezvestná
 - **Rola:** Trpaslíčia kontakt družiny, zmluva s Asmodeom
 - **Prvý výskyt:** Sedenie 001

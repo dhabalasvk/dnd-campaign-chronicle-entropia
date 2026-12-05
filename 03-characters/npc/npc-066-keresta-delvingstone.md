@@ -2,7 +2,7 @@
 
 - **ID:** npc-066
 - **Kategória:** important
-- **Skupina:** Shar, Selune a Podhorie
+- **Skupina:** Podhorie
 - **Stav:** živá
 - **Rola:** Veľkňažka Chrámu noci, upírka
 - **Prvý výskyt:** Sedenie 093 (spomenutá)

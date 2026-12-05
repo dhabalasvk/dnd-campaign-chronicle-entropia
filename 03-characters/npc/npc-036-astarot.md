@@ -2,7 +2,7 @@
 
 - **ID:** npc-036
 - **Kategória:** important
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** neznáma
 - **Rola:** Marilith z Veže v Háde
 - **Prvý výskyt:** Sedenie 026

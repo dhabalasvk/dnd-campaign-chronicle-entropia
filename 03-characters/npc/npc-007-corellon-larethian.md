@@ -18,7 +18,7 @@ Honosne odetý elf. Jeho meno družine neoznámil. V sedení 009 ho družina pod
 ## Čo vieme
 
 - Poďakoval sa družine a poprial jej veľa šťastia v úlohe, ktorá ju čakala.
-- Dal družine požehnanie označené ako „blessing of wound closure“.
+- Dal družine Požehnanie hojenia rán.
 - Podľa Kaltenovho vnímania božstva išlo o božskú bytosť.
 - Gorim sa domnieval, že môže byť pánom mesta a že dokáže čítať v mysliach alebo v budúcnosti. Tieto úvahy nie sú potvrdené.
 - Keď si Gorim odtrhol kvety z údolia, upozornil ho, že cestu späť už nenájde.

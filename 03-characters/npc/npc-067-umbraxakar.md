@@ -2,7 +2,7 @@
 
 - **ID:** npc-067
 - **Kategória:** minor
-- **Skupina:** Shar, Selune a Podhorie
+- **Skupina:** Podhorie
 - **Stav:** mŕtvy
 - **Rola:** Tieňový drak z Chrámu noci
 - **Prvý výskyt:** Sedenie 094 (spomenutý); Sedenie 095 (spozorovaný)

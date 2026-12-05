@@ -2,7 +2,7 @@
 
 - **ID:** npc-040
 - **Kategória:** important
-- **Skupina:** Spoločníci a spojenci družiny
+- **Skupina:** Hádes
 - **Stav:** živá
 - **Rola:** Búrková obryňa, spojenkyňa družiny
 - **Prvý výskyt:** Sedenie 031 (spomenutá ako osamelá búrková obryňa); osobné stretnutie v sedení 032

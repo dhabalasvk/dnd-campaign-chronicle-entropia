@@ -2,7 +2,7 @@
 
 - **ID:** npc-033
 - **Kategória:** important
-- **Skupina:** Tasha a veža v Háde
+- **Skupina:** Hádes
 - **Stav:** mŕtvy
 - **Rola:** Inkubus, vydával sa za elfa
 - **Prvý výskyt:** Sedenie 022

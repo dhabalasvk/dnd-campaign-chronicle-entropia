@@ -1,53 +1,63 @@
 # Družina
 
-Hráčske postavy: **Gorim** (trpasličí kúzelník, rozprávač kroniky), **Kalten** (paladin) a **Tristan** (barbar). Nie sú v registri NPC ([README.md](README.md)). Údaje vychádzajú zo zápisov a z výslovných upresnení používateľa; Gorimove závery a Kaltenove či Tristanove tvrdenia sú označené ako ich vyjadrenia. Vety v prvej osobe v zápisoch sa vzťahujú na Gorima.
+Hráčske postavy:
+
+ - **Gorim** (trpasličí kúzelník, rozprávač kroniky)
+ - **Kalten** (poloelf, paladin Lamiusa)
+ - **Tristan** (človek, barbar)
+ 
+Nie sú v [registri postáv](README.md). Údaje vychádzajú zo zápisov a z výslovných upresnení používateľa.
+
+Gorimove závery a Kaltenove či Tristanove tvrdenia sú označené ako ich vyjadrenia. Vety v prvej osobe v zápisoch sa vzťahujú na Gorima.
 
 ## Prehľad
 
-| Postava | Povolanie | Pôvod | Aktuálny stav (po sedení 106) |
-|---|---|---|---|
-| **Gorim** | kúzelník, trpaslík | Halagar (väznený asi tisíc rokov) | pripravuje obranu Hlbiny; po rituáloch a utrpení v boji zotavený |
-| **Kalten** | paladin Lamiusa | svet Asterion | po obrade v Pokladnici hviezd oživený; obnovuje podporu chrámov |
-| **Tristan** | barbar | svet Asterion | organizuje civilnú obranu |
+| Postava | Aktuálny stav (po sedení 106) |
+|---|---|
+| **Gorim** | organizuje obranu Hlbiny; pracuje na Mythale |
+| **Kalten** | obnovuje podporu chrámov |
+| **Tristan** | organizuje civilnú obranu |
 
 Kalten a Tristan prišli na Faerûn zo sveta Asterion s odlišným panteónom; Lamius na Faerûne neexistuje (005).
 
 ## Gorim
 
-- **Pôvod:** v Halagare bol približne tisíc rokov väznený kúzlom *Uväznenie*; družina ho vyslobodila pred udalosťami kroniky (001). Ulkoria Kameňodreň je jeho vzdialená príbuzná, jej predkovia podľa jeho zápisu siahajú do Halagaru (008). O svojom mŕtvom klane uvažoval po odchode z veže v Háde; podrobnosti zápis neuvádza (027).
+- **Rasa a presvedčenie:** Horský trpaslík, Zákonný neutrál
+- **Povolanie:** Kúzelník 19 (Bojová mágia), Bojovník 1
+- **Pôvod:** V Halagare bol približne tisíc rokov väznený kúzlom *Uväznenie*; družina ho vyslobodila pred udalosťami kroniky (001). [Ulkoria Kameňodreň](../03-characters/npc/npc-016-ulkoria-kamenodren.md) je jeho vzdialená príbuzná, jej predkovia podľa jeho zápisu siahajú do Halagaru (008). O svojom mŕtvom klane uvažoval po odchode z [veže v Háde](../04-world/locations.md#maskova-väzenská-veža); podrobnosti zápis neuvádza (027).
 - **Vybavenie:** Prsteň voľnej akcie vlastnil už pred kampaňou. Žezlo štyroch mesiacov získal v Pokladnici hviezd, naviazal sa naň a ukončil naviazanie na Rubín bojového mága (059). Rajin plášť od Zlodejského cechu mu umožňuje dýchať pod vodou (065). Plátovú zbroj s citrínmi dostal od Servilia; podľa jeho kúzla *Určenie* je magicky zodolnená a raz denne umožňuje zoslať *Maják nádeje*. Adamantiovú zbroj a magickú knihu sa vzdal, ich osud nie je známy (103). Pozri [register predmetov](../04-world/items.md).
-- **Démonická podoba:** kúzlom *True Polymorph* sa premieňa na démonickú bytosť označovanú „Marilith“; v tejto podobe bojoval (034) a využil jej vrodenú teleportáciu (035).
-- **Zaryx:** Gorimov familiár a quasit. Po výbuchu pasce sa nevrátil živý, no Gorim ho opätovne privolal; Zaryx bol traumatizovaný a Gorim mu dovolil sadnúť si na plece (091).
-- **Prísaha:** po upustení Alathene od pokusu privolať avatara Selune prisahal, že všetky jeho ďalšie činy budú smerovať k záchrane sveta pred Entropiou, aj za cenu života (060).
-- **Stav v sedeniach 087 a 090:** kňažky Domu mesiaca mu odstránili Abolethovu nákazu; pri obrane Kolbišťa triumfu utrpel popáleniny z ohnivej gule (087). Na ďalší deň si pripravil Synaptický šum a Jedovatú guľu a Vitaleho oživlé predmety vymenil za Oberonovu telekinézu (090).
-- **Morálne rozhodnutie (105):** po rozhovore s Halasterom Gorim usúdil, že družina pochybila, keď odmietla obetovať jedného člena. Sám by teraz zvážil obetovanie Portie, lebo ostatní členovia sú podľa neho v boji proti Entropii cennejší. Kalten nič nemenil a Tristan pripustil, že by sa situácia zopakovala. Ide o osobné postoje, nie o rozhodnutie družiny.
-- **Obrana Hlbiny (106):** ponúkol pomoc pri stabilizácii Mythalu na základe skúsenosti s Halasterovým strieborným orbom; nie je jednoznačné, ktorí dvaja z trojice Elminster, Vajra a Ulkoria ponuku prijali.
+- **[Zaryx](../03-characters/npc/npc-022-zaryx.md):** Gorimov familiár a quasit. Po výbuchu pasce sa nevrátil živý, no Gorim ho opätovne privolal; Zaryx bol traumatizovaný a Gorim mu dovolil sadnúť si na plece (091).
+- **Prísaha:** Po upustení [Alathene](../03-characters/npc/npc-012-alathene-mesacny-svit.md) od pokusu privolať avatara Selune prisahal, že všetky jeho ďalšie činy budú smerovať k záchrane sveta pred Entropiou, aj za cenu života (060).
+- **Morálne rozhodnutie:** Po rozhovore s [Halasterom](../03-characters/npc/npc-069-halaster.md) Gorim usúdil, že družina pochybila, keď odmietla obetovať jedného člena. Sám by teraz zvážil obetovanie [Portie](../03-characters/npc/npc-068-portia-dzuth.md), lebo ostatní členovia sú podľa neho v boji proti Entropii cennejší (105).
+- **Obrana Hlbiny:** Ponúkol pomoc pri stabilizácii Mythalu na základe skúsenosti s Halasterovým strieborným orbom (106).
 
 ## Kalten
 
-- **Pôvod a viera:** paladin Lamiusa (005). Kvôli oživeniu temnými entitami v predchádzajúcej kampani má zraniteľnosť voči ohňu a odolnosť voči chladu (023).
-- **Vybavenie:** obojručný meč, do ktorého prešla esencia, ktorá sa pôvodne predstavila ako Xanarius; po napití krvi porazeného démona sa prebudila ako Asperius a Gorim identifikoval jeho vlastnosti ako vlastnosti Svätého pomstiteľa (047). Iggwilv uviedla, že meč má potenciál, ktorý sa odomkne, ak si Kalten spomenie, kým je (046). Plášť klamu prevzal od Dravena ako zálohu za dlh; zlaďoval sa s ním a v 086 ukončil zlaďovanie so Svätým symbolom havranieho ľudu (085, 086). Pozri [Kaltenov meč](../04-world/items.md#kaltenov-meč-asperius).
-- **Pegas:** v sedeniach 027 a 028 privolal pegasa; v 027 sa v riedkom vzduchu neudržal, v 028 družinu niesol.
-- **Kontakt so Zariel:** podľa vlastných slov (sprostredkovaných Gorimom) s ním v sedení 040 cez hlavu na oltári komunikovala Zariel; odolal jej tlaku.
-- **Pavúčí sprievodca:** pavúk od Keptola sa mu zavŕtal pod kožu; Kalten s ním mentálne komunikuje a v 073 ho navigoval tunelmi (072, 073). Naneatha Suaril v 086 uviedla, že si naňho Keptolo robí nárok; bez zásahu mu odhadovali 12 až 16 hodín (086).
-- **Znovuzrodenie:** pri polnočnom obrade v Pokladnici hviezd zomrel po útoku Keptola a Kiaransalee a po zásahu svetelného lúča ožil; telo bolo zhojené a pavúčia nákaza zmizla. Zostala mu chladná pokožka, nevrátil sa mu tieň, staré jazvy zmizli. Podľa neho ho oslovila Selune a poradila mu odpúšťať a nebojovať proti zlu zlom (089). Pozri [Kaltenova záchrana](../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md).
-- **Podhorie:** pociťoval úzkosť z tvorov noci (090); naviazal sa na Odznak hliadky Hlbiny a neskôr na Svätý symbol havranieho ľudu (090, 091). Po zrkadlovom portáli sa mu na krku objavila runa Ullathar (runa priechodu; Voľnosť pohybu na deň a *Zaklop* bez komponentov) a ako prvý sa spojil so skutočným telom (098).
-- **Obrana Hlbiny (106):** obnovuje podporu chrámov (Alathene, Selunitov a ďalšie).
+- **Rasa a presvedčenie:** Poloelf, Neutrálne dobro
+- **Povolanie:** Paladin 16 (Prísaha oddanosti), Bojovník 4 (Šampión)
+- **Pôvod a viera:** Paladin Lamiusa, povôdne zo sveta Asterion (005). Kvôli oživeniu temnými entitami v predchádzajúcej kampani má zraniteľnosť voči ohňu a odolnosť voči chladu (023). Následkom udalosti z predchádzajúcej kampane nevrhá tieň.
+- **Vybavenie:** Obojručný meč, do ktorého prešla esencia, ktorá sa pôvodne predstavila ako Xanarius; po napití krvi porazeného démona sa prebudila ako [Asperius](../03-characters/npc/npc-023-asperius.md) a Gorim identifikoval jeho vlastnosti ako vlastnosti Svätého pomstiteľa (047). Plášť klamu prevzal od [Dravena](../03-characters/npc/npc-026-draven.md) ako zálohu za dlh. Pozri [Kaltenov meč](../04-world/items.md#kaltenov-meč-asperius).
+- **Kontakt so Zariel:** Podľa vlastných slov s ním v sedení 040 cez hlavu na oltári komunikovala [Zariel](../03-characters/npc/npc-044-zariel.md); odolal jej tlaku.
+- **Pavúčí sprievodca:** Pavúk od [Keptola](../03-characters/npc/npc-064-keptolo.md) sa mu zavŕtal pod kožu; Kalten s ním mentálne komunikoval a v 073 ho navigoval tunelmi (072, 073). [Naneatha Suaril](../03-characters/npc/npc-057-naneatha-suaril.md) v 086 uviedla, že si naňho [Keptolo](../03-characters/npc/npc-064-keptolo.md) robí nárok; bez zásahu mu odhadovali 12 až 16 hodín života (086).
+- **Znovuzrodenie:** Pri polnočnom obrade v Pokladnici hviezd zomrel po útoku [Keptola](../03-characters/npc/npc-064-keptolo.md) a [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md) a po zásahu svetelného lúča ožil; telo bolo zhojené a pavúčia nákaza zmizla, rovnako tak staré jazvy. Podľa neho ho oslovila Selune a poradila mu odpúšťať a nebojovať proti zlu zlom (089). Pozri [Kaltenova záchrana](../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md).
+- **Podhorie:** Pociťoval úzkosť z tvorov noci (090).
+- **Obrana Hlbiny:** Zaviazal sa obnoviť podporu chrámov (Selunitov a ďalších) (106).
 
 ## Tristan
 
-- **Pôvod:** spolu s Kaltenom z Asterionu (005).
-- **Vybavenie:** Kavanova kopija je jeho primárna zbraň; v 010 do nej na krátky čas prešla esencia Xanaria, v 070 po porážke Scuma absorbovala jeho životnú energiu. Strieborný prsteň neviditeľnosti z vraku Nautiloidu si družina vzala späť od Svenda; Tristan sa s ním zlaďoval od 049 a v 086 zlaďovanie ukončil. V 086 sa začal zlaďovať s Tetovaním krvavej zúrivosti (dokončenie nepotvrdené). *Helm of Brilliance* bola zničená pri výbuchu v Chráme Lolth (075). Po zrkadlovom portáli sa začal zlaďovať so Sintilmornom (098).
-- **Sovička:** používa ju na prieskum a pozerá sa jej očami (005, 017, 020, 038); v 076 ju neviditeľný tiefling zabil magickým výbojom a Tristan sa o tom dozvedel mentálnym spojením; rituálom si ju v 090 privolal znova.
-- **Spojenie s prírodou:** v sedení 031 ním našiel budovy a správny smer.
-- **Kniha posilovania:** v 027 si od Simulacra Tashy vypýtal povolenie vziať ju z veže.
-- **Podhorie:** po zrkadlovom portáli mu na krku vznikla runa Anarath (runa ochrany a obety; na deň imunita voči väčšine stavov). Spadol do pasce na schodisku a podľa vlastného rozprávania sa dostal z priestoru podobného Prenosnej diere výbuchom Šikovnej brašne; brašňa sa zničila (091, 098).
-- **Obrana Hlbiny (106):** rozhodol sa vyzbrojiť dobrovoľníkov z radov civilistov a zorganizovať ich na obranu domovov.
+- **Rasa a presvedčenie:** Človek, Chaotické dobro
+- **Povolanie:** Barbar 16 (Cesta totemového bojovníka), Bojovník 4 (Taktik)
+- **Pôvod:** Spolu s Kaltenom prišiel z Asterionu (005). Následkom udalosti z predchádzajúcej kampane nevrhá tieň.
+- **Vybavenie:** Kavanova kopija bola jeho primárna zbraň, aktuálne sa zladil so Sintilmornom (098). Vlastní [Prsteň neviditeľnosti](../04-world/items.md#prteň-neviditeľnosti) z vraku Nautiloidu (na čas požičaný Svendovi), ale nie je s ním zladený. V 086 sa zladil s Tetovaním krvavej zúrivosti. Trblietavá prilba bola zničená pri výbuchu v Chráme Lolth (075). V 027 si od [Simulacra Tashy](../03-characters/npc/npc-037-simulacrum-tashy.md) vypýtal povolenie vziať si Knihu posilovania z veže; v 047 dokončil jej štúdium. 
+- **Sovička:** Je to jeho familiár, používa ju na prieskum a pozerá sa jej očami (005, 017, 020, 038); v 076 ju neviditeľný tiefling zabil magickým výbojom a Tristan sa o tom dozvedel mentálnym spojením; rituálom si ju v 090 privolal znova.
+- **Podhorie:** Spadol do pasce na schodisku a podľa vlastného rozprávania sa dostal z priestoru podobného Prenosnej diere výbuchom Šikovnej brašne; brašňa sa zničila (091, 098).
+- **Obrana Hlbiny:** Rozhodol sa vyzbrojiť dobrovoľníkov z radov civilistov a zorganizovať ich na obranu domovov (106).
 
 ## Spoločné
 
-- **Odznaky hliadky Hlbiny:** Laeral ich odovzdala Gorimovi, Kaltenovi a Tristanovi a udelila im hodnosť kapitánov Hlbinskej stráže a gardy; Vran odznak nedostal (090).
-- **Požehnania:** elf z Myth Eithné družinu požehnal (*Blessing of Wound Closure*; v 046 ho družina pripísala Corellonovi Larethianovi); v 071 ho odovzdala Keptolovi, ktorý sa vďaka nemu zregeneroval, a družina oň prišla. Umierajúca elfská kňažka družinu požehnala silou všetkých elfích bohov (účinky neznáme). Pri lúčení v Hlbine pobozkala Tasha každého člena na líce; účinky nie sú známe (046).
-- **Rozšírenie:** podrobnejšie ciele, schopnosti a inventár sa dopĺňajú, keď ich zachytia ďalšie zápisy alebo ich výslovne potvrdí používateľ.
+- **Odznaky hliadky Hlbiny:** [Laeral](../03-characters/npc/npc-015-laeral-striebroruka.md) ich odovzdala Gorimovi, Kaltenovi a Tristanovi a udelila im hodnosť kapitánov Hlbinskej stráže a gardy; [Vran](../03-characters/npc/npc-001-vran.md) odznak nedostal (090).
+- **Požehnania:** Elf (v 009 identifikovaný ako [Corellon Larethian](../03-characters/npc/npc-007-corellon-larethian.md)) z Myth Eithné dal družine Požehnanie hojenia rán; v 071 ho odovzdala [Keptolovi](../03-characters/npc/npc-064-keptolo.md), ktorý sa vďaka nemu zregeneroval, a družina oň prišla. Umierajúca elfská kňažka družinu požehnala silou všetkých elfích bohov (účinky neznáme) (045). Pri lúčení pred cestou do Hlbiny pobozkala [Tasha](../03-characters/npc/npc-025-tasha-iggwylv.md) každého člena na líce; účinky nie sú známe (046).
+
+Poznámka: Podrobnejšie ciele, schopnosti a inventár sa dopĺňajú, keď ich zachytia ďalšie zápisy alebo ich výslovne potvrdí používateľ.
 
   <sub>Zdroj: sedenia 001, 005, 008, 010, 017, 018, 020, 023, 027, 028, 031, 034, 035, 038, 040, 046, 047, 049, 059, 060, 065, 070, 071, 072, 073, 075, 076, 085, 086, 087, 089, 090, 091, 098, 103, 105, 106 (názvy a odkazy: [SESSIONS.md](../05-timeline/SESSIONS.md))</sub>
