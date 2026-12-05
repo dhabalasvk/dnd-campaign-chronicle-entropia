@@ -611,7 +611,7 @@ nav#side>ul>li>a{padding-left:.4rem;font-weight:600}nav#side>ul>li>a::before{dis
 main{grid-column:2;padding:1.4rem 2rem 3rem;min-width:0}
 article{max-width:50rem}
 .crumbs{font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
-h1{font-size:2rem;line-height:1.2;margin:.2rem 0 1rem;color:var(--accent)}
+h1{font-family:'Cinzel',Georgia,serif;font-size:2.4rem;font-weight:700;letter-spacing:.025em;line-height:1.18;margin:.2rem 0 1.1rem;color:var(--accent)}
 h2{font-size:1.45rem;margin:2rem 0 .6rem;padding-bottom:.25rem;border-bottom:1px solid var(--line)}
 h3{font-size:1.15rem;margin:1.6rem 0 .5rem;color:var(--accent2)}h4{margin:1.2rem 0 .4rem}
 .anchor{opacity:0;margin-left:.4rem;font-size:.8em}h1:hover .anchor,h2:hover .anchor,h3:hover .anchor,h4:hover .anchor{opacity:.5}
