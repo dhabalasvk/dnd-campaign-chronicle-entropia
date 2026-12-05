@@ -108,7 +108,7 @@ Sedení: 106; bez herného dňa v časovej osi: 0.
 | 098 | [V Halasterovom Matrixe](../02-corrected-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md) | 28.01.2024 | [Marpenoth 6th, 1499 DR](dates/1499-marpenoth-06.md), [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
 | 099 | [Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md) | 08.02.2024 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
 | 100 | [Čistiaca čata](../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md) | 06.01.2025 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
-| 101 | [Vyjednávanie so Servíliom](../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md) | 25.08.2026 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
+| 101 | [Vyjednávanie so Serviliom](../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md) | 25.08.2026 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
 | 102 | [Bezpečnostné protokoly spustené](../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md) | 04.10.2026 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
 | 103 | [Tvorca](../02-corrected-sessions/103-19.10.2026-Tvorca.md) | 19.10.2026 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |
 | 104 | [Pád Pána Jaskyne](../02-corrected-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md) | 07.11.2026 | [Marpenoth 7th, 1499 DR](dates/1499-marpenoth-07.md) |

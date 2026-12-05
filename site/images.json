@@ -6,6 +6,10 @@
       "file": "item/blackstaff.webp",
       "alt": "Čierny prút"
     },
+    "claw-of-the-revenancer": {
+      "file": "item/claw-of-the-revenancer.webp",
+      "alt": "Dráp Revenancera"
+    },
     "hades": {
       "file": "location/hades.webp",
       "alt": "Hádes"
@@ -17,6 +21,10 @@
     "myth-eithne": {
       "file": "location/myth-eithne.webp",
       "alt": "Myth Eithne"
+    },
+    "tasha-citadel": {
+      "file": "location/tasha-citadel.webp",
+      "alt": "Tashina citadela"
     },
     "u-brechajuceho-demona": {
       "file": "location/u-brechajuceho-demona.webp",
@@ -198,6 +206,10 @@
       "file": "npc/methrammar-aerasumeus.webp",
       "alt": "Methrammar Aerasumeus"
     },
+    "moonstar-symbol": {
+      "file": "npc/moonstar-symbol.webp",
+      "alt": "Symbol rodu Mesačný svit"
+    },
     "mualio-lonehunter": {
       "file": "npc/mualio-lonehunter.webp",
       "alt": "Mualio, Osamelý lovec"
@@ -213,6 +225,10 @@
     "portia-dzuth": {
       "file": "npc/portia-dzuth.webp",
       "alt": "Portia Dzuth"
+    },
+    "servilius": {
+      "file": "npc/servilius.webp",
+      "alt": "Servilius"
     },
     "simulacrum-tasha": {
       "file": "npc/simulacrum-tasha.webp",
@@ -258,13 +274,25 @@
       "file": "npc/vajra-safahr.webp",
       "alt": "Vajtra Safahr"
     },
+    "vanrak-moonstar": {
+      "file": "npc/vanrak-moonstar.webp",
+      "alt": "Vanrak"
+    },
     "victoro-cassalanter": {
       "file": "npc/victoro-cassalanter.webp",
       "alt": "Victoro Cassalanter"
     },
+    "vran": {
+      "file": "npc/vran.webp",
+      "alt": "Vran"
+    },
     "xanathar": {
       "file": "npc/xanathar.webp",
       "alt": "Xanathar"
+    },
+    "xanathar-symbol": {
+      "file": "npc/xanathar-symbol.webp",
+      "alt": "Symbol Xanatharovho zlodejského cechu"
     },
     "zariel": {
       "file": "npc/zariel.webp",
@@ -274,9 +302,41 @@
       "file": "npc/zaryx.webp",
       "alt": "Zaryx"
     },
+    "black-orb": {
+      "file": "session/black-orb.webp",
+      "alt": "Čierny orb"
+    },
+    "black-umber-hulk": {
+      "file": "session/black-umber-hulk.webp",
+      "alt": "Čierny Klepetnatec"
+    },
+    "cassalanter-contract": {
+      "file": "session/cassalanter-contract.webp",
+      "alt": "Cassalanterova zmluva s Asmodeom"
+    },
     "dark-assassin": {
       "file": "session/dark-assassin.webp",
       "alt": "Temný zabijak"
+    },
+    "demogorgon-statue": {
+      "file": "session/demogorgon-statue.webp",
+      "alt": "Socha Demogorgona"
+    },
+    "dwarven-drow-city": {
+      "file": "session/dwarven-drow-city.webp",
+      "alt": "Trosky prastarých trpasličích a drowských miest"
+    },
+    "eagle-whistle": {
+      "file": "session/eagle-whistle.webp",
+      "alt": "Orlia píšťalka"
+    },
+    "giant-clam": {
+      "file": "session/giant-clam.webp",
+      "alt": "Obria perlorodka"
+    },
+    "giant-spiders": {
+      "file": "session/giant-spiders.webp",
+      "alt": "Obrí pavúci"
     },
     "halaster-14": {
       "file": "session/halaster-14.webp",
@@ -306,6 +366,14 @@
       "file": "session/linnorm.webp",
       "alt": "Linnorm"
     },
+    "mace-of-disruption": {
+      "file": "session/mace-of-disruption.webp",
+      "alt": "Caladornov zlatý palcát"
+    },
+    "marid-cave": {
+      "file": "session/marid-cave.webp",
+      "alt": "Jaskyňa Maridov"
+    },
     "matrix-halaster-statue": {
       "file": "session/matrix-halaster-statue.webp",
       "alt": "Socha Halastera pri jazierku"
@@ -314,9 +382,9 @@
       "file": "session/onyx-throne.webp",
       "alt": "Onyxový trón"
     },
-    "marid-cave": {
-      "file": "session/marid-cave.webp",
-      "alt": "Jaskyňa Maridov"
+    "riadiace-stredisko": {
+      "file": "session/riadiace-stredisko.webp",
+      "alt": "Riadiace stredisko"
     },
     "city-watch": {
       "file": "waterdeep/city-watch.webp",
@@ -424,9 +492,17 @@
       "page": "02-corrected-sessions/005-*.md",
       "image": "alathene-fake",
       "where": "after-text:Už sme boli pomaly na odchode",
-      "size": "medium",
+      "size": "small",
       "align": "center",
       "caption": "Alathene Mesačný svit"
+    },
+    {
+      "page": "02-corrected-sessions/005-*.md",
+      "image": "vanrak-moonstar",
+      "where": "after-text:Cestou do hostinca menom",
+      "size": "small",
+      "align": "center",
+      "caption": "Legendami opradený Vanrak"
     },
     {
       "page": "02-corrected-sessions/006-*.md",
@@ -533,6 +609,14 @@
       "caption": "Lorinth - vodca Shadar-kai"
     },
     {
+      "page": "02-corrected-sessions/022-*.md",
+      "image": "demogorgon-statue",
+      "where": "after-text:Zvyšok odpočinku nás už nikto",
+      "size": "medium",
+      "align": "center",
+      "caption": "Socha Demogorgona"
+    },
+    {
       "page": "02-corrected-sessions/026-*.md",
       "image": "simulacrum-tasha",
       "where": "after-text:Za ním sa sála ešte viac",
@@ -631,6 +715,14 @@
       "caption": "Yggdrasil - Strom života, Strom sveta"
     },
     {
+      "page": "02-corrected-sessions/037-*.md",
+      "image": "claw-of-the-revenancer",
+      "where": "after-text:Pristúpili sme bližšie",
+      "size": "small",
+      "align": "center",
+      "caption": "Skutočný Dráp Revenancera"
+    },
+    {
       "page": "02-corrected-sessions/041-*.md",
       "image": "kiaransalee-symbol",
       "where": "after-text:Len čo prišiel k sebe",
@@ -653,6 +745,14 @@
       "size": "small",
       "align": "center",
       "caption": "\"Len nejaký horal\""
+    },
+    {
+      "page": "02-corrected-sessions/044-*.md",
+      "image": "tasha-citadel",
+      "where": "after-text:Haruman sa zaradil na koniec",
+      "size": "large",
+      "align": "center",
+      "caption": "Tashina monumentálna citadela"
     },
     {
       "page": "02-corrected-sessions/046-*.md",
@@ -687,6 +787,22 @@
       "size": "medium",
       "align": "center",
       "caption": "Symbol Siamorf na podlahe"
+    },
+    {
+      "page": "02-corrected-sessions/055-*.md",
+      "image": "mace-of-disruption",
+      "where": "after-text:S Kaltenom sme medzi portálmi",
+      "size": "small",
+      "align": "center",
+      "caption": "Caladornov zlatý palcát"
+    },
+    {
+      "page": "02-corrected-sessions/056-*.md",
+      "image": "cassalanter-contract",
+      "where": "after-text:Možno dokumenty odtiaľto Victoro",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zmluva s diablom"
     },
     {
       "page": "02-corrected-sessions/057-*.md",
@@ -746,11 +862,35 @@
     },
     {
       "page": "02-corrected-sessions/066-*.md",
+      "image": "giant-clam",
+      "where": "after-text:O chvíľu si v bočnej uličke",
+      "size": "medium",
+      "align": "center",
+      "caption": "Obrovská perlorodka"
+    },
+    {
+      "page": "02-corrected-sessions/066-*.md",
       "image": "marid-cave",
       "where": "after-text:Po chvíli sme dospeli",
       "size": "medium",
       "align": "center",
       "caption": "Jaskyňa so svetielkujúcim machom"
+    },
+    {
+      "page": "02-corrected-sessions/067-*.md",
+      "image": "black-orb",
+      "where": "after-text:Rozprávanie trvalo nejaký čas",
+      "size": "small",
+      "align": "center",
+      "caption": "Záhadný čierny orb"
+    },
+    {
+      "page": "02-corrected-sessions/068-*.md",
+      "image": "black-umber-hulk",
+      "where": "after-text:Do bezpečia sme sa ale nedostali",
+      "size": "large",
+      "align": "center",
+      "caption": "Neodbytný Čierny Klepetnatec"
     },
     {
       "page": "02-corrected-sessions/070-*.md",
@@ -775,6 +915,22 @@
       "size": "medium",
       "align": "center",
       "caption": "Zregenerovaný Keptolo"
+    },
+    {
+      "page": "02-corrected-sessions/073-*.md",
+      "image": "dwarven-drow-city",
+      "where": "after-text:Čoskoro sme opäť opustili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Trosky starobylých trpasličích a drowských miest"
+    },
+    {
+      "page": "02-corrected-sessions/073-*.md",
+      "image": "giant-spiders",
+      "where": "after-text:Pavučín začínalo byť čoraz",
+      "size": "small",
+      "align": "center",
+      "caption": "Pavučiny a pavúci"
     },
     {
       "page": "02-corrected-sessions/074-*.md",
@@ -809,12 +965,28 @@
       "caption": "Agralak - jeden zo štyroch jazdcov Entropie"
     },
     {
+      "page": "02-corrected-sessions/088-*.md",
+      "image": "vran",
+      "where": "after-text:Kalten s Tristanom pri týchto",
+      "size": "medium",
+      "align": "center",
+      "caption": "Dávno stratený Vran"
+    },
+    {
       "page": "02-corrected-sessions/089-*.md",
       "image": "kiaransalee",
       "where": "after-text:Keptolo sa tiež trochu upokojil",
       "size": "medium",
       "align": "center",
       "caption": "Pomstychtivá Kiaransalee"
+    },
+    {
+      "page": "02-corrected-sessions/094-*.md",
+      "image": "moonstar-symbol",
+      "where": "after-text:Teraz sme si mohli prezrieť",
+      "size": "small",
+      "align": "center",
+      "caption": "Erb rodu Mesačný svit"
     },
     {
       "page": "02-corrected-sessions/094-*.md",
@@ -889,6 +1061,30 @@
       "caption": "Starec na katafalku"
     },
     {
+      "page": "02-corrected-sessions/100-*.md",
+      "image": "eagle-whistle",
+      "where": "after-text:Našťastie rozumeli obecnej",
+      "size": "medium",
+      "align": "center",
+      "caption": "Orlia píšťalka"
+    },
+    {
+      "page": "02-corrected-sessions/101-*.md",
+      "image": "riadiace-stredisko",
+      "where": "after-text:Za bariérou sa rozprestierala",
+      "size": "large",
+      "align": "center",
+      "caption": "Zanedbané riadiace stredisko"
+    },
+    {
+      "page": "02-corrected-sessions/101-*.md",
+      "image": "servilius",
+      "where": "after-text:Náš príchod a oživenie",
+      "size": "medium",
+      "align": "center",
+      "caption": "Servilius sa bojí"
+    },
+    {
       "page": "02-corrected-sessions/103-*.md",
       "image": "halaster-statue",
       "where": "after-text:Zablyslo sa nám pred očami",
@@ -927,6 +1123,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Ďalší Halaster???"
+    },
+    {
+      "page": "02-corrected-sessions/106-*.md",
+      "image": "xanathar-symbol",
+      "where": "after-text:Stretli sme sa v spálni",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol Xanatharovho zlodejského cechu"
     },
     {
       "page": "03-characters/party.md",
@@ -1155,6 +1359,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-070-*.md",
+      "image": "servilius",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-037-*.md",
       "image": "simulacrum-tasha",
       "where": "portrait"
@@ -1180,6 +1389,19 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-013-*.md",
+      "image": "vanrak-moonstar",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-013-*.md",
+      "image": "moonstar-symbol",
+      "where": "after-text:Historická postava a predok",
+      "size": "small",
+      "align": "center",
+      "caption": "Erb rodu Mesačný svit"
+    },
+    {
       "page": "03-characters/npc/npc-052-*.md",
       "image": "victoro-cassalanter",
       "where": "portrait"
@@ -1193,9 +1415,22 @@
       "caption": "Erb rodu Cassalanter"
     },
     {
+      "page": "03-characters/npc/npc-001-*.md",
+      "image": "vran",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-058-*.md",
       "image": "xanathar",
       "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-058-*.md",
+      "image": "xanathar-symbol",
+      "where": "after-text:Predstavil sa ako hlava",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol Xanatharovho zlodejského cechu"
     },
     {
       "page": "03-characters/npc/npc-044-*.md",
@@ -1295,7 +1530,13 @@
       "page": "04-world/items.md",
       "image": "blackstaff",
       "where": "left-of-fields:Palica a odznak úradu Čierneho prúta",
-      "size": "medium"
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "claw-of-the-revenancer",
+      "where": "left-of-fields:schopnosť na požiadanie vytvárať revenantov",
+      "size": "small"
     },
     {
       "page": "04-world/items.md",
@@ -1314,6 +1555,20 @@
       "page": "04-world/locations.md",
       "image": "mask-prison-tower",
       "where": "after:Maskova väzenská veža",
+      "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/locations.md",
+      "image": "myth-eithne",
+      "where": "after:Myth Eithné",
+      "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/locations.md",
+      "image": "tasha-citadel",
+      "where": "after:Tashina citadela",
       "size": "large",
       "align": "center"
     },
