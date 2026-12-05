@@ -590,14 +590,15 @@ header.top .brand small{display:block;font-weight:400;font-size:.7rem;color:var(
 #results a{display:block;padding:.55rem .8rem;border-bottom:1px solid var(--line);color:var(--fg)}
 #results a:hover{background:var(--side);text-decoration:none}
 #results b{color:var(--accent)}#results small{display:block;color:var(--muted);font-size:.78rem}#results mark{background:var(--hl);color:inherit}
-.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);max-width:84rem;margin:0 auto}
-nav#side{position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:19rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--side);border-right:1px solid var(--line);font-size:.92rem;line-height:1.4}
+.layout{display:grid;grid-template-columns:17rem minmax(0,1fr);max-width:84rem;margin:0 auto}
+nav#side{position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:17rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--side);border-right:1px solid var(--line);font-size:.92rem;line-height:1.4;font-family:'Alegreya',Georgia,serif}
 nav#side ul{list-style:none;margin:0;padding:0}
 nav#side ul ul{margin:.1rem 0 .25rem .6rem;padding-left:.7rem;border-left:1px solid var(--line)}
 nav#side li{margin:.1rem 0}
 nav#side li>a{display:block;position:relative;padding:.14rem .4rem .14rem 1.1rem;border-radius:5px;color:var(--fg);line-height:1.35}
 nav#side li>a::before{content:"•";position:absolute;left:.4rem;top:.14rem;color:var(--muted)}
 nav#side li>a:hover,nav#side summary:hover{background:color-mix(in srgb,var(--accent) 10%,transparent);text-decoration:none}
+nav#side>ul>li>details>summary,nav#side>ul>li>a{font-family:'Cinzel',Georgia,serif;letter-spacing:.015em}
 nav#side details>summary{list-style:none;cursor:pointer;position:relative;padding:.14rem .4rem .14rem 1.1rem;border-radius:5px;font-weight:600;color:var(--fg);line-height:1.35}
 nav#side details>summary::-webkit-details-marker{display:none}
 nav#side details>summary::before{content:"▸";position:absolute;left:.3rem;top:.14rem;color:var(--muted);font-size:.85em}
@@ -629,7 +630,7 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.5rem .9rem;margin:1rem 0;font-size:.92rem}.toc summary{cursor:pointer;font-weight:600}.toc ul{margin:.4rem 0}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pager-top{margin:0 0 1.5rem;padding:0 0 1rem;border-top:0;border-bottom:1px solid var(--line);}
-footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(19rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
@@ -721,7 +722,7 @@ def page_html(site: Site, pg: Page, nav, prev_next):
     built = datetime.datetime.now(datetime.timezone.utc).strftime("%-d. %-m. %Y") if os.name != "nt" else datetime.datetime.now().strftime("%d. %m. %Y")
     return """<!doctype html>
 <html lang="%(lang)s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>%(title)s</title>%(robots)s<link rel="stylesheet" href="%(root)sassets/style.css"></head>
+<title>%(title)s</title>%(robots)s<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&amp;family=Cinzel:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="%(root)sassets/style.css"></head>
 <body data-root="%(root)s" data-page="%(out)s">
 <header class="top"><button id="menu" aria-label="Menu">☰ Menu</button><a class="brand" href="%(root)sindex.html">%(site)s<small>%(sub)s</small></a>
 <div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div></header>
