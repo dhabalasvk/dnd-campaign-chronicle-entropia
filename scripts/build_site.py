@@ -591,8 +591,7 @@ header.top .brand small{display:block;font-weight:400;font-size:.7rem;color:var(
 #results a:hover{background:var(--side);text-decoration:none}
 #results b{color:var(--accent)}#results small{display:block;color:var(--muted);font-size:.78rem}#results mark{background:var(--hl);color:inherit}
 .layout{display:grid;grid-template-columns:17rem minmax(0,1fr);max-width:84rem;margin:0 auto}
-nav#side{--nav-bg:#f3ead8;--nav-fg:#403326;--nav-muted:#8b765d;--nav-line:#d8c7a8;--nav-hover:#e9ddc5;--nav-active:#e4d2ad;--nav-accent:#795323;position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:17rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:linear-gradient(180deg,#f6eedf 0%,var(--nav-bg) 100%);color:var(--nav-fg);border-right:1px solid var(--nav-line);box-shadow:inset -1px 0 rgba(111,83,43,.07);font-size:.92rem;line-height:1.4;font-family:'Alegreya',Georgia,serif}
-@media (prefers-color-scheme:dark){nav#side{--nav-bg:#2b251e;--nav-fg:#e9dfce;--nav-muted:#b3a087;--nav-line:#514535;--nav-hover:#3b3226;--nav-active:#51432b;--nav-accent:#dfbd7d;background:linear-gradient(180deg,#332b21 0%,var(--nav-bg) 100%);box-shadow:inset -1px 0 rgba(0,0,0,.2)}}
+nav#side{--nav-fg:var(--fg);--nav-muted:var(--muted);--nav-line:var(--line);--nav-hover:var(--side);--nav-accent:var(--accent);position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:17rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;color:var(--nav-fg);font-size:.92rem;line-height:1.4;font-family:'Alegreya',Georgia,serif}
 nav#side ul{list-style:none;margin:0;padding:0}
 nav#side ul ul{margin:.1rem 0 .25rem .6rem;padding-left:.7rem;border-left:1px solid var(--nav-line)}
 nav#side>ul>li+li{margin-top:.45rem;padding-top:.4rem;border-top:1px solid var(--nav-line)}
@@ -607,7 +606,7 @@ nav#side details>summary::before{content:"▸";position:absolute;left:.28rem;top
 nav#side details[open]>summary::before{content:"▾"}
 nav#side summary a{color:var(--nav-fg)}nav#side summary a:hover{text-decoration:none}
 nav#side details details>summary{font-weight:500}
-nav#side a.cur{color:var(--nav-accent);font-weight:700}nav#side li>a.cur{background:var(--nav-active);box-shadow:inset 3px 0 var(--nav-accent)}
+nav#side a.cur{color:var(--nav-accent);font-weight:700}nav#side li>a.cur{background:transparent}
 nav#side>ul>li>a{padding-left:.4rem;font-weight:600}nav#side>ul>li>a::before{display:none}
 main{grid-column:2;padding:1.4rem 2rem 3rem;min-width:0}
 article{max-width:50rem}
