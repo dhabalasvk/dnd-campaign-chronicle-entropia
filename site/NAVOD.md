@@ -77,6 +77,31 @@ Obrázky sú **len na webe**: ležia v `site/images/` a priraďujú sa v `site/i
   - Ak úryvok nájde viac blokov, použije sa prvý a skript vypíše varovanie; konkrétny výskyt možno vybrať cez `"occurrence": 2` atď.
   - Na úzkych obrazovkách sa obrázok presunie nad text, aby zostal čitateľný.
 - **`size`:** `small`, `medium`, `large` alebo `full`; pri `left-of-fields` určuje šírku obrázka v ľavom stĺpci. Pri ostatných spôsoboch umiestnenia platia doterajšie veľkosti a zarovnanie: `align` `left`, `center`, `right`. **`caption`** a **`alt`** môžeš pri umiestnení prepísať.
+- **Skupina obrázkov (`group`):** Ak chceš zobraziť viac obrázkov vedľa seba, pridaj im rovnakú hodnotu parametra `group`. Všetky obrázky skupiny musia mať rovnaké `page` a `where`. Skupiny podporujú umiestnenie `after-text`.
+  - Na desktopoch sa obrázky zobrazia v dvoch stĺpcoch.
+  - Na mobilných zariadeniach sa automaticky zobrazia pod sebou.
+  - Každý obrázok si zachová vlastný `alt`, `caption`, `caption_align` a odkaz na originálny súbor.
+  - Obrázky bez parametra `group` sa zobrazujú pôvodným spôsobom.
+
+  Príklad:
+
+  ```json
+  {
+    "page": "02-corrected-sessions/052-*.md",
+    "image": "victoro-cassalanter",
+    "where": "after-text:Ja som zatiaľ zbehol",
+    "size": "medium",
+    "caption": "Victoro Cassalanter",
+    "group": "cassalanter"
+  },
+  {
+    "page": "02-corrected-sessions/052-*.md",
+    "image": "amalia-cassalanter",
+    "where": "after-text:Ja som zatiaľ zbehol",
+    "size": "medium",
+    "caption": "Amalia Cassalanter",
+    "group": "cassalanter"
+  }
 - Obrázok klikom otvoríš vo veľkom. Súbor, ktorý nie je nikde použitý, sa na web nedostane a skript to vypíše ako poznámku. Chyby (chýbajúci súbor, neznáme id, sekcia sa nenašla) vypíše ako varovanie.
 
 ### Zarovnanie popisu obrázka

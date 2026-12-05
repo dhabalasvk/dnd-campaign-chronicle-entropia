@@ -635,7 +635,10 @@ footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem)
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
-.fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
+.fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}gap: 1.5rem;align-items: start;margin: 1.5rem auto;}
+.fig-gallery .fig {width: 100%;max-width: 26rem;margin: 0 auto;}
+.fig-gallery .fig img {width: 100%;height: auto;}
+@media (max-width: 40rem) {.fig-gallery {grid-template-columns: 1fr;}}
 .fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
 .fig-side-layout{display:flex;align-items:flex-start;gap:1rem;margin:1rem 0}
 .fig-side-image{flex:0 0 14rem;max-width:40%;margin:0}
@@ -808,9 +811,26 @@ def apply_images(site: Site, out_dir: Path):
     images = {k: v for k, v in (cfg.get("images") or {}).items() if not k.startswith("_") and isinstance(v, dict)}
     folder = ROOT / "site" / cfg.get("folder", "images")
     used = set()
-    for pl in cfg.get("places") or []:
+    places = cfg.get("places") or []
+    processed_groups = set()
+
+    for pl in places:
         if not isinstance(pl, dict):
             continue
+
+        group = pl.get("group")
+
+        # Spracovanie obrázkov patriacich do spoločnej skupiny.
+        if group:
+            if group in processed_groups:
+                continue
+
+            processed_groups.add(group)
+
+            members = [
+                item for item in places
+                if isinstance(item, dict) and item.get("group") == group
+            ]
         iid = pl.get("image")
         info = images.get(iid)
         if not info or not info.get("file"):
