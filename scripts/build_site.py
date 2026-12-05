@@ -636,6 +636,13 @@ footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem)
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
 .fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
+.fig-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
+.fig-gallery .fig{width:100%;max-width:100%;margin:0 auto}
+.fig-gallery .fig-small{max-width:14rem}
+.fig-gallery .fig-medium{max-width:26rem}
+.fig-gallery .fig-large{max-width:40rem}
+.fig-gallery .fig img{width:100%;height:auto}
+@media (max-width:40rem){.fig-gallery{grid-template-columns:1fr}}
 .fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
 .fig-side-layout{display:flex;align-items:flex-start;gap:1rem;margin:1rem 0}
 .fig-side-image{flex:0 0 14rem;max-width:40%;margin:0}
@@ -808,9 +815,131 @@ def apply_images(site: Site, out_dir: Path):
     images = {k: v for k, v in (cfg.get("images") or {}).items() if not k.startswith("_") and isinstance(v, dict)}
     folder = ROOT / "site" / cfg.get("folder", "images")
     used = set()
-    for pl in cfg.get("places") or []:
+    places = cfg.get("places") or []
+    processed_groups = set()
+
+    for pl in places:
         if not isinstance(pl, dict):
             continue
+
+        group = pl.get("group")
+
+        # Spracovanie všetkých obrázkov jednej skupiny naraz.
+        if group:
+            if group in processed_groups:
+                continue
+            processed_groups.add(group)
+
+            members = [
+                item for item in places
+                if isinstance(item, dict) and item.get("group") == group
+            ]
+            if len(members) < 2:
+                site.warnings.append("site/images.json: group '%s' must contain at least two images" % group)
+                continue
+
+            first = members[0]
+            where = (first.get("where") or "top").strip()
+            occurrence = first.get("occurrence", 1)
+            if not where.startswith("after-text:"):
+                site.warnings.append("site/images.json: group '%s' supports only after-text placement" % group)
+                continue
+            if any(
+                item.get("page") != first.get("page")
+                or (item.get("where") or "top").strip() != where
+                or item.get("occurrence", 1) != occurrence
+                for item in members[1:]
+            ):
+                site.warnings.append("site/images.json: all images in group '%s' must use the same page, where and occurrence" % group)
+                continue
+
+            pats = first.get("page")
+            pats = [pats] if isinstance(pats, str) else list(pats or [])
+            matched = [pg for pg in site.pages.values() if any(fnmatch.fnmatch(pg.src, pat) for pat in pats)]
+            if not matched:
+                site.warnings.append("site/images.json: no page matches %s (group '%s')" % (pats, group))
+                continue
+
+            group_images = []
+            valid_group = True
+            for member in members:
+                iid = member.get("image")
+                info = images.get(iid)
+                if not info or not info.get("file"):
+                    site.warnings.append("site/images.json: unknown image id '%s' in group '%s'" % (iid, group))
+                    valid_group = False
+                    break
+                if not (folder / info["file"]).exists():
+                    site.warnings.append("site/images.json: file %s/%s does not exist (image '%s')" % (folder.name, info["file"], iid))
+                    valid_group = False
+                    break
+
+                size = member.get("size") or "medium"
+                if size not in ("small", "medium", "large", "full"):
+                    site.warnings.append("site/images.json: invalid size '%s' for image '%s' in group '%s'" % (size, iid, group))
+                    valid_group = False
+                    break
+                align = member.get("align", "")
+                alt = html.escape(member.get("alt") or info.get("alt") or "", quote=True)
+                cap = member.get("caption", info.get("caption", ""))
+                caption_align = member.get("caption_align", "center")
+                if caption_align not in ("left", "center", "right"):
+                    site.warnings.append("site/images.json: invalid caption_align '%s' (use left, center or right)" % caption_align)
+                    caption_align = "center"
+                group_images.append({
+                    "file": info["file"],
+                    "alt": alt,
+                    "caption": cap,
+                    "caption_align": caption_align,
+                    "size": size,
+                    "align": align,
+                })
+
+            if not valid_group:
+                continue
+
+            placements = []
+            snippet = where.partition(":")[2].strip()
+            for pg in matched:
+                found = find_blocks(pg.html, snippet)
+                if not found:
+                    site.warnings.append("site/images.json: no paragraph containing '%s' on %s (group '%s')" % (snippet[:50], pg.src, group))
+                    valid_group = False
+                    break
+                occ = int(occurrence)
+                if len(found) > 1 and "occurrence" not in first:
+                    site.warnings.append("site/images.json: '%s' occurs in %d paragraphs of %s; using the first for group '%s'" % (snippet[:40], len(found), pg.src, group))
+                if not 1 <= occ <= len(found):
+                    site.warnings.append("site/images.json: occurrence %d does not exist for '%s' on %s (%d found; group '%s')" % (occ, snippet[:40], pg.src, len(found), group))
+                    valid_group = False
+                    break
+                st, en, in_list = found[occ - 1]
+                cut = list_end(pg.html, st, en) if in_list else en
+                placements.append((pg, cut))
+
+            if not valid_group:
+                continue
+
+            for pg, cut in placements:
+                figures = []
+                for item in group_images:
+                    rel = quote(posixpath.relpath("images/" + item["file"], posixpath.dirname(pg.out) or "."), safe="/.-_~()")
+                    cls = ["fig", "fig-" + item["size"]]
+                    if item["align"] in ("left", "center", "right"):
+                        cls.append("fig-" + item["align"])
+                    caption = item["caption"]
+                    fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
+                        " ".join(cls), rel, rel, item["alt"],
+                        '<figcaption style="text-align:%s">%s</figcaption>' % (item["caption_align"], html.escape(caption)) if caption else "")
+                    figures.append(fig)
+                gallery = '<div class="fig-gallery" data-image-group="%s">%s</div>' % (
+                    html.escape(str(group), quote=True), "".join(figures))
+                pg.html = pg.html[:cut] + "\n" + gallery + "\n" + pg.html[cut:]
+
+            if valid_group:
+                used.update(item["file"] for item in group_images)
+            continue
+
         iid = pl.get("image")
         info = images.get(iid)
         if not info or not info.get("file"):

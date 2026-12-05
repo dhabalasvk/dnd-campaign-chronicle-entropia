@@ -78,6 +78,10 @@
       "file": "npc/alathene-true.webp",
       "alt": "Alathene - Pravá podoba"
     },
+    "ammalia-cassalanter": {
+      "file": "npc/ammalia-cassalanter.webp",
+      "alt": "Amalia Cassalanter"
+    },
     "arasta-davidovich": {
       "file": "npc/arasta-davidovich.webp",
       "alt": "Arasta Davidovich"
@@ -612,9 +616,19 @@
       "page": "02-corrected-sessions/052-*.md",
       "image": "victoro-cassalanter",
       "where": "after-text:Ja som zatiaľ zbehol",
-      "size": "medium",
+      "size": "small",
       "align": "center",
-      "caption": "Victoro Cassalanter"
+      "caption": "Victoro Cassalanter",
+      "group": "cassalanter"
+    },
+    {
+      "page": "02-corrected-sessions/052-*.md",
+      "image": "ammalia-cassalanter",
+      "where": "after-text:Ja som zatiaľ zbehol",
+      "size": "small",
+      "align": "center",
+      "caption": "Amalia Cassalanter",
+      "group": "cassalanter"
     },
     {
       "page": "02-corrected-sessions/054-*.md",
@@ -883,6 +897,11 @@
       "size": "small",
       "align": "center",
       "caption": "Komorník Trillas"
+    },
+    {
+      "page": "03-characters/npc/npc-053-*.md",
+      "image": "ammalia-cassalanter",
+      "where": "portrait"
     },
     {
       "page": "03-characters/npc/npc-059-*.md",
