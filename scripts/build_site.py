@@ -646,10 +646,16 @@ h2,h3{clear:both}
 @media (max-width:40rem){.fig-portrait{float:none;width:100%;max-width:18rem;margin:1rem 0}.fig-side-layout{flex-direction:column}.fig-side-image{flex-basis:auto;width:min(100%,18rem);max-width:100%}}
 @media (max-width:60rem){
  .layout{display:block}
- nav#side{display:none;position:fixed;inset:3.1rem 0 0 0;z-index:15;height:auto;left:0;right:0;bottom:0;border:0;width:auto}
- body.menu nav#side{display:block}#menu{display:inline-block}
- main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
+ header.top{gap:.45rem;padding:.5rem .65rem;min-width:0}
+ #menu{display:inline-block;flex:0 0 auto;white-space:nowrap;padding:.3rem .5rem;font-size:.9rem}
+ header.top .brand{flex:0 1 auto;min-width:0;max-width:42%;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.85rem,3.8vw,1.15rem);letter-spacing:.015em}
  header.top .brand small{display:none}
+ .search{flex:1 1 7rem;min-width:0;width:auto;margin-left:auto}
+ .search input{min-width:0;width:100%;padding:.4rem .5rem;font-size:.85rem}
+ nav#side{display:none;position:fixed;top:3.35rem;left:0;right:0;bottom:0;z-index:19;width:auto;height:auto;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--card);border-top:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+ body.menu nav#side{display:block}
+ body.menu{overflow:hidden}
+ main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
 }
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
 """
