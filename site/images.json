@@ -114,6 +114,10 @@
       "file": "npc/dell-draslen.webp",
       "alt": "Dell Draslen"
     },
+    "diana": {
+      "file": "npc/diana.webp",
+      "alt": "Diana"
+    },
     "dragomir-silmar": {
       "file": "npc/dragomir-silmar.webp",
       "alt": "Dragomir Silmar"
@@ -134,13 +138,13 @@
       "file": "npc/gorim-belharest.webp",
       "alt": "Gorim Belharest"
     },
-    "halaster-14": {
-      "file": "npc/halaster-14.webp",
-      "alt": "Halaster Čiernoplášť"
-    },
     "halaster-blackcloak": {
       "file": "npc/halaster-blackcloak.webp",
       "alt": "Halaster Čiernoplášť"
+    },
+    "haruman": {
+      "file": "npc/haruman.webp",
+      "alt": "Haruman"
     },
     "illina-draslen": {
       "file": "npc/illina-draslen.webp",
@@ -169,6 +173,10 @@
     "kiaransalee": {
       "file": "npc/kiaransalee.webp",
       "alt": "Kiaransalee"
+    },
+    "kiaransalee-avatar": {
+      "file": "npc/kiaransalee-avatar.webp",
+      "alt": "Krvavé vtelenie Kiaransalee"
     },
     "korith-isken": {
       "file": "npc/korith-isken.webp",
@@ -266,6 +274,50 @@
       "file": "npc/zaryx.webp",
       "alt": "Zaryx"
     },
+    "dark-assassin": {
+      "file": "session/dark-assassin.webp",
+      "alt": "Temný zabijak"
+    },
+    "halaster-14": {
+      "file": "session/halaster-14.webp",
+      "alt": "Halaster Čiernoplášť"
+    },
+    "halaster-diplomat": {
+      "file": "session/halaster-diplomat.webp",
+      "alt": "Halaster diplomat"
+    },
+    "halaster-experiment": {
+      "file": "session/halaster-experiment.webp",
+      "alt": "Halasterov experiment"
+    },
+    "halaster-hallway": {
+      "file": "session/halaster-hallway.webp",
+      "alt": "Chodba v 23. obzore"
+    },
+    "halaster-statue": {
+      "file": "session/halaster-statue.webp",
+      "alt": "Halasterova socha"
+    },
+    "chained-keptolo": {
+      "file": "session/chained-keptolo.webp",
+      "alt": "Uväznený kostlivec"
+    },
+    "linnorm": {
+      "file": "session/linnorm.webp",
+      "alt": "Linnorm"
+    },
+    "matrix-halaster-statue": {
+      "file": "session/matrix-halaster-statue.webp",
+      "alt": "Socha Halastera pri jazierku"
+    },
+    "onyx-throne": {
+      "file": "session/onyx-throne.webp",
+      "alt": "Onyxový trón"
+    },
+    "marid-cave": {
+      "file": "session/marid-cave.webp",
+      "alt": "Jaskyňa Maridov"
+    },
     "city-watch": {
       "file": "waterdeep/city-watch.webp",
       "alt": "Mestská hliadka"
@@ -317,34 +369,6 @@
     "yawning-portal": {
       "file": "waterdeep/yawning-portal.webp",
       "alt": "Zívajúci portál"
-    },
-    "halaster-experiment": {
-      "file": "halaster-experiment.webp",
-      "alt": "Halasterov experiment"
-    },
-    "halaster-hallway": {
-      "file": "halaster-hallway.webp",
-      "alt": "Chodba v 23. obzore"
-    },
-    "halaster-statue": {
-      "file": "halaster-statue.webp",
-      "alt": "Halasterova socha"
-    },
-    "chained-keptolo": {
-      "file": "chained-keptolo.webp",
-      "alt": "Uväznený kostlivec"
-    },
-    "matrix-halaster-statue": {
-      "file": "matrix-halaster-statue.webp",
-      "alt": "Socha Halastera pri jazierku"
-    },
-    "onyx-throne": {
-      "file": "onyx-throne.webp",
-      "alt": "Onyxový trón"
-    },
-    "marid-cave": {
-      "file": "marid-cave.webp",
-      "alt": "Jaskyňa Maridov"
     }
   },
   "places": [
@@ -528,7 +552,7 @@
       "page": "02-corrected-sessions/030-*.md",
       "image": "svend-halfdanson",
       "where": "after-text:Ten, hneď ako sa skončil boj",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "Zachránený Svend"
     },
@@ -558,11 +582,21 @@
     },
     {
       "page": "02-corrected-sessions/033-*.md",
+      "image": "haruman",
+      "where": "after-text:Pri vstupe jedna zo slúžiacich zombíí",
+      "size": "small",
+      "align": "center",
+      "caption": "Haruman",
+      "group": "session-033"
+    },
+    {
+      "page": "02-corrected-sessions/033-*.md",
       "image": "twins",
       "where": "after-text:Pri vstupe jedna zo slúžiacich zombíí",
       "size": "small",
       "align": "center",
-      "caption": "Jedno z podivných dvojčiat"
+      "caption": "Jedno z podivných dvojčiat",
+      "group": "session-033"
     },
     {
       "page": "02-corrected-sessions/034-*.md",
@@ -579,6 +613,14 @@
       "size": "large",
       "align": "center",
       "caption": "Desivý illithidský Nautiloid"
+    },
+    {
+      "page": "02-corrected-sessions/036-*.md",
+      "image": "linnorm",
+      "where": "after-text:To, čo uvidel",
+      "size": "large",
+      "align": "center",
+      "caption": "Prastarý dvojhlavý Linnorm"
     },
     {
       "page": "02-corrected-sessions/037-*.md",
@@ -598,9 +640,17 @@
     },
     {
       "page": "02-corrected-sessions/041-*.md",
+      "image": "kiaransalee-avatar",
+      "where": "after-text:Potiaľto náš plán",
+      "size": "medium",
+      "align": "center",
+      "caption": "Levitujúci krvavý kostlivec - vtelenie Kiaransalee"
+    },
+    {
+      "page": "02-corrected-sessions/041-*.md",
       "image": "mualio-lonehunter",
       "where": "after-text:A do toho všetkého",
-      "size": "medium",
+      "size": "small",
       "align": "center",
       "caption": "\"Len nejaký horal\""
     },
@@ -610,7 +660,7 @@
       "where": "after-text:Konečne sme vstúpili do hlavnej",
       "size": "medium",
       "align": "center",
-      "caption": "Iggwilv so zástupmi démonov"
+      "caption": "Iggwilv počúva naše rozprávanie"
     },
     {
       "page": "02-corrected-sessions/052-*.md",
@@ -647,6 +697,14 @@
       "caption": "Symbol Selune na kamenných dverách"
     },
     {
+      "page": "02-corrected-sessions/058-*.md",
+      "image": "diana",
+      "where": "after-text:Otočili sme sa tým smerom",
+      "size": "medium",
+      "align": "center",
+      "caption": "Diana, naša prvá skúška"
+    },
+    {
       "page": "02-corrected-sessions/060-*.md",
       "image": "alathene-true",
       "where": "after-text:Vidiac veľkosť jej obety",
@@ -661,6 +719,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Dom mesiaca - najväčší chrám Selune v Hlbine"
+    },
+    {
+      "page": "02-corrected-sessions/062-*.md",
+      "image": "dark-assassin",
+      "where": "after-text:Bolo už trištvrte na dvanásť",
+      "size": "small",
+      "align": "center",
+      "caption": "Jeden zo zabijakov"
     },
     {
       "page": "02-corrected-sessions/062-*.md",
@@ -855,6 +921,14 @@
       "caption": "Starý vyziabnutý čadodej"
     },
     {
+      "page": "02-corrected-sessions/105-*.md",
+      "image": "halaster-diplomat",
+      "where": "after-text:Podoba so starcom",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ďalší Halaster???"
+    },
+    {
       "page": "03-characters/party.md",
       "image": "gorim-belharest",
       "where": "left-of-fields:Halagare bol približne tisíc rokov",
@@ -955,6 +1029,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-056-*.md",
+      "image": "diana",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-060-*.md",
       "image": "dragomir-silmar",
       "where": "portrait"
@@ -972,6 +1051,11 @@
     {
       "page": "03-characters/npc/npc-069-*.md",
       "image": "halaster-blackcloak",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-042-*.md",
+      "image": "haruman",
       "where": "portrait"
     },
     {
@@ -1006,11 +1090,21 @@
     },
     {
       "page": "03-characters/npc/npc-065-*.md",
+      "image": "kiaransalee-avatar",
+      "where": "after-text:levitujúce kostrové vtelenie",
+      "size": "small",
+      "align": "center",
+      "caption": "Krvavé vtelenie Kiaransalee",
+      "group": "npc-065"
+    },
+    {
+      "page": "03-characters/npc/npc-065-*.md",
       "image": "kiaransalee-symbol",
       "where": "after-text:levitujúce kostrové vtelenie",
       "size": "small",
       "align": "center",
-      "caption": "Symbol Kiaransalee"
+      "caption": "Symbol Kiaransalee",
+      "group": "npc-065"
     },
     {
       "page": "03-characters/npc/npc-005-*.md",
