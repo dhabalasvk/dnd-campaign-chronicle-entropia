@@ -581,8 +581,8 @@ CSS = r"""
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Georgia,"Iowan Old Style","Palatino Linotype",serif}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 header.top{position:sticky;top:0;z-index:20;display:flex;gap:.8rem;align-items:center;padding:.55rem 1rem;background:var(--card);border-bottom:1px solid var(--line)}
-header.top .brand{font-weight:700;font-size:1.1rem;color:var(--fg);white-space:nowrap}
-header.top .brand small{display:block;font-weight:400;font-size:.7rem;color:var(--muted)}
+header.top .brand{font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:1.35rem;letter-spacing:.035em;line-height:1.15;color:var(--accent);white-space:nowrap}
+header.top .brand small{display:block;margin-top:.12rem;font-family:'Alegreya',Georgia,serif;font-weight:500;font-size:.82rem;letter-spacing:.01em;line-height:1.3;color:var(--muted)}
 #menu{display:none;font:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:.25rem .55rem;color:var(--fg);cursor:pointer}
 .search{position:relative;flex:1;max-width:30rem;margin-left:auto}
 .search input{width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;font-size:.95rem}
