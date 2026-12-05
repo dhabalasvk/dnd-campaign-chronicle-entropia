@@ -648,9 +648,9 @@ h2,h3{clear:both}
  .layout{display:block}
  header.top{gap:.45rem;padding:.5rem .65rem;min-width:0}
  #menu{display:inline-block;flex:0 0 auto;white-space:nowrap;padding:.3rem .5rem;font-size:.9rem}
- header.top .brand{flex:0 1 auto;min-width:0;max-width:42%;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.85rem,3.8vw,1.15rem);letter-spacing:.015em}
+ header.top .brand{flex:0 1 auto;min-width:0;max-width:55%;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.85rem,3.8vw,1.15rem);letter-spacing:.015em}
  header.top .brand small{display:none}
- .search{flex:1 1 7rem;min-width:0;width:auto;margin-left:auto}
+ .search{flex:0 1 7rem;min-width:0;width:auto;margin-left:auto}
  .search input{min-width:0;width:100%;padding:.4rem .5rem;font-size:.85rem}
  nav#side{display:none;position:fixed;top:3.35rem;left:0;right:0;bottom:0;z-index:19;width:auto;height:auto;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--card);border-top:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.2)}
  body.menu nav#side{display:block}
