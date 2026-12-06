@@ -74,6 +74,10 @@
       "file": "monster/vorvolaka.webp",
       "alt": "Vorvolaka"
     },
+    "adimus": {
+      "file": "npc/adimus.webp",
+      "alt": "Solar Adimus"
+    },
     "agralak": {
       "file": "npc/agralak.webp",
       "alt": "Agralak"
@@ -102,13 +106,33 @@
       "file": "npc/asperius.webp",
       "alt": "Asperius"
     },
+    "astarot": {
+      "file": "npc/astarot.webp",
+      "alt": "Aštarot"
+    },
     "astris": {
       "file": "npc/astris.webp",
       "alt": "Astris Všetečná"
     },
+    "beatry": {
+      "file": "npc/beatry.webp",
+      "alt": "Beatry"
+    },
+    "bronwyn": {
+      "file": "npc/bronwyn.webp",
+      "alt": "Bronwyn"
+    },
+    "caladorn-cassalanter": {
+      "file": "npc/caladorn-cassalanter.webp",
+      "alt": "Caladorn Cassalanter"
+    },
     "cassalanter-crest": {
       "file": "npc/cassalanter-crest.webp",
       "alt": "Erb rodu Cassalanter"
+    },
+    "ciernonoc": {
+      "file": "npc/ciernonoc.webp",
+      "alt": "Čiernonoc"
     },
     "corellon-larethian": {
       "file": "npc/corellon-larethian.webp",
@@ -117,6 +141,10 @@
     "corylus-thann": {
       "file": "npc/corylus-thann.webp",
       "alt": "Corylus Thann"
+    },
+    "delius-draslen": {
+      "file": "npc/delius-draslen.webp",
+      "alt": "Delius Draslen"
     },
     "dell-draslen": {
       "file": "npc/dell-draslen.webp",
@@ -129,6 +157,10 @@
     "dragomir-silmar": {
       "file": "npc/dragomir-silmar.webp",
       "alt": "Dragomir Silmar"
+    },
+    "draven": {
+      "file": "npc/draven.webp",
+      "alt": "Draven"
     },
     "durnan": {
       "file": "npc/durnan.webp",
@@ -153,6 +185,10 @@
     "haruman": {
       "file": "npc/haruman.webp",
       "alt": "Haruman"
+    },
+    "chronepsis": {
+      "file": "npc/chronepsis.webp",
+      "alt": "Chronepsis"
     },
     "illina-draslen": {
       "file": "npc/illina-draslen.webp",
@@ -234,6 +270,10 @@
       "file": "npc/simulacrum-tasha.webp",
       "alt": "Simulacrum Tashy"
     },
+    "ssazaram": {
+      "file": "npc/ssazaram.webp",
+      "alt": "Simulacrum Tashy"
+    },
     "svend-halfdanson": {
       "file": "npc/svend-halfdanson.webp",
       "alt": "Svend Hafldanson"
@@ -270,6 +310,14 @@
       "file": "npc/ulkoria-stonemarrow.webp",
       "alt": "Ulkoria Kameňodreň"
     },
+    "uriam": {
+      "file": "npc/uriam.webp",
+      "alt": "Uriam"
+    },
+    "urias": {
+      "file": "npc/urias.webp",
+      "alt": "Urias"
+    },
     "vajra-safahr": {
       "file": "npc/vajra-safahr.webp",
       "alt": "Vajtra Safahr"
@@ -302,6 +350,10 @@
       "file": "npc/zaryx.webp",
       "alt": "Zaryx"
     },
+    "beholder-symbol": {
+      "file": "session/beholder-symbol.webp",
+      "alt": "Symbol beholdera"
+    },
     "black-orb": {
       "file": "session/black-orb.webp",
       "alt": "Čierny orb"
@@ -314,6 +366,10 @@
       "file": "session/cassalanter-contract.webp",
       "alt": "Cassalanterova zmluva s Asmodeom"
     },
+    "cyric-symbol": {
+      "file": "session/cyric-symbol.webp",
+      "alt": "Symbol Cyrica"
+    },
     "dark-assassin": {
       "file": "session/dark-assassin.webp",
       "alt": "Temný zabijak"
@@ -321,6 +377,10 @@
     "demogorgon-statue": {
       "file": "session/demogorgon-statue.webp",
       "alt": "Socha Demogorgona"
+    },
+    "dragon-symbol": {
+      "file": "session/dragon-symbol.webp",
+      "alt": "Symbol drakov"
     },
     "dwarven-drow-city": {
       "file": "session/dwarven-drow-city.webp",
@@ -337,6 +397,18 @@
     "giant-spiders": {
       "file": "session/giant-spiders.webp",
       "alt": "Obrí pavúci"
+    },
+    "illithid-symbol": {
+      "file": "session/illithid-symbol.webp",
+      "alt": "Symbol illithida"
+    },
+    "golem-symbol": {
+      "file": "session/golem-symbol.webp",
+      "alt": "Symbol golema"
+    },
+    "hades-mountains": {
+      "file": "session/hades-mountains.webp",
+      "alt": "Pohoria v Háde"
     },
     "halaster-14": {
       "file": "session/halaster-14.webp",
@@ -362,6 +434,10 @@
       "file": "session/chained-keptolo.webp",
       "alt": "Uväznený kostlivec"
     },
+    "labyrinth-symbol": {
+      "file": "session/labyrinth-symbol.webp",
+      "alt": "Symbol labyrintu"
+    },
     "linnorm": {
       "file": "session/linnorm.webp",
       "alt": "Linnorm"
@@ -385,6 +461,14 @@
     "riadiace-stredisko": {
       "file": "session/riadiace-stredisko.webp",
       "alt": "Riadiace stredisko"
+    },
+    "sword-symbol": {
+      "file": "session/sword-symbol.webp",
+      "alt": "Symbol meča"
+    },
+    "underwater-tunnels": {
+      "file": "session/underwater-tunnels.webp",
+      "alt": "Podvodné tunely"
     },
     "city-watch": {
       "file": "waterdeep/city-watch.webp",
@@ -442,6 +526,24 @@
   "places": [
     {
       "page": "02-corrected-sessions/001-*.md",
+      "image": "uriam",
+      "where": "after-text:Kalten, Tristan a oslobodený",
+      "size": "small",
+      "align": "center",
+      "caption": "Uriam",
+      "group": "session-001"
+    },
+    {
+      "page": "02-corrected-sessions/001-*.md",
+      "image": "bronwyn",
+      "where": "after-text:Kalten, Tristan a oslobodený",
+      "size": "medium",
+      "align": "center",
+      "caption": "Bronwyn",
+      "group": "session-001"
+    },
+    {
+      "page": "02-corrected-sessions/001-*.md",
       "image": "hollow-knight",
       "where": "after-text:Žiaľ, nepredvídateľná teleportačná",
       "size": "medium",
@@ -471,6 +573,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Že by nás vyprevádzalo elfie božstvo?"
+    },
+    {
+      "page": "02-corrected-sessions/003-*.md",
+      "image": "beatry",
+      "where": "after-text:Neváhali sme ani sekundu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Bojová klerička Beatry"
     },
     {
       "page": "02-corrected-sessions/003-*.md",
@@ -593,6 +703,30 @@
       "caption": "Astris Všetečná"
     },
     {
+      "page": "02-corrected-sessions/012-*.md",
+      "image": "urias",
+      "where": "after-text:Keď bolo po boji",
+      "size": "medium",
+      "align": "center",
+      "caption": "Uriasova ilúzia"
+    },
+    {
+      "page": "02-corrected-sessions/013-*.md",
+      "image": "draven",
+      "where": "after-text:U Dravena si Tristan zháňal",
+      "size": "medium",
+      "align": "center",
+      "caption": "Alchymista Draven"
+    },
+    {
+      "page": "02-corrected-sessions/013-*.md",
+      "image": "delius-draslen",
+      "where": "after-text:Už pri vstupe nás však zaskočilo",
+      "size": "small",
+      "align": "center",
+      "caption": "Delius Draslen - majster cechu sklárov"
+    },
+    {
       "page": "02-corrected-sessions/017-*.md",
       "image": "illina-draslen",
       "where": "after-text:V jaskyni sme si okrem",
@@ -617,6 +751,24 @@
       "caption": "Socha Demogorgona"
     },
     {
+      "page": "02-corrected-sessions/023-*.md",
+      "image": "adimus",
+      "where": "after-text:Skúmaním sme zistili",
+      "size": "small",
+      "align": "center",
+      "caption": "Padlý solar",
+      "group": "session-023"
+    },
+    {
+      "page": "02-corrected-sessions/023-*.md",
+      "image": "ssazaram",
+      "where": "after-text:Skúmaním sme zistili",
+      "size": "small",
+      "align": "center",
+      "caption": "Kostra licha",
+      "group": "session-023"
+    },
+    {
       "page": "02-corrected-sessions/026-*.md",
       "image": "simulacrum-tasha",
       "where": "after-text:Za ním sa sála ešte viac",
@@ -625,12 +777,28 @@
       "caption": "Tasha?"
     },
     {
+      "page": "02-corrected-sessions/026-*.md",
+      "image": "astarot",
+      "where": "after-text:Tak sa stalo, že z",
+      "size": "medium",
+      "align": "center",
+      "caption": "Marilith"
+    },
+    {
       "page": "02-corrected-sessions/027-*.md",
       "image": "hades",
       "where": "after-text:Akonáhle sme sa ocitli vonku",
       "size": "large",
       "align": "center",
       "caption": "Nevľúdna krajina Hádu"
+    },
+    {
+      "page": "02-corrected-sessions/028-*.md",
+      "image": "hades-mountains",
+      "where": "after-text:Tieto riadky píšem trasúcou",
+      "size": "large",
+      "align": "center",
+      "caption": "Mrazívé hory v Háde"
     },
     {
       "page": "02-corrected-sessions/030-*.md",
@@ -755,6 +923,14 @@
       "caption": "Tashina monumentálna citadela"
     },
     {
+      "page": "02-corrected-sessions/044-*.md",
+      "image": "ciernonoc",
+      "where": "after-text:Ako sme sa blížili k hradu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Démonický quasit Čiernonoc"
+    },
+    {
       "page": "02-corrected-sessions/046-*.md",
       "image": "tasha",
       "where": "after-text:Konečne sme vstúpili do hlavnej",
@@ -862,6 +1038,14 @@
     },
     {
       "page": "02-corrected-sessions/066-*.md",
+      "image": "underwater-tunnels",
+      "where": "after-text:Po tejto prestávke sme sa ponorili",
+      "size": "large",
+      "align": "center",
+      "caption": "Podvodné tunely Sahuaginov"
+    },
+    {
+      "page": "02-corrected-sessions/066-*.md",
       "image": "giant-clam",
       "where": "after-text:O chvíľu si v bočnej uličke",
       "size": "medium",
@@ -965,6 +1149,14 @@
       "caption": "Agralak - jeden zo štyroch jazdcov Entropie"
     },
     {
+      "page": "02-corrected-sessions/082-*.md",
+      "image": "chronepsis",
+      "where": "after-text:Elminster sa pri pohľade naňho",
+      "size": "large",
+      "align": "center",
+      "caption": "Chronepsis - greatwyrm ničiteľ"
+    },
+    {
       "page": "02-corrected-sessions/088-*.md",
       "image": "vran",
       "where": "after-text:Kalten s Tristanom pri týchto",
@@ -979,6 +1171,64 @@
       "size": "medium",
       "align": "center",
       "caption": "Pomstychtivá Kiaransalee"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "labyrinth-symbol",
+      "where": "after-text:S nervami napnutými na prasknutie",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol labyrintu"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "golem-symbol",
+      "where": "after-text:Po chvíli sme došli",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol golema"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "sword-symbol",
+      "where": "after-text:Posmelení tým, že sme",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol meča ovenčeného ohňom"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "beholder-symbol",
+      "where": "after-text:My sme museli ísť každopádne",
+      "size": "small",
+      "align": "center",
+      "caption": "Zamotaný symbol"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "dragon-symbol",
+      "where": "after-text:Tie sa ale rozplynuli",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol drakov"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "illithid-symbol",
+      "where": "after-text:Ďalší obrazec zobrazujúci",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol illithida",
+      "group": "session-091"
+    },
+    {
+      "page": "02-corrected-sessions/091-*.md",
+      "image": "cyric-symbol",
+      "where": "after-text:Ďalší obrazec zobrazujúci",
+      "size": "small",
+      "align": "center",
+      "caption": "Symbol Shar?",
+      "group": "session-091"
     },
     {
       "page": "02-corrected-sessions/094-*.md",
@@ -1151,6 +1401,11 @@
       "size": "medium"
     },
     {
+      "page": "03-characters/npc/npc-034-*.md",
+      "image": "adimus",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-031-*.md",
       "image": "agralak",
       "where": "portrait"
@@ -1197,6 +1452,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-036-*.md",
+      "image": "astarot",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-024-*.md",
       "image": "astris",
       "where": "portrait"
@@ -1208,6 +1468,26 @@
       "size": "medium",
       "align": "center",
       "caption": "Astrisin vílí drak Jaxl"
+    },
+    {
+      "page": "03-characters/npc/npc-004-*.md",
+      "image": "beatry",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-002-*.md",
+      "image": "bronwyn",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-055-*.md",
+      "image": "caladorn-cassalanter",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-047-*.md",
+      "image": "ciernonoc",
+      "where": "portrait"
     },
     {
       "page": "03-characters/npc/npc-007-*.md",
@@ -1228,6 +1508,11 @@
       "caption": "Erb rodu Thann"
     },
     {
+      "page": "03-characters/npc/npc-027-*.md",
+      "image": "delius-draslen",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-009-*.md",
       "image": "dell-draslen",
       "where": "portrait"
@@ -1240,6 +1525,11 @@
     {
       "page": "03-characters/npc/npc-060-*.md",
       "image": "dragomir-silmar",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-026-*.md",
+      "image": "draven",
       "where": "portrait"
     },
     {
@@ -1260,6 +1550,11 @@
     {
       "page": "03-characters/npc/npc-042-*.md",
       "image": "haruman",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-045-*.md",
+      "image": "chronepsis",
       "where": "portrait"
     },
     {
@@ -1369,6 +1664,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-035-*.md",
+      "image": "ssazaram",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-038-*.md",
       "image": "svend-halfdanson",
       "where": "portrait"
@@ -1381,6 +1681,16 @@
     {
       "page": "03-characters/npc/npc-016-*.md",
       "image": "ulkoria-stonemarrow",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-003-*.md",
+      "image": "uriam",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-011-*.md",
+      "image": "urias",
       "where": "portrait"
     },
     {

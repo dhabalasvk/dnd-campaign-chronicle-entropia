@@ -13,7 +13,7 @@ Herold Iggwilv, ktorý priviedol družinu na audienciu a sprostredkoval jej stre
 
 ## Opis
 
-Gorim si všimol, že jeho farba zrejme osciluje od tmavozelenej do tmavších odtieňov.
+Gorim si všimol, že jeho farba zrejme osciluje od tmavozelenej do tmavších odtieňov. Podľa rohov na hlave to nie je bežný quasit, ale nejaký jeho démický poddruh.
 
 ## Čo vieme
 
