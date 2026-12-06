@@ -10,6 +10,22 @@
       "file": "item/claw-of-the-revenancer.webp",
       "alt": "Dráp Revenancera"
     },
+    "cubic-gate": {
+      "file": "item/cubic-gate.webp",
+      "alt": "Kubická brána"
+    },
+    "demonomicon": {
+      "file": "item/demonomicon.webp",
+      "alt": "Demonomicon"
+    },
+    "emblem-of-waterdeep": {
+      "file": "item/emblem-of-waterdeep.webp",
+      "alt": "Odznak hliadky Hlbiny"
+    },
+    "ring-of-invisibility": {
+      "file": "item/ring-of-invisibility.webp",
+      "alt": "Prsteň neviditeľnosti"
+    },
     "hades": {
       "file": "location/hades.webp",
       "alt": "Hádes"
@@ -186,6 +202,10 @@
       "file": "npc/haruman.webp",
       "alt": "Haruman"
     },
+    "hendrik": {
+      "file": "npc/hendrik.webp",
+      "alt": "Hendrik"
+    },
     "chronepsis": {
       "file": "npc/chronepsis.webp",
       "alt": "Chronepsis"
@@ -226,9 +246,17 @@
       "file": "npc/korith-isken.webp",
       "alt": "Korith Isken"
     },
+    "kraken": {
+      "file": "npc/kraken.webp",
+      "alt": "Kraken"
+    },
     "krasavec-tok": {
       "file": "npc/krasavec-tok.webp",
       "alt": "Krásavec Tok"
+    },
+    "ladopad": {
+      "file": "npc/ladopad.webp",
+      "alt": "Ľadopád"
     },
     "laeral-silverhand": {
       "file": "npc/laeral-silverhand.webp",
@@ -250,9 +278,13 @@
       "file": "npc/mualio-lonehunter.webp",
       "alt": "Mualio, Osamelý lovec"
     },
-    "old-man-catafalc": {
-      "file": "npc/old-man-catafalc.webp",
-      "alt": "Starec na katafalku"
+    "naneatha-suaril": {
+      "file": "npc/naneatha-suaril.webp",
+      "alt": "Naneatha Suaril"
+    },
+    "oswaldo-cassalanter": {
+      "file": "npc/oswaldo-cassalanter.webp",
+      "alt": "Oswaldo cassalanter"
     },
     "patrina-velikovna": {
       "file": "npc/patrina-velikovna.webp",
@@ -262,6 +294,10 @@
       "file": "npc/portia-dzuth.webp",
       "alt": "Portia Dzuth"
     },
+    "ruago-alendar": {
+      "file": "npc/ruago-alendar.webp",
+      "alt": "Ruago Alendar"
+    },
     "servilius": {
       "file": "npc/servilius.webp",
       "alt": "Servilius"
@@ -270,9 +306,13 @@
       "file": "npc/simulacrum-tasha.webp",
       "alt": "Simulacrum Tashy"
     },
+    "sorikin": {
+      "file": "npc/sorikin.webp",
+      "alt": "Sorikin"
+    },
     "ssazaram": {
       "file": "npc/ssazaram.webp",
-      "alt": "Simulacrum Tashy"
+      "alt": "Ssazaram"
     },
     "svend-halfdanson": {
       "file": "npc/svend-halfdanson.webp",
@@ -309,6 +349,10 @@
     "ulkoria-stonemarrow": {
       "file": "npc/ulkoria-stonemarrow.webp",
       "alt": "Ulkoria Kameňodreň"
+    },
+    "unknown-elf-priest": {
+      "file": "npc/unknown-elf-priest.webp",
+      "alt": "Neznáma elfská kňažka"
     },
     "uriam": {
       "file": "npc/uriam.webp",
@@ -454,6 +498,10 @@
       "file": "session/matrix-halaster-statue.webp",
       "alt": "Socha Halastera pri jazierku"
     },
+    "old-man-catafalc": {
+      "file": "session/old-man-catafalc.webp",
+      "alt": "Starec na katafalku"
+    },
     "onyx-throne": {
       "file": "session/onyx-throne.webp",
       "alt": "Onyxový trón"
@@ -469,6 +517,10 @@
     "underwater-tunnels": {
       "file": "session/underwater-tunnels.webp",
       "alt": "Podvodné tunely"
+    },
+    "blackstaff-tower": {
+      "file": "waterdeep/blackstaff-tower.webp",
+      "alt": "Čiernoprútova veža"
     },
     "city-watch": {
       "file": "waterdeep/city-watch.webp",
@@ -696,6 +748,14 @@
     },
     {
       "page": "02-corrected-sessions/011-*.md",
+      "image": "demonomicon",
+      "where": "after-text:Keď už uplynulo dosť času",
+      "size": "small",
+      "align": "center",
+      "caption": "Originál Demonomiconu"
+    },
+    {
+      "page": "02-corrected-sessions/011-*.md",
       "image": "astris",
       "where": "after-text:Na ceste zo Zdroja znalostí",
       "size": "medium",
@@ -727,6 +787,14 @@
       "caption": "Delius Draslen - majster cechu sklárov"
     },
     {
+      "page": "02-corrected-sessions/015-*.md",
+      "image": "kraken",
+      "where": "after-text:Reakcia na seba nenechala",
+      "size": "large",
+      "align": "center",
+      "caption": "Obrovský kraken žijúci v stokách Hlbiny"
+    },
+    {
       "page": "02-corrected-sessions/017-*.md",
       "image": "illina-draslen",
       "where": "after-text:V jaskyni sme si okrem",
@@ -741,6 +809,14 @@
       "size": "small",
       "align": "center",
       "caption": "Lorinth - vodca Shadar-kai"
+    },
+    {
+      "page": "02-corrected-sessions/020-*.md",
+      "image": "cubic-gate",
+      "where": "after-text:Nastal čas použiť kubickú bránu",
+      "size": "small",
+      "align": "center",
+      "caption": "Kubická brána"
     },
     {
       "page": "02-corrected-sessions/022-*.md",
@@ -801,6 +877,14 @@
       "caption": "Mrazívé hory v Háde"
     },
     {
+      "page": "02-corrected-sessions/028-*.md",
+      "image": "sorikin",
+      "where": "after-text:Apropo, Sorikin –",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zregenerovaný Sorikin vo vlastnej podobe"
+    },
+    {
       "page": "02-corrected-sessions/030-*.md",
       "image": "svend-halfdanson",
       "where": "after-text:Ten, hneď ako sa skončil boj",
@@ -833,6 +917,14 @@
       "caption": "Búrková obryňa Aslaug"
     },
     {
+      "page": "02-corrected-sessions/032-*.md",
+      "image": "hendrik",
+      "where": "after-text:Ďalším pánom na holenie",
+      "size": "medium",
+      "align": "center",
+      "caption": "Hendrik na konci so silami"
+    },
+    {
       "page": "02-corrected-sessions/033-*.md",
       "image": "haruman",
       "where": "after-text:Pri vstupe jedna zo slúžiacich zombíí",
@@ -849,6 +941,14 @@
       "align": "center",
       "caption": "Jedno z podivných dvojčiat",
       "group": "session-033"
+    },
+    {
+      "page": "02-corrected-sessions/033-*.md",
+      "image": "ruago-alendar",
+      "where": "after-text:To je presne to, čo sa nám hodí",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ruago Alendar chce získať Demonomicon za každú cenu"
     },
     {
       "page": "02-corrected-sessions/034-*.md",
@@ -873,6 +973,14 @@
       "size": "large",
       "align": "center",
       "caption": "Prastarý dvojhlavý Linnorm"
+    },
+    {
+      "page": "02-corrected-sessions/036-*.md",
+      "image": "ring-of-invisibility",
+      "where": "after-text:Po krátkej porade sa Svetlonoši",
+      "size": "small",
+      "align": "center",
+      "caption": "Malý strieborný prsteň"
     },
     {
       "page": "02-corrected-sessions/037-*.md",
@@ -924,11 +1032,27 @@
     },
     {
       "page": "02-corrected-sessions/044-*.md",
+      "image": "ladopad",
+      "where": "after-text:Cesta bola lemovaná sochami",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ohromný démonický drak nám vyrazil dych"
+    },
+    {
+      "page": "02-corrected-sessions/044-*.md",
       "image": "ciernonoc",
       "where": "after-text:Ako sme sa blížili k hradu",
       "size": "medium",
       "align": "center",
       "caption": "Démonický quasit Čiernonoc"
+    },
+    {
+      "page": "02-corrected-sessions/045-*.md",
+      "image": "unknown-elf-priest",
+      "where": "after-text:Napriek hrôzam tohto miesta",
+      "size": "medium",
+      "align": "center",
+      "caption": "Umučená elfská kňažka"
     },
     {
       "page": "02-corrected-sessions/046-*.md",
@@ -937,6 +1061,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Iggwilv počúva naše rozprávanie"
+    },
+    {
+      "page": "02-corrected-sessions/052-*.md",
+      "image": "oswaldo-cassalanter",
+      "where": "after-text:Vnútri bola omámená Vajra",
+      "size": "small",
+      "align": "center",
+      "caption": "Spútaný Reťazový diabol"
     },
     {
       "page": "02-corrected-sessions/052-*.md",
@@ -1008,9 +1140,17 @@
       "page": "02-corrected-sessions/061-*.md",
       "image": "house-of-the-moon",
       "where": "after-text:Všetci sme sa zahalili",
-      "size": "medium",
+      "size": "small",
       "align": "center",
       "caption": "Dom mesiaca - najväčší chrám Selune v Hlbine"
+    },
+    {
+      "page": "02-corrected-sessions/061-*.md",
+      "image": "naneatha-suaril",
+      "where": "after-text:Vnútri sa okrem návštevníkov pohybovali",
+      "size": "small",
+      "align": "center",
+      "caption": "Predstavená chrámu Naneatha Suaril"
     },
     {
       "page": "02-corrected-sessions/062-*.md",
@@ -1171,6 +1311,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Pomstychtivá Kiaransalee"
+    },
+    {
+      "page": "02-corrected-sessions/090-*.md",
+      "image": "emblem-of-waterdeep",
+      "where": "after-text:Keď sme sa chceli pohnúť ďalej",
+      "size": "small",
+      "align": "center",
+      "caption": "Odznak hliadky Hlbiny"
     },
     {
       "page": "02-corrected-sessions/091-*.md",
@@ -1553,6 +1701,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-041-*.md",
+      "image": "hendrik",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-045-*.md",
       "image": "chronepsis",
       "where": "portrait"
@@ -1611,8 +1764,18 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-028-*.md",
+      "image": "kraken",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-039-*.md",
       "image": "krasavec-tok",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-048-*.md",
+      "image": "ladopad",
       "where": "portrait"
     },
     {
@@ -1644,6 +1807,16 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-057-*.md",
+      "image": "naneatha-suaril",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-054-*.md",
+      "image": "oswaldo-cassalanter",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-050-*.md",
       "image": "patrina-velikovna",
       "where": "portrait"
@@ -1654,6 +1827,11 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-043-*.md",
+      "image": "ruago-alendar",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-070-*.md",
       "image": "servilius",
       "where": "portrait"
@@ -1661,6 +1839,11 @@
     {
       "page": "03-characters/npc/npc-037-*.md",
       "image": "simulacrum-tasha",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-033-*.md",
+      "image": "sorikin",
       "where": "portrait"
     },
     {
@@ -1681,6 +1864,11 @@
     {
       "page": "03-characters/npc/npc-016-*.md",
       "image": "ulkoria-stonemarrow",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-049-*.md",
+      "image": "unknown-elf-priest",
       "where": "portrait"
     },
     {
@@ -1751,6 +1939,13 @@
       "page": "03-characters/npc/npc-022-*.md",
       "image": "zaryx",
       "where": "portrait"
+    },
+    {
+      "page": "04-world/hlbina.md",
+      "image": "blackstaff-tower",
+      "where": "after:Čiernoprútova veža",
+      "size": "large",
+      "align": "center"
     },
     {
       "page": "04-world/hlbina.md",
@@ -1846,6 +2041,30 @@
       "page": "04-world/items.md",
       "image": "claw-of-the-revenancer",
       "where": "left-of-fields:schopnosť na požiadanie vytvárať revenantov",
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "cubic-gate",
+      "where": "left-of-fields:Magická kocka na cestovanie",
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "demonomicon",
+      "where": "left-of-fields:Podľa Elminstera ho napísala",
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "emblem-of-waterdeep",
+      "where": "left-of-fields:Laeral ich odovzdala družine",
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "ring-of-invisibility",
+      "where": "left-of-fields:Gorim strieborný prsteň",
       "size": "small"
     },
     {
