@@ -4,7 +4,7 @@
 
 Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `sed -n 'START,ENDp' 04-world/subor.md`). Pregeneruj: `python scripts/build_indexes.py`.
 
-- `hlbina.md` - 30 riadkov, 0 záznamov
+- `hlbina.md` - 25 riadkov, 0 záznamov
 - `hlbina/sprava.md` - 90 riadkov, 12 záznamov
 - `hlbina/skupiny.md` - 67 riadkov, 8 záznamov
 - `hlbina/miesta.md` - 139 riadkov, 17 záznamov
