@@ -674,7 +674,7 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pager-top{margin:0 0 1.5rem;padding:0 0 1rem;border-top:0;border-bottom:1px solid var(--line);}
 footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
- .soundcloud{margin:1rem 0}.soundcloud iframe{display:block;width:100%;max-width:100%;border:0;border-radius:8px}
+.soundcloud{margin:1rem 0}.soundcloud iframe{display:block;width:100%;max-width:100%;border:0;border-radius:8px}
 .soundcloud-controls{display:flex;align-items:center;gap:.7rem;max-width:24rem;margin:.45rem 0 0;color:var(--muted);font:.9rem/1.4 'Alegreya',Georgia,serif}.soundcloud-controls label{white-space:nowrap}.soundcloud-controls input{flex:1;min-width:5rem;accent-color:var(--accent);cursor:pointer}.soundcloud-controls output{min-width:3.2rem;text-align:right;font-variant-numeric:tabular-nums}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
