@@ -25,6 +25,10 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 - [Lore a známe súvislosti](04-world/lore.md)
 - [Index záznamov sveta](04-world/INDEX.md)
 
+## Médiá a hudba
+
+- [Hudba ](07-media/hudba.md) – skladby spojené s príbehom kampane; stránka obsahuje prehrávače a texty skladieb.
+
 ## Zápisy zo sedení
 
 - `01-source-sessions/` – pôvodné zápisy; ich obsah je nemenný a nové sedenia pridáva len používateľ. Nové zápisy (od sedenia 107) majú nadpis `# Názov` a herné dátumy ako samostatné tučné riadky `**Eleint 25th, 1499 DR (25.9.1499)**` ([formát](00-project/format-session.md)).
