@@ -28,7 +28,7 @@ import urllib.parse
 from urllib.parse import quote
 from pathlib import Path
 
-SOUNDCLOUD_DEFAULT_VOLUME = 50  # Počiatočná hlasitosť všetkých SoundCloud prehrávačov (0–100 %).
+SOUNDCLOUD_DEFAULT_VOLUME = 25  # Počiatočná hlasitosť všetkých SoundCloud prehrávačov (0–100 %).
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULTS = {
@@ -622,7 +622,7 @@ def nav_tree(site: Site):
         nav.append({"t": "Dejové línie", "u": camp.out, "c": kids})
     media = P.get("07-media/hudba.md")
     if media:
-        nav.append({"t": "Hudba a zvuky", "u": media.out})
+        nav.append({"t": "Hudba", "u": media.out})
     sess = sorted([pg for pg in P.values() if pg.kind == "session"], key=lambda x: x.src)
     if sess:
         groups = []
