@@ -22,7 +22,7 @@ Register významných predmetov (nie úplný inventár). Pri každom sa uvádza 
 ### Demonomicon
 
 - **Stav:** Originál si prezrel Elminster; ďalšie umiestnenie neznáme
-- **Popis:** Podľa Elminstera ho napísala Natasha (Tasha, Iggwilv); Tristan si všimol, že jeho text a text na schránke, v ktorej bol väznený démon, písala rovnaká ruka. Pozri [Tasha, Iggwilv a Demonomicon](lore.md#tasha-iggwilv-a-demonomicon).
+- **Popis:** Podľa Elminstera ho napísala Natasha (Tasha, Iggwilv); Tristan si všimol, že jeho text a text na schránke, v ktorej bol väznený démon, písala rovnaká ruka. Pozri [Tasha](../03-characters/npc/npc-025-tasha-iggwylv.md).
 
   <sub>Zdroj: [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md)</sub>
 
