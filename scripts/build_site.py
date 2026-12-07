@@ -206,10 +206,10 @@ class Site:
                 out.append(("code", "\n".join(code)))
                 i = j + 1
                 continue
-            if re.match(r"^\\s*<!--.*-->\\s*$", line):
+            if re.match(r"^\s*<!--.*-->\s*$", line):
                 i += 1
                 continue
-            m = re.match(r"^:::soundcloud\\s+(https://\\S+)\\s*$", line)
+            m = re.match(r"^:::soundcloud\s+(https://\S+)\s*$", line)
             if m:
                 embed_url = m.group(1)
                 parsed = urllib.parse.urlsplit(embed_url)
@@ -225,7 +225,7 @@ class Site:
                     out.append(("p", "SoundCloud embed URL is invalid."))
                 i += 1
                 continue
-            m = re.match(r"^(#{1,6})\\s+(.*?)\\s*#*\\s*$", line)
+            m = re.match(r"^(#{1,6})\s+(.*?)\s*#*\s*$", line)
             if m:
                 out.append(("h", len(m.group(1)), m.group(2)))
                 i += 1
