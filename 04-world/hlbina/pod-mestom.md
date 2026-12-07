@@ -29,11 +29,34 @@
 
 ### Obzory Podhoria
 
-- **Stav:** Tvrdenie; opis obzorov podľa Alathene
+- **Stav:** Tvrdenie; opis obzorov podľa Alathene, prevažne z jej poznatkov a správ
 - **Vládca:** Halaster
-- **Popis:** Rozsiahle podzemie pod Hlbinou s vstupom v Zívajúcom portáli a tajnou cestou z Hlbinského hradu. Podľa Alathene sú na 18. obzore Vanrakova skaza a Chrám noci. Z hradných kobiek vedie skrytými dverami schodisko do Podhoria (090).
+- **Všeobecná charakteristika:** Podhorie je rozsiahly a nestály komplex podzemných obzorov pod Hlbinou. Chodby a miestnosti sa presúvajú, vznikajú a zanikajú; mapy preto rýchlo strácajú platnosť. Na väčšine obzorov zaberá obývaná alebo preskúmaná časť len malú oblasť, často v nej zostali ruiny starších trpasličích alebo iných sídiel. Medzi obzormi vedú schody a Halasterove portály. Alathene varovala, že magické premiestňovanie vrátane Mlžného kroku v Podhorí nefunguje a že priamej konfrontácii s Halasterom sa treba vyhnúť (061).
+- **Obzory podľa Alathene:**
+  1. **Prvý obzor:** územie gobliních a bugbearích klanov.
+  2. **Druhý obzor:** Trollbriandove magicky vytvorené konštrukty, drowovia a banda wereratov; miesto, kam sa uchyľujú dobrodruhovia, ktorí inde nie sú vítaní.
+  3. **Tretí obzor:** zatopené priestory. Drowia rodina Aurindar bojuje s Azrokovou légiou. Odtiaľ vedie cesta do Skullportu a k Xanatharovmu brlohu; nachádza sa tu skutočný prístav.
+  4. **Štvrtý obzor:** zatopený, obývaný kuo-toa, ktorým podľa správ vládne aboleth. Sú vo vojne s drowmi z tretieho obzoru.
+  5. **Piaty obzor – Willowin les:** lesný priestor s klamopardmi a ďalšími lesnými tvormi, s magickým svetlom a stropom vysokým približne sto stôp. Pôsobí tu neznámy druid.
+  6. **Šiesty obzor:** staré trpasličie tunely a chrámový komplex; žijú tu clawfolkovia a ďalšie príšery.
+  7. **Siedmy obzor – Maddgothov hrad:** sídlo mága Maddgotha, o ktorom sa hovorí, že zabíja mágov a zbiera magické ohniská.
+  8. **Ôsmy obzor:** močiare a chrámy starého zlého božstva. Alathene spomínala yuan-ti a nagov; novšie pozorovania naznačovali, že ich mohli nahradiť ropušáci. Gorim sa domnieval, že obyvateľov mohol zmeniť Halaster.
+  9. **Deviaty obzor:** skúšobná úroveň pre Halasterových študentov, plná pascí a zlých mágov. Kedysi tu výber študentov vykonával mystikolot.
+  10. **Desiaty obzor:** územie Muirala, bývalého drowského osobného strážcu a Halasterovho študenta, ktorého dolná časť tela tvorí obrovský škorpión. Má tu vlastné lovecké revíry a nachádza sa tu aj výbežok rodu Aurindar.
+  11. **Jedenásty obzor:** veľké množstvo agresívnych troglodytov.
+  12. **Dvanásty obzor:** bludisko, v ktorom proti sebe bojujú minotauri a drowovia. Pôsobí tu neznámy drowský arcimág, ktorý je Halasterovým študentom.
+  13. **Trinásty obzor:** Trollbriandova továreň na konštrukty; nachádza sa tu jeho adamantový golem a gnóm Zox.
+  14. **Štrnásty obzor – Arcturiina skaza:** sídlo Arcturie, lichky a najmocnejšej zo siedmich Halasterových študentiek, ktorá sa špecializuje na transmutáciu. Ohniví obri tu zotročujú hobgoblinov.
+  15. **Pätnásty obzor:** staré trpasličie konštrukty a pasce; žijú tu elementáli a nachádza sa tu enkláva githov.
+  16. **Šestnásty obzor – Krištáľové bludisko:** pevnosť a liaheň githyanki, červené draky. Alathene rozprávala, že githyanki dospievajú v Materiálnej sfére a potom sa vracajú do Astrálneho mora.
+  17. **Sedemnásty obzor:** illithidi bojujú s githmi zo šestnásteho obzoru; Alathene o ňom ďalšie podrobnosti nepoznala.
+  18. **Osemnásty obzor – Vanrakova skaza / Chrám noci:** posvätné miesto Shar, ktoré Halaster toleruje. Vanrak tu pripravoval plány proti Hlbine. Obzor obývajú bytosti temnoty a upíri; nachádza sa tu tieňový drak Umbraxakar.
+- **Hlbšie obzory:** Alathene o obzoroch za osemnástym nemala spoľahlivé informácie. Predpokladala, že Halasterovo sídlo leží hlbšie; Podhorie môže mať viac než dvadsať, možno až tridsať obzorov.
+- **Rozpor v údajoch:** V sedení 060 Alathene umiestnila Chrám noci na pätnásty obzor. V neskoršom opise v sedení 061 ho uviedla na osemnástom obzore. Zápisy tento rozpor nevysvetľujú; neskorší prehľad obzorov uvádza osemnásty obzor.
+- **Prístup:** Vstup do Podhoria sa nachádza v Zívajúcom portáli; z Hlbinského hradu vedie tajná cesta. Schodisko za skrytými dverami v hradných kobkách družina identifikovala pri prípravách na výpravu (090).
 
-  <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>
+  <sub>Zdroj: [Sedenie 060 – Vyjednávanie s Alathene a Lorinthom](../../02-corrected-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>
+
 
 ### Chrám noci
 
