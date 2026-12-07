@@ -4,7 +4,7 @@
 - **Kategória:** minor
 - **Skupina:** Minoritné postavy
 - **Stav:** neznámy
-- **Rola:** Skúmal Entropiu v Barovii
+- **Rola:** Čarodej, ktorý skúmal Entropiu v Barovii
 - **Prvý výskyt:** Sedenie 006 (spomenutý)
 
 ## Súhrn
