@@ -46,10 +46,12 @@ Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré s
 
 ### Mask
 
-- **Stav:** Tvrdenie; väčšina údajov od Gorima, Keptola a Keresty
-- **Popis:** placeholder.
+- **Stav:** Tvrdenie
+- **Identita:** Božstvo známe ako Mask.
+- **Súvislosti s kampaňou:** Podľa tvrdenia Marilith z 26. sedenia patrila väzenská veža v Háde Maskovi. Marilith zároveň uviedla, že jeho skutočné sídlo je ukryté mágiou.
+- **Neznáme:** Družina zatiaľ nemá potvrdené informácie o Maskovej súčasnej podobe, pôsobnosti, sídle ani o jeho skutočnom vzťahu k väzenskej veži.
 
-  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 041 – Ako sa Ssazaram prepočítal](../02-corrected-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md); [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [Sedenie 059 – Selunine skúšky](../02-corrected-sessions/059-08.10.2022-Selunine_skusky.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 071 – Oslobodenie Keptola](../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 086 – Ako zachrániť Kaltena?](../02-corrected-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md); [Sedenie 089 – Kaltenovo (ďalšie) znovuzrodenie](../02-corrected-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md); [Sedenie 094 – Shar či Keresta. Ktorá je tá pravá?](../02-corrected-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md)</sub>
+  <sub>Zdroj: [Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot](../02-corrected-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)</sub>
 
 ### Yggdrasil
 
