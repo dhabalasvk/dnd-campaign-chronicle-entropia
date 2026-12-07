@@ -9,7 +9,7 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 - [Aktívne a otvorené dejové línie](06-campaign/active-threads.md) ([index](06-campaign/INDEX.md))
 - [Časová os – index dátumov](05-timeline/timeline.md)
 - [Časová os – skrátená verzia](05-timeline/timeline-short.md)
-- [Zoznam sedení a herných dní](05-timeline/SESSIONS.md)
+- [Zápisy zo sedení](05-timeline/SESSIONS.md)
 - [Udalosti podľa herného dátumu](05-timeline/dates/)
 
 ## Svet kampane

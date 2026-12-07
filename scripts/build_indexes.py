@@ -166,7 +166,7 @@ def sessions_index() -> str:
         m = re.match(r"^(\d{3})-", p.name)
         if m and m.group(1) not in info:
             info[m.group(1)] = {"title": p.stem[4:].replace("_", " "), "file": p.name, "days": []}
-    out = [HEADER, "# Zoznam sedení\n",
+    out = [HEADER, "# Zápisy zo sedení\n",
            "Jeden riadok na sedenie: názov (odkaz na opravený zápis), dátum sedenia a herný deň (odkaz na dátumový dokument). "
            "Generovaný z `05-timeline/dates/`; číta sa cez `grep`, nie celý. Pregeneruj: `python scripts/build_indexes.py`.\n"]
     n_without = sum(1 for e in info.values() if not e["days"])
