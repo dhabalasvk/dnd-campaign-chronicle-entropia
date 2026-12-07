@@ -591,7 +591,7 @@ header.top .brand small{display:block;margin-top:.12rem;font-family:'Alegreya',G
 #results a:hover{background:var(--side);text-decoration:none}
 #results b{color:var(--accent)}#results small{display:block;color:var(--muted);font-size:.78rem}#results mark{background:var(--hl);color:inherit}
 .layout{display:grid;grid-template-columns:17rem minmax(0,1fr);max-width:84rem;margin:0 auto}
-nav#side{--nav-fg:var(--fg);--nav-muted:var(--muted);--nav-line:var(--line);--nav-hover:var(--side);--nav-accent:var(--accent);position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:17rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;color:var(--nav-fg);font-size:.92rem;line-height:1.4;font-family:'Alegreya',Georgia,serif}
+nav#side{--nav-fg:var(--fg);--nav-muted:var(--muted);--nav-line:var(--line);--nav-hover:var(--side);--nav-accent:var(--accent);position:fixed;top:3.4rem;bottom:0;left:max(0px,calc((100vw - 84rem)/2));width:17rem;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;color:var(--nav-fg);font-size:.92rem;line-height:1.4;font-family:'Alegreya',Georgia,serif;background:var(--side);border-right:1px solid var(--line)}
 nav#side ul{list-style:none;margin:0;padding:0}
 nav#side ul ul{margin:.1rem 0 .25rem .6rem;padding-left:.7rem;border-left:1px solid var(--nav-line)}
 nav#side>ul>li+li{margin-top:.45rem;padding-top:.4rem;border-top:1px solid var(--nav-line)}
@@ -659,7 +659,7 @@ h2,h3{clear:both}
  header.top .brand small{display:none}
  .search{flex:0 1 6rem;min-width:4rem;max-width:8rem;width:6rem;margin-left:auto}
  .search input{min-width:0;width:100%;padding:.4rem .5rem;font-size:.85rem}
- nav#side{display:none;position:fixed;top:3.35rem;left:0;right:0;bottom:0;z-index:19;width:auto;height:auto;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--card);border-top:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+ nav#side{display:none;position:fixed;top:3.35rem;left:0;right:0;bottom:0;z-index:19;width:auto;height:auto;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--card);border-top:1px solid var(--line);border-right:0;box-shadow:0 10px 24px rgba(0,0,0,.2)}
  body.menu nav#side{display:block}
  body.menu{overflow:hidden}
  main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
