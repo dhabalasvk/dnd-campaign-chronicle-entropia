@@ -1,6 +1,6 @@
 # Lore a známe súvislosti
 
-Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili v zápisoch. Všetko o samotnej Hlbine (správa, obrana, pravidlá, minulosť mesta) je v [hlbina.md](hlbina.md). Pri každej položke je zachovaný pôvod informácie: pozorovanie, tvrdenie konkrétnej postavy alebo domnienka družiny; nepotvrdené tvrdenia nie sú fakty.
+Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré sa objavili v zápisoch. Záznamy o samotnej Hlbine sú rozdelené medzi [hlavný prehľad a kľúčové udalosti](hlbina.md) a štyri tematické stránky: [správa a obrana](hlbina/sprava.md), [skupiny v meste](hlbina/skupiny.md), [miesta v meste](hlbina/miesta.md) a [pod mestom](hlbina/pod-mestom.md). Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii, tvoroch a hrozbách; širšie súvislosti, ktoré sa dotýkajú Hlbiny, tu zostávajú, ak nejde o opis samotnej mestskej správy, lokality alebo organizácie. Pri každej položke je zachovaný pôvod informácie: pozorovanie, tvrdenie konkrétnej postavy alebo domnienka družiny; nepotvrdené tvrdenia nie sú fakty.
 
 ## Svet, božstvá a mocnosti
 
