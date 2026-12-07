@@ -1,6 +1,6 @@
 # Lore a známe súvislosti
 
-Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili v zápisoch. Všetko o samotnej Hlbine (správa, obrana, pravidlá, minulosť mesta) je v [hlbina.md](hlbina.md). Pri každej položke je zachovaný pôvod informácie: pozorovanie, tvrdenie konkrétnej postavy alebo domnienka družiny; nepotvrdené tvrdenia nie sú fakty.
+Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré sa objavili v zápisoch. Záznamy o samotnej Hlbine sú rozdelené medzi [hlavný prehľad a kľúčové udalosti](hlbina.md) a štyri tematické stránky: [správa a obrana](hlbina/sprava.md), [skupiny v meste](hlbina/skupiny.md), [miesta v meste](hlbina/miesta.md) a [pod mestom](hlbina/pod-mestom.md). Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii, tvoroch a hrozbách; širšie súvislosti, ktoré sa dotýkajú Hlbiny, tu zostávajú, ak nejde o opis samotnej mestskej správy, lokality alebo organizácie. Pri každej položke je zachovaný pôvod informácie: pozorovanie, tvrdenie konkrétnej postavy alebo domnienka družiny; nepotvrdené tvrdenia nie sú fakty.
 
 ## Svet, božstvá a mocnosti
 
@@ -91,7 +91,7 @@ Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili 
 ### Agaironov Mythal
 
 - **Stav:** Tvrdenie; informácie od Elminstera
-- Podľa Elminstera Agairon vytvoril nad Hlbinou Mythal, ktorý mesto chráni pred drakmi (nepriblížia sa na menej ako míľu od hradieb). Elminster pochyboval, či pokrýva aj dnešné územie a či zastaví greatwyrma. V sedení 087 vydržal útok Chronepsisa (Vajra zastavila balvan Spektrálnou stenou), v sedení 106 ho nedarí stabilizovať dlhšie než pár sekúnd. Pozri [Hlbina – obrana](hlbina.md#obrana-a-bezpečnosť).
+- Podľa Elminstera Agairon vytvoril nad Hlbinou Mythal, ktorý mesto chráni pred drakmi (nepriblížia sa na menej ako míľu od hradieb). Elminster pochyboval, či pokrýva aj dnešné územie a či zastaví greatwyrma. V sedení 087 vydržal útok Chronepsisa (Vajra zastavila balvan Spektrálnou stenou), v sedení 106 ho nedarí stabilizovať dlhšie než pár sekúnd. Pozri [Hlbina – obrana](hlbina/sprava.md#obrana-a-bezpečnosť).
 
   <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [Sedenie 087 – Prepadnutie v Kolbišti triumfu](../02-corrected-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [Sedenie 106 – Na Hlbinu padá temnota](../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>
 

@@ -33,7 +33,7 @@ Do not read the whole repository; use the INDEX files and `grep`.
    2. complete correction log;
    3. characters: new or updated NPC profiles (new ID, category, group, status, role, attitude) with the register rows, and `party.md` if a player character is affected;
    4. timeline: for each in-world day the bullets for the date document (a new day: file name, heading subtitle, entry in `timeline.md`) and the story-relevant bullets for `timeline-short.md` ending with `(NNN)`;
-   5. world information: `hlbina.md` (also a row for `Vývoj udalostí` if the city's story advanced), locations, groups, items, lore;
+   5. world information: the appropriate Hlbina thematic page (`hlbina/sprava.md`, `skupiny.md`, `miesta.md`, `pod-mestom.md`); update the key-event table in `hlbina.md` only if a major city event advanced; also locations, factions, items and lore;
    6. campaign threads: which threads change (new state, steps, claims, open questions), new thread proposals (next ID, theme) and, for every unaffected thread, a one-line reason;
    7. ambiguities and conflicts: unclear passages, contradictions, uncertain attributions or identities, deliberately excluded candidates, facts needing user confirmation, suspected typos in the title or names;
    8. change summary: files to be created or modified, plus a proposed branch name (non-test only);

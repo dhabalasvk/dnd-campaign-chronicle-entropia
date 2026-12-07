@@ -25,5 +25,5 @@
   - Kto bola žena na tróne v paláci?
   - Kto zorganizoval útok na Kolbišti triumfu a čo vypovedali Asasín a Drowka?
   - Kto sú siedmi zahalení lordi a aké majú postavenie?
-- **Súvisiace záznamy:** [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina.md#hlbinský-hrad); [U Trollej lebky](../../04-world/hlbina.md#hostince-a-krčmy); [Vila Cassalanter](../../04-world/hlbina.md#vila-cassalanter); [Šedé ruky](../../04-world/hlbina.md#šedé-ruky); [Elminster](../../03-characters/npc/npc-014-elminster.md)
+- **Súvisiace záznamy:** [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad); [U Trollej lebky](../../04-world/hlbina/miesta.md#hostince-a-krčmy); [Vila Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter); [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky); [Elminster](../../03-characters/npc/npc-014-elminster.md)
 - **Zdroje:** sedenia 048–053, 055–056, 060–088, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

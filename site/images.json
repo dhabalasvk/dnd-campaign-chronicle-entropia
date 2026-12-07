@@ -562,6 +562,10 @@
       "file": "waterdeep/trollskull-manor.webp",
       "alt": "U Trollej lebky"
     },
+    "waterdeep": {
+      "file": "waterdeep/waterdeep.webp",
+      "alt": "Mapa Hlbiny"
+    },
     "waterdeep-castle": {
       "file": "waterdeep/waterdeep-castle.webp",
       "alt": "Hlbinský hrad"
@@ -1942,94 +1946,101 @@
     },
     {
       "page": "04-world/hlbina.md",
+      "image": "waterdeep",
+      "where": "after:Mapa Hlbiny",
+      "size": "full",
+      "align": "center"
+    },
+    {
+      "page": "04-world/hlbina/miesta.md",
       "image": "blackstaff-tower",
       "where": "after:Čiernoprútova veža",
       "size": "large",
       "align": "center"
     },
     {
-      "page": "04-world/hlbina.md",
-      "image": "city-watch",
-      "where": "after:Obrana a bezpečnosť",
-      "size": "large",
+      "page": "04-world/hlbina/miesta.md",
+      "image": "house-of-the-moon",
+      "where": "after:Dom mesiaca",
+      "size": "small",
       "align": "center"
     },
     {
-      "page": "04-world/hlbina.md",
-      "image": "god-catcher",
-      "where": "after:Lapač bohov",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "honorable-knight",
-      "where": "after:Ctihodný rytier",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "house-of-the-moon",
-      "where": "after:Dom mesiaca",
+      "page": "04-world/hlbina/miesta.md",
+      "image": "trollskull-manor",
+      "where": "after:U Trollej lebky",
       "size": "medium",
       "align": "center"
     },
     {
-      "page": "04-world/hlbina.md",
-      "image": "great-drunkard",
-      "where": "after:Veľký opilec",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "sahuagin-humbled",
-      "where": "after:Sahuagin pokorný",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "griffon",
-      "where": "after:Grif",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "hawk-man",
-      "where": "after:Jastrabí muž",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "lady-dreaming",
-      "where": "after:Zasnená dáma",
-      "size": "medium"
-    },
-    {
-      "page": "04-world/hlbina.md",
-      "image": "trollskull-manor",
-      "where": "after:U Trollej lebky",
-      "size": "large",
-      "align": "center"
-    },
-    {
-      "page": "04-world/hlbina.md",
+      "page": "04-world/hlbina/miesta.md",
       "image": "waterdeep-palace",
       "where": "after:Hlbinský palác",
       "size": "medium",
       "align": "center"
     },
     {
-      "page": "04-world/hlbina.md",
+      "page": "04-world/hlbina/miesta.md",
       "image": "waterdeep-castle",
       "where": "after:Hlbinský hrad",
       "size": "large",
       "align": "center"
     },
     {
-      "page": "04-world/hlbina.md",
+      "page": "04-world/hlbina/miesta.md",
       "image": "yawning-portal",
       "where": "after:Zívajúci portál",
       "size": "large",
       "align": "center"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "city-watch",
+      "where": "after:Obrana a bezpečnosť",
+      "size": "large",
+      "align": "center"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "god-catcher",
+      "where": "after:Lapač bohov",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "honorable-knight",
+      "where": "after:Ctihodný rytier",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "great-drunkard",
+      "where": "after:Veľký opilec",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "sahuagin-humbled",
+      "where": "after:Sahuagin pokorný",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "griffon",
+      "where": "after:Grif",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "hawk-man",
+      "where": "after:Jastrabí muž",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/hlbina/sprava.md",
+      "image": "lady-dreaming",
+      "where": "after:Zasnená dáma",
+      "size": "medium"
     },
     {
       "page": "04-world/items.md",

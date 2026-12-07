@@ -14,7 +14,11 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 
 ## Svet kampane
 
-- [Hlbina – všetko o meste a vývoj udalostí](04-world/hlbina.md)
+- [Hlbina – prehľad a kľúčové udalosti](04-world/hlbina.md)
+  - [Správa a obrana](04-world/hlbina/sprava.md)
+  - [Skupiny v meste](04-world/hlbina/skupiny.md)
+  - [Miesta v meste](04-world/hlbina/miesta.md)
+  - [Pod mestom](04-world/hlbina/pod-mestom.md)
 - [Miesta mimo Hlbiny](04-world/locations.md)
 - [Skupiny mimo Hlbiny](04-world/factions.md)
 - [Predmety a významné objekty](04-world/items.md)

@@ -20,5 +20,5 @@
   - Kto je Lorinthov zadávateľ a aký je jeho vzťah k Shar?
   - Čo plánuje Temný úsvit a kam sa Shadar-kai stiahli?
   - Je zadávateľ spojený s Entropiou, alebo s Halasterom?
-- **Súvisiace záznamy:** [Lorinth](../../03-characters/npc/npc-030-lorinth.md); [Temný úsvit](../../04-world/hlbina.md#temný-úsvit); [Vran](../../03-characters/npc/npc-001-vran.md); [Agralak](../../03-characters/npc/npc-031-agralak.md)
+- **Súvisiace záznamy:** [Lorinth](../../03-characters/npc/npc-030-lorinth.md); [Temný úsvit](../../04-world/hlbina/skupiny.md#temný-úsvit); [Vran](../../03-characters/npc/npc-001-vran.md); [Agralak](../../03-characters/npc/npc-031-agralak.md)
 - **Zdroje:** sedenia 006–007, 018, 055, 058–060, 085, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

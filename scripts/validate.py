@@ -533,7 +533,7 @@ def check_short_timeline():
 
 WORLD_TAG_RE = re.compile(r"^  <sub>Zdroj: (?:sedenia [\d, ]+ \(|\[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./02-corrected-sessions/)")
 WORLD_LABELS_ALL = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnienka", "Neznáme", "Rozpor")
-WORLD_FILES = ("hlbina", "locations", "factions", "lore", "items")
+WORLD_FILES = ("hlbina.md", "hlbina/sprava.md", "hlbina/skupiny.md", "hlbina/miesta.md", "hlbina/pod-mestom.md", "locations.md", "factions.md", "lore.md", "items.md")
 
 
 def check_world_sources():
@@ -544,10 +544,10 @@ def check_world_sources():
         if fd.exists():
             known |= {p.name[:3] for p in fd.glob("*.md")}
     for f in WORLD_FILES:
-        p = ROOT / "04-world" / ("%s.md" % f)
+        p = ROOT / "04-world" / f
         if not p.exists():
             continue
-        r = "04-world/%s.md" % f
+        r = "04-world/%s" % f
         text = mask_fences(read(p))
         lines = text.split("\n")
         if not lines[0].startswith("# "):
@@ -558,11 +558,13 @@ def check_world_sources():
         for b in re.split(r"(?m)^(?=### )", text)[1:]:
             title = b.split("\n", 1)[0][4:].strip()
             if not re.search(r"(?m)^- \*\*Stav:\*\*\s*\S", b):
-                if f != "hlbina" or title in ("Správa a mocenské pomery",):
+                statue_stubs = ("Ctihodný rytier", "Grif", "Jastrabí muž", "Lapač bohov",
+                                "Sahuagin pokorný", "Veľký opilec", "Zasnená dáma")
+                if f != "hlbina/sprava.md" or title not in statue_stubs:
                     err("%s: entry '%s' has no '- **Stav:**' line" % (r, title))
             else:
                 st = re.search(r"(?m)^- \*\*Stav:\*\*\s*(.+)$", b).group(1).strip()
-                if f in ("locations", "factions", "lore", "hlbina") and not any(st.startswith(l) for l in WORLD_LABELS_ALL):
+                if f != "items.md" and not any(st.startswith(l) for l in WORLD_LABELS_ALL):
                     warn("%s: entry '%s' - Stav does not start with an evidence label (%s)" % (r, title, " / ".join(WORLD_LABELS_ALL)))
             tag = [l for l in b.split("\n") if l.startswith("  <sub>Zdroj:")]
             if len(tag) != 1:

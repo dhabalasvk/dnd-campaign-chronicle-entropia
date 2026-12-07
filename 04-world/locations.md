@@ -71,7 +71,7 @@ Táto pláň sa podobá na severské časti materiálnej sféry s hustými lesmi
 ### Podhorie
 
 - **Stav:** Tvrdenie; opis obzorov podľa Alathene
-- **Popis:** Rozsiahle podzemie pod Hlbinou s vstupom v Zívajúcom portáli a tajnou cestou z Hlbinského hradu. Podľa Alathene sú na 18. obzore Vanrakova skaza a Chrám noci. Z hradných kobiek vedie skrytými dverami schodisko do Podhoria (090). Pozri aj [Hlbina](hlbina.md#podhorie).
+- **Popis:** Rozsiahle podzemie pod Hlbinou s vstupom v Zívajúcom portáli a tajnou cestou z Hlbinského hradu. Podľa Alathene sú na 18. obzore Vanrakova skaza a Chrám noci. Z hradných kobiek vedie skrytými dverami schodisko do Podhoria (090). Pozri aj [Hlbina](hlbina/pod-mestom.md#podhorie).
 
   <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>
 
