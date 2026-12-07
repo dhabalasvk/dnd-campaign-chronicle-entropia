@@ -22,7 +22,7 @@
 - Družina sa v riadiacej miestnosti prvýkrát osobne stretla so **Serviliom**. Ten ju ponechal uväznenú v silovej klietke a odmietal ju prepustiť, pričom trval na čakaní v čakárni. Gobliní operátor mal na monitore zvolenú čistiacu sekvenciu; po tom, čo **Gorim** začal skúmať ovládaciu konzolu, **Servilius** prikázal spustiť systém na plný výkon.
 - Systém vyslal do klietky plamene a intenzívne teplo, no **Gorim** ochránil ostatných vlastnou silovou klietkou. Následne presmeroval energiu systému do ovládacieho panela, čím obrazovky zhasli a pôvodná bariéra zanikla. Automatický hlas oznámil narušenie bezpečnosti a spustenie bezpečnostných protokolov; ich povaha a následky zostali neznáme. Družina sa na konci sedenia vybrala k **Serviliovi**.
 
-  <sub>Zdroj: [Sedenie 101 – Vyjednávanie so Servíliom](../../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)</sub>
+  <sub>Zdroj: [Sedenie 101 – Vyjednávanie so Serviliom](../../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md)</sub>
 
 - Po aktivácii bezpečnostných protokolov sa z temnoty vynoril oceľový predátor a dva hadovité mechanické tvory pripomínajúce behiry. Družina ich zničila; traja gobliní čističi zahynuli a **Vran**, ktorého jeden z tvorov prehltol, sa dostal z trosiek von. Automatický hlas oznámil elimináciu hrozby.
 - **Servilius** sa po boji vzdal bez odporu a odpovedal na otázky družiny. Tvrdil, že reštarty systému sú časté a obnovujú monitory, silovú klietku i teleporty; uviedol tiež, že nemá priamy prístup k **Halasterovi** a nikdy ho osobne nevidel.

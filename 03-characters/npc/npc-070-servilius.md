@@ -40,4 +40,4 @@ Pri osobnom stretnutí ho družina videla v obnosenej róbe, opierajúceho sa o 
 - Aký je jeho pôvod a vzťah k Halasterovi?
 - Čo obsahujú jeho komnaty?
 
-  <sub>Zdroj: [Sedenie 100 – Čistiaca čata](../../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md); [Sedenie 101 – Vyjednávanie so Servíliom](../../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md); [Sedenie 102 – Bezpečnostné protokoly spustené](../../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md); [Sedenie 103 – Tvorca](../../02-corrected-sessions/103-19.10.2026-Tvorca.md)</sub>
+  <sub>Zdroj: [Sedenie 100 – Čistiaca čata](../../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md); [Sedenie 101 – Vyjednávanie so Serviliom](../../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md); [Sedenie 102 – Bezpečnostné protokoly spustené](../../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md); [Sedenie 103 – Tvorca](../../02-corrected-sessions/103-19.10.2026-Tvorca.md)</sub>
