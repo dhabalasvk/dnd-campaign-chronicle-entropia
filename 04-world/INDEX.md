@@ -12,7 +12,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 96 riadkov, 10 záznamov
 - `factions.md` - 45 riadkov, 5 záznamov
 - `items.md` - 119 riadkov, 13 záznamov
-- `lore.md` - 159 riadkov, 18 záznamov
+- `lore.md` - 161 riadkov, 18 záznamov
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kubická brána | Artefakty hlavnej línie | items.md | 29-35 | Zničená; explodovala pred Čiernoprútovo… |
 | Kult uctievačov Krakena | Pôvodné a neznáme skupiny | factions.md | 22-28 | Tvrdenie; existencia kultu uvedená v zá… |
 | Lapač bohov | Kráčajúce sochy | hlbina/sprava.md | 75-78 |  |
-| Linnormy a Hád | Tvory a hrozby | lore.md | 153-159 | Tvrdenie; Gorimove identifikácie |
+| Linnormy a Hád | Tvory a hrozby | lore.md | 155-161 | Tvrdenie; Gorimove identifikácie |
 | Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 15-21 | Bez čarovnej moci; u Maridov Yomoda a G… |
 | Magické predmety získané v Hlbine a Podhorí | Predmety družiny | items.md | 96-107 | U družiny alebo jej členov; podrobnosti… |
 | Mask | Svet, božstvá a mocnosti | lore.md | 47-55 | Tvrdenie |
@@ -58,7 +58,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Morská štvrť, prístav a priekopa | Ďalšie miesta | hlbina/miesta.md | 119-125 | Tvrdenie; zmiznutia podľa Astris nie sú… |
 | Myth Eithné | Pred príchodom do Hlbiny | locations.md | 22-29 | Potvrdené miesto; charakteristika mesta… |
 | Mágia, teleportácia a ochrany | Mágia a magické javy | lore.md | 84-92 | Potvrdené pozorovania; väčšina výkladov… |
-| Nautiloid | Tvory a hrozby | lore.md | 137-143 | Tvrdenie; Lorinth a Gorim |
+| Nautiloid | Tvory a hrozby | lore.md | 137-145 | Vrak; jeho ďalší osud je neznámy. |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 27-44 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 19-26 | Tvrdenie; Gorimovo pozorovanie |
 | Odznak hliadky Hlbiny | Predmety družiny | items.md | 89-95 | U Gorima, Kaltena a Tristana |
@@ -84,7 +84,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Tashina citadela | Hádes | locations.md | 45-52 | Potvrdené; navštívená družinou; poloha … |
 | Temný úsvit | Skupiny v meste | hlbina/skupiny.md | 60-67 | Tvrdenie; opísala ju Vajra |
 | Tvory a služobníci prázdnoty | Pôvodné a neznáme skupiny | factions.md | 14-21 | Potvrdené; existencia a stretnutia; pôv… |
-| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 144-152 | Tvrdenie; identifikácie sú Gorimove, Ka… |
+| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 146-154 | Tvrdenie; identifikácie sú Gorimove, Ka… |
 | Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 121-129 | Tvrdenie; identifikácie sú Gorimove |
 | U Trollej lebky | Hostince a krčmy | hlbina/miesta.md | 85-92 | Potvrdené |
 | U červenookej sovy | Hostince a krčmy | hlbina/miesta.md | 78-84 | Potvrdené |
