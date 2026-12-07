@@ -21,9 +21,4 @@ Stručný prehľad kľúčových udalostí, ktoré priamo ovplyvnili Hlbinu. Pod
 | Pád Agralaka a protiútok | Agralak bol porazený, Elminster oslobodený a Laeral vyprostená z mentálneho väzenia. Entropia sa ozvala zo steny temnoty a vyslala Chronepsisa; predstavitelia mesta sa dohodli na spoločnej obrane. | [Marpenoth 5th, 1499 DR](../05-timeline/dates/1499-marpenoth-05.md) |
 | Hlbina obkľúčená | Po návrate družiny stena temnoty obkľúčila mesto zo všetkých strán. Mestská rada povolila družine osloviť Tashu a Zariel a Mythal sa nedarilo stabilizovať. | [Marpenoth 7th, 1499 DR](../05-timeline/dates/1499-marpenoth-07.md) |
 
-## Ďalšie záznamy
-
-- [Miesta mimo Hlbiny](locations.md)
-- [Skupiny mimo Hlbiny](factions.md)
-- [Významné predmety](items.md)
-- [Svet a jeho poznatky](lore.md)
+## Mapa Hlbiny
