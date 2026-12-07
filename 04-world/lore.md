@@ -136,7 +136,7 @@ Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré s
 
 ### Nautiloid
 
-- **Stav:** Vrak; jeho ďalší osud je neznámy.
+- **Stav:** Potvrdené pozorovania; Vrak; jeho ďalší osud je neznámy.
 - **Popis:** Približne sto stôp dlhá lietajúca loď Illithidov, ktorú družina prvýkrát spozorovala nad hostincom U Brechajúceho démona. Illithidi na nej ovládali zotročených členov posádky pomocou obojkov. Družina sa na loď dostala a bojovala s jej posádkou (034–035).
 - **Vnútorné priestory a fungovanie:** Na palube sa nachádzal mostík, kapitánova kajuta, jedáleň, kajuta kormidelníka, spodná paluba a zabezpečená pokladnica. Loď ovládal veľký mozog, ktorý zároveň zabezpečoval jej energiu. Po jeho zničení loď stratila kontrolu a havarovala v močaristej oblasti ríše démonov (035–036).
 - **Osud:** Družina neskôr zistila, že energia lode bola presmerovaná do pokladnice, kde napájala magické pasce. Po presmerovaní energie späť do lodných systémov sa Nautiloid podarilo opätovne uviesť do vzduchu. Núdzové ovládanie umožňovalo vzlet, úhybné manévre a otvorenie únikového východu. Pri pokuse uniknúť pred Linnormami však loď znovu havarovala. Družina vrak opustila; jeho ďalší osud nie je známy (036–037). Na palube sa nachádzali aj lodné denníky a knihy o astronavigácii v hlbinčine.

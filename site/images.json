@@ -26,6 +26,14 @@
       "file": "item/ring-of-invisibility.webp",
       "alt": "Prsteň neviditeľnosti"
     },
+    "skull-of-balor": {
+      "file": "item/skull-of-balor.webp",
+      "alt": "Lebka Balora"
+    },
+    "uriasova-palica": {
+      "file": "item/uriasova-palica.webp",
+      "alt": "Uriasova magická palica"
+    },
     "hades": {
       "file": "location/hades.webp",
       "alt": "Hádes"
@@ -753,6 +761,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Quasit Zaryx"
+    },
+    {
+      "page": "02-corrected-sessions/010-*.md",
+      "image": "skull-of-balor",
+      "where": "after-text:Z esencie sa vykľula ukecaná",
+      "size": "medium",
+      "align": "center",
+      "caption": "Železná lebka Balora"
     },
     {
       "page": "02-corrected-sessions/011-*.md",
@@ -2085,6 +2101,18 @@
       "page": "04-world/items.md",
       "image": "ring-of-invisibility",
       "where": "left-of-fields:Gorim strieborný prsteň",
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "skull-of-balor",
+      "where": "left-of-fields:Odovzdaná do Čiernoprútovej veže",
+      "size": "small"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "uriasova-palica",
+      "where": "left-of-fields:Bez čarovnej moci",
       "size": "small"
     },
     {
