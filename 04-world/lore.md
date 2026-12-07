@@ -106,18 +106,6 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
   <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 002 – Myth Eithné](../02-corrected-sessions/002-03.01.2021-Myth_Eithne.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)</sub>
 
-## Halasterova sústava mimo obzory
-
-### Halasterove priestory a ich obyvatelia
-
-- **Stav:** Potvrdené pozorovanie; mnohé údaje sú sprostredkované tvrdenia, presnosť nie je overená
-- **Sústava miestností:** zajatí goblini tvrdili, že pozostáva z 242 miestností nad sebou, kam sa návštevníci dostávajú portálmi; prežívajúcich odvádza čistiaca čata do kójí (kobky na trofeje a príšery, ktoré môže Halaster vypustiť do Podhoria) alebo na „zužitkovanie“. Spravujú ju goblini pod vedením čarodeja Servilia z riadiacej miestnosti úplne hore; Halaster ich stvoril. Sú to výpovede zajatcov.
-- **Riadiaca miestnosť (101–102):** po presmerovaní energie spustil systém bezpečnostné protokoly; vynoril sa oceľový predátor a dva mechanické tvory, ktoré družina zničila; traja goblini zahynuli a Vran sa dostal z trosiek. Servilius tvrdil, že reštarty sú bežné. Gorimove závery o jeho zámere sú jeho interpretácia.
-- **Iluzórne telá (098):** po zrkadlovom portáli sa na krku objavili staršie runy (Tristan – Anarath, runa ochrany a obety; Kalten – Ullathar, runa priechodu). Tristan mal pocit, že jeho vnímané telo nie je skutočné; Gorim: skupinová halucinácia. Kalten sa prvý spojil so skutočným telom a opísal Bezkosť (oživlú ľudskú kožu nad telami). Útočiace nemŕtve tvory Gorim označil za Vorvolaky (ľudia, ktorí zomreli po zlých skutkoch; majú aury strachu a regenerujú).
-- **Halaster:** v sedení 104 najprv odmietol pomoc a zaútočil; po boji z jeho tela vystúpil duch. V 105 tvrdil, že existuje viac jeho klonov, prisľúbil pomoc proti Entropii a vytvoril umelú sféru ([miesto](hlbina/pod-mestom.md#halasterova-sústava-mimo-obzory)). Jeho plán prijala rada v sedení 106 (pozri [Entropia a obrana Hlbiny](../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md)).
-
-  <sub>Zdroj: [Sedenie 098 – V Halasterovom Matrixe](../02-corrected-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md); [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md); [Sedenie 100 – Čistiaca čata](../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md); [Sedenie 101 – Vyjednávanie so Serviliom](../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md); [Sedenie 102 – Bezpečnostné protokoly spustené](../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md); [Sedenie 104 – Pád Pána Jaskyne](../02-corrected-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md); [Sedenie 105 – Jednanie s Halasterom](../02-corrected-sessions/105-14.11.2026-Jednanie_s_Halasterom.md); [Sedenie 106 – Na Hlbinu padá temnota](../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>
-
 ## Tvory a hrozby
 
 ### Tvory z prázdnoty a splodenci hviezd
