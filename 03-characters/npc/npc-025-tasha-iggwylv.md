@@ -47,6 +47,7 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 
 ## Vzťahy
 
+- **Mordenkainen:** Podľa knihy *Mágia a kde ju hľadať* s ním Tasha často spolupracovala, aj v prospech všeobecného blaha. Družina sa v sedení 045 vydávala za jeho vyslancov, aby urýchlila audienciu; nešlo o potvrdené poverenie od Mordenkainena. (045)
 - **Urias:** Podľa Elminstera mali v minulosti kontakty; podrobnosti nie sú známe.
 
 ## Postoj k družine

@@ -59,6 +59,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | [Liam](npc/npc-008-liam.md) | npc-008 | Minoritné postavy |
 | [Lorinth](npc/npc-030-lorinth.md) | npc-030 | Obyvatelia a spojenci v Hlbine |
 | [Methrammar Aerasumeus](npc/npc-020-methrammar-aerasumeus.md) | npc-020 | Vedenie a obrana Hlbiny |
+| [Mordenkainen](npc/npc-071-mordenkainen.md) | npc-071 | Minoritné postavy |
 | [Mualio, Osamelý lovec](npc/npc-046-mualio.md) | npc-046 | Hádes |
 | [Naneatha Suaril](npc/npc-057-naneatha-suaril.md) | npc-057 | Obyvatelia a spojenci v Hlbine |
 | [Neznáma elfská kňažka](npc/npc-049-nezname-elfske-knazstvo.md) | npc-049 | Hádes |
@@ -202,6 +203,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | npc-005 | [Korith Isken](npc/npc-005-korith-isken.md) | minor | neznámy | Baelnorn, strážca Myth Eithné |
 | npc-006 | [Kragan](npc/npc-006-kragan.md) | minor | neznámy | Opitý človek z Myth Eithné |
 | npc-008 | [Liam](npc/npc-008-liam.md) | minor | mŕtvy | Učeň Čiernoprútovej veže zabitý pri útoku |
+| npc-071 | [Mordenkainen](npc/npc-071-mordenkainen.md) | minor | neznámy | Čarodej, ktorý skúmal Entropiu v Barovii |
 | npc-054 | [Oswaldo Cassalanter](npc/npc-054-oswaldo-cassalanter.md) | minor | neznámy | Cassalanterovo dieťa, podľa Victora reťazový diabol |
 | npc-017 | [Samark](npc/npc-017-samark.md) | minor | mŕtvy | Predchádzajúci Čierny prút, Vajrin učeň |
 | npc-019 | [Stefen](npc/npc-019-stefen.md) | minor | neznámy | Návštevník Zívajúceho portálu s informáciami |
