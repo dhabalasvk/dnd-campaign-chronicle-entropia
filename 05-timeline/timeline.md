@@ -2,7 +2,7 @@
 
 Chronologický index udalostí vo svete Entropie. Časová os je rozdelená do samostatných dokumentov podľa herného dátumu; tento súbor slúži na navigáciu. Udalosti sú zoradené podľa herných dní, nie podľa dátumov zápisov alebo hrania.
 
-Dalšie pohľady na os: [skrátená verzia](timeline-short.md) (len dôležité informácie pre príbeh) a [zoznam sedení](SESSIONS.md) (sedenie → herný deň).
+Ďalší pohľad na časovú os: [skrátená verzia](timeline-short.md) (len dôležité informácie pre príbeh).
 
 ## Dátum neznámy
 

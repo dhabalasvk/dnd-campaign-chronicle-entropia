@@ -431,6 +431,8 @@ def classify(pg: Page):
         pg.kind, pg.section = "other", "Postavy" if not s.endswith("party.md") else "Družina"
     elif s.startswith("04-world/"):
         pg.kind, pg.section = "world", "Svet"
+    elif s == "05-timeline/SESSIONS.md":
+        pg.kind, pg.section = "other", "Zápisy zo sedení"
     elif s.startswith("05-timeline/dates/"):
         pg.kind, pg.section = "date", "Časová os"
     elif s.startswith("05-timeline/"):
@@ -540,8 +542,6 @@ def nav_tree(site: Site):
         kids = []
         if "05-timeline/timeline-short.md" in P:
             kids.append({"t": "Skrátená verzia", "u": P["05-timeline/timeline-short.md"].out})
-        if "05-timeline/SESSIONS.md" in P:
-            kids.append({"t": "Zoznam sedení", "u": P["05-timeline/SESSIONS.md"].out})
         days = []
         for m in re.finditer(r"- \[([^\]]*)\]\(dates/([^)]*\.md)\)", tl.text):
             pg = P.get("05-timeline/dates/" + m.group(2))
