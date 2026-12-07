@@ -137,7 +137,7 @@ Skladba rozpráva príbeh založený na týchto sedeniach:
 - [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)
 - [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../02-corrected-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)
 - [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)
-- [Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá](../../02-corrected-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)
+- [Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá](../02-corrected-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)
 
 :::soundcloud https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2451473211%3Fsecret_token%3Ds-oCNEkQwt3u4&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
 
@@ -223,7 +223,7 @@ Tristan: "Well, fuck."
 ## Three Fools – The Fall of Agralak
 
 Skladba rozpráva príbeh založený na týchto sedeniach:
-- [Sedenie 080 – Posledný rozhovor s Beatry](../../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
+- [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)
 - [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)
 
 :::soundcloud https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%3Atracks%3A2451473205%3Fsecret_token%3Ds-JSh6B4bQEJi&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
