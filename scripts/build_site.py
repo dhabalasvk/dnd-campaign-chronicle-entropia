@@ -28,6 +28,8 @@ import urllib.parse
 from urllib.parse import quote
 from pathlib import Path
 
+SOUNDCLOUD_DEFAULT_VOLUME = 50  # Počiatočná hlasitosť všetkých SoundCloud prehrávačov (0–100 %).
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULTS = {
     "title": "Kronika Entropia",
@@ -225,6 +227,20 @@ class Site:
                     out.append(("p", "SoundCloud embed URL is invalid."))
                 i += 1
                 continue
+            if re.match(r"^:::lyrics\s*$", line):
+                lyrics, j = [], i + 1
+                while j < n and lines[j].strip() != ":::":
+                    lyrics.append(lines[j])
+                    j += 1
+                if j == n:
+                    self.warnings.append("%s: unterminated lyrics block" % (cur.src or cur.out))
+                    i = n
+                else:
+                    i = j + 1
+                if not any(part.strip() for part in lyrics):
+                    self.warnings.append("%s: empty lyrics block" % (cur.src or cur.out))
+                out.append(("lyrics", self.blocks(lyrics, cur)))
+                continue
             m = re.match(r"^(#{1,6})\s+(.*?)\s*#*\s*$", line)
             if m:
                 out.append(("h", len(m.group(1)), m.group(2)))
@@ -332,7 +348,9 @@ class Site:
                 src = html.escape(nd[1], quote=True)
                 player_id = "soundcloud-player-%d" % soundcloud_index
                 control_id = "soundcloud-volume-%d" % soundcloud_index
-                h.append('<div class="soundcloud"><iframe id="%s" src="%s" title="SoundCloud audio player" width="100%%" height="166" scrolling="no" frameborder="0" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="soundcloud-controls"><label for="%s">Hlasitosť</label><input id="%s" class="soundcloud-volume" type="range" min="0" max="100" value="50" step="1"><output for="%s">50%%</output></div></div>' % (player_id, src, control_id, control_id, control_id))
+                h.append('<div class="soundcloud"><iframe id="%s" src="%s" title="SoundCloud audio player" width="100%%" height="166" scrolling="no" frameborder="0" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="soundcloud-controls"><label for="%s">Hlasitosť</label><input id="%s" class="soundcloud-volume" type="range" min="0" max="100" value="%d" step="1"><output for="%s">%d%%</output></div></div>' % (player_id, src, control_id, control_id, SOUNDCLOUD_DEFAULT_VOLUME, control_id, SOUNDCLOUD_DEFAULT_VOLUME))
+            elif t == "lyrics":
+                h.append('<details class="song-lyrics"><summary>Zobraziť text skladby</summary><div class="song-lyrics-content">%s</div></details>' % self.render(nd[1], cur))
             elif t == "src":
                 inner = re.sub(r"^<sub>(.*)</sub>$", r"\1", nd[1])
                 fmt = self.cfg["session_list_format"]
@@ -676,6 +694,7 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 .soundcloud{margin:1rem 0}.soundcloud iframe{display:block;width:100%;max-width:100%;border:0;border-radius:8px}
 .soundcloud-controls{display:flex;align-items:center;gap:.7rem;max-width:24rem;margin:.45rem 0 0;color:var(--muted);font:.9rem/1.4 'Alegreya',Georgia,serif}.soundcloud-controls label{white-space:nowrap}.soundcloud-controls input{flex:1;min-width:5rem;accent-color:var(--accent);cursor:pointer}.soundcloud-controls output{min-width:3.2rem;text-align:right;font-variant-numeric:tabular-nums}
+.song-lyrics{margin:.65rem 0 1.5rem;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:.55rem .8rem}.song-lyrics summary{cursor:pointer;color:var(--accent);font-weight:600}.song-lyrics summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.song-lyrics-content{margin-top:.7rem}.song-lyrics-content p{white-space:pre-line}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
