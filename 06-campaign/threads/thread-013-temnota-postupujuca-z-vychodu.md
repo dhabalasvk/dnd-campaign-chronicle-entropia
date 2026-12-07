@@ -9,7 +9,7 @@
   - 049: Bronwyn hlásila postupujúcu stenu temnoty z východu; družina videla sivú clonu.
   - 075–077: Arasta tvrdila, že drží zatvorenú trhlinu do medzipriestoru, kde je Entropiina armáda. Patrinu pohltila trhlina v realite.
   - 082–083: Zo steny temnoty sa objavila tvár Entropie a drak Chronepsis, ktorého Elminster označil za jazdca Entropie.
-  - 084: Laeral: podľa Agralaka chce Entropia opustiť Materiálnu sféru cez oslabenú matériu pod Chrámom Lolth.
+  - 084: Laeral: podľa Agralaka chce Entropia opustiť Materiálnu sféru cez oslabenú matériu pod Chrámom Lolth. Gorim navrhol Elminsterovi opätovný pokus o kontaktovanie [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md); Elminster súhlasil.
   - 086–088: Vajra pripravila verejnú ukážku Kráčajúcich sôch (od nej upustila). Chronepsis zaútočil na Kolbište triumfu; Vajra zastavila balvan. Stena sa zastavila pred mestom, no niečo sa oddelilo a zmizlo v Južnej štvrti.
   - 104–105: Halaster najprv odmietol pomoc a zaútočil; po boji vystúpil z jeho tela duch. Neskôr uviedol, že je aktívnych viac jeho klonov, a prisľúbil pomoc proti Entropii.
   - 106: Rada prijala Halasterov plán; Elminster, Vajra a Ulkoria pracujú na Mythale; Kalten obnovuje podporu chrámov, Tristan organizuje civilnú obranu.
@@ -18,12 +18,12 @@
   - 083: Elminster: proti Chronepsisovi môžu pomôcť konvenčné zbrane a Kráčajúce sochy; úvaha, nie overený postup.
   - 088: Vran tvrdí, že stena temnoty je okrajový prejav ríše Entropie a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Gorim sa domnieva, že neznáma bytosť v Južnej štvrti môže byť Agralak ([thread-007](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)).
   - 105: Halaster tvrdí, že Entropia sa usiluje o trhlinu stráženú Arastou a že skaza mesta je pre ňu prekážka. Jeho výklad nie je overený a nevie, ako Entropiu poraziť a spútať.
-- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k Zívajúcemu portálu, presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([thread-019](thread-019-zariel-kociar-a-haruman.md)).
+- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k Zívajúcemu portálu, presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([thread-019](thread-019-zariel-kociar-a-haruman.md)) a pokúsiť sa kontaktovať [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md).
 - **Otvorené otázky:**
   - Aký je pôvod a účel steny temnoty a čo je za ňou?
   - Dokáže Mythal zastaviť Chronepsisa?
   - Čo je trhlina strážená Arastou a bude Halasterov plán fungovať?
   - Kto je neznáma bytosť v Južnej štvrti?
   - Čo sa stalo s Arastou v Silovej klietke a s Patrinou?
-- **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad)
+- **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Mordenkainen](../../03-characters/npc/npc-071-mordenkainen.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad)
 - **Zdroje:** sedenia 047, 049, 075–077, 082–084, 086–088, 104–106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
