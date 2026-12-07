@@ -17,5 +17,5 @@
   - Kde je Xanathar a žije?
   - Kto vraždí cechmajstrov a prečo používa Xanatharov symbol?
   - Aká je úloha Zlodejského cechu v obrane Hlbiny?
-- **Súvisiace záznamy:** [Xanathar](../../03-characters/npc/npc-058-xanathar.md); [Zlodejský cech](../../04-world/hlbina.md#zlodejský-cech); [Červené šatky](../../04-world/hlbina.md#červené-šatky); [Solomon Bleskavec](../../03-characters/npc/npc-062-solomon-bleskavec.md)
+- **Súvisiace záznamy:** [Xanathar](../../03-characters/npc/npc-058-xanathar.md); [Zlodejský cech](../../04-world/hlbina/skupiny.md#zlodejský-cech); [Červené šatky](../../04-world/hlbina/skupiny.md#červené-šatky); [Solomon Bleskavec](../../03-characters/npc/npc-062-solomon-bleskavec.md)
 - **Zdroje:** sedenia 050, 062–065, 078, 089, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

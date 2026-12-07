@@ -74,7 +74,7 @@ Register významných predmetov (nie úplný inventár). Pri každom sa uvádza 
 ### Žezlo štyroch mesiacov
 
 - **Stav:** V držbe Gorima; Gorim sa naň naviazal
-- **Popis:** Legendárne žezlo vznášajúce sa v Pokladnici hviezd; výrazne posilňuje magické schopnosti majiteľa. Gorim ho získal po skúškach Diany (059) a ukončil naviazanie na Rubín bojového mága. Pozri [Vila mesačný svit](hlbina.md#vila-mesačný-svit-a-pokladnica-hviezd).
+- **Popis:** Legendárne žezlo vznášajúce sa v Pokladnici hviezd; výrazne posilňuje magické schopnosti majiteľa. Gorim ho získal po skúškach Diany (059) a ukončil naviazanie na Rubín bojového mága. Pozri [Vila mesačný svit](hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd).
 
   <sub>Zdroj: [Sedenie 059 – Selunine skúšky](../02-corrected-sessions/059-08.10.2022-Selunine_skusky.md)</sub>
 

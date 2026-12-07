@@ -36,7 +36,7 @@ Do not read the whole repository or all of `00-project/`. Load only what the rou
 | A new session appeared in `01-source-sessions/`; process / correct / structure a session | skill `process-entropia-session` (`.agents/skills/process-entropia-session/SKILL.md`); it names the further files |
 | Format of a session file, its heading and date lines | `00-project/format-session.md` |
 | Create or edit an NPC (or `party.md`) | `00-project/format-npc.md`, the matching profile in `03-characters/npc/` and `TEMPLATE.md` for a new one |
-| Hlbina (city), locations, factions, items, lore | `00-project/format-world.md`, the matching `04-world/INDEX.md` entry and only the affected block; anything about the city goes to `hlbina.md` |
+| Hlbina (city), locations, factions, items, lore | `00-project/format-world.md`, the matching `04-world/INDEX.md` entry and only the affected block; `hlbina.md` is the hub/key-event summary, city details go to the matching page under `04-world/hlbina/` |
 | Timeline, date documents, active threads | `00-project/format-timeline.md`, `05-timeline/timeline.md`, `SESSIONS.md` (grep), the affected date document and the same day in `timeline-short.md`, `06-campaign/INDEX.md` and only the affected thread files |
 | Branch, commit, pull request, merge | `00-project/git-workflow.md` |
 | Anything else or unclear scope | `00-project/rules.md` |

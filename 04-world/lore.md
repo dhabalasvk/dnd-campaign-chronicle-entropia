@@ -91,7 +91,7 @@ Všeobecné poznatky o svete, mágii, božstvách a tvoroch, ktoré sa objavili 
 ### Agaironov Mythal
 
 - **Stav:** Tvrdenie; informácie od Elminstera
-- Podľa Elminstera Agairon vytvoril nad Hlbinou Mythal, ktorý mesto chráni pred drakmi (nepriblížia sa na menej ako míľu od hradieb). Elminster pochyboval, či pokrýva aj dnešné územie a či zastaví greatwyrma. V sedení 087 vydržal útok Chronepsisa (Vajra zastavila balvan Spektrálnou stenou), v sedení 106 ho nedarí stabilizovať dlhšie než pár sekúnd. Pozri [Hlbina – obrana](hlbina.md#obrana-a-bezpečnosť).
+- Podľa Elminstera Agairon vytvoril nad Hlbinou Mythal, ktorý mesto chráni pred drakmi (nepriblížia sa na menej ako míľu od hradieb). Elminster pochyboval, či pokrýva aj dnešné územie a či zastaví greatwyrma. V sedení 087 vydržal útok Chronepsisa (Vajra zastavila balvan Spektrálnou stenou), v sedení 106 ho nedarí stabilizovať dlhšie než pár sekúnd. Pozri [Hlbina – obrana](hlbina/sprava.md#obrana-a-bezpečnosť).
 
   <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [Sedenie 087 – Prepadnutie v Kolbišti triumfu](../02-corrected-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [Sedenie 106 – Na Hlbinu padá temnota](../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>
 

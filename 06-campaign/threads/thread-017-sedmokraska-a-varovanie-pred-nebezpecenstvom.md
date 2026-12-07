@@ -16,5 +16,5 @@
   - Čo chcela vojačka povedať a kto ju poslal?
   - Prečo ju Solomon zavraždil?
   - Aký je pôvod tvora vloženého do Beatry a kto to urobil?
-- **Súvisiace záznamy:** [Beatry](../../03-characters/npc/npc-004-beatry.md); [Kelan](../../03-characters/npc/npc-063-kelan.md); [Solomon Bleskavec](../../03-characters/npc/npc-062-solomon-bleskavec.md); [Xanathar](../../03-characters/npc/npc-058-xanathar.md); [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Hlbinský hrad](../../04-world/hlbina.md#hlbinský-hrad)
+- **Súvisiace záznamy:** [Beatry](../../03-characters/npc/npc-004-beatry.md); [Kelan](../../03-characters/npc/npc-063-kelan.md); [Solomon Bleskavec](../../03-characters/npc/npc-062-solomon-bleskavec.md); [Xanathar](../../03-characters/npc/npc-058-xanathar.md); [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad)
 - **Zdroje:** sedenia 078–080 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

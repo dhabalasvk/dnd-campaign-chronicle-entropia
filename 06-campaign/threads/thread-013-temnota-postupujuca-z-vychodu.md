@@ -25,5 +25,5 @@
   - Čo je trhlina strážená Arastou a bude Halasterov plán fungovať?
   - Kto je neznáma bytosť v Južnej štvrti?
   - Čo sa stalo s Arastou v Silovej klietke a s Patrinou?
-- **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina.md#hlbinský-hrad)
+- **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad)
 - **Zdroje:** sedenia 047, 049, 075–077, 082–084, 086–088, 104–106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

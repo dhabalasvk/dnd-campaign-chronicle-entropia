@@ -397,23 +397,31 @@ def collect(site: Site):
     # generated overview of the world files
     world = [pg for pg in site.pages.values() if pg.src.startswith("04-world/")]
     if world:
-        order = ["hlbina", "locations", "factions", "items", "lore"]
-        desc = {"hlbina": "Všetko o meste Hlbina a vývoj udalostí v ňom", "locations": "Miesta mimo Hlbiny", "factions": "Skupiny mimo Hlbiny",
-                "items": "Významné predmety", "lore": "Svet, božstvá, Entropia, mágia, tvory a hrozby"}
-        lines = ["# Svet", "", "Prehľad sveta kampane. Hlbina je v jednom súbore, ostatné časti sú tematické.", ""]
+        order = ["hlbina.md", "hlbina/sprava.md", "hlbina/skupiny.md", "hlbina/miesta.md",
+                 "hlbina/pod-mestom.md", "locations.md", "factions.md", "items.md", "lore.md"]
+        desc = {
+            "hlbina.md": "Rozcestník mesta a prehľad jeho kľúčových udalostí",
+            "hlbina/sprava.md": "Správa, spoločnosť, obrana, pravidlá mágie, minulosť mesta a Kráčajúce sochy",
+            "hlbina/skupiny.md": "Skupiny a organizácie pôsobiace v Hlbine",
+            "hlbina/miesta.md": "Mestské budovy, štvrte, chrámy, hostince a ďalšie lokality",
+            "hlbina/pod-mestom.md": "Stoky, Hlbinská hora, podmorské tunely, Chrám Lolth a Podhorie",
+            "locations.md": "Miesta mimo Hlbiny", "factions.md": "Skupiny mimo Hlbiny",
+            "items.md": "Významné predmety", "lore.md": "Svet, božstvá, Entropia, mágia, tvory a hrozby"
+        }
+        lines = ["# Svet", "", "Prehľad sveta kampane. Hlbina má vlastný rozcestník a štyri tematické stránky.", ""]
         for k in order:
-            pg = site.pages.get("04-world/%s.md" % k)
+            pg = site.pages.get("04-world/" + k)
             if not pg:
                 continue
             heads = [ln for ln in pg.text.split("\n") if ln.startswith("## ")]
             ttl = pg.text.split("\n")[0].lstrip("# ").strip()
-            lines.append("## [%s](%s.md)" % (ttl, k))
+            lines.append("## [%s](%s)" % (ttl, k))
             lines.append("")
             lines.append(desc.get(k, ""))
             lines.append("")
             for hd in heads[:14]:
                 t = hd[3:].strip()
-                lines.append("- [%s](%s.md#%s)" % (re.sub(r"[\[\]]", "", t), k, slugify(t)))
+                lines.append("- [%s](%s#%s)" % (re.sub(r"[\[\]]", "", t), k, slugify(t)))
             lines.append("")
         gp = Page("04-world/README.md", "04-world/index.html", "\n".join(lines))
         site.pages["04-world/README.md"] = gp
@@ -534,7 +542,15 @@ def nav_tree(site: Site):
             if items:
                 kids.append({"t": gname.strip(), "c": items})
         nav.append({"t": "Postavy", "u": reg.out, "c": kids})
-    world = [P[k].out and {"t": P[k].title, "u": P[k].out} for k in ["04-world/hlbina.md", "04-world/locations.md", "04-world/factions.md", "04-world/items.md", "04-world/lore.md"] if k in P]
+    world = []
+    hub = P.get("04-world/hlbina.md")
+    if hub:
+        kids = [{"t": P[k].title, "u": P[k].out}
+                for k in ["04-world/hlbina/sprava.md", "04-world/hlbina/skupiny.md",
+                          "04-world/hlbina/miesta.md", "04-world/hlbina/pod-mestom.md"] if k in P]
+        world.append({"t": hub.title, "u": hub.out, "c": kids})
+    world.extend([{"t": P[k].title, "u": P[k].out}
+                  for k in ["04-world/locations.md", "04-world/factions.md", "04-world/items.md", "04-world/lore.md"] if k in P])
     if world:
         nav.append({"t": "Svet", "u": "04-world/index.html", "c": world})
     tl = P.get("05-timeline/timeline.md")

@@ -15,5 +15,5 @@
   - Kto zabil a mučil Kasvina?
   - Kde je dýka, z ktorej bola esencia vyextrahovaná, a čo znamená Xanariova zmienka o „niečom väčšom“?
   - Čo sa stalo s ostatnými predmetmi z obchodu?
-- **Súvisiace záznamy:** [Kasvin Čiernoruký](../../03-characters/npc/npc-021-kasvin-ciernoruky.md); [Zaryx](../../03-characters/npc/npc-022-zaryx.md); [Asperius](../../03-characters/npc/npc-023-asperius.md); [Tajuplné tajomstvá](../../04-world/hlbina.md#tajuplné-tajomstvá); [Kansaldi Ohnivé oko](../../03-characters/npc/npc-032-billeas.md)
+- **Súvisiace záznamy:** [Kasvin Čiernoruký](../../03-characters/npc/npc-021-kasvin-ciernoruky.md); [Zaryx](../../03-characters/npc/npc-022-zaryx.md); [Asperius](../../03-characters/npc/npc-023-asperius.md); [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá); [Kansaldi Ohnivé oko](../../03-characters/npc/npc-032-billeas.md)
 - **Zdroje:** sedenia 009–010, 071 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
