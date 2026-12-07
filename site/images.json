@@ -274,6 +274,10 @@
       "file": "npc/moonstar-symbol.webp",
       "alt": "Symbol rodu Mesačný svit"
     },
+    "mordenkainen": {
+      "file": "npc/mordenkainen.webp",
+      "alt": "Mordenkainen"
+    },
     "mualio-lonehunter": {
       "file": "npc/mualio-lonehunter.webp",
       "alt": "Mualio, Osamelý lovec"
@@ -1803,6 +1807,11 @@
     {
       "page": "03-characters/npc/npc-020-*.md",
       "image": "methrammar-aerasumeus",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-071-*.md",
+      "image": "mordenkainen",
       "where": "portrait"
     },
     {
