@@ -88,7 +88,9 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
   <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 002 – Myth Eithné](../02-corrected-sessions/002-03.01.2021-Myth_Eithne.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md); [Sedenie 049 – Astrisin špehovací vláčik](../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md)</sub>
 
-## Hádes
+## Svety
+
+### Hádes
 
 - **Stav:** Tvrdenie; informácie od Elminstera a Sorikina
 - **Popis:** Podľa Elminstera sa Tasha/Iggwilv zdržiava v Háde a venuje sa démonológii; Kubická brána družinu zaviedla do bývalej [Maskovej väzenskej veže](locations.md#maskova-väzenská-veža). Sorikin tvrdil, že obyvatelia prírodnej sféry v tejto krajine vydržia len niekoľko mesiacov; je to jeho tvrdenie.
