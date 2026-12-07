@@ -126,7 +126,7 @@
 ### Vila mesačný svit a Pokladnica hviezd
 
 - **Stav:** Potvrdené
-- **Popis:** Sídlo Alathene (005): zlý stav, audiencia za závesom. V mesačnom labyrinte sa z kamennej nádržky vynorí Pokladnica hviezd, okrúhla veža z bieleho mramoru s oknami do iných svetov, kde družina absolvovala skúšky Diany; Gorim získal Žezlo štyroch mesiacov (058–059; pozri [Žezlo štyroch mesiacov](../items.md#žezlo-štyroch-mesiacov)). Pri obrade v sedení 089 tu Kalten zomrel a ožil.
+- **Popis:** Sídlo Alathene (005): zlý stav, audiencia za závesom. V mesačnom labyrinte sa z kamennej nádržky vynorí Pokladnica hviezd, okrúhla veža z bieleho mramoru s oknami do iných svetov, kde družina absolvovala skúšky Diany; Gorim získal Žezlo štyroch mesiacov (058–059; pozri [Žezlo štyroch mesiacov](../../03-characters/party.md#žezlo-štyroch-mesiacov)). Pri obrade v sedení 089 tu Kalten zomrel a ožil.
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 058 – Vo veži Selune](../../02-corrected-sessions/058-29.09.2022-Vo_vezi_Selune.md); [Sedenie 059 – Selunine skúšky](../../02-corrected-sessions/059-08.10.2022-Selunine_skusky.md); [Sedenie 089 – Kaltenovo (ďalšie) znovuzrodenie](../../02-corrected-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)</sub>
 

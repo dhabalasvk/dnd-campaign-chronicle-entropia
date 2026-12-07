@@ -36,6 +36,7 @@ Táto pláň sa podobá na severské časti materiálnej sféry s hustými lesmi
 ### Maskova väzenská veža
 
 - **Stav:** Potvrdené; navštívená družinou; poloha, názov a vlastník neznáme
+- **Vládca:** Simulacrum Tashi
 - **Popis:** Veľká veža postavená z čierneho kameňa stojaca na skalnom brale, do ktorej sa družina dostala Kubickou bránou a ocitla sa v cele s permanentnou zónou ticha a silovou bariérou. Päť podzemných podlaží slúžilo ako väzenie, čím hlbšie, tým mocnejších bytostí. Z piatich nadzemných podlaží, kedysi slúžiacich ako pohodlne zariadené komnaty pre stráže, zostali len ruiny. Nasleduje mučiareň (tu zachránili Sorikina) a miestnosť so sochou Demogorgona; po jej otočení sa objavila brána s ochrannými runami a za ňou skrytý komplex: chodba s pascami, riadiaca miestnosť s panelom ovládajúcim pasce a väzenské cely a tri cely so Solarom, lichom a mäsovitou bytosťou.
 - **Vrchol:** po vypustení väzňov a boji so strážcami Iggwilv družina našla za závesom Simulacrum Tashy (podľa Ssazarama) a obelisk vyrastajúci z pentagramu (025–026). Marilith, ktorá sa označila za Aštarot, tvrdila, že Tasha je pol storočia preč, veži vládne jej klon a veža bola Maskovým žalárom; sídlo Masku má byť magicky skryté. Je to jej tvrdenie.
 - **Poznámka:** nepotvrdzuje sa, že Tasha vežu vlastní. Pozri [Výprava do Hádu](../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md).
@@ -45,7 +46,7 @@ Táto pláň sa podobá na severské časti materiálnej sféry s hustými lesmi
 ### Tashina citadela
 
 - **Stav:** Potvrdené; navštívená družinou; poloha neznáma
-- **Vedenie:** Tasha
+- **Vládca:** Tasha
 - **Popis:** Čierna citadela Iggwilv, k ktorej vedie most so sochami amorfných tvorov. Družinu privítal quasit Čiernonoc (herold Iggwilv) a pridelil jej luxusnú vežu; audienciu skrátil z ôsmich dní na sedem (jeho tvrdenia). Gorim preskúmal obrovskú jaskyňu s hniezdom drakov, kde sídli Ľadopád (podľa neho ho vytvorila Tasha), mučiareň s obrami, elfskú kňažku, ktorá tvrdila, že ju Tasha mučila, a knižnicu s 480 214 zväzkami (údaj Arcanalotha). V sedení 046 družina absolvovala audienciu (Dráp odovzdaný, Urias odsúdený).
 
   <sub>Zdroj: [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md); [Sedenie 045 – Na potulkách tajomným hradom v Háde](../02-corrected-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md); [Sedenie 046 – Audiencia u Iggwilv](../02-corrected-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
@@ -53,7 +54,7 @@ Táto pláň sa podobá na severské časti materiálnej sféry s hustými lesmi
 ### Hostinec U Brechajúceho démona
 
 - **Stav:** Potvrdené; navštívený družinou; vlastník a širšie pomery neznáme
-- **Vedenie:** Krásavec Tok
+- **Majiteľ:** Krásavec Tok
 - **Popis:** Hostinec v Háde obohnaný palisádou, s nemŕtvymi sluhami. Pôsobí dojmom horskej chaty postavenej tak, aby vydržala besnenie živlov a aj besnenie príšer, pretože je obohnaná solídnou palisádou z kmeňov okolo rastúcich borovíc, ktoré prežijú aj všadeprítomnú vlhkosť. Taverne dal meno zmršený vývesný štít, ktorý mal zobrazovať zavýjajúceho démona, ale tento bol vytvorený tak nešťastne, že démon pôsobí dojmom, že breše do ničoty, pretože stojí na všetkých štyroch a s pasívnym, až znudeným výrazom a otvorenou tlamou hľadí pred seba.
 - **Vývoj:** V pivnici sa družina stretla s Harumanom (vodca [výpravy z Avernu](factions.md#výprava-z-avernu)) a s Ruagom Alendarom ([skupina z Podtemna](factions.md#skupina-z-podtemna)), ktorý rokoval o výmene Drápu za knihu. Po neúspešnom rokovaní skupina zaútočila (034); Kalten zabil kerbera, Ssazaram dezintegroval jednu z Loup Garou, Ruago zmizol. Nad hostincom sa objavila loď Illithidov, ktorú družina zničila (pozri [Illithidi](lore.md#illithidi-a-splodenci-hviezd)).
 
@@ -65,31 +66,3 @@ Táto pláň sa podobá na severské časti materiálnej sféry s hustými lesmi
 - **Popis:** Enkláva smrteľníkov v ríši Hádu, z ktorej podľa Toka pochádza. Poloha ani ďalšie podrobnosti nie sú známe; družina ju nenavštívila.
 
   <sub>Zdroj: [Sedenie 032 – Rozhovory u démona (nie s démonmi)](../02-corrected-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md)</sub>
-
-## Podhorie a Halasterove priestory
-
-### Podhorie
-
-- **Stav:** Tvrdenie; opis obzorov podľa Alathene
-- **Popis:** Rozsiahle podzemie pod Hlbinou s vstupom v Zívajúcom portáli a tajnou cestou z Hlbinského hradu. Podľa Alathene sú na 18. obzore Vanrakova skaza a Chrám noci. Z hradných kobiek vedie skrytými dverami schodisko do Podhoria (090). Pozri aj [Hlbina](hlbina/pod-mestom.md#podhorie).
-
-  <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 090 – Prípravy na výpravu do Podhoria](../02-corrected-sessions/090-01.11.2023-Pripravy_na_vypravu_do_Podhoria.md)</sub>
-
-### Chrám noci
-
-- **Stav:** Potvrdené; preskúmaný len čiastočne
-- **Popis:** Chrám Shar na 18. obzore Podhoria. Bránu za magickým závojom otvoril tieň strieborného kľúčika (093). V sieňach družina stretla veľkňažku Kerestu Delvingstone, porazila tieňového draka Umbraxakara (po jeho smrti sa ukázal bronzový drak Iskrivec) a pätnásť tieňov; Vran sadol na onyxový trón v kupole temnoty, ten sa roztrieštil a Vran sa vrátil do normálneho stavu (096). Našla aj sarkofág, ktorý Gorim pripisoval Vanrakovi (domnienka), šesť drevených sôch Vanraka, čierny oltár s trhlinou v realite a Portiu Dzuth, ktorú vyslobodila (097).
-- **Tvrdenia:** Keresta tvrdila, že pripravuje rituál prenesenia chrámu do Tieňopádu (pozri [Rituál](lore.md#božstvá-a-mocnosti)); Vajra si spomenula, že starý Chrám noci zasvätený Selune vypálil Vanrak (057). Pozri [Vanrak a Chrám noci](../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md).
-
-  <sub>Zdroj: [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md); [Sedenie 094 – Shar či Keresta. Ktorá je tá pravá?](../02-corrected-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md); [Sedenie 095 – Prevracanie kabátov](../02-corrected-sessions/095-23.12.2023-Prevracanie_kabatov.md); [Sedenie 096 – Plány Shar sú v troskách](../02-corrected-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md); [Sedenie 097 – Portia Dzuth a prázdne komnaty](../02-corrected-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md); [Sedenie 098 – V Halasterovom Matrixe](../02-corrected-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md)</sub>
-
-### Halasterova sústava
-
-- **Stav:** Potvrdené pozorovanie; poloha a povaha neznáme; mnohé údaje sú tvrdenia
-- **Záhrada za zrkadlovým portálom (098):** pokojná záhrada s altánkom a dryádami; socha starca (Gorim: Halaster) oznámila audienciu. Bola to ilúzia; družina sa prebudila v skutočných telách (pozri [Oddelenie vnímania](lore.md#halasterove-priestory-a-ich-obyvatelia)).
-- **Miestnosť s katafalkmi (099–100):** tmavá miestnosť bez dverí s katafalkmi, sochou, reťazou a otvorom na kovový valec; z reťaze vystúpila čistiaca čata. Zajatí goblini tvrdili, že ide o sústavu 242 miestností nad sebou, ktorú spravuje čarodej Servilius z riadiacej miestnosti úplne hore.
-- **Riadiaca miestnosť (101):** zanedbaná sieň s obrazovkami a konzolou; Gorim presmeroval energiu systému a zrušil silovú klietku, hlas oznámil spustenie bezpečnostných protokolov (102).
-- **Portál Tvorcu a laboratórium (103):** uvítacia sieň s onyxovou sochou mága, nekonečná chodba s obrazmi Hlbinskej hory a laboratórium so strieborným orbom a starým mágom v plášti s očami (totožnosť neznáma).
-- **Halasterova umelá sféra (105):** podľa Halastera ňou družinu prijal; obsahovala jeho súkromné obydlie s oknami na Hlbinskú horu a zátoku. Je to jeho tvrdenie.
-
-  <sub>Zdroj: [Sedenie 098 – V Halasterovom Matrixe](../02-corrected-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md); [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md); [Sedenie 100 – Čistiaca čata](../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md); [Sedenie 101 – Vyjednávanie so Serviliom](../02-corrected-sessions/101-25.08.2026-Vyjednavanie_so_Serviliom.md); [Sedenie 102 – Bezpečnostné protokoly spustené](../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md); [Sedenie 103 – Tvorca](../02-corrected-sessions/103-19.10.2026-Tvorca.md); [Sedenie 105 – Jednanie s Halasterom](../02-corrected-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)</sub>

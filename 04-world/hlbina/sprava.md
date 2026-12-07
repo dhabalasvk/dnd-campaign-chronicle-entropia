@@ -53,7 +53,7 @@
 
 - **Stav:** Tvrdenie; rozprávanie Vajry, Uriama a Gorimove spomienky
 - **Povstanie proti vládcom:** podľa Vajry sa v čase, keď bol Samark Čiernym prútom, rebelantský mág pokúsil zvrhnúť lordov. Samark zahynul, Vajra padla do zajatia a po vyslobodení vodcu povstania zabila kúzlom spektrálni vlci čierneho lovu.
-- **Vanrak a rod Alathene:** podľa Uriama predok Alathene Vanrak zavrhol Selune, obrátil sa na Shar, vybudoval žoldniersku armádu a stiahol sa do Podhoria; opakovane útočil na Hlbinu a pri jednom útoku zničil chrám Selune. Pozri aj [Chrám noci](../locations.md#chrám-noci).
+- **Vanrak a rod Alathene:** podľa Uriama predok Alathene Vanrak zavrhol Selune, obrátil sa na Shar, vybudoval žoldniersku armádu a stiahol sa do Podhoria; opakovane útočil na Hlbinu a pri jednom útoku zničil chrám Selune. Pozri aj [Chrám noci](../hlbina/pod-mestom.md#chrám-noci).
 - **Cassalanterovci a Thannovci:** podľa Gorima patria Cassalanterovci medzi staré zakladateľské a najbohatšie rody; Caladorn Cassalanter bol pred sto rokmi Otvoreným lordom a priateľom Danila Thanna, študenta Čiernoprútovej veže.
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 007 – Deň blyštivých mečov](../../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md); [Sedenie 051 – Únoscom na stope](../../02-corrected-sessions/051-08.06.2022-Unoscom_na_stope.md); [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../02-corrected-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md)</sub>

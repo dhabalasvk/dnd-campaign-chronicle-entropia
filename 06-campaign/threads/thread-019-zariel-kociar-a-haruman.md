@@ -17,5 +17,5 @@
   - Z čoho by pozostávala ponúkaná légia a čo Zariel žiada teraz, keď Dráp nemá?
   - Čo je Entita zo Strahdovej ríše?
   - Čo sa stalo s Harumanom a výpravou z Avernu?
-- **Súvisiace záznamy:** [Haruman](../../03-characters/npc/npc-042-haruman.md); [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona); [Goristrov roh s neznámymi symbolmi](../../04-world/items.md#predmety-z-hádu-a-z-podzemia)
+- **Súvisiace záznamy:** [Haruman](../../03-characters/npc/npc-042-haruman.md); [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona); [Goristrov roh s neznámymi symbolmi](../../03-characters/party.md#ostatné-predmety)
 - **Zdroje:** sedenia 032–033, 038–040, 043–044, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

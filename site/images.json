@@ -26,6 +26,10 @@
       "file": "item/ring-of-invisibility.webp",
       "alt": "Prsteň neviditeľnosti"
     },
+    "rod-of-four-moons": {
+      "file": "item/rod-of-four-moons.webp",
+      "alt": "Žezlo štyroch mesiacov"
+    },
     "skull-of-balor": {
       "file": "item/skull-of-balor.webp",
       "alt": "Lebka Balora"
@@ -1153,6 +1157,14 @@
       "caption": "Diana, naša prvá skúška"
     },
     {
+      "page": "02-corrected-sessions/059-*.md",
+      "image": "rod-of-four-moons",
+      "where": "after-text:Jedine Kaltenovi niečo napadlo",
+      "size": "medium",
+      "align": "center",
+      "caption": "Žezlo štyroch mesiacov"
+    },
+    {
       "page": "02-corrected-sessions/060-*.md",
       "image": "alathene-true",
       "where": "after-text:Vidiac veľkosť jej obety",
@@ -1569,8 +1581,32 @@
     {
       "page": "03-characters/party.md",
       "image": "tristan",
-      "where": "left-of-fields:Kavanova kopija",
+      "where": "left-of-fields:Kavanova kopija bola",
       "size": "medium"
+    },
+    {
+      "page": "03-characters/party.md",
+      "image": "asperius",
+      "where": "left-of-fields:Obojručný meč, do ktorého prešla esencia",
+      "size": "small"
+    },
+    {
+      "page": "03-characters/party.md",
+      "image": "emblem-of-waterdeep",
+      "where": "left-of-fields:ich odovzdala družine okrem",
+      "size": "small"
+    },
+    {
+      "page": "03-characters/party.md",
+      "image": "ring-of-invisibility",
+      "where": "left-of-fields:Gorim strieborný prsteň",
+      "size": "small"
+    },
+    {
+      "page": "03-characters/party.md",
+      "image": "rod-of-four-moons",
+      "where": "left-of-fields:Legendárne žezlo vznášajúce",
+      "size": "small"
     },
     {
       "page": "03-characters/npc/npc-034-*.md",
@@ -2093,18 +2129,6 @@
     },
     {
       "page": "04-world/items.md",
-      "image": "emblem-of-waterdeep",
-      "where": "left-of-fields:Laeral ich odovzdala družine",
-      "size": "small"
-    },
-    {
-      "page": "04-world/items.md",
-      "image": "ring-of-invisibility",
-      "where": "left-of-fields:Gorim strieborný prsteň",
-      "size": "small"
-    },
-    {
-      "page": "04-world/items.md",
       "image": "skull-of-balor",
       "where": "left-of-fields:Odovzdaná do Čiernoprútovej veže",
       "size": "small"
@@ -2114,12 +2138,6 @@
       "image": "uriasova-palica",
       "where": "left-of-fields:Bez čarovnej moci",
       "size": "small"
-    },
-    {
-      "page": "04-world/items.md",
-      "image": "asperius",
-      "where": "left-of-fields:Obojručný meč, do ktorého prešla esencia",
-      "size": "medium"
     },
     {
       "page": "04-world/locations.md",
