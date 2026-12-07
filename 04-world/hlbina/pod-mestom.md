@@ -48,7 +48,7 @@
 
 - **Stav:** Potvrdené pozorovanie; poloha a povaha neznáme; mnohé údaje sú tvrdenia
 - **Vládca:** Halaster
-- **Záhrada za zrkadlovým portálom (098):** pokojná záhrada s altánkom a dryádami; socha starca (Gorim: Halaster) oznámila audienciu. Bola to ilúzia; družina sa prebudila v skutočných telách (pozri [Oddelenie vnímania](../lore.md#halasterove-priestory-a-ich-obyvatelia)).
+- **Záhrada za zrkadlovým portálom (098):** pokojná záhrada s altánkom a dryádami; socha starca (Gorim: Halaster) oznámila audienciu. Bola to ilúzia; družina sa prebudila v skutočných telách (099).
 - **Miestnosť s katafalkmi (099–100):** tmavá miestnosť bez dverí s katafalkmi, sochou, reťazou a otvorom na kovový valec; z reťaze vystúpila čistiaca čata. Zajatí goblini tvrdili, že ide o sústavu 242 miestností nad sebou, ktorú spravuje čarodej Servilius z riadiacej miestnosti úplne hore.
 - **Riadiaca miestnosť (101):** zanedbaná sieň s obrazovkami a konzolou; Gorim presmeroval energiu systému a zrušil silovú klietku, hlas oznámil spustenie bezpečnostných protokolov (102).
 - **Portál Tvorcu a laboratórium (103):** uvítacia sieň s onyxovou sochou mága, nekonečná chodba s obrazmi Hlbinskej hory a laboratórium so strieborným orbom a starým mágom v plášti s očami (totožnosť neznáma).
