@@ -27,8 +27,7 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 
 ## Médiá a hudba
 
-- [Hudba a zvuky](07-media/hudba.md) – SoundCloud skladby spojené s príbehom kampane; stránka obsahuje prehrávače a texty skladieb.
-- [Návod na pridávanie skladieb](07-media/navod-pridavania-skladieb.md) – pridanie skladby, textu a nastavenie predvolenej hlasitosti.
+- [Hudba ](07-media/hudba.md) – skladby spojené s príbehom kampane; stránka obsahuje prehrávače a texty skladieb.
 
 ## Zápisy zo sedení
 
