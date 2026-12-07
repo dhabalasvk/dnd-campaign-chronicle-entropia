@@ -5,7 +5,7 @@
     python scripts/build_site.py --out public    # another output folder
     python scripts/build_site.py --strict        # exit 1 on broken links or unknown anchors
 
-Published (see site/site.json): 02-corrected-sessions, 03-characters, 04-world, 05-timeline, 06-campaign + site/home.md.
+Published: 02-corrected-sessions, 03-characters, 04-world, 05-timeline, 06-campaign, 07-media + site/home.md.
 Never published: 00-project, 01-source-sessions, scripts, .agents, .github. Links to unpublished files are shown as plain text.
 
 Stdlib only (Python 3.9+): a small Markdown converter for the subset used in this repository, relative links,
@@ -28,12 +28,14 @@ import urllib.parse
 from urllib.parse import quote
 from pathlib import Path
 
+SOUNDCLOUD_DEFAULT_VOLUME = 25  # Počiatočná hlasitosť všetkých SoundCloud prehrávačov (0–100 %).
+
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULTS = {
     "title": "Kronika Entropia",
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
-    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign"],
+    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
     "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md"],
     "strip_sections": {"06-campaign/active-threads.md": ["Pravidlá údržby"], "03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
@@ -209,6 +211,36 @@ class Site:
             if re.match(r"^\s*<!--.*-->\s*$", line):
                 i += 1
                 continue
+            m = re.match(r"^:::soundcloud\s+(https://\S+)\s*$", line)
+            if m:
+                embed_url = m.group(1)
+                parsed = urllib.parse.urlsplit(embed_url)
+                track_url = urllib.parse.parse_qs(parsed.query).get("url", [""])[0]
+                track = urllib.parse.urlsplit(track_url)
+                valid = (parsed.scheme == "https" and parsed.netloc == "w.soundcloud.com" and parsed.path == "/player/"
+                         and track.scheme == "https" and track.netloc == "api.soundcloud.com" and track.path.startswith("/tracks/")
+                         and not parsed.username and not parsed.password)
+                if valid:
+                    out.append(("soundcloud", embed_url))
+                else:
+                    self.warnings.append("%s: rejected invalid SoundCloud embed URL" % (cur.src or cur.out))
+                    out.append(("p", "SoundCloud embed URL is invalid."))
+                i += 1
+                continue
+            if re.match(r"^:::lyrics\s*$", line):
+                lyrics, j = [], i + 1
+                while j < n and lines[j].strip() != ":::":
+                    lyrics.append(lines[j])
+                    j += 1
+                if j == n:
+                    self.warnings.append("%s: unterminated lyrics block" % (cur.src or cur.out))
+                    i = n
+                else:
+                    i = j + 1
+                if not any(part.strip() for part in lyrics):
+                    self.warnings.append("%s: empty lyrics block" % (cur.src or cur.out))
+                out.append(("lyrics", self.blocks(lyrics, cur)))
+                continue
             m = re.match(r"^(#{1,6})\s+(.*?)\s*#*\s*$", line)
             if m:
                 out.append(("h", len(m.group(1)), m.group(2)))
@@ -292,6 +324,7 @@ class Site:
 
     def render(self, nodes, cur: Page, top=False):
         h = []
+        soundcloud_index = 0
         for nd in nodes:
             t = nd[0]
             if t == "p":
@@ -310,6 +343,14 @@ class Site:
                 cur.ids.add(sid)
                 cur.headings.append((lvl, plain(txt), sid))
                 h.append('<h%d id="%s">%s<a class="anchor" href="#%s" aria-label="odkaz na sekciu">#</a></h%d>' % (lvl, html.escape(sid), self.inline(txt, cur), html.escape(sid), lvl))
+            elif t == "soundcloud":
+                soundcloud_index += 1
+                src = html.escape(nd[1], quote=True)
+                player_id = "soundcloud-player-%d" % soundcloud_index
+                control_id = "soundcloud-volume-%d" % soundcloud_index
+                h.append('<div class="soundcloud"><iframe id="%s" src="%s" title="SoundCloud audio player" width="100%%" height="166" scrolling="no" frameborder="0" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="soundcloud-controls"><label for="%s">Hlasitosť</label><input id="%s" class="soundcloud-volume" type="range" min="0" max="100" value="%d" step="1"><output for="%s">%d%%</output></div></div>' % (player_id, src, control_id, control_id, SOUNDCLOUD_DEFAULT_VOLUME, control_id, SOUNDCLOUD_DEFAULT_VOLUME))
+            elif t == "lyrics":
+                h.append('<details class="song-lyrics"><summary>Zobraziť text skladby</summary><div class="song-lyrics-content">%s</div></details>' % self.render(nd[1], cur))
             elif t == "src":
                 inner = re.sub(r"^<sub>(.*)</sub>$", r"\1", nd[1])
                 fmt = self.cfg["session_list_format"]
@@ -579,6 +620,9 @@ def nav_tree(site: Site):
         for th in sorted(themes):
             kids.append({"t": th, "c": [{"t": pg.title, "u": pg.out} for pg in sorted(themes[th], key=lambda x: x.src)]})
         nav.append({"t": "Dejové línie", "u": camp.out, "c": kids})
+    media = P.get("07-media/hudba.md")
+    if media:
+        nav.append({"t": "Hudba", "u": media.out})
     sess = sorted([pg for pg in P.values() if pg.kind == "session"], key=lambda x: x.src)
     if sess:
         groups = []
@@ -648,6 +692,9 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pager-top{margin:0 0 1.5rem;padding:0 0 1rem;border-top:0;border-bottom:1px solid var(--line);}
 footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+.soundcloud{margin:1rem 0}.soundcloud iframe{display:block;width:100%;max-width:100%;border:0;border-radius:8px}
+.soundcloud-controls{display:flex;align-items:center;gap:.7rem;max-width:24rem;margin:.45rem 0 0;color:var(--muted);font:.9rem/1.4 'Alegreya',Georgia,serif}.soundcloud-controls label{white-space:nowrap}.soundcloud-controls input{flex:1;min-width:5rem;accent-color:var(--accent);cursor:pointer}.soundcloud-controls output{min-width:3.2rem;text-align:right;font-variant-numeric:tabular-nums}
+.song-lyrics{margin:.65rem 0 1.5rem;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:.55rem .8rem}.song-lyrics summary{cursor:pointer;color:var(--accent);font-weight:600}.song-lyrics summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.song-lyrics-content{margin-top:.7rem}.song-lyrics-content p{white-space:pre-line}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
@@ -716,6 +763,26 @@ if(inp){inp.addEventListener('focus',function(){load(function(){if(inp.value)run
  inp.addEventListener('input',function(){load(run)});
  document.addEventListener('click',function(e){if(!box.contains(e.target)&&e.target!==inp)box.style.display='none'});
  document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();inp.focus()}if(e.key==='Escape'){box.style.display='none';inp.blur()}})}
+function initSoundCloud(){
+ var frames=document.querySelectorAll('.soundcloud iframe');
+ if(!frames.length)return;
+ function attach(){
+  if(!window.SC||!window.SC.Widget)return;
+  Array.prototype.forEach.call(frames,function(frame){
+   var wrap=frame.parentNode,slider=wrap.querySelector('.soundcloud-volume'),output=wrap.querySelector('output');
+   if(!slider)return;
+   var widget=window.SC.Widget(frame);
+   function applyVolume(){var value=parseInt(slider.value,10);output.textContent=value+'%';widget.setVolume(value)}
+   slider.addEventListener('input',applyVolume);
+   widget.bind(window.SC.Widget.Events.READY,applyVolume);
+  });
+ }
+ if(window.SC&&window.SC.Widget){attach();return}
+ var api=el('script',{src:'https://w.soundcloud.com/player/api.js'});
+ api.onload=attach;
+ document.head.appendChild(api);
+}
+initSoundCloud();
 })();
 """
 
