@@ -23,6 +23,7 @@ Kronika D&D kampane **Entropia**: čo sa stalo, kto je kto, aký je svet a kam s
 | [Časová os](../05-timeline/timeline.md) | udalosti zoradené podľa herných dní, [skrátená verzia](../05-timeline/timeline-short.md) a [zoznam sedení](../05-timeline/SESSIONS.md) |
 | [Dejové línie](../06-campaign/active-threads.md) | čo sa práve rieši, čo je otvorené a čo je uzavreté |
 | [Zápisy zo sedení](../05-timeline/SESSIONS.md) | úplné zápisy v jazykovo upravenej podobe |
+| [Hudba a zvuky](../07-media/hudba.md) | SoundCloud skladby spojené s príbehom kampane; prehrávače s ovládaním hlasitosti a rozbaľovacími textami skladieb |
 
 ## Ako čítať kroniku
 
