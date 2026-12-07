@@ -130,17 +130,6 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | npc-038 | [Svend Halfdanson](npc/npc-038-svend-halfdanson.md) | important | živý | Chlapec zachránený v osade, sprievodca družiny |
 | npc-003 | [Uriam](npc/npc-003-uriam.md) | important | živý | Uriasov syn, sprievodca družiny v Hlbine |
 
-### Služobníci Entropie
-
-| ID | Meno | Kat. | Stav | Rola |
-|---|---|---|---|---|
-| npc-031 | [Agralak](npc/npc-031-agralak.md) | major | porazený | Illithid, hlavný nepriateľ v hrade |
-| npc-045 | [Chronepsis](npc/npc-045-chronepsis.md) | major | neznámy | Greatwyrm, ničiteľ v službách Entropie |
-| npc-051 | [Corylus Thann](npc/npc-051-corylus-thann.md) | major | zajatý | Hlavný protivník v Hlbine; zajatý Šedými rukami |
-| npc-027 | [Delius Draslen](npc/npc-027-delius-draslen.md) | minor | mŕtvy | Hlava cechu sklárov zabitá Kaltenom |
-| npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka Deliusa Draslena |
-| npc-050 | [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | important | neznáma | Veliteľka Šedých rúk; prevzala titul Čierneho prúta |
-
 ### Protivníci v Hlbine
 
 | ID | Meno | Kat. | Stav | Rola |
@@ -152,14 +141,16 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | npc-052 | [Victoro Cassalanter](npc/npc-052-victoro-cassalanter.md) | important | mŕtvy | Hlava rodu Cassalanter, uzavrel pakt s diablom |
 | npc-058 | [Xanathar](npc/npc-058-xanathar.md) | important | nezvestný | Šéf Zlodejského cechu |
 
-### Božstvá a vyššie mocnosti
+### Služobníci Entropie
 
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
-| npc-007 | [Corellon Larethian](npc/npc-007-corellon-larethian.md) | minor | neznámy | Elfský boh; podľa družiny pán Myth Eithné |
-| npc-064 | [Keptolo](npc/npc-064-keptolo.md) | important | zničený (nepotvrdené) | Drowský boh hedonizmu, nárok na Kaltena |
-| npc-065 | [Kiaransalee](npc/npc-065-kiaransalee.md) | important | neznáma | Bohyňa nemŕtvych, zjavila sa v krvavej a nehmotnej podobe |
-| npc-044 | [Zariel](npc/npc-044-zariel.md) | important | neznáma | Pani Avernu, ponúka légiu diablov |
+| npc-031 | [Agralak](npc/npc-031-agralak.md) | major | porazený | Illithid, hlavný nepriateľ v hrade |
+| npc-045 | [Chronepsis](npc/npc-045-chronepsis.md) | major | neznámy | Greatwyrm, ničiteľ v službách Entropie |
+| npc-051 | [Corylus Thann](npc/npc-051-corylus-thann.md) | major | zajatý | Hlavný protivník v Hlbine; zajatý Šedými rukami |
+| npc-027 | [Delius Draslen](npc/npc-027-delius-draslen.md) | minor | mŕtvy | Hlava cechu sklárov zabitá Kaltenom |
+| npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka Deliusa Draslena |
+| npc-050 | [Patrina Velikovna](npc/npc-050-patrina-velikovna.md) | important | neznáma | Veliteľka Šedých rúk; prevzala titul Čierneho prúta |
 
 ### Hádes
 
@@ -191,6 +182,15 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | npc-070 | [Servilius](npc/npc-070-servilius.md) | important | živý | Správca Halasterovej sústavy |
 | npc-067 | [Umbraxakar](npc/npc-067-umbraxakar.md) | minor | mŕtvy | Tieňový drak z Chrámu noci |
 | npc-013 | [Vanrak](npc/npc-013-vanrak.md) | important | neznámy | Predok Alathene, odpadlík k Shar; osud neznámy |
+
+### Božstvá a vyššie mocnosti
+
+| ID | Meno | Kat. | Stav | Rola |
+|---|---|---|---|---|
+| npc-007 | [Corellon Larethian](npc/npc-007-corellon-larethian.md) | minor | neznámy | Elfský boh; podľa družiny pán Myth Eithné |
+| npc-064 | [Keptolo](npc/npc-064-keptolo.md) | important | zničený (nepotvrdené) | Drowský boh hedonizmu, nárok na Kaltena |
+| npc-065 | [Kiaransalee](npc/npc-065-kiaransalee.md) | important | neznáma | Bohyňa nemŕtvych, zjavila sa v krvavej a nehmotnej podobe |
+| npc-044 | [Zariel](npc/npc-044-zariel.md) | important | neznáma | Pani Avernu, ponúka légiu diablov |
 
 ### Minoritné postavy
 

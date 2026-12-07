@@ -58,9 +58,17 @@
       "file": "location/u-brechajuceho-demona.webp",
       "alt": "U Brechajúceho démona"
     },
+    "entropy": {
+      "file": "lore/entropy.webp",
+      "alt": "Entropia"
+    },
     "kiaransalee-symbol": {
       "file": "lore/kiaransalee-symbol.webp",
       "alt": "Symbol Kiaransalee"
+    },
+    "linnorm": {
+      "file": "lore/linnorm.webp",
+      "alt": "Linnorm"
     },
     "nautiloid": {
       "file": "lore/nautiloid.webp",
@@ -497,10 +505,6 @@
     "labyrinth-symbol": {
       "file": "session/labyrinth-symbol.webp",
       "alt": "Symbol labyrintu"
-    },
-    "linnorm": {
-      "file": "session/linnorm.webp",
-      "alt": "Linnorm"
     },
     "mace-of-disruption": {
       "file": "session/mace-of-disruption.webp",
@@ -2176,6 +2180,19 @@
     },
     {
       "page": "04-world/lore.md",
+      "image": "entropy",
+      "where": "left-of-fields:Entropia bola uväznená spolu",
+      "size": "small"
+    },
+    {
+      "page": "04-world/lore.md",
+      "image": "linnorm",
+      "where": "after:Linnormy a Nidhogg",
+      "size": "medium",
+      "align": "center"
+    },
+    {
+      "page": "04-world/lore.md",
       "image": "nautiloid",
       "where": "after:Nautiloid",
       "size": "large",
@@ -2184,15 +2201,15 @@
     {
       "page": "04-world/lore.md",
       "image": "shar-symbol",
-      "where": "left-of-fields:Mocné božstvo, známa ako",
-      "size": "medium",
+      "where": "left-of-fields:Mocné božstvo známe ako",
+      "size": "small",
       "caption": "Symbol Shar"
     },
     {
       "page": "04-world/lore.md",
       "image": "selune-symbol",
       "where": "left-of-fields:Prastará bohyňa mesiaca",
-      "size": "medium",
+      "size": "small",
       "caption": "Symbol Selune"
     },
     {
