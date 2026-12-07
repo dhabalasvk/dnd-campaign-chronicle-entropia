@@ -308,6 +308,7 @@ class Site:
 
     def render(self, nodes, cur: Page, top=False):
         h = []
+        soundcloud_index = 0
         for nd in nodes:
             t = nd[0]
             if t == "p":
@@ -327,8 +328,11 @@ class Site:
                 cur.headings.append((lvl, plain(txt), sid))
                 h.append('<h%d id="%s">%s<a class="anchor" href="#%s" aria-label="odkaz na sekciu">#</a></h%d>' % (lvl, html.escape(sid), self.inline(txt, cur), html.escape(sid), lvl))
             elif t == "soundcloud":
+                soundcloud_index += 1
                 src = html.escape(nd[1], quote=True)
-                h.append('<div class="soundcloud"><iframe src="%s" title="SoundCloud audio player" width="100%%" height="166" scrolling="no" frameborder="0" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' % src)
+                player_id = "soundcloud-player-%d" % soundcloud_index
+                control_id = "soundcloud-volume-%d" % soundcloud_index
+                h.append('<div class="soundcloud"><iframe id="%s" src="%s" title="SoundCloud audio player" width="100%%" height="166" scrolling="no" frameborder="0" loading="lazy" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="soundcloud-controls"><label for="%s">Hlasitosť</label><input id="%s" class="soundcloud-volume" type="range" min="0" max="100" value="50" step="1"><output for="%s">50%%</output></div></div>' % (player_id, src, control_id, control_id, control_id))
             elif t == "src":
                 inner = re.sub(r"^<sub>(.*)</sub>$", r"\1", nd[1])
                 fmt = self.cfg["session_list_format"]
@@ -670,7 +674,8 @@ tbody tr:nth-child(even){background:color-mix(in srgb,var(--side) 55%,transparen
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.92rem}
 .pager-top{margin:0 0 1.5rem;padding:0 0 1rem;border-top:0;border-bottom:1px solid var(--line);}
 footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem);color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
-.soundcloud{margin:1rem 0}.soundcloud iframe{display:block;width:100%;max-width:100%;border:0;border-radius:8px}
+ .soundcloud{margin:1rem 0}.soundcloud iframe{display:block;width:100%;max-width:100%;border:0;border-radius:8px}
+.soundcloud-controls{display:flex;align-items:center;gap:.7rem;max-width:24rem;margin:.45rem 0 0;color:var(--muted);font:.9rem/1.4 'Alegreya',Georgia,serif}.soundcloud-controls label{white-space:nowrap}.soundcloud-controls input{flex:1;min-width:5rem;accent-color:var(--accent);cursor:pointer}.soundcloud-controls output{min-width:3.2rem;text-align:right;font-variant-numeric:tabular-nums}
 .fig{margin:1rem 0}.fig img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--card)}
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
@@ -739,6 +744,26 @@ if(inp){inp.addEventListener('focus',function(){load(function(){if(inp.value)run
  inp.addEventListener('input',function(){load(run)});
  document.addEventListener('click',function(e){if(!box.contains(e.target)&&e.target!==inp)box.style.display='none'});
  document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();inp.focus()}if(e.key==='Escape'){box.style.display='none';inp.blur()}})}
+function initSoundCloud(){
+ var frames=document.querySelectorAll('.soundcloud iframe');
+ if(!frames.length)return;
+ function attach(){
+  if(!window.SC||!window.SC.Widget)return;
+  Array.prototype.forEach.call(frames,function(frame){
+   var wrap=frame.parentNode,slider=wrap.querySelector('.soundcloud-volume'),output=wrap.querySelector('output');
+   if(!slider)return;
+   var widget=window.SC.Widget(frame);
+   function applyVolume(){var value=parseInt(slider.value,10);output.textContent=value+'%';widget.setVolume(value)}
+   slider.addEventListener('input',applyVolume);
+   widget.bind(window.SC.Widget.Events.READY,applyVolume);
+  });
+ }
+ if(window.SC&&window.SC.Widget){attach();return}
+ var api=el('script',{src:'https://w.soundcloud.com/player/api.js'});
+ api.onload=attach;
+ document.head.appendChild(api);
+}
+initSoundCloud();
 })();
 """
 
