@@ -22,7 +22,7 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 - V sedení 045 sa družina pri prieskume [citadely](../../04-world/locations.md#tashina-citadela) stretla s [Ľadopádom](npc-048-ladopad.md), ktorý tvrdil, že ho Tasha vytvorila, ovládla pomocou duše démona a drží ho väčšinou v jaskyni, ktorá má byť hniezdom podobných drakov. Podľa neho sa Tasha pokúsila pretvoriť aj iných drakov, no žiadny z nich neprežil.
 - [Neznáma elfská kňažka](npc-049-nezname-elfske-knazstvo.md), ktorá sa predstavila ako bývalá blízka spolupracovníčka Tashy, tvrdila, že Tasha prenikla do jej ríše v prestrojení za vysokého elfa, získala si dôveru jej rádu a bola rituálom premenená na Archfeya. Podľa kňažky Tasha následne vypálila kláštor a uväznila ju. Kňažka tiež tvrdila, že Tasha bola študentkou Baby Yagi a prekážalo jej, že zostala človekom.
 - Kniha *Mágia a kde ju hľadať*, ktorú Gorimovi zanechal pravdepodobne [Čiernonoc](npc-047-ciernonoc.md), uvádza, že Tasha vlastní jednu z najlepších magických knižníc na svete a často spolupracovala s [Mordenkainenom](npc-071-mordenkainen.md) v prospech všeobecného blaha. Ide o obsah knihy, nie o nezávisle overené informácie.
-- V sedení 045 sa družina pokúsila urýchliť audienciu. [Čiernonoc](npc-047-ciernonoc.md) zmenil tón po tom, čo družina spomenula dary. Družina sa označila za vyslancov [Mordenkainen](npc-071-mordenkainen.md)a; išlo o jej vlastné tvrdenie.
+- V sedení 045 sa družina pokúsila urýchliť audienciu. [Čiernonoc](npc-047-ciernonoc.md) zmenil tón po tom, čo družina spomenula dary. Družina sa označila za vyslancov [Mordenkainena](npc-071-mordenkainen.md); išlo o jej vlastné tvrdenie.
 - Kniha Agandaura Malého, ktorú Gorim čítal v sedení 046, pripisuje Tashe zámer ukončiť vojnu krvi a opisuje jej záujem o nižšie sféry a démonických princov. Autor zaznamenáva aj jej kritiku kláštorného učenia o vzniku ríš a frustráciu z nepochopenia. Ide o obsah knihy a autorove pozorovania, nie o nezávisle overené fakty o Tashiných motívoch.
 - Iggwilv preskúmala [Kaltenov meč](../party.md#asperius-kaltenov-meč) a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si [Kalten](../party.md#kalten) spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
 - V sedení 047 Tasha rozprávala družine svoj výklad vzniku sveta a nižších sfér, pôvodu Entropie, jej uväznenia a začiatku Vojny krvi. Uviedla, že Entropia bola uväznená so štyrmi pobočníkmi; Gorim uvažoval, že jedným z nich by mohol byť [Agralak](npc-031-agralak.md).
@@ -45,8 +45,8 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 
 ## Vzťahy
 
-- **[Mordenkainen](npc-071-mordenkainen.md):** Podľa knihy *Mágia a kde ju hľadať* s ním Tasha často spolupracovala, aj v prospech všeobecného blaha. Družina sa v sedení 045 vydávala za jeho vyslancov, aby urýchlila audienciu; nešlo o potvrdené poverenie od [Mordenkainen](npc-071-mordenkainen.md)a. (045)
-- **[Urias](npc-011-urias.md):** Podľa [Elminster](npc-014-elminster.md)a mali v minulosti kontakty; podrobnosti nie sú známe.
+- **[Mordenkainen](npc-071-mordenkainen.md):** Podľa knihy *Mágia a kde ju hľadať* s ním Tasha často spolupracovala, aj v prospech všeobecného blaha. Družina sa v sedení 045 vydávala za jeho vyslancov, aby urýchlila audienciu; nešlo o potvrdené poverenie od [Mordenkainena](npc-071-mordenkainen.md). (045)
+- **[Urias](npc-011-urias.md):** Podľa [Elminstera](npc-014-elminster.md) mali v minulosti kontakty; podrobnosti nie sú známe.
 
 ## Postoj k družine
 
