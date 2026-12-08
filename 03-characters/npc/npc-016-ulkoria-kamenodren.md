@@ -15,7 +15,7 @@ V [Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md) spolu s
 
 Arcimág a predstavená [Bdelého rádu](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov) magikov a strážcov. Svojho času riadila hostinec [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky) po tom, ako upokojila ducha jeho pôvodného majiteľa poloelfa Lifa (momentálne už poltergeista Lifa). Z neho sa následne na čas stalo zaujímavé spestrenie tohto podniku.
 
-Vlastní štítového strážcu, ktorý sa od nej nikdy nehne a má prezívku „Gargoyl“, kvôli tomu, že jej tvár vyzerá stále ako zmrazená v zachmúrenej grimase.
+Vlastní štítového strážcu, ktorý sa od nej nikdy nehne a má prezývku „Gargoyl“, kvôli tomu, že jej tvár vyzerá stále ako zmrazená v zachmúrenej grimase.
 
 Pochádza z prastarého trpasličieho klanu, v súčasnosti žijúcemu na ďalekom severe v Ironmasku. Tento klan je známy aj [Gorimovi](../party.md#gorim) - je to jeden z tých, ktorý žili v Horách Šedých štítov, rovnako ako [Gorim](../party.md#gorim) v [Halagare](../../04-world/locations.md#halagar-a-brána-dvoch-bratov).
 
