@@ -5,7 +5,7 @@
 - **Skupina:** Hádes
 - **Stav:** neznáme
 - **Rola:** Staré Simulacrum Tashy
-- **Iné mená:** Simulacrum (označenie použité Ssazaramom); falošná Tasha (označenie používané Gorimom); klon (označenie použité Marilith, ktoré Gorim používa aj opisne)
+- **Iné mená:** Simulacrum (označenie použité Ssazaramom); falošná Tasha (označenie používané Gorimom); klon (označenie použité Aštarot, ktoré Gorim používa aj opisne)
 - **Prvý výskyt:** Sedenie 026
 
 ## Súhrn

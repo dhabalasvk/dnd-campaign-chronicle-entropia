@@ -27,7 +27,6 @@ Jeho telo bolo vážne zohavené; mal vylúpené oči a odrezané uši. Presný 
 - Upozornil, že žalárnik zabitý v mučiarni mal kľúče. Družina ich následne získala spolu s bližšie neurčenou knihou z jeho tela.
 - V sedení 024 zopakoval túto radu a vysvetlil svoj motív; družina sa rozhodla oslobodiť ešte mäsovitú bytosť, nie však licha.
 - Sorikinove tvrdenia o rokoch služby Tashe, mučení a jej konaní sú jeho vlastnou výpoveďou.
-- Presný čas vraždy a okolnosti jej vykonania nie sú známe.
 - Družina začula Sorikinove výkriky v elfštine a po boji s démonmi ho našla v mučiarni. Družina sa rozhodla nasledovať jeho stopu k skrytému podlažiu. Na konci sedenia 022 ho Tristan niesol pripevneného v sieti.
 
 ## Priebeh

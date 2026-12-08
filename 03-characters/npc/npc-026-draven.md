@@ -19,10 +19,11 @@ Alchymista a priateľ Bronwyn.
 
 - Podľa Bronwyn by mal byť schopný zaobstarať družine potrebné magické vybavenie a lektvary.
 - Upozornil družinu, že dodávka môže byť problematická, pretože cech sklárov vykúpil všetok otrušík používaný pri výrobe elixírov.
-- Eleint 24th, 1499 DR sa uňho družina informovala o magickom vybavení a lektvaroch. Tristan hľadal trpasličí opasok, Kalten prsteň na uchovanie kúziel a Gorim magický štít a prilbu umožňujúcu porozumieť každému jazyku. Družina sa zaujímala aj o ďalšie lektvary. Nie je potvrdené, že niektorý z týchto predmetov alebo lektvarov získala. Družina mu prisľúbila, že sa pokúsi vyriešiť problém s nedostatkom otrušíka.
+
 
 ## Priebeh
 
+- **Eleint 24th, 1499 DR:** Družina sa uňho informovala o magickom vybavení a lektvaroch. Tristan hľadal trpasličí opasok, Kalten prsteň na uchovanie kúziel a Gorim magický štít a prilbu umožňujúcu porozumieť každému jazyku. Družina sa zaujímala aj o ďalšie lektvary. Nie je potvrdené, že niektorý z týchto predmetov alebo lektvarov získala. Družina mu prisľúbila, že sa pokúsi vyriešiť problém s nedostatkom otrušíka.
 - **Marpenoth 5th, 1499 DR:** Družina ho navštívila v obchode. Draven oznámil, že mu skonfiškovali všetky elixíry a nemá peniaze na refundáciu. Plášť klamu odovzdal Kaltenovi ako zálohu; podpísali písomný dokument o dlhu. (085)
 
 ## Vzťahy

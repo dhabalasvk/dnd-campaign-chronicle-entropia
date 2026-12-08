@@ -14,7 +14,6 @@ Družina ho odovzdala Dragomirovi s požiadavkou, aby ho zatkol a postavil pred 
 ## Čo vieme
 
 - **Pozorovanie družiny:** Pri zadržaní mal ručnú kušu s otrávenými šípkami a neznámu kapsulu, ktorú sa pokúšal použiť alebo ukryť v pästi. Gorim usúdil, že mohla slúžiť na samovraždu, no jej účel nebol overený.
-- V Marpenoth 5th, 1499 DR ho družina zadržala po tom, čo pred ňou zavraždil vojačku pokúšajúcu sa odovzdať varovanie. Xanathar jeho príslušnosť k svojej sieti potvrdil, no Solomonovo vysvetlenie vraždy nebolo nezávisle overené. (078, 079)
 
 ## Priebeh
 

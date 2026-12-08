@@ -25,14 +25,12 @@ Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. 
 - Varoval družinu pred cestou cez labyrint v Hlbinskej hore. Podľa jeho slov tam žije krvilačné, primitívne a veľmi mocné stvorenie; miesto považoval za nebezpečnejšie než Halasterovo Podhorie. Uviedol, že pozná niekoho, kto labyrint prežil.
 - Bol ochotný uvažovať o dočasnom zapožičaní komunikačnej sošky, no k jej odovzdaniu na stretnutí nedošlo.
 - Naznačil možnosť materiálnej podpory v podobe zvitkov a lektvarov. Konkrétne dodanie ani rozsah pomoci neboli dohodnuté.
-- **Marpenoth 3rd, 1499 DR:** Zúčastnil sa rokovania U Trollej lebky prostredníctvom komunikačnej sošky. S družinou a ostatnými prítomnými diskutoval o možnostiach odporu proti Thannovmu režimu a o príprave preniknutia do Hlbinského hradu. (063)
-- **Marpenoth 5th, 1499 DR:** Družina ho počas postupu tunelmi kontaktovala komunikačnou soškou a oznámila mu odhadovaný čas príchodu k hradu. (073)
 - Priznal, že v podhubí prebieha informačný boj a že družine hovorí len to, čo podľa neho potrebuje počuť; zároveň ju označil za ľahko manipulovateľnú. (078)
 - Družina uvažovala, že môže byť mŕtvy a jeho činnosť mohli prevziať služobníci Entropie; ide o domnienku, nie potvrdený stav. (106)
 
 ## Priebeh
 
-- **Marpenoth 3rd, 1499 DR:** Prostredníctvom komunikačnej sošky sa zúčastnil stretnutia U Trollej lebky a rokoval o spoločnom postupe proti Thannovmu režimu. (063)
+- **Marpenoth 3rd, 1499 DR:** Prostredníctvom komunikačnej sošky sa zúčastnil stretnutia U Trollej lebky a rokoval o spoločnom postupe proti Thannovmu režimu a o príprave preniknutia do Hlbinského hradu. (063)
 - **Marpenoth 3rd, 1499 DR:** Počas úniku družiny zo stretnutia U Trollej lebky Gorim vzal komunikačnú sošku. (064)
 - **Marpenoth 5th, 1499 DR:** Počas cesty družiny k Hlbinskému hradu prijal správu o jej postupe a požiadal o ďalšie hlásenie približne hodinu pred príchodom. (073)
 - **Marpenoth 5th, 1499 DR:** Počas komunikácie so družinou potvrdil, že Solomon Bleskavec pracuje preňho. Priznal, že družine poskytuje selektívne informácie a že v podhubí prebieha informačný boj. Uviedol, že jeho ľudia bojujú v stokách s Tieňovými dýkami; o Sedmokráske tvrdil, že nič nevie. (078)

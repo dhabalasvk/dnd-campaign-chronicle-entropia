@@ -32,14 +32,11 @@ Po vyslobodení z väzenia v Chráme noci pokračovala s družinou. V sedení 09
 ## Priebeh
 
 - **Marpenoth 6th, 1499 DR:** Družina ju našla pripútanú a v bezvedomí v Chráme noci, vyslobodila ju a vypočula si jej svedectvo o výprave, zajatí a Umbraxakarovi. Následne pokračovala s družinou v prieskume chrámu a pomohla v boji proti pláštnikom. (097)
-- Čo znamená runa, ktorú Portia dostala pri prechode portálom, a aká je povaha goblina, ktorý ju sprevádzal? (098)
-- Kde sa nachádza Portiino skutočné telo? (098)
 - **Marpenoth 7th, 1499 DR:** Počas boja družiny s Halasterom ju premohol strach a utiekla zo sály. Neskôr sa vrátila, ospravedlnila sa družine a pokračovala s ňou v rozhovore s Halasterom. Na konci sedenia bola spolu s družinou prenesená na povrch. (104, 105)
 
 ## Vzťahy
 
 - **Keresta Delvingstone:** Portia ju pôvodne považovala za priateľku, no po pôsobení Kaltenovej aury si uvedomila, že bola očarená.
-- Mená nie sú uvedené.
 
 ## Postoj k družine
 

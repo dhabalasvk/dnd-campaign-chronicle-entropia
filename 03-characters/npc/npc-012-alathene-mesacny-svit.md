@@ -26,9 +26,7 @@ Jej komorníkom je Trillas.
 - Keď sa časť davu, povzbudzovaná niekoľkými štváčmi, vrhla na vilu, Gorim zasiahol silovou stenou. Družina sa presunula na zadný dvor a odrazila útočiacich mešťanov.
 - Gorim zaznamenal, že obe kúzla patria do nekromancie.
 - Počas stretnutia zostala za závesom a neposkytla družine informácie o tom, kto jej chcel ublížiť ani prečo.
-- **Marpenoth 2nd, 1499 DR:** Družina ju navštívila vo Vile mesačný svit a požiadala o dočasný úkryt pre seba a Vajru, ak ju dokáže zachrániť. Alathene súhlasila, ale výmenou požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Alathene usúdila, že udalosti sú dielom Shar; družina jej vysvetlila, že situácia bude zrejme iná. (052)
 - Podľa jej slov sa tam viaceré výpravy služobníkov Selune nedostali; družina jej povedala o tajnej ceste z Hlbinského hradu aspoň do desiateho obzoru. Alathene varovala pred meniacimi sa chodbami, nemožnosťou magického premiestňovania a Halasterom a jeho učeníkmi. Ide o jej vlastné informácie a tvrdenia. (060)
-- **Marpenoth 3rd, 1499 DR:** Družina ju našla v laboratóriu, kde sa pokúšala privolať avatara Selune. (060)
 - V sedení 061 Alathene opísala družine Podhorie až po osemnásty obzor. Podľa jej informácií sa na osemnástom obzore nachádza Vanrakova skaza a Chrám noci. Informácie o jednotlivých obzoroch sú jej podaním.
 - Totožnosť agentov ani ich spojenie so Shadar-kai či Lorinthom nie sú potvrdené. Neskôr priviedla Naneathu Suaril, aby vyšetrila Kaltenov stav. (085)
 - V sedení 086 vysvetlila, že jej niekdajší pokus v podzemnom chráme Selune smeroval k stvoreniu avatara – schránky pre bohyňu na tomto svete – nie k vytvoreniu jej šampióna.
@@ -38,6 +36,7 @@ Jej komorníkom je Trillas.
 ## Priebeh
 
 - **Eleint 19th, 1499 DR:** Pred jej vilou sa zhromaždil dav s pochodňami, ktorý ju obviňoval z paktovania sa so zlom. Časť davu sa po Kaltenovom pokuse o upokojenie situácie vrhla na vilu. Družina sa zapojila do obrany a po boji sa stretla s Alathene. Tá sa jej poďakovala a darovala jej dva zvitky kúziel. (004, 005)
+- **Marpenoth 2nd, 1499 DR:** Družina ju navštívila vo Vile mesačný svit a požiadala o dočasný úkryt pre seba a Vajru, ak ju dokáže zachrániť. Alathene súhlasila, ale výmenou požiadala družinu, aby zistila skutočný osud jej dávneho predka Vanraka v Podhorí. Alathene usúdila, že udalosti sú dielom Shar; družina jej vysvetlila, že situácia bude zrejme iná. (052)
 - **Marpenoth 3rd, 1499 DR:** Diana informovala družinu, že Alathene sa ukrýva v miestnosti pod svätyňou Selune a že k nej postupuje dvanásť votrelcov. Družina sa rozhodla Alathene zachrániť. (059)
 - **Marpenoth 3rd, 1499 DR:** Družina našla Alathene v laboratóriu pod svätyňou Selune. Po rokovaní sa vzdala pokusu privolať avatara Selune a družina prisahala zastaviť avatara Shar. Alathene sa ujala vychudnutého muža nájdeného v truhlici a poskytla družine informácie o Chráme noci v Podhorí. (060)
 - **Marpenoth 3rd, 1499 DR:** Zúčastnila sa rokovania U Trollej lebky a ponúkla, že bude pôsobiť na šľachtické rody v prospech odporu proti Thannovmu režimu. (063)

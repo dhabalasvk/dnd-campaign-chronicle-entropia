@@ -24,9 +24,7 @@ Poloelf, hlava rodu Cassalanterov.
 - Victoro tvrdil, že Corylus Thann Cassalanterovcom sľúbil návrat detí, ak budú poslúchať, a hrozil im večným utrpením detí v pekle, ak odmietnu spolupracovať. Tvrdil tiež, že Corylus ich oslovil až po Oswaldovej premene a smrti ďalších detí. Tieto tvrdenia nie sú nezávisle potvrdené.
 - Victoro poprel, že by on alebo niektorý z jeho predkov uzavrel pakt s diablami. Gorim usúdil, že Victoro rodinný príbeh zatajil a uzavrel pakt s peklom; ide o Gorimovu domnienku.
 - Družina ho našla v spálni Vily Cassalanter spolu s Amaliou. Držal fyzický Čierny prút a odmietol ho vydať. Keď sa Gorim pokúsil prút získať, Victoro sa zneviditeľnil a pokúsil sa uniknúť; použil magický štít a kúzlo útočiace na Charizmu. (052)
-- **Marpenoth 2nd, 1499 DR:** Družina ho našla vo Vile Cassalanter s Čiernym prútom. (052)
 - Počas vyjednávania ponúkol Čierny prút výmenou za Amaliu a Vajru. Uviedol, že Vajru potrebuje na záchranu svojich detí, a dal najavo, že mu na deťoch záleží viac než na Amalii. Jeho vysvetlenie potreby Vajry nebolo nezávisle overené. (053)
-- **Marpenoth 2nd, 1499 DR:** Počas pokračujúceho boja sa pokúšal dostať k Amalii a uniknúť s ňou. Tristan ho zrazil na zem a Kalten ho omráčil; Victoro prežil a zostal v moci družiny. (053)
 - Victoro v sedení 055 priznal, že s Corylusom Thannom spolupracoval dobrovoľne a Vajru uniesol na jeho pokyn. Tvrdil, že z nej chcel najprv získať spôsob, ako zachrániť svoje deti.
 
 ## Priebeh
