@@ -24,7 +24,7 @@ Vodca [Shadar-kai](../../04-world/hlbina/skupiny.md#temný-úsvit) pracujúcich 
 - Lorinth uviedol, že jeho zadávateľ sa pokúsil portálom preniesť sledovateľa k sebe. Družina sa prenos pokúsila prekaziť a muž prišiel o nohy.
 - Lorinth mal rovnaké tetovanie so symbolom [Shar](../../04-world/lore.md#shar) ako tento sledovateľ.
 - O totožnosti svojho zadávateľa odmietol hovoriť.
-- Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k Illithidovmu brlohu. Požiadal ju, aby o ich stretnutí nikomu nehovorila.
+- Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k [Illithidovmu brlohu](../../04-world/lore.md#illithidi). Požiadal ju, aby o ich stretnutí nikomu nehovorila.
 - Družina pomohla Lorinthovi v boji proti dvom [slaadom](../../04-world/lore.md#illithidi) a polorkovi, ktorí ho prenasledovali.
 - Uviedol, že Rytier temnoty je vyvoleným bojovníkom a avatarom [Shar](../../04-world/lore.md#shar). Jeho skutočné presvedčenie a ďalšie kroky nie sú známe. (060)
 
