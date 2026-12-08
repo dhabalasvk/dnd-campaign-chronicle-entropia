@@ -22,7 +22,7 @@ Nebeská bytosť typu Solar so spálenými krídlami, ktorú družina pozorovala
 - Jeho zámerom podľa vlastných slov bolo skôr zrovnať vežu so zemou než sa pridať k družine.
 - Keď sa pokúsil družinu liečiť, [Kalten](../party.md#kalten) po prijatí hojivej energie mentálne varoval ostatných, že zo Solara cíti skazenosť a neodporúča mu dovoliť ďalšie liečenie. Ide o Kaltenovo vnímanie, nie o nezávisle potvrdenú vlastnosť Solara.
 - Jeho rozprávanie o službe Kelemvorovi, emisárstve a väznení pochádza z jeho vlastnej výpovede a nie je nezávisle overené.
-- [Kalten](../party.md#kalten) sa s ním pokúšal nadviazať komunikáciu cez dvere cely a zisťoval, či by sa po oslobodení nepridal k družine. Družina ho napokon oslobodila pomocou ovládacieho panela. Adimus odmietol ponuku pridať sa k nej a po vypnutí golema prišiel družine na pomoc. Keď si všimol Sorikinov démonický pôvod, chcel ho napadnúť; [Kalten](../party.md#kalten) a ostatní ho presvedčili, že [Sorikin](npc-033-sorikin.md) im pomáha.
+- [Kalten](../party.md#kalten) sa s ním pokúšal nadviazať komunikáciu cez dvere cely a zisťoval, či by sa po oslobodení nepridal k družine. Družina ho napokon oslobodila pomocou ovládacieho panela. Adimus odmietol ponuku pridať sa k nej a po vypnutí golema prišiel družine na pomoc. Keď si všimol [Sorikinov](npc-033-sorikin.md) démonický pôvod, chcel ho napadnúť; [Kalten](../party.md#kalten) a ostatní ho presvedčili, že [Sorikin](npc-033-sorikin.md) im pomáha.
 
 ## Priebeh
 
