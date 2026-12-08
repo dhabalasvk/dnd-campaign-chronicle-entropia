@@ -25,7 +25,7 @@ Prastarý bledý [Illithid](../../04-world/lore.md#illithidi). [Gorim](../party.
 
 ## Priebeh
 
-- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** [Lorinth](npc-030-lorinth.md) družine povedal, že slaadi slúžia prastarému Illithidovi menom Agralak a že ho jeho tajomný zadávateľ poveril bojovať proti Agralakovi a jeho stúpencom. (018)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** [Lorinth](npc-030-lorinth.md) družine povedal, že slaadi slúžia prastarému [Illithidovi](../../04-world/lore.md#illithidi) menom Agralak a že ho jeho tajomný zadávateľ poveril bojovať proti Agralakovi a jeho stúpencom. (018)
 - **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** [Uriam](npc-003-uriam.md) informoval družinu, že [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) Agralaka zajali pri útoku na [Illithidovo](../../04-world/lore.md#illithidi) hniezdo a odviedli ho do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Družina sa obáva možnej lesti. (020)
 - **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** [Bronwyn](npc-002-bronwyn.md) informovala družinu, že Agralak bol odvedený na vypočúvanie do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). (048)
 - **[Marpenoth 3rd, 1499 DR](../../05-timeline/dates/1499-marpenoth-03.md):** [Kalten](../party.md#kalten) navrhol vyhľadať Agralaka a zničiť ho pre podozrenie, že ovplyvňuje [Laeral](npc-015-laeral-striebroruka.md). (061)
