@@ -13,25 +13,25 @@ Podľa informácií oznámených na porade v [Marpenoth 7th, 1499 DR](../../05-t
 
 ## Opis
 
-V sedení 060 Gorim na okamih prehliadol ilúziu stareny a cez jej obraz uvidel rozpadávajúce sa telo niečoho, čo malo byť už dlho po smrti. Povaha tela ani jeho skutočná podoba nie sú známe; ide o Gorimovo pozorovanie. (060)
+V sedení 060 [Gorim](../party.md#gorim) na okamih prehliadol ilúziu stareny a cez jej obraz uvidel rozpadávajúce sa telo niečoho, čo malo byť už dlho po smrti. Povaha tela ani jeho skutočná podoba nie sú známe; ide o [Gorimovo](../party.md#gorim) pozorovanie. (060)
 
 Jej komorníkom je Trillas.
 
 ## Čo vieme
 
-- Dav ju obviňoval z paktovania sa so zlom, no Gorim nezaznamenal žiadne konkrétne dôkazy ani podrobnosti obvinenia. Samotné obvinenie preto nie je potvrdením jej konania.
+- Dav ju obviňoval z paktovania sa so zlom, no [Gorim](../party.md#gorim) nezaznamenal žiadne konkrétne dôkazy ani podrobnosti obvinenia. Samotné obvinenie preto nie je potvrdením jej konania.
 - Podľa [Uriamovho](npc-003-uriam.md) rozprávania pochádza z rodu, ktorého predok [Vanrak](npc-013-vanrak.md) pred približne 300 rokmi uctieval [Shar](../../04-world/lore.md#shar) a opakovane útočil na [Hlbinu](../../04-world/hlbina.md). Ide o [Uriamovo](npc-003-uriam.md) podanie rodinnej histórie, nie o nezávisle overené skutočnosti.
-- Podľa Gorimovho pozorovania Alathene nejavila záujem o dianie v meste a pôsobila, akoby väčšinu času trávila doma. Gorimova domnienka, že útok mohol súvisieť s majetkom, nebola potvrdená.
+- Podľa [Gorimovho](../party.md#gorim) pozorovania Alathene nejavila záujem o dianie v meste a pôsobila, akoby väčšinu času trávila doma. [Gorimova](../party.md#gorim) domnienka, že útok mohol súvisieť s majetkom, nebola potvrdená.
 - Tieto informácie sú dôveryhodné.
-- Keď sa časť davu, povzbudzovaná niekoľkými štváčmi, vrhla na vilu, Gorim zasiahol silovou stenou. Družina sa presunula na zadný dvor a odrazila útočiacich mešťanov.
-- Gorim zaznamenal, že obe kúzla patria do nekromancie.
+- Keď sa časť davu, povzbudzovaná niekoľkými štváčmi, vrhla na vilu, [Gorim](../party.md#gorim) zasiahol silovou stenou. Družina sa presunula na zadný dvor a odrazila útočiacich mešťanov.
+- [Gorim](../party.md#gorim) zaznamenal, že obe kúzla patria do nekromancie.
 - Počas stretnutia zostala za závesom a neposkytla družine informácie o tom, kto jej chcel ublížiť ani prečo.
 - Podľa jej slov sa tam viaceré výpravy služobníkov [Selune](../../04-world/lore.md#selune) nedostali; družina jej povedala o tajnej ceste z [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) aspoň do desiateho obzoru. Alathene varovala pred meniacimi sa chodbami, nemožnosťou magického premiestňovania a [Halasterom](npc-069-halaster.md) a jeho učeníkmi. Ide o jej vlastné informácie a tvrdenia. (060)
 - V sedení 061 Alathene opísala družine [Podhorie](../../04-world/hlbina/pod-mestom.md#obzory-podhoria) až po osemnásty obzor. Podľa jej informácií sa na osemnástom obzore nachádza [Vanrakova](npc-013-vanrak.md) skaza a [Chrám noci](../../04-world/hlbina/pod-mestom.md#chrám-noci). Informácie o jednotlivých obzoroch sú jej podaním.
 - Totožnosť agentov ani ich spojenie so [Shadar-kai](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) či [Lorinthom](npc-030-lorinth.md) nie sú potvrdené. Neskôr priviedla [Naneathu](npc-057-naneatha-suaril.md) Suaril, aby vyšetrila Kaltenov stav. (085)
 - V sedení 086 vysvetlila, že jej niekdajší pokus v podzemnom chráme [Selune](../../04-world/lore.md#selune) smeroval k stvoreniu avatara – schránky pre bohyňu na tomto svete – nie k vytvoreniu jej šampióna.
 - V sedení 089 odmietla [Vranovu](npc-001-vran.md) účasť na [Kaltenovom](../party.md#kalten) rituáli, pretože sa obávala, že by [Shar](../../04-world/lore.md#shar) mohla prostredníctvom neho obrad sabotovať.
-- [Portia Dzuth](npc-068-portia-dzuth.md) v sedení 097 uviedla, že Alathene najala jej deväťčlennú výpravu, aby preskúmala [Podhorie](../../04-world/hlbina/pod-mestom.md#obzory-podhoria) a zistila osud [Iskrivca](npc-067-umbraxakar.md); za informácie sľúbila kráľovskú odmenu. Ide o [Portiino](npc-068-portia-dzuth.md) svedectvo, družina sa s Alathene o tejto dohode zatiaľ nerozprávala. Portia chce odmenu použiť na vybudovanie pietneho miesta pre svojich padlých druhov.
+- [Portia Dzuth](npc-068-portia-dzuth.md) v sedení 097 uviedla, že Alathene najala jej deväťčlennú výpravu, aby preskúmala [Podhorie](../../04-world/hlbina/pod-mestom.md#obzory-podhoria) a zistila osud [Iskrivca](npc-067-umbraxakar.md); za informácie sľúbila kráľovskú odmenu. Ide o [Portiino](npc-068-portia-dzuth.md) svedectvo, družina sa s Alathene o tejto dohode zatiaľ nerozprávala. [Portia](npc-068-portia-dzuth.md) chce odmenu použiť na vybudovanie pietneho miesta pre svojich padlých druhov.
 
 ## Priebeh
 

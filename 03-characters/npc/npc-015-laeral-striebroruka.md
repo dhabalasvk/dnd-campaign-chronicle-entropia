@@ -26,7 +26,7 @@ Tri desaťročia viedla vlastnú družinu dobrodruhov, ale nakoniec padla do os�
 - Niekoľko hodín sa pýtala na okolnosti vypustenia tajomnej entity do sveta, osobnú minulosť členov družiny a ich postoje.
 - Chcela sa uistiť, že vypustenie entity bolo nešťastnou zhodou okolností, nie úmyselným činom.
 - Na konci audiencie družinu vyzvala, aby pokračovala v pátraní a sledovala [Vajru](npc-010-vajra-safahr.md) a jej ďalšie kroky.
-- Gorim vnímal medzi Laeral a [Vajrou](npc-010-vajra-safahr.md) napätie a nedôveru. Ide o jeho pozorovanie, nie potvrdené vysvetlenie ich vzťahu.
+- [Gorim](../party.md#gorim) vnímal medzi Laeral a [Vajrou](npc-010-vajra-safahr.md) napätie a nedôveru. Ide o jeho pozorovanie, nie potvrdené vysvetlenie ich vzťahu.
 - [Methrammar](npc-020-methrammar-aerasumeus.md) pred smrťou tvrdil, že Laeral zachránil pred útočníkmi a že sa k nej nikto nedostal. Jeho slová zazneli v stave silnej straty krvi a blúznenia; jej skutočný stav tým nebol potvrdený. Družina ju po príchode do prijímacej siene zatiaľ neidentifikovala. (083)
 - Laeral po návrate do reality uviedla, že [Agralak](npc-031-agralak.md) prenikol do jej mysle, uväznil ju vo svojej mysli a otrávil jej myšlienky. Priznala, že sa ho pokúšala čítať a že ju do pasce vlákal. Ide o jej vlastné vysvetlenie; družina ho nezávisle neoverila. Po oslobodení vyjadrila ľútosť nad nevinnými obeťami a rozhodla sa čeliť ďalšiemu nebezpečenstvu. (084)
 - Družinu podrobila niekoľkohodinovému výsluchu. (084)
@@ -40,13 +40,13 @@ Tri desaťročia viedla vlastnú družinu dobrodruhov, ale nakoniec padla do os�
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina ju našla v [Hlbinskom paláci](../../04-world/hlbina/miesta.md#hlbinský-palác) v stave vážneho fyzického a psychického vyčerpania. Pomohla jej vymaniť sa z [mentálneho väzenia](../../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md); Laeral následne uviedla, že ju doň vlákal a jej myseľ otrávil [Agralak](npc-031-agralak.md). Rozhodla sa opäť čeliť hrozbám pre [Hlbinu](../../04-world/hlbina.md). (084)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Elminster](npc-014-elminster.md) a Laeral plánovali verejné zhromaždenie na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu) a následnú poradu predstaviteľov mestských mocenských skupín. [Elminster](npc-014-elminster.md) chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. (085)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Zúčastnila sa súkromného rozhovoru s družinou a večernej porady o obrane [Hlbiny](../../04-world/hlbina.md). Spolu s [Elminsterom](npc-014-elminster.md) a [Vajrou](npc-010-vajra-safahr.md) vyjadrila podporu družinou navrhnutému postupu pri riešení [Kaltenovho](../party.md#kalten) stavu. (088)
-- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Odovzdala členom družiny okrem [Vrana](npc-001-vran.md) Odznaky hliadky [Hlbiny](../../04-world/hlbina.md) a udelila im hodnosť kapitánov Hlbinskej stráže a garde. (090)
+- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Odovzdala členom družiny okrem [Vrana](npc-001-vran.md) [Odznaky hliadky Hlbiny](../party.md#odznak-hliadky-hlbiny) a udelila im hodnosť kapitánov Hlbinskej stráže a garde. (090)
 - **[Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md):** Zúčastnila sa porady velenia [Hlbiny](../../04-world/hlbina.md), na ktorej družina predstavila [Halasterov](npc-069-halaster.md) plán. Rada s ním po diskusii súhlasila a povolila kontaktovať [Tashu](npc-025-tasha-iggwylv.md) a [Zariel](npc-044-zariel.md). (106)
 
 ## Vzťahy
 
 - **[Methrammar Aerasumeus](npc-020-methrammar-aerasumeus.md):** Jej synovec.
-- **[Vajra](npc-010-vajra-safahr.md) Safahr:** Gorim vnímal medzi nimi napätie a nedôveru; príčina nie je známa.
+- **[Vajra](npc-010-vajra-safahr.md) Safahr:** [Gorim](../party.md#gorim) vnímal medzi nimi napätie a nedôveru; príčina nie je známa.
 
 ## Postoj k družine
 

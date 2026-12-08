@@ -18,7 +18,7 @@ Mocný a zlý čarodejník. 2026) pri spracovaní sedenia 004.
 ## Čo vieme
 
 - Presný význam tejto poznámky nie je v zápise vysvetlený.
-- V sedení 010 [Gorim](../party.md#gorim) vyslovil hypotézu, že Urias stojí za plánom oslabiť obranyschopnosť [Hlbiny](../../04-world/hlbina.md) a zneužiť moc bývalých Čiernych prútov.
+- V sedení 010 [Gorim](../party.md#gorim) vyslovil hypotézu, že Urias stojí za plánom oslabiť obranyschopnosť [Hlbiny](../../04-world/hlbina.md) a zneužiť moc bývalých [Čiernych prútov](../../04-world/items.md#čierny-prút).
 - [Eleint 23rd, 1499 DR](../../05-timeline/dates/1499-eleint-23.md) družina usúdila, že neznámy muž, ktorý ju oslovil v [Hlbine](../../04-world/hlbina.md), bol priamo ovládaný Uriasom. Išlo o záver družiny podľa mužových pohybov a slov; samotný Urias sa pred ňou neobjavil.
 - Muž tvrdil, že Urias sa usiluje o záchranu sveta a jeho skazu videl v Oku. Pravdivosť jeho slov nie je potvrdená.
 - Oznámila družine, že jej zradu videl v Oku, a varovala ju, aby sa mu nestavala do cesty.
@@ -37,7 +37,7 @@ Mocný a zlý čarodejník. 2026) pri spracovaní sedenia 004.
 
 ## Vzťahy
 
-- **[Tasha/Iggwilv](npc-025-tasha-iggwylv.md):** Podľa Elminstera mali v minulosti kontakty; okolnosti ich rozchodu nie sú známe.
+- **[Tasha/Iggwilv](npc-025-tasha-iggwylv.md):** Podľa [Elminstera](npc-014-elminster.md) mali v minulosti kontakty; okolnosti ich rozchodu nie sú známe.
 
 ## Postoj k družine
 

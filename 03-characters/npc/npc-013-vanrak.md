@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Jeho osud zostáva neznámy. V sedení 096 družina zistila, že tieňový drak [Umbraxakar](npc-067-umbraxakar.md) bol po smrti odhalený ako bronzový drak [Iskrivec](npc-067-umbraxakar.md). Gorim ho považoval za Vanrakovho verného druha a najlepšieho priateľa; táto väzba vychádza z Gorimovej interpretácie predchádzajúcich vízií a rozhovoru s [Umbraxakarom](npc-067-umbraxakar.md).
+Jeho osud zostáva neznámy. V sedení 096 družina zistila, že tieňový drak [Umbraxakar](npc-067-umbraxakar.md) bol po smrti odhalený ako bronzový drak [Iskrivec](npc-067-umbraxakar.md). [Gorim](../party.md#gorim) ho považoval za Vanrakovho verného druha a najlepšieho priateľa; táto väzba vychádza z [Gorimovej](../party.md#gorim) interpretácie predchádzajúcich vízií a rozhovoru s [Umbraxakarom](npc-067-umbraxakar.md).
 
 ## Opis
 
@@ -17,7 +17,7 @@ Historická postava a predok [Alathene](npc-012-alathene-mesacny-svit.md) Mesač
 
 ## Čo vieme
 
-- Nasledujúce informácie o Vanrakovej minulosti pochádzajú z [Uriamovho](npc-003-uriam.md) rozprávania zaznamenaného Gorimom; kronika ich zatiaľ nemá potvrdené z iného zdroja.
+- Nasledujúce informácie o Vanrakovej minulosti pochádzajú z [Uriamovho](npc-003-uriam.md) rozprávania zaznamenaného [Gorimom](../party.md#gorim); kronika ich zatiaľ nemá potvrdené z iného zdroja.
 - Vybudoval si armádu žoldnierov.
 - Keď si poňho prišli stráže, rozpútal sa veľký boj a Vanrak sa s nimi stiahol do [Podhoria](../../04-world/hlbina/pod-mestom.md#obzory-podhoria), až do [Shariného chrámu](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md).
 - Neskôr odtiaľ zaútočil so svojimi stúpencami na [Hlbinu](../../04-world/hlbina.md).
@@ -26,18 +26,18 @@ Historická postava a predok [Alathene](npc-012-alathene-mesacny-svit.md) Mesač
 - [Uriam](npc-003-uriam.md) uviedol aj rodinnú zvláštnosť: majetok rodu vraj vždy dedí niekto, kto žije mimo [Hlbiny](../../04-world/hlbina.md).
 - Družina sa s Vanrakom osobne nestretla.
 - Jej lokalizácia chrámu v tejto časti [Hlbiny](../../04-world/hlbina.md) bola chybná; [Chrám noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) sa nachádza v [Podhorí](../../04-world/hlbina/pod-mestom.md#obzory-podhoria). (057)
-- [Vran](npc-001-vran.md) uviedol, že podobnú víziu videl už pri vstupe do miestnosti. Družina našla bronzovú rukoväť bez čepele, ktorú Gorim považoval za Vanrakovu zbraň [Sintilmorn](../party.md#magické-predmety-získané-v-hlbine-a-podhorí). (092)
+- [Vran](npc-001-vran.md) uviedol, že podobnú víziu videl už pri vstupe do miestnosti. Družina našla bronzovú rukoväť bez čepele, ktorú [Gorim](../party.md#gorim) považoval za Vanrakovu zbraň [Sintilmorn](../party.md#magické-predmety-získané-v-hlbine-a-podhorí). (092)
 - [Keresta](npc-066-keresta-delvingstone.md) neuviedla, odkiaľ tieto informácie pozná; ide o jej výpoveď, nie o nezávisle potvrdený osud Vanraka. (094)
-- V sedení 097 družina v [Chráme noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) našla otvorený ametystový sarkofág naplnený hlinou, z ktorej bola v jednom rohu časť odhrabaná. Na východnej stene bola maľba kostlivého rytiera v mithrilovej zbroji na chrbte [Umbraxakara](npc-067-umbraxakar.md). Gorim sa domnieval, že by mohlo ísť o Vanrakov sarkofág a upírske odpočívadlo; totožnosť hrobky ani jej používateľ nie sú potvrdené. V ďalšej sieni družina našla šesť identických drevených sôch, ktoré podľa mithrilovej košele a rukoväti [Sintilmornu](../party.md#magické-predmety-získané-v-hlbine-a-podhorí) identifikovala ako Vanraka. Ich pôvodné umiestnenie ani dôvod, prečo sú identické, nie sú známe.
+- V sedení 097 družina v [Chráme noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) našla otvorený ametystový sarkofág naplnený hlinou, z ktorej bola v jednom rohu časť odhrabaná. Na východnej stene bola maľba kostlivého rytiera v mithrilovej zbroji na chrbte [Umbraxakara](npc-067-umbraxakar.md). [Gorim](../party.md#gorim) sa domnieval, že by mohlo ísť o Vanrakov sarkofág a upírske odpočívadlo; totožnosť hrobky ani jej používateľ nie sú potvrdené. V ďalšej sieni družina našla šesť identických drevených sôch, ktoré podľa mithrilovej košele a rukoväti [Sintilmornu](../party.md#magické-predmety-získané-v-hlbine-a-podhorí) identifikovala ako Vanraka. Ich pôvodné umiestnenie ani dôvod, prečo sú identické, nie sú známe.
 
 ## Priebeh
 
 - **Približne pred 300 rokmi (presný dátum neznámy):** Podľa [Uriamovho](npc-003-uriam.md) rozprávania Vanrak opakovane útočil na [Hlbinu](../../04-world/hlbina.md), pričom pri jednom útoku zničil chrám [Selune](../../04-world/lore.md#selune). Neskôr útoky ustali a jeho osud zostal neznámy. (005)
 - **[Marpenoth 3rd, 1499 DR](../../05-timeline/dates/1499-marpenoth-03.md):** [Alathene](npc-012-alathene-mesacny-svit.md) sa domnievala, že Vanrak je [Sharinho](../../04-world/lore.md#shar) avatara, [Rytierom noci](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md). Ide o jej presvedčenie, nie potvrdenú totožnosť. (060)
-- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Družina zažila víziu bojovníka v mithrilovej zbroji, ktorého Gorim považoval za možného Vanraka. Totožnosť postavy ani povaha vízie nie sú potvrdené. (092)
-- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Družina zažila ďalšiu víziu muža, ktorého Gorim považoval za možného Vanraka. Muž spomenul [Čierne džungle](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md) a meno [Iskrivec](npc-067-umbraxakar.md); význam týchto slov zostal nejasný. Zajatý kultista [Shar](../../04-world/lore.md#shar) tvrdil, že Vanrak je už dávno mŕtvy, ale nepoznal príčinu jeho smrti. (093)
+- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Družina zažila víziu bojovníka v mithrilovej zbroji, ktorého [Gorim](../party.md#gorim) považoval za možného Vanraka. Totožnosť postavy ani povaha vízie nie sú potvrdené. (092)
+- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Družina zažila ďalšiu víziu muža, ktorého [Gorim](../party.md#gorim) považoval za možného Vanraka. Muž spomenul [Čierne džungle](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md) a meno [Iskrivec](npc-067-umbraxakar.md); význam týchto slov zostal nejasný. Zajatý kultista [Shar](../../04-world/lore.md#shar) tvrdil, že Vanrak je už dávno mŕtvy, ale nepoznal príčinu jeho smrti. (093)
 - **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** [Keresta Delvingstone](npc-066-keresta-delvingstone.md) tvrdila, že Vanrak spáchal samovraždu vlastným [Slnečným mečom](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md). Podľa nej ho k tomu dohnal smútok za otcom a pochybnosti o jeho minulých rozhodnutiach. Jej tvrdenie nie je nezávisle overené. (094)
-- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Družina porazila tieňového draka [Umbraxakara](npc-067-umbraxakar.md), ktorý sa po smrti ukázal ako bronzový drak [Iskrivec](npc-067-umbraxakar.md). Gorim ho považoval za Vanrakovho verného druha a najlepšieho priateľa; samotný Vanrakov osud tým nebol objasnený. (096)
+- **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Družina porazila tieňového draka [Umbraxakara](npc-067-umbraxakar.md), ktorý sa po smrti ukázal ako bronzový drak [Iskrivec](npc-067-umbraxakar.md). [Gorim](../party.md#gorim) ho považoval za Vanrakovho verného druha a najlepšieho priateľa; samotný Vanrakov osud tým nebol objasnený. (096)
 
 ## Vzťahy
 
