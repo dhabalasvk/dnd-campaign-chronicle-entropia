@@ -19,8 +19,6 @@ Po boji s Patrinou zostala v Silovej klietke. Družina ju neskôr našla stále 
 - **Tvrdenie Keptola:** Arasta má dúpä v najväčšom chráme Lolth a v posledných stáročiach ho opúšťa len zriedkakedy. Keptolo sa domnieval, že nové vedenie Hlbiny ju chce zneužiť, nie zabiť. Družina tieto informácie nezávisle neoverila.
 - Nemagické šípy a šípky jej podľa Gorimovho pozorovania nedokázali ublížiť; Gorim usúdil, že je voči nemagickým zraneniam imúnna, no jej skutočné odolnosti neboli overené.
 - Podľa jej vysvetlenia to, čo družina považovala za kokón, je v skutočnosti trhlina vedúca do priestoru medzi svetmi, kde sa nachádza armáda Entropie. Arasta uviedla, že trhlina vznikla dávno počas jej zúrivého besnenia. Ide o jej vlastné vysvetlenie; družina pôvod ani cieľ trhliny nezávisle neoverila.
-- Na konci sedenia nebolo známe, či a ako sa z klietky dostane.
-- **Neznáme:** Nie je známe, či Keptolovo rozprávanie presne opisuje Arastinu minulosť ani pôvod pavúkoidov.
 - Arasta bojovala s gardistami; družina počula Šedé ruky hovoriť o tom, že sa čoskoro unaví. Boj sa na konci sedenia ešte nezačal.
 
 ## Priebeh

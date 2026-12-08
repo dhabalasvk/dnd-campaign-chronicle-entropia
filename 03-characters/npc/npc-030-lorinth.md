@@ -26,19 +26,17 @@ Vodca Shadar-kai pracujúcich v Hlbine.
 - O totožnosti svojho zadávateľa odmietol hovoriť.
 - Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k Illithidovmu brlohu. Požiadal ju, aby o ich stretnutí nikomu nehovorila.
 - Družina pomohla Lorinthovi v boji proti dvom slaadom a polorkovi, ktorí ho prenasledovali.
-- V Marpenoth 3rd, 1499 DR uviedol, že Rytier temnoty je vyvoleným bojovníkom a avatarom Shar. Jeho skutočné presvedčenie a ďalšie kroky nie sú známe. (060)
-- **Marpenoth 3rd, 1499 DR:** Pokúsil sa presvedčiť družinu, aby sa neplietla do konfliktu s Alathene. (060)
+- Uviedol, že Rytier temnoty je vyvoleným bojovníkom a avatarom Shar. Jeho skutočné presvedčenie a ďalšie kroky nie sú známe. (060)
 
 ## Priebeh
 
 - **Eleint 24th, 1499 DR:** Družina sa s Lorinthom stretla v stokách po boji s jeho prenasledovateľmi. Lorinth jej poskytol informácie o Agralakovi a tajomnom zadávateľovi a eskortoval ju k tajnému východu na povrch. (018)
-- **Marpenoth 3rd, 1499 DR:** Objavil sa medzi shadar-kai uctievačmi Shar v laboratóriu Alathene, nariadil zničenie laboratória a po rozhovore s družinou odišiel s prísľubom preveriť hrozbu Entropie. (060)
+- **Marpenoth 3rd, 1499 DR:** Objavil sa medzi shadar-kai uctievačmi Shar v laboratóriu Alathene a pokúsil sa presvedčiť družinu, aby sa neplietla do konfliktu s Alathene. Nariadil zničenie laboratória a po rozhovore s družinou odišiel s prísľubom preveriť hrozbu Entropie. (060)
 - **Marpenoth 7th, 1499 DR:** Podľa Elminstera sa Lorinth a jeho Shadar-kai stiahli a prestali pomáhať vedeniu Hlbiny. Ich miesto pobytu nie je známe. (106)
 
 ## Vzťahy
 
 - **Agralak:** Lorinth ho označil za pána slaadov a nepriateľa, proti ktorému má bojovať.
-- Ich mená ani ďalšie okolnosti nie sú známe.
 
 ## Postoj k družine
 

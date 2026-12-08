@@ -16,7 +16,7 @@ Po výsluchu v Zóne pravdy priznala dlhodobú spoluprácu s Corylusom Thannom a
 ## Čo vieme
 
 - Po konfrontácii priznala, že sa volá Astris Všetečná a chce o družine písať do novín.
-- Ide o jej podozrenie; zápis neuvádza, že by predložila dôkazy.
+- Bez dôkazov nás podozrievala z toho, že sme zodpovední za teleportačnú krízu.
 - Astris sa zaviazala pomáhať so získavaním informácií, keď bude vedieť.
 - V sedení 049 sa s družinou opäť stretla pri soche Corellona Larethiana na Seldarinskom námestí. Čakala tam s dvoma spoločníkmi; podľa jej slov neboli nepriateľskými agentmi. Uviedla, že sa s družinou spojí ona alebo Zlodejský cech; ďalší kontakt zatiaľ nie je potvrdený.
 - Podľa jej výpovede ju Thann požiadal, aby vyhľadala družinu a získala si jej dôveru. Uviedla tiež, že Thannovi ľudia na ňu zaútočili a zabili jej strážcov, aby posilnili dojem, že je na strane družiny; dôvod útoku nepoznala s istotou. Astris poprela účasť na predchádzajúcom útoku, pri ktorom bola unesená Vajra. Jej výpoveď o Thannových motívoch a o útoku na ňu nie je nezávisle potvrdená. (064)

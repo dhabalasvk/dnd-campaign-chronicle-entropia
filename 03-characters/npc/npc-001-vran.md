@@ -30,7 +30,6 @@ Po návrate zo steny temnoty mal bledú tvár a úplne čierne oči. Podľa vlas
 - V sedení 089 tvrdil, že Shar ho po záchrane v ríši Entropie požiadala, aby vstúpil do Chrámu noci a „vyčistil ho od skazenosti“. Uviedol, že pri porušení ochrán Jantárového chrámu Mordenkainen hľadal materiály na stabilizáciu orbu a Vran podozrieval Patrinu zo zodpovednosti za zlyhanie ochrán. Od rozdelenia Mordenkainena nevidel. Ide o Vranove tvrdenia, nie o nezávisle potvrdené skutočnosti.
 - V sedení 089 ponúkol pomoc pri Kaltenovom rituáli; jeho plán spočíval v tom, že by Keptola v prípade potreby fyzicky napadol. Alathene s jeho účasťou nesúhlasila pre obavu, že by Shar mohla prostredníctvom Vrana rituál sabotovať. Vran sa obradu nezúčastnil.
 - Tvrdil, že musí zničiť Kerestinu odpadlícku činnosť a že za chrámovými bránami sa nachádza moc, ktorá definitívne zničí Entropiu. Kategoricky poprel, že by bol Rytierom noci, no jeho správanie a Kaltenovo Vnímanie božstva viedli družinu k obave, že ho Shar môže použiť ako nádobu pre svojho avatara. Ide o obavy a interpretácie družiny, nie potvrdenú identitu alebo zámer Shar. (095)
-- Pri poslednom pozorovaní bol stále v klietke. (095)
 - V sedení 098 vstúpil s družinou cez zrkadlový portál do záhrady. Počas noci nezaspal; ráno mal bolesti brucha napriek tomu, že nejedol ani nepil.
 - Spočiatku prejavil nezáujem, no po rozhovore o vlastnej identite a odmietnutí predstavy, že je iba prázdnou nádobou pre Shar, sa k úlohe postavil s odhodlaním. (106)
 

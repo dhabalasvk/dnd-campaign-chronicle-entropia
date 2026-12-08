@@ -13,7 +13,7 @@ Agralakovo telo sa po porážke rozpadlo a zostali po ňom iba hábit a kniha. E
 
 ## Opis
 
-Ďalší opis nie je známy.
+Prastarý bledý Illithid. Gorim pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov.
 
 ## Čo vieme
 
@@ -37,11 +37,10 @@ Agralakovo telo sa po porážke rozpadlo a zostali po ňom iba hábit a kniha. E
 ## Vzťahy
 
 - **Lorinth:** Označil Agralaka za pána slaadov a cieľ boja, ktorým ho poveril jeho tajomný zadávateľ.
-- **Prastarý bledý Illithid videný Gorimom:** Gorim pomocou Trebbeho oka zazrel prastarého bledého Illithida s ťažkou knihou a usúdil, že môže byť zodpovedný za premeny väzňov.
 
 ## Postoj k družine
 
-**Neznámy** – Družina sa s Agralakom nestretla a zápis neobsahuje informáciu o jeho postoji.
+**Nepriateľský** – Pokúsil sa rozvrátiť vedenie Hlbiny a bojoval s družinou.
 
 ## Otvorené otázky
 

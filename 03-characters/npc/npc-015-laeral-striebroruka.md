@@ -40,7 +40,7 @@ Tri desaťročia viedla vlastnú družinu dobrodruhov, ale nakoniec padla do os�
 - **Marpenoth 5th, 1499 DR:** Družina ju našla v Hlbinskom paláci v stave vážneho fyzického a psychického vyčerpania. Pomohla jej vymaniť sa z mentálneho väzenia; Laeral následne uviedla, že ju doň vlákal a jej myseľ otrávil Agralak. Rozhodla sa opäť čeliť hrozbám pre Hlbinu. (084)
 - **Marpenoth 5th, 1499 DR:** Elminster a Laeral plánovali verejné zhromaždenie na Kolbišti triumfu a následnú poradu predstaviteľov mestských mocenských skupín. Elminster chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. (085)
 - **Marpenoth 5th, 1499 DR:** Zúčastnila sa súkromného rozhovoru s družinou a večernej porady o obrane Hlbiny. Spolu s Elminsterom a Vajrou vyjadrila podporu družinou navrhnutému postupu pri riešení Kaltenovho stavu. (088)
-- Marpenoth 6th, 1499 DR: Odovzdala členom družiny okrem Vrana Odznaky hliadky Hlbiny a udelila im hodnosť kapitánov Hlbinskej stráže a garde. (090)
+- **Marpenoth 6th, 1499 DR:** Odovzdala členom družiny okrem Vrana Odznaky hliadky Hlbiny a udelila im hodnosť kapitánov Hlbinskej stráže a garde. (090)
 - **Marpenoth 7th, 1499 DR:** Zúčastnila sa porady velenia Hlbiny, na ktorej družina predstavila Halasterov plán. Rada s ním po diskusii súhlasila a povolila kontaktovať Tashu a Zariel. (106)
 
 ## Vzťahy

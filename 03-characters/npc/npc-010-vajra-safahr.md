@@ -34,10 +34,9 @@ Od tohto okamihu je oficiálnym Čiernym prútom, aj keď jej nízky vek (36 rok
 - Dvere výsluchovej miestnosti sa na jej príkaz neotvorili; Vajre sa napokon podarilo otvoriť cestu iným spôsobom. Po úniku bola otrasená. (019)
 - Vajra si v sedení 057 spomenula na starý Chrám noci zasvätený Selune, ktorý mal stáť v tejto časti mesta a podľa jej spomienky ho vypálil Vanrak.
 - Na pečati nebol zvláštny symbol. Tristan na liste zachytil slabú vôňu Vajrinho parfumu. Autorstvo listu ani totožnosť ženy nie sú potvrdené. (061)
-- **Marpenoth 3rd, 1499 DR:** Družina dostala list podpísaný Vajriným menom s pozvaním na stretnutie U Trollej lebky o jednej v noci. List doručil chlapec, ktorý ho mal od neznámej ženy; Tristan na ňom zachytil slabú vôňu Vajrinho parfumu. (061)
 - Na rokovaní U Trollej lebky predstavila prítomných a zdôraznila prínos družiny pre spoločnú vec. Opätovne navrhla využiť Kráčajúce sochy a prevziať kontrolu nad Čiernoprútovou vežou a lojálnymi Šedými rukami. Navrhla tiež možnosť otvoriť magické väzenie vo veži ako diverziu; družina tento návrh odmietla pre riziko, ktoré by predstavovali väzni. (063)
-- V následnom boji bola zasiahnutá strelou z ručnej kuše a upadla do bezvedomia. (087)
-- Stabilizovať jeho moc na dlhšie než niekoľko sekúnd sa im zatiaľ nedarilo. (106)
+- V boji na KOlbišti triumfu bola zasiahnutá strelou z ručnej kuše a upadla do bezvedomia. (087)
+- Stabilizovať moc Mythalu na dlhšie než niekoľko sekúnd sa im zatiaľ nedarilo. (106)
 
 ## Priebeh
 

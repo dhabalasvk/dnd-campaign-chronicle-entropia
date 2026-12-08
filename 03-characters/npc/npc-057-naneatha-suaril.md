@@ -23,7 +23,6 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne.
 - Výsledok nie je známy.
 - Naneatha uviedla, že chrám môže družine poskytnúť ochranné lektvary a pokúsi sa nájsť to, čo bude môcť. Zvitky kúziel chrám nevyrába.
 - Družina ju požiadala, aby medzi obyvateľmi zlepšovala mienku o nej.
-- **Marpenoth 3rd, 1499 DR:** Prijala družinu v Dome mesiaca, overila Žezlo štyroch mesiacov na oltári a ponúkla družine neobmedzenú pomoc. (061)
 - Bola prekvapená, že Kalten ešte žije; liečbu ani odstránenie parazitov zápis nepotvrdzuje. (085)
 - Ide o Naneathin výklad udalostí, nie o nezávisle potvrdenú vôľu Keptola. Ako ďalšiu možnosť uviedla Božskú intervenciu, mocný rituál konkláve kňazov, ktorý však môže mať vážne následky, ak by odporoval vôli božstva. (086)
 

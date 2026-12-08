@@ -43,7 +43,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | [Haruman](npc/npc-042-haruman.md) | npc-042 | Hádes |
 | [Hendrik](npc/npc-041-hendrik.md) | npc-041 | Hádes |
 | [Illina Draslen](npc/npc-029-illina-draslen.md) | npc-029 | Služobníci Entropie |
-| [Kansaldi Ohnivé oko](npc/npc-032-billeas.md) | npc-032 | Obyvatelia a spojenci v Hlbine |
+| [Kansaldi Ohnivé oko](npc/npc-032-kansaldi.md) | npc-032 | Obyvatelia a spojenci v Hlbine |
 | [Kara](npc/npc-061-kara.md) | npc-061 | Minoritné postavy |
 | [Kasvin Čiernoruký](npc/npc-021-kasvin-ciernoruky.md) | npc-021 | Obyvatelia a spojenci v Hlbine |
 | [Kelan](npc/npc-063-kelan.md) | npc-063 | Minoritné postavy |
@@ -122,7 +122,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | npc-004 | [Beatry](npc/npc-004-beatry.md) | important | mŕtva | Bojovníčka z veže, premenená; zomrela v hrade |
 | npc-009 | [Dell Draslen](npc/npc-009-dell-draslen.md) | minor | neznámy | Syn Deliusa Draslena a Illiny Draslen |
 | npc-026 | [Draven](npc/npc-026-draven.md) | minor | živý | Alchymista, Bronwynin priateľ |
-| npc-032 | [Kansaldi Ohnivé oko](npc/npc-032-billeas.md) | minor | živý | Člen Šedých rúk, bojoval po boku družiny |
+| npc-032 | [Kansaldi Ohnivé oko](npc/npc-032-kansaldi.md) | minor | živý | Člen Šedých rúk, bojoval po boku družiny |
 | npc-021 | [Kasvin Čiernoruký](npc/npc-021-kasvin-ciernoruky.md) | minor | mŕtvy | Majiteľ Tajuplných tajomstiev, zavraždený gnóm |
 | npc-028 | [Kraken](npc/npc-028-kraken.md) | minor | neznámy | Príšera zo stôk |
 | npc-030 | [Lorinth](npc/npc-030-lorinth.md) | important | neznámy | Shadar-kai, uctievač Shar |

@@ -35,7 +35,7 @@
 
   <sub>Zdroj: [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)</sub>
 
-- Družina odrazila útok Scumov a chápadlovitých bytostí, ktoré vychádzali zo studne v starej drowskej strážnici; časť Scumov zahynula a ďalší unikli do studne. Zajatého albína neskôr identifikovala ako **Kansaldiho Ohnivé oko**, ktorého už stretla pri zatýkaní v sedení 018 pod menom **Billeas**. Studňu zatarasila; Aboletha priamo nevidela. Počas boja **Tristanova** Kavanova kopija absorbovala životnú energiu jedného porazeného Scuma.
+- Družina odrazila útok Scumov a chápadlovitých bytostí, ktoré vychádzali zo studne v starej drowskej strážnici; časť Scumov zahynula a ďalší unikli do studne. Zajatého albína neskôr identifikovala ako **Kansaldiho Ohnivé oko**, ktorého už stretla pri zatýkaní v sedení 018. Studňu zatarasila; Aboletha priamo nevidela. Počas boja **Tristanova** Kavanova kopija absorbovala životnú energiu jedného porazeného Scuma.
 - **Kansaldi** po prebudení poďakoval družine za vyslobodenie spod vplyvu Aboletha a v Zóne pravdy opísal prieskumnú výpravu Šedých rúk. Tvrdil, že jeho skupina hľadala neznáme pavúčie tvory a narazila na hniezdo Kruthikov; uviedol tiež, že jeho dvaja druhovia zostali v neďalekom chráme s obrazcom hríbu na dverách. Podľa **Kansaldiho** vstúpila jeho skupina do tunelov z kobiek pod Hlbinským hradom a rozkaz na prieskum mal vydať **Elminster**. Tieto informácie sú jeho výpoveďou a neboli nezávisle overené.
 
   <sub>Zdroj: [Sedenie 070 – Boj s Abolethovými otrokmi](../../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>

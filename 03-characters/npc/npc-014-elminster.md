@@ -25,8 +25,6 @@ Momentálne zastáva rolu Ochrancu Hlbiny, titul náležiaci veliteľovi Mestske
 
 - Gorim mu predložil prepis slov veliteľky prepadovej jednotky, ktorá družinu napadla pri pokuse o teleportáciu k Bráne dvoch bratov.
 - Eleint 23rd, 1499 DR družine povedal, že teleportácia sa už zdá byť úplne nemožná, s [Mordenkainenom](npc-071-mordenkainen.md) sa mu nedarí spojiť a na mieste Jantárového chrámu sa nachádza veľká čierna sféra.
-- Podľa neho nikdy neprebývala na Faerûne a v súčasnosti sa má zdržiavať v Háde, kde sa venuje démonológii. V minulosti mala kontakty s Uriasom; okolnosti ich rozchodu nie sú známe.
-- Družina usúdila, že by sa s ňou mohla spojiť pomocou Kubickej brány z Halagaru.
 - Gorim si všimol jeho familiárny vzťah s Vajrou a špekuloval, či sú priatelia alebo milenci. Povaha ich vzťahu nie je potvrdená.
 - Podľa informácií, ktoré mala k dispozícii, ho v kobkách vypočúva lich alebo už môže byť mŕtvy. Ide o protichodné sprostredkované informácie; jeho osud nebol vtedy potvrdený. (055)
 - Podľa Elminstera ho Agralak v minulosti premohol až vďaka lsti a mocnému spojencovi Laeral Striebrorukej. (082)
@@ -40,15 +38,14 @@ Momentálne zastáva rolu Ochrancu Hlbiny, titul náležiaci veliteľovi Mestske
 
 - **Eleint 20th, 1499 DR:** Stretol sa s družinou u Vajry Safahr. Vypočul si informácie o entitách z Barovie a Gorimov prepis neznámeho jazyka. Neskôr sa s Gorimom vybral do Zdroja znalostí. (006)
 - **Eleint 23rd, 1499 DR:** Družine sprostredkoval informácie o teleportačnej kríze, čiernej sfére na mieste Jantárového chrámu a svojom neúspešnom pokuse spojiť sa s Mordenkainenom. Pri porovnaní textu na démonovej schránke s *Demonomiconom* súhlasil s Tristanovým záverom o rovnakom rukopise. Tashu/Iggwilv označil za autorku knihy a osobu, ktorá démona spútala; podporil zámer družiny vyhľadať ju. (011)
-- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminsterovo miesto pobytu nie je známe. (048)
-- **Marpenoth 2nd, 1499 DR:** Bronwyn uviedla, že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. (049)
+- **Marpenoth 2nd, 1499 DR:** Bronwyn informovala družinu, že Elminsterovo miesto pobytu nie je známe (048) a že Elminstera už dlhšie nikto nevidel a predpokladá sa, že rieši problém na východe. (049)
 - **Marpenoth 2nd, 1499 DR:** Vajra uviedla, že Elminstera pozvali do Hlbinského paláca a odvtedy ho nikto nevidel. Sprostredkovala protichodné správy o jeho možnom vypočúvaní lichom alebo smrti. (055)
 - **Marpenoth 5th, 1499 DR:** Tristan pri prieskume najvyššieho podlažia veže uvidel Elminstera v magickej kopule spolu s Agralakom. Podľa jeho hlásenia Agralak nad Elminsterom vykonával neznámy temný rituál; kopula čerpala energiu z naružovelého prášku. (081)
 - **Marpenoth 5th, 1499 DR:** Družina zničila bariéru a oslobodila Elminstera. Po prebudení sa s Kaltenovou pomocou postavil a poskytol družine informácie o Agralakovi, Chronepsisovi a Agaironovom Mythale. (082)
 - **Marpenoth 5th, 1499 DR:** Po odpočinku v Hlbinskom paláci sa mu podarilo privolať svoju fajku a poslal Dragomirovi správu so žiadosťou, aby vyslal čo najviac vojakov na zabezpečenie hradu. S Laeral a družinou diskutoval o možných spojencoch a súhlasil s návrhom opätovne sa pokúsiť kontaktovať [Mordenkainena](npc-071-mordenkainen.md). (084)
 - Elminster plánoval na večer Marpenoth 5th, 1499 DR verejné zhromaždenie na Kolbišti triumfu a po ňom poradu predstaviteľov mestských mocenských skupín. S Laeral chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. Prisľúbil jej vojenskú eskortu a dekrét udeľujúci mu plnú moc; družina tieto dokumenty a sprievod dostala. (085)
 - **Marpenoth 5th, 1499 DR:** Po zhromaždení na Kolbišti triumfu viedol večernú poradu o obrane Hlbiny. Nariadil posilniť stráže v paláci a hrade po správe o prieniku neznámej bytosti do mesta. Koordinoval rokovania s cechmi a chrámami a navrhol získať Halastera na stranu obrancov. Družine odporučil obrátiť sa na Tashu, ak by plán na záchranu Kaltena zlyhal. (088)
-- Marpenoth 6th, 1499 DR: Odovzdal družine zásoby lektvarov a zabezpečil pochodeň s Večným plameňom. Uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. (090)
+- **Marpenoth 6th, 1499 DR:** Odovzdal družine zásoby lektvarov a zabezpečil pochodeň s Večným plameňom. Uviedol, že svoju slabosť pripisuje najmä Agralakovmu mučeniu. (090)
 - **Marpenoth 7th, 1499 DR:** Spolu s Vajrou a Ulkoriou pracoval na Mythale, ktorý mal zapudiť temnotu obklopujúcu Hlbinu; jeho moc sa im zatiaľ nedarilo stabilizovať na dlhšie než niekoľko sekúnd. Uviedol tiež, že majú indície o prípravách za bariérou, ktoré nedokážu preskúmať. (106)
 
 ## Vzťahy

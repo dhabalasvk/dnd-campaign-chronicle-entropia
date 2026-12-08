@@ -24,14 +24,13 @@ Pochádza z prastarého trpasličieho klanu, v súčasnosti žijúcemu na ďalek
 - Podľa vlastných slov mala sliz pod kontrolou a požiadala družinu, aby jej pomohla zničiť ho.
 - Presný rozsah jej právomocí a spôsob vybavenia povolenia nie sú v zápise vysvetlené.
 - Dôvody neuviedla; jej tvrdenie neobjasňuje, kto sa stal novou hlavou Bdelého rádu.
-- **Eleint 22nd, 1499 DR:** Družina ju navštívila na základe odporúčacieho listu od Bronwyn. Po spoločnom zvládnutí jej experimentu sa s Gorimom rozprávala a zistili, že sú vzdialení príbuzní.
 - Ulkoria prisľúbila, že Bronwyn osobne vyhľadá a bude od nej žiadať vysvetlenie jej paktovania s diablami. Vyhľadanie ani konfrontácia zatiaľ nie sú potvrdené. (063)
 - Nie je potvrdené, či správu odoslal alebo či Ulkoria prišla. (085)
 
 ## Priebeh
 
 - **Eleint 20th, 1499 DR:** Bronwyn povedala Kaltenovi a Tristanovi, že Ulkoria je jej dobrou známou a šéfkou Bdelého rádu magikov a strážcov. (006)
-- **Eleint 22nd, 1499 DR:** Prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí Gorim získal povolenie na používanie mágie v Hlbine. (008)
+- **Eleint 22nd, 1499 DR:** Na základe odporúčacieho listu od Bronwyn prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí Gorim získal povolenie na používanie mágie v Hlbine. Následne počas rozhovoru s Gorimm zistili, že sú vzdialení príbuzní. (008)
 - **Marpenoth 2nd, 1499 DR:** Bronwyn družine oznámila, že Patrina Velikovna prevzala titul Čierneho prúta. Postavenie Ulkorie nebolo týmto vyjadrením zmenené ani potvrdené. (049)
 - **Marpenoth 3rd, 1499 DR:** Na rokovaní U Trollej lebky uviedla, že mnohí mágovia sú proti svojej vôli nútení pracovať pre Thannov režim a že by jej na zavolanie poskytli magickú podporu. Podľa jej vysvetlenia by mágovia nedokázali účinne zaútočiť na Hlbinský hrad pre jeho antimagické hradby. (063)
 - **Marpenoth 5th, 1499 DR:** Durnan uviedol, že je s ňou v kontakte a môže jej poslať správu s pozvaním do paláca po zotmení. (085)
