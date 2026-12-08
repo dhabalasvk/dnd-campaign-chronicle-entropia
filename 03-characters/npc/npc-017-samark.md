@@ -10,21 +10,21 @@
 
 ## Súhrn
 
-Zahynul počas povstania v Hlbine, podľa rozprávania Vajry Safahr.
+Zahynul počas povstania v [Hlbine](../../04-world/hlbina.md), podľa rozprávania [Vajry Safahr](../npc/npc-010-vajra-safahr.md).
 
 ## Opis
 
-Podľa Vajry bol Samark predchádzajúcim Čiernym prútom, učeníkom a milencom Vajry Safahr.
+Podľa [Vajry](../npc/npc-010-vajra-safahr.md) bol Samark predchádzajúcim [Čiernym prútom](../../04-world/hlbina/skupiny.md#úrad-čierneho-prúta), učeníkom a milencom [Vajry Safahr](../npc/npc-010-vajra-safahr.md).
 
 ## Čo vieme
 
 - Zahynul počas pokusu o prevrat vedeného rebelantským mágom, ktorý chcel odobrať vládu lordom a odovzdať ju mágom.
-- V čase povstania bola Vajra jeho učeníčkou a milenkou.
-- Všetky známe informácie pochádzajú z Vajrinho rozprávania.
+- V čase povstania bola [Vajra](../npc/npc-010-vajra-safahr.md) jeho učeníčkou a milenkou.
+- Všetky známe informácie pochádzajú z [Vajrinho](../npc/npc-010-vajra-safahr.md) rozprávania.
 
 ## Priebeh
 
-- **Dátum neznámy:** Zahynul počas povstania v Hlbine. (007)
+- **Dátum neznámy:** Zahynul počas povstania v [Hlbine](../../04-world/hlbina.md). (007)
 
 ## Postoj k družine
 
