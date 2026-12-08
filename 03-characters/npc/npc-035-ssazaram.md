@@ -9,30 +9,30 @@
 
 ## Súhrn
 
-Po udalostiach sedenia 042 má v Hlbine rozdrvenú lebku a zničené telo. Nie je známe, či sa dokáže časom zregenerovať pri svojej filaktérii.
+Po udalostiach sedenia 042 má v [Hlbine](../../04-world/[hlbina](../../04-world/hlbina.md).md) rozdrvenú lebku a zničené telo. Nie je známe, či sa dokáže časom zregenerovať pri svojej filaktérii.
 
 ## Opis
 
-Lich väznený v jednej z ciel neznámej veže v Háde. Pri stretnutí s družinou pôsobil veľmi zdvorilo a priateľsky.
+Lich väznený v jednej z ciel neznámej [veže v Háde](../../04-world/locations.md#maskova-väzenská-veža). Pri stretnutí s družinou pôsobil veľmi zdvorilo a priateľsky.
 
 ## Čo vieme
 
-- Vystupoval preto ako Sorikin vrátane podoby pripomínajúcej licha, ktorú družina videla v sedení 030.
+- Vystupoval preto ako [Sorikin](npc-033-sorikin.md) vrátane podoby pripomínajúcej licha, ktorú družina videla v sedení 030.
 - Ako dôvod svojho konania uviedol, že mu družina pripadá zaujímavá. Ide o jeho vlastné vysvetlenie; jeho skutočné motívy nie sú známe.
-- Družina uvažovala, že by mohol pomôcť s prekladmi z démončiny. Zvažovala aj možnú dohodu týkajúcu sa Drápu Revenancera; k dohode však nedošlo a podľa Gorimovho dojmu Ssazaram o Drápe zrejme nič nevie.
-- Priznal, že sa Ruagovi agresívne rýpal v mysli, aby z neho získal všetko, čo vedel alebo tušil.
-- Tvrdil, že vytvoril Larlocha ako člena svojej armády lichov. Podľa jeho rozprávania sa Larloch po porážke armády oslobodil, prišiel za Maskom, aby od neho získal časť jeho vedomostí a moci, a následne ho zradil. Ssazaram uviedol, že za trest skončil v žalári.
-- Jeho rozprávanie o Larlochovi, Maskovi a vlastnom uväznení je výlučne jeho výpoveďou a nebolo nezávisle overené.
+- Družina uvažovala, že by mohol pomôcť s prekladmi z démončiny. Zvažovala aj možnú dohodu týkajúcu sa [Drápu Revenancera](../../04-world/items.md#[dráp](../../04-world/items.md#dráp-revenancera)-revenancera); k dohode však nedošlo a podľa Gorimovho dojmu Ssazaram o Drápe zrejme nič nevie.
+- Priznal, že sa [Ruagovi](npc-043-[ruago](npc-043-ruago-alendar.md)-alendar.md) agresívne rýpal v mysli, aby z neho získal všetko, čo vedel alebo tušil.
+- Tvrdil, že vytvoril Larlocha ako člena svojej armády lichov. Podľa jeho rozprávania sa Larloch po porážke armády oslobodil, prišiel za [Maskom](../../04-world/lore.md#ostatné-božské-bytosti), aby od neho získal časť jeho vedomostí a moci, a následne ho zradil. Ssazaram uviedol, že za trest skončil v žalári.
+- Jeho rozprávanie o Larlochovi, [Maskovi](../../04-world/lore.md#ostatné-božské-bytosti) a vlastnom uväznení je výlučne jeho výpoveďou a nebolo nezávisle overené.
 - Družina sa pôvodne rozhodla licha neoslobodzovať, no neskôr zmenila názor a vypnutím ochranných mechanizmov mu umožnila opustiť celu.
 
 ## Priebeh
 
-- **Eleint 25th, 1499 DR:** Družina ho oslobodila z cely v neznámej veži v Háde. Ssazaram porozprával svoj príbeh o Larlochovi a Maskovi a ponúkol sa, že sa pridá k družine na ceste k Iggwilv. Družina ponuku odmietla a nechala ho opustiť vežu samostatne. (025)
-- **Eleint 27th, 1499 DR:** Sledoval družinu do osady v Háde, zavraždil Sorikina a prevzal jeho identitu. Družina ho odhalila v hostinci U Brechajúceho démona a súhlasila, že sa k nej pridá pod dohľadom, pod podmienkou, že nechá Svenda na pokoji. (031)
-- **Eleint 27th, 1499 DR:** Počas konfliktu v hostinci U Brechajúceho démona dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula. (034)
-- **Eleint 28th, 1499 DR:** Pri príchode družiny k hostincu U Brechajúceho démona požadoval Dráp Revenancera výmenou za prepustenie Svenda, ktorého podľa vlastných slov uväznil kúzlom. (040)
-- **Eleint 28th, 1499 DR:** Zaparkoval kočiar v stajni hostinca, postaral sa o nočné mory, priznal agresívny zásah do Ruagovej mysle a po zásahu družiny upadol do bezvedomia. (041)
-- **Eleint 28th, 1499 DR:** Družina ho preniesla cez Kubickú bránu do Hlbiny. Gorim mu pred Čiernoprútovou vežou rozdrvil lebku; telo je zničené, možnosť neskoršej regenerácie pri filaktérii zostáva neznáma. (042)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Družina ho oslobodila z cely v neznámej veži v [Háde](../../04-world/lore.md#hádes). Ssazaram porozprával svoj príbeh o Larlochovi a [Maskovi](../../04-world/lore.md#ostatné-božské-bytosti) a ponúkol sa, že sa pridá k družine na ceste k [Iggwilv](npc-025-tasha-iggwylv.md). Družina ponuku odmietla a nechala ho opustiť vežu samostatne. (025)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Sledoval družinu do osady v [Háde](../../04-world/lore.md#hádes), zavraždil [Sorikina](npc-033-[sorikin](npc-033-sorikin.md).md) a prevzal jeho identitu. Družina ho odhalila v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) a súhlasila, že sa k nej pridá pod dohľadom, pod podmienkou, že nechá [Svenda](npc-038-[svend](npc-038-svend-halfdanson.md)-halfdanson.md) na pokoji. (031)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Počas konfliktu v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) dezintegroval jednu z Loup Garou, ktorá tým definitívne zahynula. (034)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Pri príchode družiny k hostincu [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) požadoval [Dráp Revenancera](../../04-world/items.md#[dráp](../../04-world/items.md#dráp-revenancera)-revenancera) výmenou za prepustenie [Svenda](npc-038-[svend](npc-038-svend-halfdanson.md)-halfdanson.md), ktorého podľa vlastných slov uväznil kúzlom. (040)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Zaparkoval kočiar v stajni hostinca, postaral sa o nočné mory, priznal agresívny zásah do Ruagovej mysle a po zásahu družiny upadol do bezvedomia. (041)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Družina ho preniesla cez [Kubickú bránu](../../04-world/items.md#kubická-brána) do Hlbiny. [Gorim](../party.md#gorim) mu pred [Čiernoprútovou vežou](../../04-world/[hlbina](../../04-world/hlbina.md)/miesta.md#čiernoprútova-veža) rozdrvil lebku; telo je zničené, možnosť neskoršej regenerácie pri filaktérii zostáva neznáma. (042)
 
 ## Vzťahy
 
@@ -42,7 +42,7 @@ Lich väznený v jednej z ciel neznámej veže v Háde. Pri stretnutí s družin
 
 ## Postoj k družine
 
-**Nepriateľský** – V sedení 040 držal Svenda ako rukojemníka a hrozil mu nekonečnými mukami, ak mu družina neodovzdá Dráp Revenancera. (040)
+**Nepriateľský** – V sedení 040 držal [Svenda](npc-038-[svend](npc-038-svend-halfdanson.md)-halfdanson.md) ako rukojemníka a hrozil mu nekonečnými mukami, ak mu družina neodovzdá [Dráp Revenancera](../../04-world/items.md#[dráp](../../04-world/items.md#dráp-revenancera)-revenancera). (040)
 
 ## Otvorené otázky
 
