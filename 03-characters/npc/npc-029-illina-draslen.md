@@ -10,28 +10,28 @@
 
 ## Súhrn
 
-Po smrti ju Kalten nechal oživiť zvitkom kúzla oživenia. Podľa informácie od Uriama ju Šedé ruky neskôr odviedli do väzenia v Hlbinskom hrade; družina sa o tom dozvedela sprostredkovane.
+Po smrti ju [Kalten](../party.md#kalten) nechal oživiť zvitkom kúzla oživenia. Podľa informácie od [Uriama](npc-003-uriam.md) ju [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) neskôr odviedli do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad); družina sa o tom dozvedela sprostredkovane.
 
 ## Opis
 
-Manželka Deliusa Draslena. Podľa Gorimovho pozorovania zjavne ovládala čiernu mágiu. Jej ďalšie osobné údaje a vzhľad nie sú opísané.
+Manželka Deliusa Draslena. Podľa [Gorimovho](../party.md#gorim) pozorovania zjavne ovládala čiernu mágiu. Jej ďalšie osobné údaje a vzhľad nie sú opísané.
 
 ## Čo vieme
 
-- V jaskyni v stokách sa nachádzala spolu s ďalším bledým Illithidom a skupinou fanatikov.
+- V jaskyni v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou) sa nachádzala spolu s ďalším bledým [Illithidom](../../04-world/lore.md#illithidi) a skupinou fanatikov.
 - Počas boja použila nekrotické kúzlo, ktoré zasiahlo družinu a zahubilo väzňov v jednej zo zamrežovaných jám.
 - Pri výsluchu odmietla povedať, komu a prečo slúži. Vyhrážala sa družine aj oslobodeným väzňom mocnými spojencami.
 - Illina neposkytla takmer žiadne informácie.
 
 ## Priebeh
 
-- **Eleint 24th, 1499 DR:** Družina ju stretla v jaskyni v stokách. Počas boja zahynula; Kalten ju následne nechal oživiť a vypočul. (017)
-- **Eleint 25th, 1499 DR:** Podľa informácie od Uriama ju Šedé ruky po útoku na Illithidovo hniezdo odviedli do väzenia v Hlbinskom hrade. Družina pri zásahu nebola. (020)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina ju stretla v jaskyni v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou). Počas boja zahynula; [Kalten](../party.md#kalten) ju následne nechal oživiť a vypočul. (017)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Podľa informácie od [Uriama](npc-003-uriam.md) ju [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) po útoku na Illithidovo hniezdo odviedli do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Družina pri zásahu nebola. (020)
 
 ## Vzťahy
 
 - **[Delius Draslen](npc-027-delius-draslen.md):** Jej manžel, hlava cechu sklárov; zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
-- **Cech sklárov:** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
+- **[Cech sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov):** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
 - **[Dell Draslen](npc-009-dell-draslen.md):** jej syn.
 
