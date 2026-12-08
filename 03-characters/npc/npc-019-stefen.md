@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Po rozhovore s družinou v Zívajúcom portáli nie je ďalej spomenutý.
+Po rozhovore s družinou v [Zívajúcom portáli](../../04-world/hlbina/miesta.md#zívajúci-portál) nie je ďalej spomenutý.
 
 ## Opis
 
@@ -17,13 +17,13 @@ Po rozhovore s družinou v Zívajúcom portáli nie je ďalej spomenutý.
 
 ## Čo vieme
 
-- Tvrdil, že poznal mága a zlodeja, ktorí dokázali vypátrať obchod Tajuplné tajomstvá sledovaním magických vĺn a očarovaných ľudí v jeho blízkosti.
+- Tvrdil, že poznal mága a zlodeja, ktorí dokázali vypátrať obchod [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá) sledovaním magických vĺn a očarovaných ľudí v jeho blízkosti.
 - Nie je známe, či má vlastnú skúsenosť s týmto obchodom; jeho informácia bola sprostredkovaná.
-- Družina sa s ním stretla v Zívajúcom portáli Eleint 20th, 1499 DR.
+- Družina sa s ním stretla v [Zívajúcom portáli](../../04-world/hlbina/miesta.md#zívajúci-portál) [Eleint 20th, 1499 DR](../../05-timeline/dates/1499-eleint-20.md).
 
 ## Priebeh
 
-- **Eleint 20th, 1499 DR:** Poskytol družine informáciu o údajnom spôsobe, akým iní vypátrali Tajuplné tajomstvá. (007)
+- **[Eleint 20th, 1499 DR](../../05-timeline/dates/1499-eleint-20.md):** Poskytol družine informáciu o údajnom spôsobe, akým iní vypátrali [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá). (007)
 
 ## Postoj k družine
 
