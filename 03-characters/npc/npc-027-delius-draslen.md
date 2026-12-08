@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Hlava cechu sklárov a otec Della Draslena; posledný známy stav je mŕtvy. (013)
+Hlava [cechu sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov) a otec Della Draslena; posledný známy stav je mŕtvy. (013)
 
 ## Čo vieme
 
