@@ -24,7 +24,7 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 - Kniha *Mágia a kde ju hľadať*, ktorú [Gorimovi](../party.md#gorim) zanechal pravdepodobne [Čiernonoc](npc-047-ciernonoc.md), uvádza, že Tasha vlastní jednu z najlepších magických knižníc na svete a často spolupracovala s [Mordenkainenom](npc-071-mordenkainen.md) v prospech všeobecného blaha. Ide o obsah knihy, nie o nezávisle overené informácie.
 - V sedení 045 sa družina pokúsila urýchliť audienciu. [Čiernonoc](npc-047-ciernonoc.md) zmenil tón po tom, čo družina spomenula dary. Družina sa označila za vyslancov [Mordenkainena](npc-071-mordenkainen.md); išlo o jej vlastné tvrdenie.
 - Kniha Agandaura Malého, ktorú [Gorim](../party.md#gorim) čítal v sedení 046, pripisuje Tashe zámer ukončiť vojnu krvi a opisuje jej záujem o nižšie sféry a démonických princov. Autor zaznamenáva aj jej kritiku kláštorného učenia o vzniku ríš a frustráciu z nepochopenia. Ide o obsah knihy a autorove pozorovania, nie o nezávisle overené fakty o Tashiných motívoch.
-- Iggwilv preskúmala [Kaltenov](../party.md#kalten) meč a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si [Kalten](../party.md#kalten) spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
+- Iggwilv preskúmala [Kaltenov meč](../party.md#asperius-kaltenov-meč) a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si [Kalten](../party.md#kalten) spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
 - V sedení 047 Tasha rozprávala družine svoj výklad vzniku sveta a nižších sfér, pôvodu [Entropie](../../04-world/lore.md#entropia), jej uväznenia a začiatku Vojny krvi. Uviedla, že [Entropia](../../04-world/lore.md#entropia) bola uväznená so štyrmi pobočníkmi; [Gorim](../party.md#gorim) uvažoval, že jedným z nich by mohol byť [Agralak](npc-031-agralak.md).
 - Podľa jej slov sa [Zariel](npc-044-zariel.md) nechce zodpovedať [Entropii](../../04-world/lore.md#entropia), pretože si zvykla vládnuť a nie slúžiť.
 - [Gorim](../party.md#gorim) ju identifikoval ako predmet s vlastnosťami Barly moci; jej schopnosť nútiť duše odpovedať im spôsobuje utrpenie.
@@ -55,7 +55,7 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 ## Otvorené otázky
 
 - Aké sú jej ciele voči [Hlbine](../../04-world/hlbina.md) a [Entropii](../../04-world/lore.md#entropia)?
-- Súvisí [Aštarotina](npc-036-astarot.md) stopa o sídle Masku s ňou?
+- Súvisí [Aštarotina](npc-036-astarot.md) stopa o [sídle Masku](../../04-world/locations.md#maskova-väzenská-veža) s ňou?
 - Aký bol vzťah s [Uriasom](npc-011-urias.md)?
 
   <sub>Zdroj: sedenia 011, 013, 020, 022, 024, 026, 044, 045, 046, 047 (názvy a odkazy: [SESSIONS.md](../../05-timeline/SESSIONS.md))</sub>
