@@ -9,26 +9,26 @@
 
 ## Súhrn
 
-V Marpenoth 5th, 1499 DR uviedol, že mu skonfiškovali všetky elixíry a nemá peniaze na refundáciu. Plášť klamu odovzdal Kaltenovi ako zálohu za dlh; jeho výška nie je uvedená. (085)
+V [Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md) uviedol, že mu skonfiškovali všetky elixíry a nemá peniaze na refundáciu. [Plášť klamu](../party.md#magické-predmety-získané-v-hlbine-a-podhorí) odovzdal [Kaltenovi](../party.md#kalten) ako zálohu za dlh; jeho výška nie je uvedená. (085)
 
 ## Opis
 
-Alchymista a priateľ Bronwyn.
+Alchymista a priateľ [Bronwyn](npc-002-bronwyn.md).
 
 ## Čo vieme
 
-- Podľa Bronwyn by mal byť schopný zaobstarať družine potrebné magické vybavenie a lektvary.
+- Podľa [Bronwyn](npc-002-bronwyn.md) by mal byť schopný zaobstarať družine potrebné magické vybavenie a lektvary.
 - Upozornil družinu, že dodávka môže byť problematická, pretože cech sklárov vykúpil všetok otrušík používaný pri výrobe elixírov.
 
 
 ## Priebeh
 
-- **Eleint 24th, 1499 DR:** Družina sa uňho informovala o magickom vybavení a lektvaroch. Tristan hľadal trpasličí opasok, Kalten prsteň na uchovanie kúziel a Gorim magický štít a prilbu umožňujúcu porozumieť každému jazyku. Družina sa zaujímala aj o ďalšie lektvary. Nie je potvrdené, že niektorý z týchto predmetov alebo lektvarov získala. Družina mu prisľúbila, že sa pokúsi vyriešiť problém s nedostatkom otrušíka.
-- **Marpenoth 5th, 1499 DR:** Družina ho navštívila v obchode. Draven oznámil, že mu skonfiškovali všetky elixíry a nemá peniaze na refundáciu. Plášť klamu odovzdal Kaltenovi ako zálohu; podpísali písomný dokument o dlhu. (085)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina sa uňho informovala o magickom vybavení a lektvaroch. [Tristan](../party.md#tristan) hľadal trpasličí opasok, [Kalten](../party.md#kalten) prsteň na uchovanie kúziel a [Gorim](../party.md#gorim) magický štít a prilbu umožňujúcu porozumieť každému jazyku. Družina sa zaujímala aj o ďalšie lektvary. Nie je potvrdené, že niektorý z týchto predmetov alebo lektvarov získala. Družina mu prisľúbila, že sa pokúsi vyriešiť problém s nedostatkom otrušíka.
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina ho navštívila v obchode. Draven oznámil, že mu skonfiškovali všetky elixíry a nemá peniaze na refundáciu. [Plášť klamu](../party.md#magické-predmety-získané-v-hlbine-a-podhorí) odovzdal [Kaltenovi](../party.md#kalten) ako zálohu; podpísali písomný dokument o dlhu. (085)
 
 ## Vzťahy
 
-- **Bronwyn:** Jej priateľ; Bronwyn odporučila družinu Dravenovi.
+- **[Bronwyn](npc-002-bronwyn.md):** Jej priateľ; [Bronwyn](npc-002-bronwyn.md) odporučila družinu Dravenovi.
 
 ## Postoj k družine
 
