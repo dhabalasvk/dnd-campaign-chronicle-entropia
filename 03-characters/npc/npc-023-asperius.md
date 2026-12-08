@@ -10,11 +10,11 @@
 
 ## Súhrn
 
-Jeho esencia sa usídlila v [Kaltenovom obojručnom meči](../party.md#asperius-kaltenov-meč). Po napití krvi porazeného démona Goristra sa v sedení 047 prebudil ako Asperius; meč zostal v [Kalten](../party.md#kalten)ovom držaní.
+Jeho esencia sa usídlila v [Kaltenovom obojručnom meči](../party.md#asperius-kaltenov-meč). Po napití krvi porazeného démona Goristra sa v sedení 047 prebudil ako Asperius; meč zostal v [Kaltenovom](../party.md#kalten) držaní.
 
 ## Opis
 
-Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke a ktorú [Kasvin Čiernoruký](npc-021-kasvin-ciernoruky.md) vyextrahoval pomocou zariadenia, ktoré vyrobil. Po rozbití flakónika sa presunula najprv do [Tristanovej kopije](../party.md#tristan) a potom do [Kalten](../party.md#kalten)ovho obojručného meča. Po tom, čo [Kalten](../party.md#kalten) vypil krv porazeného démona Goristra, sa esencia prebudila ako Asperius. [Gorim](../party.md#gorim) identifikoval vlastnosti meča ako vlastnosti Svätého pomstiteľa. (047)
+Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke a ktorú [Kasvin Čiernoruký](npc-021-kasvin-ciernoruky.md) vyextrahoval pomocou zariadenia, ktoré vyrobil. Po rozbití flakónika sa presunula najprv do [Tristanovej kopije](../party.md#tristan) a potom do [Kaltenovho obojručného meča](../party.md#asperius-kaltenov-meč). Po tom, čo [Kalten](../party.md#kalten) vypil krv porazeného démona Goristra, sa esencia prebudila ako Asperius. [Gorim](../party.md#gorim) identifikoval vlastnosti meča ako vlastnosti Svätého pomstiteľa. (047)
 
 ## Čo vieme
 
@@ -27,7 +27,7 @@ Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke 
 
 ## Priebeh
 
-- **[Eleint 23rd, 1499 DR](../../05-timeline/dates/1499-eleint-23.md):** Esencia sa po rozbití flakónika presunula z [Tristanovej kopije](../party.md#tristan) do [Kalten](../party.md#kalten)ovho meča a predstavila sa ako Xanarius. (010)
+- **[Eleint 23rd, 1499 DR](../../05-timeline/dates/1499-eleint-23.md):** Esencia sa po rozbití flakónika presunula z [Tristanovej kopije](../party.md#tristan) do [Kaltenovho meča](../party.md#asperius-kaltenov-meč) a predstavila sa ako Xanarius. (010)
 - **[Marpenoth 1st, 1499 DR](../../05-timeline/dates/1499-marpenoth-01.md):** Po tom, čo [Kalten](../party.md#kalten) vypil krv porazeného Goristra, sa esencia prebudila ako Asperius. (047)
 
 ## Vzťahy

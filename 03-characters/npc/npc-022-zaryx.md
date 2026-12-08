@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-[Gorim](../party.md#gorim)ov familiár. V sedení 091 ho [Gorim](../party.md#gorim) opätovne privolal po tom, čo ho stratil v temnote pasce. Zaryx bol po návrate traumatizovaný, žiadal o prepustenie a [Gorim](../party.md#gorim) mu dovolil sadnúť si na plece. Jeho ďalší stav nie je známy.
+[Gorimov](../party.md#gorim) familiár. V sedení 091 ho [Gorim](../party.md#gorim) opätovne privolal po tom, čo ho stratil v temnote pasce. Zaryx bol po návrate traumatizovaný, žiadal o prepustenie a [Gorim](../party.md#gorim) mu dovolil sadnúť si na plece. Jeho ďalší stav nie je známy.
 
 ## Opis
 
@@ -21,7 +21,7 @@ Quasit a jeden z neporiadnych služobníkov [Kasvina Čiernorukého](npc-021-kas
 - Podľa vlastných slov nič nevidel a takmer nič nepočul. Nevedel uviesť počet útočníkov ani opísať ich oblečenie.
 - Počul, že [útočníci niečo konkrétne hľadali](../../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md), ale Kasvin im nič nepovedal.
 - Družinu zaviedol k železnej [Balorovej lebke](../../04-world/items.md#balorova-lebka-železná-lebka), ktorú útočníci hľadali.
-- Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. [Gorim](../party.md#gorim) z toho usúdil, že existencia obchodu mohla byť viazaná na [Kasvinov život](npc-021-kasvin-ciernoruky.md); ide o [Gorim](../party.md#gorim)ovu domnienku.
+- Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. [Gorim](../party.md#gorim) z toho usúdil, že existencia obchodu mohla byť viazaná na [Kasvinov život](npc-021-kasvin-ciernoruky.md); ide o [Gorimovu](../party.md#gorim) domnienku.
 - [Gorim](../party.md#gorim) sa s ním v sedení 020 dohodol, že sa za zlaťák stane jeho familiárom. Družina očakávala, že Zaryx bude užitočným prekladateľom pri komunikácii s démonmi.
 - V sedení 021 [Gorim](../party.md#gorim) začal Zaryxa povolávať späť, aby družine pomáhal s prekladom. Zápis nepotvrdzuje, či sa Zaryx vrátil.
 - Keď sa Zaryx dozvedel, že sa nachádza v [Tashinej citadele](../../04-world/locations.md#tashina-citadela) v [Háde](../../04-world/lore.md#hádes), výrazne sa vystrašil a [Gorim](../party.md#gorim) ho odvolal. Dôvod jeho reakcie nie je známy.
