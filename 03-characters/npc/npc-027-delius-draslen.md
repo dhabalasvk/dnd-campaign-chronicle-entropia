@@ -17,7 +17,7 @@ Hlava cechu sklárov a otec Della Draslena; posledný známy stav je mŕtvy. (01
 
 ## Priebeh
 
-- **Eleint 24th, 1499 DR:** Hostil družinu na večeri vo svojom dome. Počas večere dal družinu spútať a zaútočil na ňu spolu so služobníkmi. Vyhlásil, že sa už nebude pliesť jeho panej do cesty. Kalten ho počas následného boja zabil. (013)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Hostil družinu na večeri vo svojom dome. Počas večere dal družinu spútať a zaútočil na ňu spolu so služobníkmi. Vyhlásil, že sa už nebude pliesť jeho panej do cesty. [Kalten](../party.md#kalten) ho počas následného boja zabil. (013)
 
 ## Vzťahy
 
