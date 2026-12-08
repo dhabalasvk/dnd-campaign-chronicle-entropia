@@ -14,7 +14,7 @@ Po smrti ju [Kalten](../party.md#kalten) nechal oživiť zvitkom kúzla oživeni
 
 ## Opis
 
-Manželka Deliusa Draslena. Podľa [Gorimovho](../party.md#gorim) pozorovania zjavne ovládala čiernu mágiu. Jej ďalšie osobné údaje a vzhľad nie sú opísané.
+Manželka [Deliusa Draslena](npc-027-delius-draslen.md). Podľa [Gorimovho](../party.md#gorim) pozorovania zjavne ovládala čiernu mágiu. Jej ďalšie osobné údaje a vzhľad nie sú opísané.
 
 ## Čo vieme
 
