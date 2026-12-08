@@ -18,7 +18,7 @@ Alchymista a priateľ [Bronwyn](npc-002-bronwyn.md).
 ## Čo vieme
 
 - Podľa [Bronwyn](npc-002-bronwyn.md) by mal byť schopný zaobstarať družine potrebné magické vybavenie a lektvary.
-- Upozornil družinu, že dodávka môže byť problematická, pretože cech sklárov vykúpil všetok otrušík používaný pri výrobe elixírov.
+- Upozornil družinu, že dodávka môže byť problematická, pretože [cech sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov) vykúpil všetok otrušík používaný pri výrobe elixírov.
 
 
 ## Priebeh
