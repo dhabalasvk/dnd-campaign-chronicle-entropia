@@ -21,7 +21,7 @@ Je to Marilith: hadovité telo, šesť rúk držiacich meče a chvost, ktorým p
 - Tvrdila, že [Tasha](npc-025-tasha-iggwylv.md) je už pol storočia preč a [veži](../../04-world/locations.md#maskova-väzenská-veža) vládne jej klon, ktorého obyvatelia musia poslúchať ako otroci. Uviedla, že sa jej tento stav nepáči.
 - Po otázke na Aštarota priznala, že je to ona. Tým sa ukázalo, že predtým klamala, keď tvrdila, že nevie, kde sa [Tasha](npc-025-tasha-iggwylv.md) nachádza.
 - Tvrdila, že sídlo je magicky skryté a nevie družinu k nemu nasmerovať.
-- Jej tvrdenia o [Tashinom](npc-025-tasha-iggwylv.md) odchode, klone, Aštarotinej identite a Maskovom sídle nie sú nezávisle potvrdené.
+- Jej tvrdenia o [Tashinom](npc-025-tasha-iggwylv.md) odchode, klone, Aštarotinej identite a [Maskovom](../../04-world/lore.md#ostatné-božské-bytosti) sídle nie sú nezávisle potvrdené.
 - [Gorim](../party.md#gorim) usúdil, že si priviedla démonické posily; toto je jeho záver, nie nezávisle potvrdená skutočnosť.
 - Po jeho smrti a po tom, čo ju [Gorim](../party.md#gorim) zranil kúzlom *Iluzórny drak*, sa vzdala. Družina ju vypočula; následne ju prepustila. Aštarot požiadala družinu, aby sa zbavila [Tashinho](npc-025-tasha-iggwylv.md) klonu, ktorý podľa nej vládne [veži](../../04-world/locations.md#maskova-väzenská-veža).
 
