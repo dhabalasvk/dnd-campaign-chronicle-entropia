@@ -2,9 +2,9 @@
 
 - **ID:** npc-025
 - **Kategória:** major
-- **Skupina:** [Háde](../../04-world/lore.md#hádes)s
+- **Skupina:** Hádes
 - **Stav:** živá
-- **Rola:** Autorka Demonomiconu, pani Hádu
+- **Rola:** Autorka [Demonomiconu](../../04-world/items.md#demonomicon), pani Hádu
 - **Iné mená:** Natasha; Iggwilv
 - **Prvý výskyt:** Sedenie 011 (spomenutá)
 
@@ -24,24 +24,24 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 - Kniha *Mágia a kde ju hľadať*, ktorú Gorimovi zanechal pravdepodobne Čiernonoc, uvádza, že Tasha vlastní jednu z najlepších magických knižníc na svete a často spolupracovala s [Mordenkainenom](npc-071-mordenkainen.md) v prospech všeobecného blaha. Ide o obsah knihy, nie o nezávisle overené informácie.
 - V sedení 045 sa družina pokúsila urýchliť audienciu. Čiernonoc zmenil tón po tom, čo družina spomenula dary. Družina sa označila za vyslancov Mordenkainena; išlo o jej vlastné tvrdenie.
 - Kniha Agandaura Malého, ktorú Gorim čítal v sedení 046, pripisuje Tashe zámer ukončiť vojnu krvi a opisuje jej záujem o nižšie sféry a démonických princov. Autor zaznamenáva aj jej kritiku kláštorného učenia o vzniku ríš a frustráciu z nepochopenia. Ide o obsah knihy a autorove pozorovania, nie o nezávisle overené fakty o Tashiných motívoch.
-- Iggwilv preskúmala [Kaltenov meč](../party.md#asperius-kaltenov-meč) a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si Kalten spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
+- Iggwilv preskúmala [Kaltenov meč](../party.md#asperius-kaltenov-meč) a uviedla, že má veľký potenciál, ktorý by sa mohol odomknúť, ak si [Kalten](../party.md#kalten) spomenie, kým v skutočnosti je. Ako možný spôsob uviedla napitie sa krvi vysokého démona porazeného v skutočnom súboji.
 - V sedení 047 Tasha rozprávala družine svoj výklad vzniku sveta a nižších sfér, pôvodu Entropie, jej uväznenia a začiatku Vojny krvi. Uviedla, že Entropia bola uväznená so štyrmi pobočníkmi; Gorim uvažoval, že jedným z nich by mohol byť [Agralak](npc-031-agralak.md).
 - Podľa jej slov sa [Zariel](npc-044-zariel.md) nechce zodpovedať Entropii, pretože si zvykla vládnuť a nie slúžiť.
 - Gorim ju identifikoval ako predmet s vlastnosťami Barly moci; jej schopnosť nútiť duše odpovedať im spôsobuje utrpenie.
-- Predtým sa ju pokúšala vyhľadať a dostať sa k nej cez [Kubickú bránu](../../04-world/items.md#kubická-brána); predchádzajúce udalosti a neúspešné pokusy o stretnutie sú zachytené v časovej osi. Eleint 24th, 1499 DR sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; [Vajra](npc-010-vajra-safahr.md) súhlasila, že jej na cestu poskytne Kubickú bránu. (013)
-- Eleint 25th, 1499 DR Gorim pomocou Kubickej brány otvoril portál do Hádu, ktorý mal viesť priamo k Iggwilv. (020, 022, 026)
+- Predtým sa ju pokúšala vyhľadať a dostať sa k nej cez [Kubickú bránu](../../04-world/items.md#kubická-brána); predchádzajúce udalosti a neúspešné pokusy o stretnutie sú zachytené v časovej osi. [Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md) sa družina rozhodla vyhľadať ju a požiadať o pomoc proti Uriasovi; [Vajra](npc-010-vajra-safahr.md) súhlasila, že jej na cestu poskytne Kubickú bránu. (013)
+- [Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md) Gorim pomocou Kubickej brány otvoril portál do Hádu, ktorý mal viesť priamo k Iggwilv. (020, 022, 026)
 
 ## Priebeh
 
-- **Eleint 23rd, 1499 DR:** Elminster družine sprostredkoval informácie o Tashinom autorstve *Demonomiconu*, jej úlohe pri spútaní démona a možnom pobyte v Háde. Družina sa rozhodla zvážiť jej vyhľadanie. (011)
-- **Eleint 24th, 1499 DR:** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Uriam](npc-003-uriam.md) nevedel nič konkrétne o spojení svojho otca s Iggwilv, hoci ho táto možnosť neprekvapila. (013)
-- **Eleint 25th, 1499 DR:** Družina použila Kubickú bránu a prešla portálom do Hádu, ktorý mal viesť priamo k Iggwilv. Po prechode sa ocitla v cele; k stretnutiu s ňou zatiaľ nedošlo. (020)
-- **Eleint 25th, 1499 DR:** Sorikin počas Zóny pravdy priznal, že svoj skorší príbeh o pokuse zabiť Tashu a o jej očarení vymyslel. Uviedol, že bol inkubom v Tashiných službách niekoľko rokov a že mu Tasha podľa jeho slov nedovolila zomrieť. Jeho nové tvrdenia nie sú nezávisle potvrdené. (024)
-- **Eleint 25th, 1499 DR:** [Ssazaram](npc-035-ssazaram.md) identifikoval ženu v neznámej veži ako staré [Simulacrum Tashy](npc-037-simulacrum-tashy.md). Aštarot, ktorá tvrdila, že je Aštarot, uviedla, že skutočná Tasha je už pol storočia preč a môže sa nachádzať v starom sídle Masku; veža mala byť iba jeho žalárom. Sídlo má byť magicky skryté. Ide o tvrdenia Aštarot, ktoré nie sú nezávisle potvrdené. (026)
-- **Eleint 29th, 1499 DR:** Družina dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc sa predstavil ako herold Iggwilv a dohodol audienciu o sedem dní; k stretnutiu so skutočnou Tashou zatiaľ nedošlo. (044)
-- **Eleint 30th, 1499 DR:** Ľadopád a neznáma elfská kňažka poskytli družine svoje výpovede o Tashe. Gorim usúdil, že Čiernonoc s [Harumanom](npc-042-haruman.md) dohodli audienciu na nasledujúci deň; jej uskutočnenie zatiaľ nie je potvrdené. (045)
-- **Marpenoth 1st, 1499 DR:** Družina sa stretla so skutočnou Iggwilv. Prijala Dráp Revenancera, odsúdila Uriasa na večné utrpenie a prisľúbila družine palicu s prenesenou mocou Čierneho prúta aj informácie o prázdnote. Obrom odmietla pomôcť, ale pripustila možnosť vyjednať im rok pokoja. (046)
-- **Marpenoth 1st, 1499 DR:** Tasha rozprávala družine o Entropii a jej väzení a odporučila vyhľadať uctievačov [Shar](../../04-world/lore.md#shar) a [Selune](../../04-world/lore.md#selune) v Hlbine. Dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. (047)
+- **[Eleint 23rd, 1499 DR](../../05-timeline/dates/1499-eleint-23.md):** Elminster družine sprostredkoval informácie o Tashinom autorstve *Demonomiconu*, jej úlohe pri spútaní démona a možnom pobyte v Háde. Družina sa rozhodla zvážiť jej vyhľadanie. (011)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina sa rozhodla vyhľadať Iggwilv a požiadať ju o pomoc proti Uriasovi. Vajra súhlasila, že jej na cestu poskytne Kubickú bránu. [Uriam](npc-003-uriam.md) nevedel nič konkrétne o spojení svojho otca s Iggwilv, hoci ho táto možnosť neprekvapila. (013)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Družina použila Kubickú bránu a prešla portálom do Hádu, ktorý mal viesť priamo k Iggwilv. Po prechode sa ocitla v cele; k stretnutiu s ňou zatiaľ nedošlo. (020)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Sorikin počas Zóny pravdy priznal, že svoj skorší príbeh o pokuse zabiť Tashu a o jej očarení vymyslel. Uviedol, že bol inkubom v Tashiných službách niekoľko rokov a že mu Tasha podľa jeho slov nedovolila zomrieť. Jeho nové tvrdenia nie sú nezávisle potvrdené. (024)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** [Ssazaram](npc-035-ssazaram.md) identifikoval ženu v neznámej veži ako staré [Simulacrum Tashy](npc-037-simulacrum-tashy.md). Aštarot, ktorá tvrdila, že je Aštarot, uviedla, že skutočná Tasha je už pol storočia preč a môže sa nachádzať v starom sídle Masku; veža mala byť iba jeho žalárom. Sídlo má byť magicky skryté. Ide o tvrdenia Aštarot, ktoré nie sú nezávisle potvrdené. (026)
+- **[Eleint 29th, 1499 DR](../../05-timeline/dates/1499-eleint-29.md):** Družina dorazila do Tashinej citadely v Háde a bola prijatá ako hosť. Čiernonoc sa predstavil ako herold Iggwilv a dohodol audienciu o sedem dní; k stretnutiu so skutočnou Tashou zatiaľ nedošlo. (044)
+- **[Eleint 30th, 1499 DR](../../05-timeline/dates/1499-eleint-30.md):** Ľadopád a neznáma elfská kňažka poskytli družine svoje výpovede o Tashe. Gorim usúdil, že Čiernonoc s [Harumanom](npc-042-haruman.md) dohodli audienciu na nasledujúci deň; jej uskutočnenie zatiaľ nie je potvrdené. (045)
+- **[Marpenoth 1st, 1499 DR](../../05-timeline/dates/1499-marpenoth-01.md):** Družina sa stretla so skutočnou Iggwilv. Prijala Dráp Revenancera, odsúdila Uriasa na večné utrpenie a prisľúbila družine palicu s prenesenou mocou Čierneho prúta aj informácie o prázdnote. Obrom odmietla pomôcť, ale pripustila možnosť vyjednať im rok pokoja. (046)
+- **[Marpenoth 1st, 1499 DR](../../05-timeline/dates/1499-marpenoth-01.md):** Tasha rozprávala družine o Entropii a jej väzení a odporučila vyhľadať uctievačov [Shar](../../04-world/lore.md#shar) a [Selune](../../04-world/lore.md#selune) v Hlbine. Dovolila Gorimovi odniesť lintirovú tyč s prenesenou mocou Čierneho prúta. (047)
 
 ## Vzťahy
 
