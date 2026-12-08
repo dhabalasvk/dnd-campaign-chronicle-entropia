@@ -25,8 +25,8 @@
 
 ## Vzťahy
 
-- **[Illina Draslen](npc-029-illina-draslen.md):** matka.
-- **[Delius Draslen](npc-027-delius-draslen.md):** otec.
+- **[Illina Draslen](npc-029-illina-draslen.md):** Jeho matka.
+- **[Delius Draslen](npc-027-delius-draslen.md):** Jeho otec.
 
 ## Postoj k družine
 

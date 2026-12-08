@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Hostinský v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) v [Háde](../../04-world/lore.md#hádes). V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
+Hostinský v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) v [Háde](../../04-world/lore.md#hádes). V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
 
 ## Opis
 
@@ -17,7 +17,7 @@ Bachratý, guľatolíci človek, ktorý pochádza zo [Stratenej nevinnosti](../.
 
 ## Čo vieme
 
-- Tvrdí, že pochádza zo [Stratenej nevinnosti](../../04-world/locations.md#stratená-nevinnosť), enklávy smrteľníkov v tejto ríši (pozri [Stratená nevinnosť](../../04-world/locations.md#stratená-nevinnosť)).
+- Tvrdí, že pochádza zo [Stratenej nevinnosti](../../04-world/locations.md#stratená-nevinnosť), enklávy smrteľníkov v tejto ríši.
 - Podľa vlastných slov [hostinec](../../04-world/locations.md#hostinec-u-brechajúceho-démona) založil, aby vytvoril miesto priateľské ku všetkým a stretával nových zaujímavých návštevníkov.
 - Uviedol, že nemŕtvych sluhov získal výmenou za nešpecifikovanú službu.
 - Tvrdí, že [hostinec](../../04-world/locations.md#hostinec-u-brechajúceho-démona) má nedefinované obranné prostriedky a je bezpečný; podľa neho tu dochádza len k minimu incidentov.
@@ -31,7 +31,7 @@ Bachratý, guľatolíci človek, ktorý pochádza zo [Stratenej nevinnosti](../.
 
 ## Priebeh
 
-- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Družina sa s ním stretla v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. (031)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Družina sa s ním stretla v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. (031)
 - **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Rozprával družine o svojom pôvode a [hostinci](../../04-world/locations.md#hostinec-u-brechajúceho-démona), identifikoval symbol [Zariel](npc-044-zariel.md) a opísal skupinu démonov ubytovanú v [hostinci](../../04-world/locations.md#hostinec-u-brechajúceho-démona). Neskôr ho [Gorim](../party.md#gorim) našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. (032)
 - **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Predviedol príbeh o [Tashinom](npc-025-tasha-iggwylv.md) živote. Rozprávanie malo na poslucháčov taký silný účinok, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú známe. (033)
 - **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Jeho nemŕtvi služobníci sa zapojili do boja pod vplyvom [Drápu Revenancera](../../04-world/items.md#dráp-revenancera). Tok sa ich pokúšal zastaviť; po boji ho [Dráp](../../04-world/items.md#dráp-revenancera) na chvíľu hypnoticky zaujal. (042)

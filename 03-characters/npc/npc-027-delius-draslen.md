@@ -21,8 +21,8 @@ Hlava [cechu sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov) a otec [D
 
 ## Vzťahy
 
-- **[Dell Draslen](npc-009-dell-draslen.md):** syn.
-- **[Illina Draslen](npc-029-illina-draslen.md):** manželka.
+- **[Dell Draslen](npc-009-dell-draslen.md):** Jeho syn.
+- **[Illina Draslen](npc-029-illina-draslen.md):** Jeho manželka.
 
 ## Postoj k družine
 
@@ -30,6 +30,6 @@ Hlava [cechu sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov) a otec [D
 
 ## Otvorené otázky
 
-- Kto bola jeho „pani“ a čo bolo dôvodom útoku? Súvisiace pátranie: [thread-011](../../06-campaign/threads/thread-011-unik-z-domu-dellovych-rodicov.md).
+- Kto bola jeho „pani“ a čo bolo dôvodom útoku? Súvisiace: [Únik z domu Dellových rodičov](../../06-campaign/threads/thread-011-unik-z-domu-dellovych-rodicov.md).
 
   <sub>Zdroj: [Sedenie 013 – Prekvapenie pri večeri](../../02-corrected-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)</sub>

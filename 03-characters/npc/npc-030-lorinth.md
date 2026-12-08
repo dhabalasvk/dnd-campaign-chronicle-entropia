@@ -44,7 +44,7 @@ Vodca [Shadar-kai](../../04-world/hlbina/skupiny.md#temný-úsvit) pracujúcich 
 
 ## Otvorené otázky
 
-- Kto je jeho tajomný zadávateľ (pozri [thread-008](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md))?
+- Kto je jeho tajomný zadávateľ (pozri [Lorinthov tajomný zadávateľ a Agralak](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md))?
 - Kam sa [Shadar-kai](../../04-world/hlbina/skupiny.md#temný-úsvit) stiahli a prečo prestali pomáhať [Hlbine](../../04-world/hlbina.md)?
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 060 – Vyjednávanie s Alathene a Lorinthom](../../02-corrected-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [Sedenie 106 – Na Hlbinu padá temnota](../../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>

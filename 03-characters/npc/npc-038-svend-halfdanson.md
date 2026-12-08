@@ -25,14 +25,14 @@ Chlapec vo veku približne dvanásť rokov.
 - V sedení 049 mala družina pri sebe [Prsteň neviditeľnosti](../party.md#prsteň-neviditeľnosti), ktorý predtým zostal u Svenda; vzala si ho späť a [Tristan](../party.md#tristan) sa s ním začal zlaďovať.
 - V sedení 043 si vypočul [Mualiovo](npc-046-mualio.md) ospravedlnenie za činy jeho ľudí a ponuku služieb na odčinenie ich hriechov.
 - Po [Aslauginom](npc-040-aslaug.md) odchode v sedení 047 [Kaltenovi](../party.md#kalten) povedal, že jej želá, aby zachránila svoj ľud. Vyjadril želanie čo najskôr odísť z [Hádu](../../04-world/lore.md#hádes) a povedal, že by sa chcel stať dobrodruhom. Družina sa dohodla, že mu po úspešnom návrate založí v [Hlbine](../../04-world/hlbina.md) fond a umožní mu vyučiť sa za hrdinu; ide o plán, ktorý zatiaľ neuskutočnila.
-- Počas rozhovoru o [Tashinom](npc-025-tasha-iggwylv.md) [Simulacre](npc-037-simulacrum-tashy.md) a [Drápe](../../04-world/items.md#dráp-revenancera) Revenancera počúval s otvorenými ústami. [Kaltenovo](../party.md#kalten) posledné rozhrešenie mŕtvym ho dojalo a na [Kaltena](../party.md#kalten) sa pozeral s nábožnou úctou.
+- Počas rozhovoru o [Tashinom](npc-025-tasha-iggwylv.md) [Simulacre](npc-037-simulacrum-tashy.md) a [Drápe Revenancera](../../04-world/items.md#dráp-revenancera) počúval s otvorenými ústami. [Kaltenovo](../party.md#kalten) posledné rozhrešenie mŕtvym ho dojalo a na [Kaltena](../party.md#kalten) sa pozeral s nábožnou úctou.
 
 ## Priebeh
 
-- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Družina ho našla v zrube pri pozostatkoch jeho otca a ďalších členov loveckej výpravy. Po ošetrení a prijatí do družiny sa ponúkol, že ju bezpečne dovedie k [hostincu U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). (030)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Družina ho našla v zrube pri pozostatkoch jeho otca a ďalších členov loveckej výpravy. Po ošetrení a prijatí do družiny sa ponúkol, že ju bezpečne dovedie k hostincu [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). (030)
 - **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Pokračoval v sprevádzaní družiny. Keď sa počas snehovej búrky nedokázal zorientovať, požiadal [Tristana](../party.md#tristan) o pomoc. Družina následne našla správny smer pomocou rituálu Spojenia s prírodou. (031)
 - **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Ssazaram oznámil, že Svenda uväznil kúzlom, a požadoval [Dráp Revenancera](../../04-world/items.md#dráp-revenancera) výmenou za jeho prepustenie. (040)
-- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Po splnení podmienky uväznenia odovzdaním [Drápu Revenancera](../../04-world/items.md#dráp-revenancera) sa Svend objavil pred [hostincom U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). Bol dezorientovaný a zmätený, ale inak zdravý; družina ho odviedla do tepla. (042)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Po splnení podmienky uväznenia odovzdaním [Drápu Revenancera](../../04-world/items.md#dráp-revenancera) sa Svend objavil pred hostincom [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). Bol dezorientovaný a zmätený, ale inak zdravý; družina ho odviedla do tepla. (042)
 - **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** [Mualio](npc-046-mualio.md) sa mu po vypočutí osudu jeho osady pokľaknutím ospravedlnil a ponúkol mu svoje služby. (043)
 - **[Eleint 29th, 1499 DR](../../05-timeline/dates/1499-eleint-29.md):** Po havárii kočiara ho [Mualio](npc-046-mualio.md) niesol na chrbte cez snehovú búrku smerom k [Tashinej pevnosti](../../04-world/locations.md#tashina-citadela). (043)
 - **[Eleint 29th, 1499 DR](../../05-timeline/dates/1499-eleint-29.md):** Pokračoval s družinou cez snehovú víchricu; [Aslaug](npc-040-aslaug.md) ho niesla na ramenách až k [Tashinej citadele](../../04-world/locations.md#tashina-citadela). (044)
@@ -53,6 +53,6 @@ Chlapec vo veku približne dvanásť rokov.
 ## Otvorené otázky
 
 - Kde je jeho domov a kto prežil z jeho osady?
-- Aký je jeho stav v opatere [Bronwyn](npc-002-bronwyn.md) (pozri [thread-016](../../06-campaign/threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md))?
+- Aký je jeho stav v opatere [Bronwyn](npc-002-bronwyn.md) (pozri [Bronwynina zmluva s Asmodeom a záchrana Svenda](../../06-campaign/threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md))?
 
   <sub>Zdroj: sedenia 030, 031, 040, 042, 043, 044, 046, 047, 049, 056 (názvy a odkazy: [SESSIONS.md](../../05-timeline/SESSIONS.md))</sub>

@@ -13,7 +13,7 @@ Mŕtvy; telo našla družina v sklade [Tajuplných tajomstiev](../../04-world/hl
 
 ## Opis
 
-Dlhoročný majiteľ presláveného Hlbinského obchodu s magickými predmetmi (známejšieho ako [Čarodejné drobnosti z Baldurovej brány](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá)) [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá). Svoju prezývku dostal podľa čiernych rúk od vyhne, alebo rôznych materiálov s ktorými pracoval.
+Dlhoročný majiteľ presláveného Hlbinského obchodu s magickými predmetmi (známejšieho ako Čarodejné drobnosti z Baldurovej brány) [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá). Svoju prezývku dostal podľa čiernych rúk od vyhne, alebo rôznych materiálov s ktorými pracoval.
 
 Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafúknuté; všetky telesné otvory mal zapchaté.
 
@@ -31,6 +31,6 @@ Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafú
 
 ## Otvorené otázky
 
-- Kto ho zavraždil a čo útočníci hľadali (pozri [thread-004](../../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md))?
+- Kto ho zavraždil a čo útočníci hľadali (pozri [Prepadnutie Tajuplných tajomstiev a osud Kasvina](../../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md))?
 
   <sub>Zdroj: [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)</sub>

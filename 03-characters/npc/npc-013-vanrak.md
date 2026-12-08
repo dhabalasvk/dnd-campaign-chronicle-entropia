@@ -13,7 +13,7 @@ Jeho osud zostáva neznámy. V sedení 096 družina zistila, že tieňový drak 
 
 ## Opis
 
-Historická postava a predok [Alathene](npc-012-alathene-mesacny-svit.md) Mesačného svitu. Fyzický opis nie je známy.
+Historická postava a predok [Alathene Mesačného svitu](npc-012-alathene-mesacny-svit.md). Fyzický opis nie je známy.
 
 ## Čo vieme
 
@@ -41,7 +41,7 @@ Historická postava a predok [Alathene](npc-012-alathene-mesacny-svit.md) Mesač
 
 ## Vzťahy
 
-- **[Alathene](npc-012-alathene-mesacny-svit.md) Mesačný svit:** Podľa [Uriamovho](npc-003-uriam.md) rozprávania jej predok.
+- **[Alathene Mesačný svit](npc-012-alathene-mesacny-svit.md):** Podľa [Uriamovho](npc-003-uriam.md) rozprávania jej predok.
 
 ## Postoj k družine
 
@@ -49,6 +49,6 @@ Historická postava a predok [Alathene](npc-012-alathene-mesacny-svit.md) Mesač
 
 ## Otvorené otázky
 
-- Čo sa skutočne stalo s Vanrakom a je [Iskrivec](npc-067-umbraxakar.md) jeho bronzový drak (pozri [thread-014](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md))?
+- Čo sa skutočne stalo s Vanrakom a je [Iskrivec](npc-067-umbraxakar.md) jeho bronzový drak (pozri [Vanrakov osud v Podhorí](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md))?
 
   <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md); [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../02-corrected-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [Sedenie 060 – Vyjednávanie s Alathene a Lorinthom](../../02-corrected-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md); [Sedenie 092 – Kultisti z 18. poschodia](../../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 093 – Pátranie po Chráme noci](../../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md); [Sedenie 094 – Shar či Keresta. Ktorá je tá pravá?](../../02-corrected-sessions/094-16.12.2023-Shar_ci_Keresta_Ktora_je_ta_prava.md); [Sedenie 096 – Plány Shar sú v troskách](../../02-corrected-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md); [Sedenie 097 – Portia Dzuth a prázdne komnaty](../../02-corrected-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)</sub>

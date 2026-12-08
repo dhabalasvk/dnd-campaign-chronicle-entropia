@@ -37,6 +37,6 @@ Po výsluchu v Zóne pravdy priznala dlhodobú spoluprácu s [Corylusom Thannom]
 
 ## Otvorené otázky
 
-- Čo sa s ňou stalo po odovzdaní [Zlodejskému cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech) (pozri [thread-006](../../06-campaign/threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md))?
+- Čo sa s ňou stalo po odovzdaní [Zlodejskému cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech) (pozri [Astris Všetečná a zmiznutia v Morskej štvrti](../../06-campaign/threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md))?
 
   <sub>Zdroj: [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 012 – Prepadnutie v Kradmej uličke](../../02-corrected-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md); [Sedenie 049 – Astrisin špehovací vláčik](../../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 050 – Znižovanie stavov v Zlodejskom cechu](../../02-corrected-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md); [Sedenie 063 – Porada v Trollej lebke](../../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../02-corrected-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)</sub>

@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Podľa [Gorimovho](../party.md#gorim) zápisu ho [Ssazaram](npc-035-ssazaram.md) zavraždil počas boja v osade v [Háde](../../04-world/lore.md#hádes) a následne prevzal jeho identitu. Družina sa o jeho smrti dozvedela až pri odhalení Ssazarama v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona).
+Podľa [Gorimovho](../party.md#gorim) zápisu ho [Ssazaram](npc-035-ssazaram.md) zavraždil počas boja v osade v [Háde](../../04-world/lore.md#hádes) a následne prevzal jeho identitu. Družina sa o jeho smrti dozvedela až pri odhalení [Ssazarama](npc-035-ssazaram.md) v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona).
 
 ## Opis
 

@@ -13,7 +13,7 @@ V [Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md) spolu s
 
 ## Opis
 
-Arcimág a predstavená [Bdelého rádu](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov) magikov a strážcov. Svojho času riadila hostinec [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky) po tom, ako upokojila ducha jeho pôvodného majiteľa poloelfa Lifa (momentálne už poltergeista Lifa). Z neho sa následne na čas stalo zaujímavé spestrenie tohto podniku.
+Arcimág a predstavená [Bdelého rádu magikov a strážcov](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov). Svojho času riadila hostinec [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky) po tom, ako upokojila ducha jeho pôvodného majiteľa poloelfa Lifa (momentálne už poltergeista Lifa). Z neho sa následne na čas stalo zaujímavé spestrenie tohto podniku.
 
 Vlastní štítového strážcu, ktorý sa od nej nikdy nehne a má prezývku „Gargoyl“, kvôli tomu, že jej tvár vyzerá stále ako zmrazená v zachmúrenej grimase.
 
@@ -29,7 +29,7 @@ Pochádza z prastarého trpasličieho klanu, v súčasnosti žijúcemu na ďalek
 
 ## Priebeh
 
-- **[Eleint 20th, 1499 DR](../../05-timeline/dates/1499-eleint-20.md):** [Bronwyn](../npc/npc-002-bronwyn.md) povedala [Kaltenovi](../party.md#kalten) a [Tristanovi](../party.md#tristan), že Ulkoria je jej dobrou známou a šéfkou [Bdelého rádu](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov) magikov a strážcov. (006)
+- **[Eleint 20th, 1499 DR](../../05-timeline/dates/1499-eleint-20.md):** [Bronwyn](../npc/npc-002-bronwyn.md) povedala [Kaltenovi](../party.md#kalten) a [Tristanovi](../party.md#tristan), že Ulkoria je jej dobrou známou a šéfkou [Bdelého rádu magikov a strážcov](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov). (006)
 - **[Eleint 22nd, 1499 DR](../../05-timeline/dates/1499-eleint-22.md):** Na základe odporúčacieho listu od [Bronwyn](../npc/npc-002-bronwyn.md) prijala družinu vo svojich komnatách, kde pracovala na experimente so slizom. Po stretnutí [Gorim](../party.md#gorim) získal [povolenie na používanie mágie](../../04-world/hlbina/sprava.md#pravidlá-používania-mágie) v [Hlbine](../../04-world/hlbina.md). Následne počas rozhovoru s [Gorimm](../party.md#gorim) zistili, že sú vzdialení príbuzní. (008)
 - **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** [Bronwyn](../npc/npc-002-bronwyn.md) družine oznámila, že [Patrina Velikovna](../../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) prevzala titul [Čierneho prúta](../../04-world/hlbina/skupiny.md#úrad-čierneho-prúta). Postavenie Ulkorie nebolo týmto vyjadrením zmenené ani potvrdené. (049)
 - **[Marpenoth 3rd, 1499 DR](../../05-timeline/dates/1499-marpenoth-03.md):** Na rokovaní [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky) uviedla, že mnohí mágovia sú proti svojej vôli nútení pracovať pre [Thannov režim](../../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) a že by jej na zavolanie poskytli magickú podporu. Podľa jej vysvetlenia by mágovia nedokázali účinne zaútočiť na [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad) pre jeho antimagické hradby. (063)
@@ -47,7 +47,7 @@ Pochádza z prastarého trpasličieho klanu, v súčasnosti žijúcemu na ďalek
 
 ## Otvorené otázky
 
-- Aké sú jej presné právomoci v [Bdelom ráde](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov) po Patrininom vystúpení?
+- Aké sú jej presné právomoci v [Bdelom ráde](../../04-world/hlbina/skupiny.md#bdelý-rád-magikov-a-strážcov) po [Patrininom](npc-050-patrina-velikovna.md) vystúpení?
 - Aký je genealogický vzťah ku [Gorimovi](../party.md#gorim)?
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 008 – Methrammar a Ulkoria](../../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md); [Sedenie 049 – Astrisin špehovací vláčik](../../02-corrected-sessions/049-22.05.2022-Astrisin_spehovaci_vlacik.md); [Sedenie 063 – Porada v Trollej lebke](../../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [Sedenie 085 – Na pochôdzkach Hlbinou](../../02-corrected-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md); [Sedenie 088 – Elminsterova rada](../../02-corrected-sessions/088-08.10.2023-Elminsterova_rada.md); [Sedenie 106 – Na Hlbinu padá temnota](../../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>

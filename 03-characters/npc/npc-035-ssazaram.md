@@ -47,6 +47,6 @@ Lich väznený v jednej z ciel neznámej [veže v Háde](../../04-world/location
 ## Otvorené otázky
 
 - Dokáže sa zregenerovať z filaktérie?
-- Vedel viac o [Drápe](../../04-world/items.md#dráp-revenancera) Revenancera, než povedal?
+- Vedel viac o [Drápe Revenancera](../../04-world/items.md#dráp-revenancera), než povedal?
 
   <sub>Zdroj: [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 040 – Ssazaramove ultimátum](../../02-corrected-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [Sedenie 041 – Ako sa Ssazaram prepočítal](../../02-corrected-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [Sedenie 042 – Súboj s avatarom Kiaransalee](../../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>

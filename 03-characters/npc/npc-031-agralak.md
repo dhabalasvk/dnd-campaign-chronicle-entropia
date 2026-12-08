@@ -44,7 +44,7 @@ Prastarý bledý [Illithid](../../04-world/lore.md#illithidi). [Gorim](../party.
 
 ## Otvorené otázky
 
-- Vzkriesi ho [Entropia](../../04-world/lore.md#entropia) a je totožný s prastarým [Illithidom](../../04-world/lore.md#illithidi) z [Gorimovho](../party.md#gorim) videnia (pozri [thread-007](../../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md))?
+- Vzkriesi ho [Entropia](../../04-world/lore.md#entropia) a je totožný s prastarým [Illithidom](../../04-world/lore.md#illithidi) z [Gorimovho](../party.md#gorim) videnia (pozri [Pátranie v stokách pod domom sklárskeho majstra](../../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md))?
 - Existujú ďalší [Illithidi](../../04-world/lore.md#illithidi) a aké majú plány?
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 020 – Kubickou kockou do basy](../../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 048 – Vrelé uvítanie v Hlbine](../../02-corrected-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md); [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md); [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [Sedenie 084 – Konfrontácia s Laeral](../../02-corrected-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)</sub>

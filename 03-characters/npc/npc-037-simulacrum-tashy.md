@@ -27,7 +27,7 @@ Pri stretnutí v sedení 027 však podľa [Gorima](../party.md#gorim) pôsobilo 
 
 ## Priebeh
 
-- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Simulacrum sa stretlo s družinou, prikázalo démonom odísť a ponúklo pomoc pri hľadaní [Uriasa](npc-011-urias.md) výmenou za získanie [Drápu Revenancera](../../04-world/items.md#dráp-revenancera). Družine poskytlo [Sorikina](npc-033-sorikin.md) ako pomoc pri orientácii a určilo dvojdňovú lehotu na cestu do [hostinca U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). (027)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Simulacrum sa stretlo s družinou, prikázalo démonom odísť a ponúklo pomoc pri hľadaní [Uriasa](npc-011-urias.md) výmenou za získanie [Drápu Revenancera](../../04-world/items.md#dráp-revenancera). Družine poskytlo [Sorikina](npc-033-sorikin.md) ako pomoc pri orientácii a určilo dvojdňovú lehotu na cestu do hostinca [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). (027)
 
 ## Vzťahy
 

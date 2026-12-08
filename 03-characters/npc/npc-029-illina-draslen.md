@@ -33,7 +33,7 @@ Manželka [Deliusa Draslena](npc-027-delius-draslen.md). Podľa [Gorimovho](../p
 - **[Delius Draslen](npc-027-delius-draslen.md):** Jej manžel, hlava [cechu sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov); zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
 - **[Cech sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov):** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
-- **[Dell Draslen](npc-009-dell-draslen.md):** jej syn.
+- **[Dell Draslen](npc-009-dell-draslen.md):** Jej syn.
 
 ## Postoj k družine
 
