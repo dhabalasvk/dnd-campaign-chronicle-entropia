@@ -2,9 +2,9 @@
 
 - **ID:** npc-025
 - **Kategória:** major
-- **Skupina:** [Hádes](../../04-world/lore.md#hádes)
+- **Skupina:** Hádes
 - **Stav:** živá
-- **Rola:** Autorka [Demonomiconu](../../04-world/items.md#demonomicon), pani [Hádu](../../04-world/lore.md#hádes)
+- **Rola:** Autorka Demonomiconu, pani Hádu
 - **Iné mená:** Natasha; Iggwilv
 - **Prvý výskyt:** Sedenie 011 (spomenutá)
 
