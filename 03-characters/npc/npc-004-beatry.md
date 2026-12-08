@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Po zoslaní Väčšej obnovy sa Beatry podarilo na krátky čas zbaviť mentálneho blúznenia a poskytla družine informácie o Agralakovi, Corylusovi Thannovi a pasci pripravenej na družinu. Následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
+Po zoslaní Väčšej obnovy sa Beatry podarilo na krátky čas zbaviť mentálneho blúznenia a poskytla družine informácie o [Agralakovi](npc-031-agralak.md), [Corylusovi Thannovi](npc-051-corylus-thann.md) a pasci pripravenej na družinu. Následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
 
 ## Opis
 
@@ -17,21 +17,21 @@ V sedení 003 je uvedené, že v boji používala palcát.
 
 ## Čo vieme
 
-- Pomáhala v boji na nádvorí Čiernoprútovej veže aj na jej druhom poschodí.
-- Podľa Gorimovho pozorovania nebola pod vplyvom kúzla; príčina jej stavu nie je známa.
-- Totožnosť týchto ľudí ani ďalšie okolnosti nie sú známe. Gorimovo podozrenie padlo na Corylusa Thana, jej predchádzajúceho zamestnávateľa, no spojenie nie je potvrdené.
-- V sedení 080 ju družina našla v Hlbinskom hrade, pomohla jej obnoviť jasnú myseľ a vypočula jej svedectvo.
+- Pomáhala v boji na nádvorí [Čiernoprútovej](../../04-world/hlbina/miesta.md#čiernoprútova-veža) veže aj na jej druhom poschodí.
+- Podľa [Gorimovho](../party.md#gorim) pozorovania nebola pod vplyvom kúzla; príčina jej stavu nie je známa.
+- Totožnosť týchto ľudí ani ďalšie okolnosti nie sú známe. [Gorimovo](../party.md#gorim) podozrenie padlo na [Corylusa](npc-051-corylus-thann.md) Thana, jej predchádzajúceho zamestnávateľa, no spojenie nie je potvrdené.
+- V sedení 080 ju družina našla v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad), pomohla jej obnoviť jasnú myseľ a vypočula jej svedectvo.
 - Žena sedela na posteli, držala si hlavu a občas sa trhala od bolesti. (079)
-- Beatry uviedla, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá; podľa nej Corylus Thann výslovne zakázal, aby ju ovládol, aby mohla trpieť za údajnú zradu. (080)
+- Beatry uviedla, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá; podľa nej [Corylus Thann](npc-051-corylus-thann.md) výslovne zakázal, aby ju ovládol, aby mohla trpieť za údajnú zradu. (080)
 
 ## Priebeh
 
-- **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z Halagaru. (001)
-- **Eleint 19th, 1499 DR:** Bojovala pri obrane Čiernoprútovej veže. Po nájdení Dela zostala pri ňom spolu s Uriamom. (003)
-- **Eleint 24th, 1499 DR:** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; Kalten ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. (014)
-- **Eleint 24th, 1499 DR:** Podľa Vajriných slov si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie na Corylusa Thana, no totožnosť únoscov nebola potvrdená. (020)
-- **Marpenoth 5th, 1499 DR:** Družina ju prostredníctvom Trebbeho oka našla v izbe pre návštevníkov Hlbinského hradu v pokrivenej podobe. Kalten a Gorim ju rozpoznali ako Beatry. (079)
-- **Marpenoth 5th, 1499 DR:** Po zoslaní Väčšej obnovy poskytla družine informácie o Agralakovi, Corylusovi a pasci vo vežiach. Následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila. (080)
+- **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z [Halagaru](../../04-world/locations.md#halagar-a-brána-dvoch-bratov). (001)
+- **[Eleint 19th, 1499 DR](../../05-timeline/dates/1499-eleint-19.md):** Bojovala pri obrane [Čiernoprútovej](../../04-world/hlbina/miesta.md#čiernoprútova-veža) veže. Po nájdení [Dela](npc-009-dell-draslen.md) zostala pri ňom spolu s [Uriamom](npc-003-uriam.md). (003)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; [Kalten](../party.md#kalten) ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. (014)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Podľa [Vajriných](npc-010-vajra-safahr.md) slov si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie na [Corylusa](npc-051-corylus-thann.md) Thana, no totožnosť únoscov nebola potvrdená. (020)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina ju prostredníctvom Trebbeho oka našla v izbe pre návštevníkov Hlbinského hradu v pokrivenej podobe. [Kalten](../party.md#kalten) a [Gorim](../party.md#gorim) ju rozpoznali ako Beatry. (079)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Po zoslaní Väčšej obnovy poskytla družine informácie o [Agralakovi](npc-031-agralak.md), [Corylusovi](npc-051-corylus-thann.md) a pasci vo vežiach. Následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila. (080)
 
 ## Postoj k družine
 
