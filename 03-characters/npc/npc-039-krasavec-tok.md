@@ -9,11 +9,11 @@
 
 ## Súhrn
 
-Hostinský v hostinci U Brechajúceho démona v Háde. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
+Hostinský v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) v [Háde](../../04-world/lore.md#hádes). V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe. V sedení 043 usporiadal tryznu za padlých nemŕtvych sluhov a znepokojovali ho dva slnečné dni po sebe.
 
 ## Opis
 
-Bachratý, guľatolíci človek, ktorý pochádza zo Stratenej nevinnosti. Pôsobil ako archetypálny krčmár, čo Gorim považoval za pozoruhodné vzhľadom na miesto, v ktorom sa hostinec nachádza. Ako sluhov využíva nemŕtvych.
+Bachratý, guľatolíci človek, ktorý pochádza zo Stratenej nevinnosti. Pôsobil ako archetypálny krčmár, čo [Gorim](../party.md#gorim) považoval za pozoruhodné vzhľadom na miesto, v ktorom sa hostinec nachádza. Ako sluhov využíva nemŕtvych.
 
 ## Čo vieme
 
@@ -22,20 +22,20 @@ Bachratý, guľatolíci človek, ktorý pochádza zo Stratenej nevinnosti. Pôso
 - Uviedol, že nemŕtvych sluhov získal výmenou za nešpecifikovanú službu.
 - Tvrdí, že hostinec má nedefinované obranné prostriedky a je bezpečný; podľa neho tu dochádza len k minimu incidentov.
 - Nevysvetlil, odkiaľ získal prostriedky na výstavbu a prevádzku hostinca, v ktorom hostia neplatia.
-- Identifikoval symbol na kočiari a Goristrovom rohu ako symbol Zariel, pani Avernu.
+- Identifikoval symbol na kočiari a [Goristrovom rohu](../party.md#ostatné-predmety) ako symbol [Zariel](npc-044-zariel.md), pani Avernu.
 - Uviedol, že skupina démonov prišla v deň rozhovoru, ich voz ťahalo šesť nočných môr a ich vodca sa nachádza v pivnici hostinca.
 - Počas rozhovoru odišiel kvôli údajnej nevyhnutnej povinnosti spojenej s večerným predstavením.
-- Gorim ho neskôr našiel pri stodole: bol červený v tvári, zadýchaný, zamykal ju a na zástere mal schnúcu krv.
-- V sedení 041 oznámil družine, že z pôvodnej šestice Hendrikových bojovníkov sú traja mŕtvi vrátane Hendrika.
+- [Gorim](../party.md#gorim) ho neskôr našiel pri stodole: bol červený v tvári, zadýchaný, zamykal ju a na zástere mal schnúcu krv.
+- V sedení 041 oznámil družine, že z pôvodnej šestice [Hendrikových](npc-041-hendrik.md) bojovníkov sú traja mŕtvi vrátane [Hendrika](npc-041-hendrik.md).
 - Tok sa ich pokúšal zastaviť, no nedokázal ich ovládanie prerušiť.
 
 ## Priebeh
 
-- **Eleint 27th, 1499 DR:** Družina sa s ním stretla v hostinci U Brechajúceho démona. Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. (031)
-- **Eleint 27th, 1499 DR:** Rozprával družine o svojom pôvode a hostinci, identifikoval symbol Zariel a opísal skupinu démonov ubytovanú v hostinci. Neskôr ho Gorim našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. (032)
-- **Eleint 27th, 1499 DR:** Predviedol príbeh o Tashinom živote. Rozprávanie malo na poslucháčov taký silný účinok, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú známe. (033)
-- **Eleint 28th, 1499 DR:** Jeho nemŕtvi služobníci sa zapojili do boja pod vplyvom Drápu Revenancera. Tok sa ich pokúšal zastaviť; po boji ho Dráp na chvíľu hypnoticky zaujal. (042)
-- **Eleint 28th, 1499 DR:** Usporiadal tryznu za padlých nemŕtvych sluhov a nariekal nad tým, kde zoženie ďalších takých dobrých pracantov. (043)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Družina sa s ním stretla v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). Priniesol jej jedlo a nápoje a následne bol pozvaný k stolu na rozhovor. (031)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Rozprával družine o svojom pôvode a hostinci, identifikoval symbol [Zariel](npc-044-zariel.md) a opísal skupinu démonov ubytovanú v hostinci. Neskôr ho [Gorim](../party.md#gorim) našiel pri zamykaní stodoly; Tok tvrdil, že pripravuje večerné predstavenie. (032)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Predviedol príbeh o [Tashinom](npc-025-tasha-iggwylv.md) živote. Rozprávanie malo na poslucháčov taký silný účinok, že stratili pojem o čase; príčina tohto účinku ani pravdivosť príbehu nie sú známe. (033)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Jeho nemŕtvi služobníci sa zapojili do boja pod vplyvom [Drápu Revenancera](../../04-world/items.md#dráp-revenancera). Tok sa ich pokúšal zastaviť; po boji ho [Dráp](../../04-world/items.md#dráp-revenancera) na chvíľu hypnoticky zaujal. (042)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Usporiadal tryznu za padlých nemŕtvych sluhov a nariekal nad tým, kde zoženie ďalších takých dobrých pracantov. (043)
 - **Eleint 29th, 1499 DR:** Slnečné ráno považoval za zlé znamenie, pretože dva slnečné dni po sebe ešte nezažil. (043)
 
 ## Postoj k družine
