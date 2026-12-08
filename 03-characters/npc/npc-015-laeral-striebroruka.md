@@ -10,7 +10,7 @@
 
 ## Súhrn
 
-V [Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md) predsedala spolu s [Elminsterom](npc-014-elminster.md) a [Vajrou](npc-010-vajra-safahr.md) porade o obrane [Hlbiny](../../04-world/hlbina.md). Po vypočutí družiny a diskusii o Halasterovom pláne rada súhlasila s jeho prijatím a povolila kontaktovať [Tashu](npc-025-tasha-iggwylv.md) a [Zariel](npc-044-zariel.md).
+V [Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md) predsedala spolu s [Elminsterom](npc-014-elminster.md) a [Vajrou](npc-010-vajra-safahr.md) porade o obrane [Hlbiny](../../04-world/hlbina.md). Po vypočutí družiny a diskusii o [Halasterovom](npc-069-halaster.md) [pláne](../../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md) rada súhlasila s jeho prijatím a povolila kontaktovať [Tashu](npc-025-tasha-iggwylv.md) a [Zariel](npc-044-zariel.md).
 
 ## Opis
 
@@ -41,7 +41,7 @@ Tri desaťročia viedla vlastnú družinu dobrodruhov, ale nakoniec padla do os�
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Elminster](npc-014-elminster.md) a Laeral plánovali verejné zhromaždenie na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu) a následnú poradu predstaviteľov mestských mocenských skupín. [Elminster](npc-014-elminster.md) chcel družinu predstaviť ako dôveryhodných spojencov a očakával, že sa prihovorí obyvateľom. (085)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Zúčastnila sa súkromného rozhovoru s družinou a večernej porady o obrane [Hlbiny](../../04-world/hlbina.md). Spolu s [Elminsterom](npc-014-elminster.md) a [Vajrou](npc-010-vajra-safahr.md) vyjadrila podporu družinou navrhnutému postupu pri riešení [Kaltenovho](../party.md#kalten) stavu. (088)
 - **[Marpenoth 6th, 1499 DR](../../05-timeline/dates/1499-marpenoth-06.md):** Odovzdala členom družiny okrem [Vrana](npc-001-vran.md) [Odznaky hliadky Hlbiny](../party.md#odznak-hliadky-hlbiny) a udelila im hodnosť kapitánov [Hlbinskej stráže](../../04-world/hlbina/sprava.md#obrana-a-bezpečnosť) a garde. (090)
-- **[Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md):** Zúčastnila sa porady velenia [Hlbiny](../../04-world/hlbina.md), na ktorej družina predstavila [Halasterov](npc-069-halaster.md) plán. Rada s ním po diskusii súhlasila a povolila kontaktovať [Tashu](npc-025-tasha-iggwylv.md) a [Zariel](npc-044-zariel.md). (106)
+- **[Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md):** Zúčastnila sa porady velenia [Hlbiny](../../04-world/hlbina.md), na ktorej družina predstavila [Halasterov](npc-069-halaster.md) [plán](../../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md). Rada s ním po diskusii súhlasila a povolila kontaktovať [Tashu](npc-025-tasha-iggwylv.md) a [Zariel](npc-044-zariel.md). (106)
 
 ## Vzťahy
 
