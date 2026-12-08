@@ -18,7 +18,7 @@ Gargantuózna príšera, ktorá sa vynorila z hlbokej diery v [stokách](../../0
 ## Čo vieme
 
 - V okolí Krakena sa podľa zápisu vytvoril [kult uctievačov](../../04-world/factions.md#kult-uctievačov-krakena).
-- Kraken pôsobil, akoby v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou) žil veľmi dlho; jeho predstavy o dianí na povrchu boli podľa Gorimovho pozorovania skreslené.
+- Kraken pôsobil, akoby v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou) žil veľmi dlho; jeho predstavy o dianí na povrchu boli podľa [Gorimovho](../party.md#gorim) pozorovania skreslené.
 - Hovoril o skupinách, ktoré označil ako „šedivákov“ a zlodejov, a tvrdil, že ich vzájomné vzťahy sa zmenili po príchode ďalších osôb.
 - Tvrdil, že osoby, ktoré družina sledovala, sa do jeho časti [stôk](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou) nikdy nedostali.
 - Družine poradil, aby „išla za vodou“.
