@@ -26,11 +26,11 @@ Manželka Deliusa Draslena. Podľa [Gorimovho](../party.md#gorim) pozorovania zj
 ## Priebeh
 
 - **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina ju stretla v jaskyni v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou). Počas boja zahynula; [Kalten](../party.md#kalten) ju následne nechal oživiť a vypočul. (017)
-- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Podľa informácie od [Uriama](npc-003-uriam.md) ju [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) po útoku na Illithidovo hniezdo odviedli do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Družina pri zásahu nebola. (020)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Podľa informácie od [Uriama](npc-003-uriam.md) ju [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) po útoku na [Illithidovo hniezdo](../../04-world/lore.md#illithidi) odviedli do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Družina pri zásahu nebola. (020)
 
 ## Vzťahy
 
-- **[Delius Draslen](npc-027-delius-draslen.md):** Jej manžel, hlava cechu sklárov; zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
+- **[Delius Draslen](npc-027-delius-draslen.md):** Jej manžel, hlava [cechu sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov); zahynul pri útoku na družinu. Nie je známe, aký bol ich vzájomný vzťah okrem manželstva.
 - **[Cech sklárov](../../04-world/hlbina/skupiny.md#cech-sklárov):** Jej manžel bol jeho hlavou. Illinino členstvo alebo formálna úloha v cechu nie sú potvrdené.
 
 - **[Dell Draslen](npc-009-dell-draslen.md):** jej syn.
