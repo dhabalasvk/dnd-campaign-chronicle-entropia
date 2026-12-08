@@ -19,7 +19,7 @@ Quasit a jeden z neporiadnych služobníkov [Kasvina Čiernorukého](npc-021-kas
 
 - Keď do obchodu prišli útočníci, ukryl sa v hromade odpadu.
 - Podľa vlastných slov nič nevidel a takmer nič nepočul. Nevedel uviesť počet útočníkov ani opísať ich oblečenie.
-- Počul, že [útočníci niečo konkrétne hľadali](../../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md), ale Kasvin im nič nepovedal.
+- Počul, že [útočníci niečo konkrétne hľadali](../../06-campaign/threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md), ale [Kasvin](npc-021-kasvin-ciernoruky.md) im nič nepovedal.
 - Družinu zaviedol k železnej [Balorovej lebke](../../04-world/items.md#balorova-lebka-železná-lebka), ktorú útočníci hľadali.
 - Uviedol, že popraskaný stav obchodu nikdy predtým nevidel. [Gorim](../party.md#gorim) z toho usúdil, že existencia obchodu mohla byť viazaná na [Kasvinov život](npc-021-kasvin-ciernoruky.md); ide o [Gorimovu](../party.md#gorim) domnienku.
 - [Gorim](../party.md#gorim) sa s ním v sedení 020 dohodol, že sa za zlaťák stane jeho familiárom. Družina očakávala, že Zaryx bude užitočným prekladateľom pri komunikácii s démonmi.
@@ -34,7 +34,7 @@ Quasit a jeden z neporiadnych služobníkov [Kasvina Čiernorukého](npc-021-kas
 
 ## Vzťahy
 
-- **Kasvin Čiernoruký:** Jeden z jeho služobníkov v obchode [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá).
+- **[Kasvin Čiernoruký](npc-021-kasvin-ciernoruky.md):** Jeden z jeho služobníkov v obchode [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá).
 
 ## Postoj k družine
 

@@ -23,7 +23,7 @@ Ukecaná esencia, ktorá sa podľa vlastných slov predtým nachádzala v dýke 
 - [Gorim](../party.md#gorim) ho výslovne označil za nedôveryhodného.
 - Po prebudení v sedení 047 sa predstavil ako Asperius. Pôvodne sa družine predstavil pod menom Xanarius.
 - Jeho sľub pomsty a plány na krížovú výpravu proti démonom sú jeho vlastné vyjadrenia. (047)
-- Po rozbití flakónika prehovoril k družine. Poskytol informácie o Kasvinovom zariadení a o možnej úlohe [Uriasa](npc-011-urias.md).
+- Po rozbití flakónika prehovoril k družine. Poskytol informácie o [Kasvinovom zariadení](npc-021-kasvin-ciernoruky.md) a o možnej úlohe [Uriasa](npc-011-urias.md).
 
 ## Priebeh
 

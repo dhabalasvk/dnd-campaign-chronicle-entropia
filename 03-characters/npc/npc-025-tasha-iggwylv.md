@@ -50,7 +50,7 @@ Družina sa v sedení 046 prvýkrát osobne stretla so skutočnou Iggwilv. Prija
 
 ## Postoj k družine
 
-**Naklonený** – Iggwilv prijala dar, ocenila priamy prístup družiny a ponúkla jej ďalšiu pomoc. Ide o Gorimovo hodnotenie jej postoja na základe priebehu [audiencie](../../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md), nie o výslovné vyjadrenie dlhodobého vzťahu.
+**Naklonený** – Iggwilv prijala dar, ocenila priamy prístup družiny a ponúkla jej ďalšiu pomoc. Ide o [Gorimovo](../party.md#gorim) hodnotenie jej postoja na základe priebehu [audiencie](../../06-campaign/threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md), nie o výslovné vyjadrenie dlhodobého vzťahu.
 
 ## Otvorené otázky
 

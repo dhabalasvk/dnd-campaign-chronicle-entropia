@@ -21,7 +21,7 @@ Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafú
 
 - Podľa [Zaryxa](npc-022-zaryx.md) bol majiteľom obchodu [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá).
 - Podľa [Zaryxovho svedectva](npc-022-zaryx.md) útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
-- Podľa [Asperiovho](npc-023-asperius.md) tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval Asperiovu esenciu z dýky. Asperius uviedol, že to bol test pred niečím väčším.
+- Podľa [Asperiovho](npc-023-asperius.md) tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval [Asperiovu esenciu](npc-023-asperius.md) z dýky. [Asperius](npc-023-asperius.md) uviedol, že to bol test pred niečím väčším.
 - V jeho pracovni družina našla stránku, ktorú [Gorim](../party.md#gorim) identifikoval ako súčasť Manuálu golemov.
 - Družina našla jeho telo v sklade obchodu a odniesla ho do [Čiernoprútovej veže](../../04-world/hlbina/miesta.md#čiernoprútova-veža). S Kasvinom sa osobne nestretla.
 
