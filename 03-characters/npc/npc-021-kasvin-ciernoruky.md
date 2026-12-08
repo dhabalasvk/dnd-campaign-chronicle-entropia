@@ -9,21 +9,21 @@
 
 ## Súhrn
 
-Mŕtvy; telo našla družina v sklade Tajuplných tajomstiev.
+Mŕtvy; telo našla družina v sklade [Tajuplných tajomstiev](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá).
 
 ## Opis
 
-Dlhoročný majiteľ presláveného Hlbinského obchodu s magickými predmetmi (známejšieho ako Čarodejné drobnosti z Baldurovej brány) Tajuplné tajomstvá. Svoju prezývku dostal podľa čiernych rúk od vyhne, alebo rôznych materiálov s ktorými pracoval.
+Dlhoročný majiteľ presláveného Hlbinského obchodu s magickými predmetmi (známejšieho ako [Čarodejné drobnosti z Baldurovej brány](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá)) [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá). Svoju prezývku dostal podľa čiernych rúk od vyhne, alebo rôznych materiálov s ktorými pracoval.
 
 Podľa nálezu družiny bol pred smrťou mučený a jeho telo bolo podivne nafúknuté; všetky telesné otvory mal zapchaté.
 
 ## Čo vieme
 
-- Podľa Zaryxa bol majiteľom obchodu Tajuplné tajomstvá.
-- Podľa Zaryxovho svedectva útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
-- Podľa Asperiovho tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval Asperiovu esenciu z dýky. Asperius uviedol, že to bol test pred niečím väčším.
-- V jeho pracovni družina našla stránku, ktorú Gorim identifikoval ako súčasť Manuálu golemov.
-- Družina našla jeho telo v sklade obchodu a odniesla ho do Čiernoprútovej veže. S Kasvinom sa osobne nestretla.
+- Podľa [Zaryxa](npc-022-zaryx.md) bol majiteľom obchodu [Tajuplné tajomstvá](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá).
+- Podľa [Zaryxovho svedectva](npc-022-zaryx.md) útočníci niečo konkrétne hľadali, ale Kasvin im nič nepovedal.
+- Podľa [Asperiovho](npc-023-asperius.md) tvrdenia vyrobil zariadenie, pomocou ktorého vyextrahoval [Asperiovu esenciu](npc-023-asperius.md) z dýky. [Asperius](npc-023-asperius.md) uviedol, že to bol test pred niečím väčším.
+- V jeho pracovni družina našla stránku, ktorú [Gorim](../party.md#gorim) identifikoval ako súčasť Manuálu golemov.
+- Družina našla jeho telo v sklade obchodu a odniesla ho do [Čiernoprútovej veže](../../04-world/hlbina/miesta.md#čiernoprútova-veža). S Kasvinom sa osobne nestretla.
 
 ## Postoj k družine
 
