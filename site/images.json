@@ -102,13 +102,25 @@
       "file": "monster/hollow-knight.webp",
       "alt": "Medzihviezdny bojovník"
     },
+    "chuul": {
+      "file": "monster/chuul.webp",
+      "alt": "Chuul"
+    },
     "invisible-stalker": {
       "file": "monster/invisible-stalker.webp",
       "alt": "Neviditeľný stopár"
     },
+    "oinoloth": {
+      "file": "monster/oinoloth.webp",
+      "alt": "Oinoloth"
+    },
     "possesed-butler": {
       "file": "monster/possesed-butler.webp",
       "alt": "Posadnutý sluha"
+    },
+    "stone-golem": {
+      "file": "monster/stone-golem.webp",
+      "alt": "Kamenný golem"
     },
     "umbraxakar": {
       "file": "monster/umbraxakar.webp",
@@ -859,6 +871,14 @@
       "caption": "Obrovský kraken žijúci v stokách Hlbiny"
     },
     {
+      "page": "02-corrected-sessions/016-*.md",
+      "image": "chuul",
+      "where": "after-text:Napokon sa na nás z vôd kanálov",
+      "size": "medium",
+      "align": "center",
+      "caption": "Chuul"
+    },
+    {
       "page": "02-corrected-sessions/017-*.md",
       "image": "illina-draslen",
       "where": "after-text:V jaskyni sme si okrem",
@@ -875,12 +895,28 @@
       "caption": "Lorinth - vodca Shadar-kai"
     },
     {
+      "page": "02-corrected-sessions/019-*.md",
+      "image": "stone-golem",
+      "where": "after-text:Keď sme sa zberali k odchodu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Vzbúrený kamenný golem"
+    },
+    {
       "page": "02-corrected-sessions/020-*.md",
       "image": "cubic-gate",
       "where": "after-text:Nastal čas použiť kubickú bránu",
       "size": "small",
       "align": "center",
       "caption": "Kubická brána"
+    },
+    {
+      "page": "02-corrected-sessions/021-*.md",
+      "image": "oinoloth",
+      "where": "after-text:Oinoloth vyčaroval medzi mnou",
+      "size": "small",
+      "align": "center",
+      "caption": "Ohyzdný Oinoloth"
     },
     {
       "page": "02-corrected-sessions/022-*.md",
