@@ -43,7 +43,7 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne.
 
 ## Otvorené otázky
 
-- Čo sa stane s Bronwynou zmluvou a vyšle Dom mesiaca niekoho po Bronwyn (pozri [thread-016](../../06-campaign/threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md))?
-- Prijala Selune Kaltena za šampióna (pozri [thread-018](../../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md))?
+- Čo sa stane s Bronwynou zmluvou a vyšle Dom mesiaca niekoho po Bronwyn (pozri [Bronwynina zmluva s Asmodeom a záchrana Svenda](../../06-campaign/threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md))?
+- Prijala Selune Kaltena za šampióna (pozri [Kaltenova záchrana a Keptolov nárok](../../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md))?
 
   <sub>Zdroj: [Sedenie 061 – O obzoroch a návšteve Domu mesiaca](../../02-corrected-sessions/061-04.11.2022-O_obzoroch_a_navsteve_Domu_mesiaca.md); [Sedenie 085 – Na pochôdzkach Hlbinou](../../02-corrected-sessions/085-09.09.2023-Na_pochodzkach_Hlbinou.md); [Sedenie 086 – Ako zachrániť Kaltena?](../../02-corrected-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md); [Sedenie 089 – Kaltenovo (ďalšie) znovuzrodenie](../../02-corrected-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)</sub>

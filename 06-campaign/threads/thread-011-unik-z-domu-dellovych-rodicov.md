@@ -3,7 +3,7 @@
 - **ID:** thread-011
 - **Stav:** Uzavretá
 - **Téma:** Staré záhady
-- **Výsledok:** Družina získala späť vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Pátranie po tom, čo sa v dome dialo, pokračuje v línii [thread-007](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md).
+- **Výsledok:** Družina získala späť vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Pátranie po tom, čo sa v dome dialo, pokračuje v línii [Pátranie v stokách pod domom sklárskeho majstra](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md).
 - **Priebeh:**
   - 013–014: Pri večeri u Dellových rodičov družina zistila, že dom skrýva posadnuté bytosti; po úteku získala späť vybavenie a vrátila sa na prieskum.
 - **Nevyriešené:**

@@ -16,9 +16,9 @@
 - **Tvrdenia a domnienky:**
   - 047: Tashin výklad (uväznenie, štyria pobočníci, riziko zásahu Aoa) nie je nezávisle potvrdený.
   - 083: Elminster: proti Chronepsisovi môžu pomôcť konvenčné zbrane a Kráčajúce sochy; úvaha, nie overený postup.
-  - 088: Vran tvrdí, že stena temnoty je okrajový prejav ríše Entropie a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Gorim sa domnieva, že neznáma bytosť v Južnej štvrti môže byť Agralak ([thread-007](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)).
+  - 088: Vran tvrdí, že stena temnoty je okrajový prejav ríše Entropie a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Gorim sa domnieva, že neznáma bytosť v Južnej štvrti môže byť Agralak ([Pátranie v stokách pod domom sklárskeho majstra](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)).
   - 105: Halaster tvrdí, že Entropia sa usiluje o trhlinu stráženú Arastou a že skaza mesta je pre ňu prekážka. Jeho výklad nie je overený a nevie, ako Entropiu poraziť a spútať.
-- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k Zívajúcemu portálu, presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([thread-019](thread-019-zariel-kociar-a-haruman.md)) a pokúsiť sa kontaktovať [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md).
+- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k Zívajúcemu portálu, presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([Zariel, kočiar a Haruman](thread-019-zariel-kociar-a-haruman.md)) a pokúsiť sa kontaktovať [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md).
 - **Otvorené otázky:**
   - Aký je pôvod a účel steny temnoty a čo je za ňou?
   - Dokáže Mythal zastaviť Chronepsisa?

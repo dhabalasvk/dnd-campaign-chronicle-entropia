@@ -15,7 +15,7 @@
   - 032: Gorim s Kaltenom usúdili, že explóziu spôsobili démoni otvárajúci portál do tejto sféry a že ich prepadli stvorenia prázdnoty (domnienka družiny).
   - 039: Gorim usúdil, že interiér kočiara vznikol každodenným zoslaním Mordenkainenovej súkromnej svätyne počas roka, čo by vysvetľovalo jeho neúspešný pokus o teleportáciu (jeho záver).
   - 089: Vran tvrdí, že Mordenkainen pri porušení ochrán Jantárového chrámu nebol pri orbe, ale hľadal materiály na jeho stabilizáciu, a podozrieva Patrinu zo zlyhania ochrán. Jeho výklad nie je overený.
-  - 105: Halaster tvrdí, že Entropia sa usiluje dostať k trhline, ktorá má byť bránou z tohto sveta (pozri [thread-013](thread-013-temnota-postupujuca-z-vychodu.md)); súvis s teleportačnou krízou nepotvrdil.
+  - 105: Halaster tvrdí, že Entropia sa usiluje dostať k trhline, ktorá má byť bránou z tohto sveta (pozri [Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)); súvis s teleportačnou krízou nepotvrdil.
 - **Ďalšie kroky:** Preveriť Vranove tvrdenia o Mordenkainenovi a Jantárovom chráme; zistiť, či má kríza súvis s Entropiou.
 - **Otvorené otázky:**
   - Čo spôsobuje teleportačnú krízu a súvisí s tvormi prázdnoty?

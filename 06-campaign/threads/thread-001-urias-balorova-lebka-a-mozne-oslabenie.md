@@ -6,8 +6,8 @@
 - **Výsledok:** Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneho prúta (totožného s Palicou Khelbena Arunsuna) a Vajra mala fyzický prút pri sebe. Uriasa odsúdila Iggwilv na večné utrpenie a démoni ho odviedli na neznáme miesto (046).
 - **Priebeh:**
   - 009–010: V obchode Tajuplné tajomstvá našla družina zavraždeného Kasvina a železnú Balorovu lebku. Vajra zistila, že lebka uchovávala duše bývalých Čiernych prútov, čím Čierny prút slabol; ampulka z nej bola nedávno vybratá.
-  - 011–012: Neznámy muž, ktorého podľa družiny ovládal Urias, vyčítal družine zmarenie pokusu o získanie lebky a dal jej dva dni na rozmyslenie. Pri návrate na miesto stretnutia bola družina prepadnutá (podrobnosti v [thread-005](thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md)).
-  - 019–020: Vajra poverila družinu výpravou do Hádu, aby pomohla zachrániť moc Čierneho prúta (priebeh v [thread-009](thread-009-vyprava-do-hadu-a-zachrana-moci.md)). Pri odchode napadli družinu golemy veže; Čierny prút podľa Gorima takmer stratil moc.
+  - 011–012: Neznámy muž, ktorého podľa družiny ovládal Urias, vyčítal družine zmarenie pokusu o získanie lebky a dal jej dva dni na rozmyslenie. Pri návrate na miesto stretnutia bola družina prepadnutá (podrobnosti v [Neznámy muž, Uriasov odkaz a jeho spomienku](thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md)).
+  - 019–020: Vajra poverila družinu výpravou do Hádu, aby pomohla zachrániť moc Čierneho prúta (priebeh v [Výprava do Hádu a záchrana moci Čierneho prúta](thread-009-vyprava-do-hadu-a-zachrana-moci.md)). Pri odchode napadli družinu golemy veže; Čierny prút podľa Gorima takmer stratil moc.
   - 027: Simulacrum Tashy ponúklo pomoc pri hľadaní Uriasa výmenou za Dráp Revenancera.
   - 046: Družina odovzdala Dráp Iggwilv. Urias predstúpil s lintirovou tyčou, do ktorej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov; podľa zápisu ich mučil. Iggwilv ho odsúdila na večné utrpenie.
   - 047: Iggwilv dovolila Gorimovi tyč odniesť. Gorim ju identifikoval ako predmet s vlastnosťami Barly moci.

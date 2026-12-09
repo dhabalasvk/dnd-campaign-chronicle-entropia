@@ -15,10 +15,10 @@ Podľa [Kaltenovho](../party.md#kalten) sprostredkovania s [Kaltenom](../party.m
 ## Čo vieme
 
 - V sedení 039 [Kalten](../party.md#kalten) pomocou Vnímania božstva zistil, že interiér kočiara a „magické“ symboly na podlahe sú zasvätené „zlej bohyni Zariel“ a sú prejavmi božskými, nie magickými.
-- V sedení 040 [Kalten](../party.md#kalten) povedal Gorimovi, že s ním prostredníctvom hlavy na oltári komunikovala sama Zariel, že odolal jej tlaku a dokonca na ňu trochu zatlačil.
-- Podľa tohto tvrdenia sa Zariel bojí Entity oslobodenej zo Strahdovej ríše. [Haruman](npc-042-haruman.md) jej mal získať [Dráp Revenancera](../../04-world/items.md#dráp-revenancera), ktorý plánovala vymeniť u [Tashy](npc-025-tasha-iggwylv.md) za pomoc pri ochrane svojej ríše pred touto Entitou.
-- Z čoho legia pozostáva, zápis nehovorí; Gorim poznamenal, že impi by družinu veľmi nepotešili.
-- Gorim hlavu na oltári pokladal za hlavu Planetara, anjelskej bytosti; podľa [Kaltena](../party.md#kalten) z nej razí nečistá energia. Ide o ich domnienky.
+- V sedení 040 [Kalten](../party.md#kalten) povedal [Gorimovi](../party.md#gorim), že s ním prostredníctvom hlavy na oltári komunikovala sama Zariel, že odolal jej tlaku a dokonca na ňu trochu zatlačil.
+- Podľa tohto tvrdenia sa Zariel bojí [Entity oslobodenej zo Strahdovej ríše](../../04-world/lore.md#entropia). [Haruman](npc-042-haruman.md) jej mal získať [Dráp Revenancera](../../04-world/items.md#dráp-revenancera), ktorý plánovala vymeniť u [Tashy](npc-025-tasha-iggwylv.md) za pomoc pri ochrane svojej ríše pred touto [Entitou](../../04-world/lore.md#entropia).
+- Z čoho legia pozostáva, zápis nehovorí; [Gorim](../party.md#gorim) poznamenal, že impi by družinu veľmi nepotešili.
+- [Gorim](../party.md#gorim) hlavu na oltári pokladal za hlavu Planetara, anjelskej bytosti; podľa [Kaltena](../party.md#kalten) z nej razí nečistá energia. Ide o ich domnienky.
 - Priame stretnutie nebolo.
 
 ## Priebeh
@@ -32,7 +32,6 @@ Podľa [Kaltenovho](../party.md#kalten) sprostredkovania s [Kaltenom](../party.m
 - **[Haruman](npc-042-haruman.md):** Podľa [Kaltena](../party.md#kalten) ho poverila získaním [Drápu Revenancera](../../04-world/items.md#dráp-revenancera); zlyhal. Pozri [Haruman](npc-042-haruman.md).
 - **Výprava z Avernu:** Jej symbol nesie výprava a kočiar. Pozri [Výprava z Avernu](../../04-world/factions.md#výprava-z-avernu).
 - **[Tasha](npc-025-tasha-iggwylv.md):** Podľa [Kaltenovho](../party.md#kalten) tvrdenia mala u nej plánovať výmenu [Drápu](../../04-world/items.md#dráp-revenancera) za pomoc.
-- Nič ďalšie o nej nevieme.
 
 ## Postoj k družine
 
@@ -40,7 +39,7 @@ Podľa [Kaltenovho](../party.md#kalten) sprostredkovania s [Kaltenom](../party.m
 
 ## Otvorené otázky
 
-- Je komunikácia cez hlavu naozaj od Zariel a čo žiada teraz, keď [Dráp](../../04-world/items.md#dráp-revenancera) nemá (pozri [thread-019](../../06-campaign/threads/thread-019-zariel-kociar-a-haruman.md))?
+- Je komunikácia cez hlavu naozaj od Zariel a čo žiada teraz, keď Dráp nemá (pozri [Zariel, kočiar a Haruman](../../06-campaign/threads/thread-019-zariel-kociar-a-haruman.md))?
 - Čo je Entita zo Strahdovej ríše, ktorej sa bojí?
 
   <sub>Zdroj: [Sedenie 032 – Rozhovory u démona (nie s démonmi)](../../02-corrected-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md); [Sedenie 040 – Ssazaramove ultimátum](../../02-corrected-sessions/040-20.01.2022-Ssazaramove_ultimatum.md)</sub>

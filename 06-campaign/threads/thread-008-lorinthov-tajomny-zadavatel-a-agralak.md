@@ -8,7 +8,7 @@
   - 006–007: Špeh, ktorý družinu sledoval, zomrel, keď sa mu otvoril portál a odsekol mu nohy; mal tetovanie so symbolom Shar.
   - 018: Lorinth sa predstavil ako Shadar-kai a mal rovnaké tetovanie. Družinu eskortoval k tajnému východu a požiadal ju o utajenie stretnutia. O zadávateľovi odmietol hovoriť.
   - 055: Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách.
-  - 058–060: V laboratóriu shadar-kai uctievači Shar (aj Lorinth) tvrdili, že Rytier temnoty je avatar Shar; družina prisahala avatara zastaviť (pozri [thread-014](thread-014-vanrakov-osud-v-podhori.md)).
+  - 058–060: V laboratóriu shadar-kai uctievači Shar (aj Lorinth) tvrdili, že Rytier temnoty je avatar Shar; družina prisahala avatara zastaviť (pozri [Vanrakov osud v Podhorí](thread-014-vanrakov-osud-v-podhori.md)).
   - 085: Alathene oznámila, že agentov Shar videli na Slimačej ulici; Durnan nemá kontakty medzi Shadar-kai.
   - 106: Elminster uviedol, že Lorinth a jeho Shadar-kai sa stiahli; Vran bol poverený ich nájsť.
 - **Tvrdenia a domnienky:**

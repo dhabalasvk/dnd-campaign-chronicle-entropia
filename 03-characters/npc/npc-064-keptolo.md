@@ -37,7 +37,7 @@ Pri prvom stretnutí bol levitujúci, kostrovitý a pripútaný povrazmi pripom�
 
 ## Otvorené otázky
 
-- Bol svetelným zásahom definitívne zničený (pozri [thread-018](../../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md))?
+- Bol svetelným zásahom definitívne zničený (pozri [Kaltenova záchrana a Keptolov nárok](../../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md))?
 - Čo sa stalo s pavúčím sprievodcom?
 
   <sub>Zdroj: [Sedenie 071 – Oslobodenie Keptola](../../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 072 – Keptolove rozprávanie a dary](../../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 086 – Ako zachrániť Kaltena?](../../02-corrected-sessions/086-19.09.2023-Ako_zachranit_Kaltena.md); [Sedenie 089 – Kaltenovo (ďalšie) znovuzrodenie](../../02-corrected-sessions/089-23.10.2023-Kaltenovo_(dalsie)_znovuzrodenie.md)</sub>

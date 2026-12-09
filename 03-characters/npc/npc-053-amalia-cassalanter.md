@@ -36,6 +36,6 @@ Podľa Trillasa zostala vo Vile mesačný svit. Bola nepríčetná a často hyst
 
 ## Otvorené otázky
 
-- Aký je jej stav vo vile po zničení rodu a čo vie o deťoch (pozri [thread-015](../../06-campaign/threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md))?
+- Aký je jej stav vo vile po zničení rodu a čo vie o deťoch (pozri [Pakt Cassalanterovcov a osud ich detí](../../06-campaign/threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md))?
 
   <sub>Zdroj: [Sedenie 051 – Únoscom na stope](../../02-corrected-sessions/051-08.06.2022-Unoscom_na_stope.md); [Sedenie 052 – Operácia Vajra sa začína](../../02-corrected-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md); [Sedenie 053 – Boj o Vilu Cassalanter](../../02-corrected-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md); [Sedenie 054 – Victorove báchorky](../../02-corrected-sessions/054-06.07.2022-Victorove_bachorky.md); [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md); [Sedenie 056 – Únik z Asmodeovej svätyne](../../02-corrected-sessions/056-25.08.2022-Unik_z_Asmodeovej_svatyne.md); [Sedenie 057 – Votrelcami v starobylom chráme Selune](../../02-corrected-sessions/057-07.09.2022-Votrelcami_v_starobylom_chrame_Selune.md); [Sedenie 060 – Vyjednávanie s Alathene a Lorinthom](../../02-corrected-sessions/060-20.10.2022-Vyjednavanie_s_Alathene_a_Lorinthom.md)</sub>

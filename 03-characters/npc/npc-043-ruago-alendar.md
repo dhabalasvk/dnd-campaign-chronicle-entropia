@@ -9,11 +9,11 @@
 
 ## Súhrn
 
-Zomrel v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) v sedení 041, keď jeho telo počas desivej premeny roztrhala bytosť, ktorá sa z neho vydrala von.
+Zomrel v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) v sedení 041, keď jeho telo počas desivej premeny roztrhala bytosť, ktorá sa z neho vydrala von.
 
 ## Opis
 
-Drow, vodca [skupiny z Podtemna](../../04-world/factions.md#skupina-z-podtemna) podľa kontextu stretnutia v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona).
+Drow, vodca [skupiny z Podtemna](../../04-world/factions.md#skupina-z-podtemna) podľa kontextu stretnutia v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona).
 
 ## Čo vieme
 

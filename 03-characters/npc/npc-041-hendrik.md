@@ -20,17 +20,17 @@ Gorim ho opísal ako zlomeného a chorého muža.
 - Ich cieľom bolo získať vajce tvora, ktorý je potomkom [Nidhogga](../../04-world/lore.md#linnormy-a-nidhogg), požierača koreňov [Yggdrasilu](../../04-world/lore.md#yggdrasil).
 - Na ceste ich prepadli Yugolothi, ktorí zajali mága, ktorý skupinu dostal do [Hádu](../../04-world/lore.md#hádes).
 - Skupina sa neúspešne pokúsila mága oslobodiť a prišla aj o stopára.
-- Jeho skupina blúdila [Hádom](../../04-world/lore.md#hádes) niekoľko mesiacov a v [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) sa zdržiava približne mesiac.
+- Jeho skupina blúdila [Hádom](../../04-world/lore.md#hádes) niekoľko mesiacov a v hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) sa zdržiava približne mesiac.
 - Ostatní členovia skupiny sa v čase stretnutia zdržiavali na izbách hostinca.
 - Všetky informácie o predchádzajúcich udalostiach a cieľoch skupiny sú Hendrikovou výpoveďou; družina ich nezávisle neoverila.
 - V sedení 032 sa rozprával s družinou o svojom uviaznutí v [Háde](../../04-world/lore.md#hádes) a o neúspešnej výprave za vajcom tvora pochádzajúceho z [Nidhoggovej](../../04-world/lore.md#linnormy-a-nidhogg) línie. Družina uvažovala, že by skupine mohla pomôcť dostať sa domov, a zároveň pripustila, že by mohla potrebovať každú dostupnú pomoc. Po tom, čo mu družina ukázala poškodenú [Kubickú bránu](../../04-world/items.md#kubická-brána) a vysvetlila, prečo ho nemôže poslať domov, jeho skupina prisľúbila podporu Svetlonošom.
 
 ## Priebeh
 
-- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** V [hostinci U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) sa družine predstavil ako vodca skupiny dobrodruhov z Baldurovej brány uviaznutej v [Háde](../../04-world/lore.md#hádes). Opísal jej neúspešnú výpravu a túžbu dostať sa domov. (032)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** V hostinci [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona) sa družine predstavil ako vodca skupiny dobrodruhov z Baldurovej brány uviaznutej v [Háde](../../04-world/lore.md#hádes). Opísal jej neúspešnú výpravu a túžbu dostať sa domov. (032)
 - **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Gorim ho pristihol pri rozhovore s drowkou. Hendrik priznal, že zvažoval podporu druhej strany v očakávanom konflikte. Po prezretí poškodenej [Kubickej brány](../../04-world/items.md#kubická-brána) jeho skupina prisľúbila podporu družine. (033)
 - **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Hendrikovi muži spolu s [Aslaug](npc-040-aslaug.md) zahnali zvyšok [Ruagovej skupiny](../../04-world/factions.md#skupina-z-podtemna) na ústup. (034)
-- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Hendrikovi muži pokračovali v boji proti zvyškom [Ruagovej skupiny](../../04-world/factions.md#skupina-z-podtemna) na streche [hostinca U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). O Hendrikovej osobnej účasti ani ďalšom osude jeho skupiny po odlete lode zápis nič neuvádza. (035)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Hendrikovi muži pokračovali v boji proti zvyškom [Ruagovej skupiny](../../04-world/factions.md#skupina-z-podtemna) na streche hostinca [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona). O Hendrikovej osobnej účasti ani ďalšom osude jeho skupiny po odlete lode zápis nič neuvádza. (035)
 - **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Družina sa dozvedela, že Hendrik je mŕtvy; z pôvodnej šestice bojovníkov zahynuli traja. (041)
 - **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Jeden z troch preživších, ktorý sa ešte dokázal udržať na nohách, prišiel družine po boji pomôcť. Zvyšných dvoch nevládnych členov družina preniesla cez portál do [Hlbiny](../../04-world/hlbina.md#hlbina); ďalší osud skupiny nie je známy. (042)
 

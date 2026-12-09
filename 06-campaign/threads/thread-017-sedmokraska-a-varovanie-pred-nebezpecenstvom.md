@@ -5,7 +5,7 @@
 - **Téma:** Vláda a spiklenci v Hlbine
 - **Posledný známy stav:** Beatry zomrela (080) a z jej tela vyšiel chápadlovitý tvor. Kto alebo čo je „Sedmokráska“, nie je známe.
 - **Priebeh:**
-  - 078: Neznáma vojačka sa pokúsila družine odovzdať správu: „Ste v smrteľnom nebezpečenstve. Sedmokráska, hľadajte sedmokrásku. Je to…“ a zomrela. Solomon Bleskavec ju zavraždil; družina ho zadržala ([thread-020](thread-020-xanathar-a-zlodejsky-cech.md)).
+  - 078: Neznáma vojačka sa pokúsila družine odovzdať správu: „Ste v smrteľnom nebezpečenstve. Sedmokráska, hľadajte sedmokrásku. Je to…“ a zomrela. Solomon Bleskavec ju zavraždil; družina ho zadržala ([Xanathar a zlodejský cech](thread-020-xanathar-a-zlodejsky-cech.md)).
   - 079: Seržant Kelan opísal ženu s kvetom na šatách s dekrétom na vstup do hradu; Dragomir ju videl v spoločnosti Thanna. Družina cez Trebbeho oko našla v hrade pokrivenú ženu s kvetom, v ktorej Gorim rozpoznal Beatry.
   - 080: Po Väčšej obnove Beatry hovorila jasne, povedala, kde sa ukrývajú Agralak a Corylus, a zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
 - **Tvrdenia a domnienky:**

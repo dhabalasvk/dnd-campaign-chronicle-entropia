@@ -15,7 +15,7 @@
 - **Tvrdenia a domnienky:**
   - 092–093: Gorim sa domnieva, že muž z vízií je Vanrak, a že rukoväť patrí jeho meču Sintilmorn. V víziách padli slová „Čierne džungle“ a „Iskrivec“ (význam neznámy).
   - 094: Keresta tvrdila, že Vanrak spáchal samovraždu vlastným Slnečným mečom; zajatý kultista Shar tvrdil, že je Vanrak dávno mŕtvy. Obe informácie sú nepotvrdené. Gorim sa domnieva, že Iskrivec je Vanrakov bronzový drak.
-  - 094: Keresta poprela, že avatar Shar už existuje; to je v rozpore s Lorinthovým tvrdením ([thread-008](thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)). Rozpor zatiaľ nie je vysvetlený.
+  - 094: Keresta poprela, že avatar Shar už existuje; to je v rozpore s Lorinthovým tvrdením ([Lorinthov tajomný zadávateľ a Agralak](thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)). Rozpor zatiaľ nie je vysvetlený.
   - 060: Že Vanrak je Rytier noci, je domnienka Alathene a družiny.
 - **Ďalšie kroky:** Preveriť Kerestino postavenie po obrátení proti Shar a ďalšie stopy po Vanrakovi.
 - **Otvorené otázky:**

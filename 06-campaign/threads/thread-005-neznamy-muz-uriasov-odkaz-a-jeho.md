@@ -3,7 +3,7 @@
 - **ID:** thread-005
 - **Stav:** Uzavretá
 - **Téma:** Hád, Tasha a Dráp
-- **Výsledok:** Epizóda je súčasťou línie [thread-001](thread-001-urias-balorova-lebka-a-mozne-oslabenie.md). Muž bol podľa družiny očarovaný Uriasom; jeho spomienky sa podľa zápisov neskúmali a Urias sa osobne objavil až v sedení 046.
+- **Výsledok:** Epizóda je súčasťou línie [Urias, Balorova lebka a možné oslabenie Hlbiny](thread-001-urias-balorova-lebka-a-mozne-oslabenie.md). Muž bol podľa družiny očarovaný Uriasom; jeho spomienky sa podľa zápisov neskúmali a Urias sa osobne objavil až v sedení 046.
 - **Priebeh:**
   - 011: Muž oslovil družinu, vyčítal jej zmarenie pokusu o získanie Balorovej lebky a dal jej dva dni na rozmyslenie. Po prebratí opísal prácu v kováčskej dielni v severnej štvrti a to, že si pamätá len oslovenie na ulici.
   - 012: Družina potvrdila, že je to očarovaný hromotĺk, ktorého vypočula pred stretnutím s Astris, a vrátila sa s ním na miesto stretnutia; tam ju prepadli útočníci.

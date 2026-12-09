@@ -51,6 +51,6 @@ V sedení 098 sa v záhrade za zrkadlovým portálom nachádzala socha divoko vy
 ## Otvorené otázky
 
 - Koľko klonov je aktívnych a ako zdieľajú vedomie?
-- Podarí sa jeho plán s falošnou trhlinou proti Entropii (pozri [thread-013](../../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md))?
+- Podarí sa jeho plán s falošnou trhlinou proti Entropii (pozri [Temnota postupujúca z východu](../../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md))?
 
   <sub>Zdroj: [Sedenie 096 – Plány Shar sú v troskách](../../02-corrected-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md); [Sedenie 098 – V Halasterovom Matrixe](../../02-corrected-sessions/098-28.01.2024-V_Halasterovom_Matrixe.md); [Sedenie 099 – Halasterova čakáreň](../../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md); [Sedenie 100 – Čistiaca čata](../../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md); [Sedenie 103 – Tvorca](../../02-corrected-sessions/103-19.10.2026-Tvorca.md); [Sedenie 104 – Pád Pána Jaskyne](../../02-corrected-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md); [Sedenie 105 – Jednanie s Halasterom](../../02-corrected-sessions/105-14.11.2026-Jednanie_s_Halasterom.md)</sub>

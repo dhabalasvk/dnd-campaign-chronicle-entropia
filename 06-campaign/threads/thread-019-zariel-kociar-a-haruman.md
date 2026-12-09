@@ -12,7 +12,7 @@
   - 106: Rada povolila družine osloviť Tashu a Zariel.
 - **Tvrdenia a domnienky:**
   - 040: Že komunikovala Zariel a čo chce, je Kaltenovo tvrdenie. Gorim považoval hlavu za hlavu Planetara; Kalten z nej vycítil nečistú energiu (domnienky).
-- **Ďalšie kroky:** Rozhodnúť, či a ako osloviť Zariel ([thread-013](thread-013-temnota-postupujuca-z-vychodu.md)).
+- **Ďalšie kroky:** Rozhodnúť, či a ako osloviť Zariel ([Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)).
 - **Otvorené otázky:**
   - Z čoho by pozostávala ponúkaná légia a čo Zariel žiada teraz, keď Dráp nemá?
   - Čo je Entita zo Strahdovej ríše?

@@ -16,7 +16,7 @@
   - 055: Vajra uviedla, že zajatie Agralaka časovo súviselo so zmenou Laeralinho správania; to sa líši od Bronwynina hlásenia o väzení v hrade. Rozpor nie je vysvetlený.
   - 063, 080: Xanathar tvrdil, že sa Agralak zdržiava v Hlbinskom hrade a mení agentov na služobníkov; Beatry (po Väčšej obnove) povedala, že sa ukrýva v najbližšej veži.
   - 082: Elminster sa domnieva, že Agralak sa bude dať vzkriesiť. Gorim predpokladal, že prastarý Illithid z jeho videnia je Agralak; nepotvrdené.
-  - 084: Laeral uviedla, že ju Agralak vlákal do mysle a otrávil jej myšlienky, a že jej prezradil Entropiin zámer dostať sa cez oslabenú matériu pod Chrámom Lolth (pozri [thread-013](thread-013-temnota-postupujuca-z-vychodu.md)).
+  - 084: Laeral uviedla, že ju Agralak vlákal do mysle a otrávil jej myšlienky, a že jej prezradil Entropiin zámer dostať sa cez oslabenú matériu pod Chrámom Lolth (pozri [Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)).
   - 088: Gorim sa domnieva, že neznáma bytosť, ktorá prenikla do Hlbiny, môže byť Agralak; Vran tvrdí, že Agralak mohol byť kedysi strážcom uväzneným s Entropiou. Žiadne nie je potvrdené.
 - **Ďalšie kroky:** Zistiť, či Entropia Agralaka vzkriesi, a preveriť, či sú vojaci v hrade pozmenení Agralakom.
 - **Otvorené otázky:**
