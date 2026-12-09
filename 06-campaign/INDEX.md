@@ -11,8 +11,8 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-019](threads/thread-019-zariel-kociar-a-haruman.md) | Zariel, kočiar a Haruman | Otvorená | 106 | 1.9 KiB | Zariel (podľa Kaltenovho sprostredkovania, 040) ponúka légiu diablov výmenou za Dráp Revenancera. Dráp družina odovzdal… |
-| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a moc Čierneho prúta | Uzavretá | 067 | 3.3 KiB | Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneh… |
-| [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Uzavretá | 012 | 1.3 KiB | Epizóda je súčasťou línie thread-001. Muž bol podľa družiny očarovaný Uriasom; jeho spomienky sa podľa zápisov neskúmal… |
+| [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a moc Čierneho prúta | Uzavretá | 067 | 3.4 KiB | Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneh… |
+| [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Uzavretá | 012 | 1.3 KiB | Epizóda je súčasťou línie Urias, Balorova lebka a možné oslabenie Hlbiny. Muž bol podľa družiny očarovaný Uriasom; jeho… |
 | [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a Dráp Revenancera | Uzavretá | 048 | 4.6 KiB | Družina cez Kubickú bránu vstúpila do Tashinej veže (020), dohodla sa so Simulacrom Tashy (027), v hostinci U Brechajúc… |
 
 ## Entropia a jej služobníci
@@ -36,8 +36,8 @@ Línií: 19 (aktívnych 3, otvorených 11, uzavretých 5).
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-020](threads/thread-020-xanathar-a-zlodejsky-cech.md) | Xanathar a Zlodejský cech | Aktívna | 106 | 1.8 KiB | Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nie je známe (106). Rada neposkytla vysvetlenie; družina poveril… |
-| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Corylus Thann a prevrat v Hlbine | Otvorená | 106 | 4.2 KiB | Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa V… |
-| [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 060 | 2.5 KiB | Victoro zahynul v rodinnej krypte (055); družina zničila sochu Asmodea a prerušila zaklínanie. Osud detí (Oswaldo, ďalš… |
+| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Corylus Thann a prevrat v Hlbine | Otvorená | 106 | 4.4 KiB | Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa V… |
+| [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 060 | 2.6 KiB | Victoro zahynul v rodinnej krypte (055); družina zničila sochu Asmodea a prerušila zaklínanie. Osud detí (Oswaldo, ďalš… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom | Otvorená | 085 | 1.9 KiB | Bronwyn utiekla pred zákonom (062); jej pobyt nie je známy. Družina odovzdala jej zmluvu Naneathe Suaril a požiadala o … |
 | [thread-017](threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) | Sedmokráska a varovanie pred nebezpečenstvom | Otvorená | 080 | 2.1 KiB | Beatry zomrela (080) a z jej tela vyšiel chápadlovitý tvor. Kto alebo čo je „Sedmokráska“, nie je známe. |
 | [thread-006](threads/thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md) | Astris Všetečná a zmiznutia v Morskej štvrti | Uzavretá | 064 | 2.3 KiB | Astris v Zóne pravdy (064) priznala, že už mesiace spolupracovala s Corylusom Thannom; družina ju po výsluchu odovzdala… |

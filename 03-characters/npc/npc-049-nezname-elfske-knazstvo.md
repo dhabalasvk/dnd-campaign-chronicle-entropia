@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Zomrela v mučiarni pod Tashinou citadelou v Háde po tom, čo sa dotkla družiny a požehnala jej silou všetkých elfích bohov.
+Zomrela v mučiarni pod [Tashinou citadelou](../../04-world/locations.md#tashina-citadela) v [Háde](../../04-world/lore.md#hádes) po tom, čo sa dotkla družiny a požehnala jej silou všetkých elfích bohov.
 
 ## Opis
 
@@ -17,17 +17,17 @@ Zomrela v mučiarni pod Tashinou citadelou v Háde po tom, čo sa dotkla družin
 
 ## Čo vieme
 
-- Podľa vlastnej výpovede bola kňažkou a kedysi blízkou spolupracovníčkou Tashy.
-- Tvrdila, že Tasha prišla do jej ríše v prestrojení za vysokého elfa, desaťročia si získavala dôveru ich rádu a napokon bola rituálom premenená na Archfeya, ktorý mal chrániť vysokých elfov a niesť ich najhlbšie a najtajnejšie znalosti.
-- Podľa jej slov Tasha po premene vypálila kláštor a uväznila ju, aby ju mučila. Tvrdila tiež, že Tasha za ňou občas prichádza s týmto zámerom.
-- Uviedla, že Tasha bola študentkou Baby Yagi a prekážalo jej, že zostala človekom. Tvrdila, že v Tashe napriek premene ostala časť Archfeya. Všetky tieto informácie sú jej výpoveďou a neboli nezávisle potvrdené.
-- Družine odporučila, aby pri stretnutí s Tashou zdôraznila svoj elfský pôvod a apelovala naň aj u Tashy; podľa nej by im Archfey v Tashe mohol chcieť pomôcť.
+- Podľa vlastnej výpovede bola kňažkou a kedysi blízkou spolupracovníčkou [Tashy](npc-025-tasha-iggwylv.md).
+- Tvrdila, že [Tasha](npc-025-tasha-iggwylv.md) prišla do jej ríše v prestrojení za vysokého elfa, desaťročia si získavala dôveru ich rádu a napokon bola rituálom premenená na Archfeya, ktorý mal chrániť vysokých elfov a niesť ich najhlbšie a najtajnejšie znalosti.
+- Podľa jej slov [Tasha](npc-025-tasha-iggwylv.md) po premene vypálila kláštor a uväznila ju, aby ju mučila. Tvrdila tiež, že [Tasha](npc-025-tasha-iggwylv.md) za ňou občas prichádza s týmto zámerom.
+- Uviedla, že [Tasha](npc-025-tasha-iggwylv.md) bola študentkou Baby Yagi a prekážalo jej, že zostala človekom. Tvrdila, že v [Tashe](npc-025-tasha-iggwylv.md) napriek premene ostala časť Archfeya. Všetky tieto informácie sú jej výpoveďou a neboli nezávisle potvrdené.
+- Družine odporučila, aby pri stretnutí s Tashou zdôraznila svoj elfský pôvod a apelovala naň aj u [Tashy](npc-025-tasha-iggwylv.md); podľa nej by im Archfey v [Tashe](npc-025-tasha-iggwylv.md) mohol chcieť pomôcť.
 - Konkrétny účinok požehnania nie je v zápise opísaný.
-- Vypočuli si jej výpoveď; Kalten ju chcel ošetriť, no skôr než to stihol, dotkla sa družiny, požehnala jej a zomrela.
+- Vypočuli si jej výpoveď; [Kalten](../party.md#kalten) ju chcel ošetriť, no skôr než to stihol, dotkla sa družiny, požehnala jej a zomrela.
 
 ## Priebeh
 
-- **Sviatok žatvy, 1499 DR:** Družina ju našla v mučiarni pod Tashinou citadelou. Po rozhovore a požehnaní družiny zomrela. (045)
+- **[Sviatok žatvy](../../05-timeline/dates/1499-highharvestide.md), 1499 DR:** Družina ju našla v mučiarni pod [Tashinou citadelou](../../04-world/locations.md#tashina-citadela). Po rozhovore a požehnaní družiny zomrela. (045)
 
 ## Postoj k družine
 
@@ -35,6 +35,6 @@ Zomrela v mučiarni pod Tashinou citadelou v Háde po tom, čo sa dotkla družin
 
 ## Otvorené otázky
 
-- Boli jej tvrdenia o Tashe a Archfeyovi pravdivé?
+- Boli jej tvrdenia o [Tashe](npc-025-tasha-iggwylv.md) a Archfeyovi pravdivé?
 
   <sub>Zdroj: [Sedenie 045 – Na potulkách tajomným hradom v Háde](../../02-corrected-sessions/045-04.04.2022-Na_potulkach_tajomnym_hradom_v_Hade.md)</sub>
