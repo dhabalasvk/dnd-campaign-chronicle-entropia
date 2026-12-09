@@ -49,6 +49,6 @@ Predstavil sa ako hlava [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zl
 ## Otvorené otázky
 
 - Kde je a žije ešte (pozri [Xanathar a zlodejský cech](../../06-campaign/threads/thread-020-xanathar-a-zlodejsky-cech.md))?
-- Zradil družinu na Thannov pokyn alebo vlastné ciele?
+- Zradil družinu na [Thannov](npc-051-corylus-thann.md) pokyn alebo vlastné ciele?
 
   <sub>Zdroj: [Sedenie 063 – Porada v Trollej lebke](../../02-corrected-sessions/063-29.11.2022-Porada_v_Trollej_lebke.md); [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../../02-corrected-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 078 – Xanatharove machinácie](../../02-corrected-sessions/078-05.06.2023-Xanatharove_machinacie.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md); [Sedenie 106 – Na Hlbinu padá temnota](../../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>

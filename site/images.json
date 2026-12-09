@@ -102,6 +102,14 @@
       "file": "monster/hollow-knight.webp",
       "alt": "Medzihviezdny bojovník"
     },
+    "invisible-stalker": {
+      "file": "monster/invisible-stalker.webp",
+      "alt": "Neviditeľný stopár"
+    },
+    "possesed-butler": {
+      "file": "monster/possesed-butler.webp",
+      "alt": "Posadnutý sluha"
+    },
     "umbraxakar": {
       "file": "monster/umbraxakar.webp",
       "alt": "Umbraxakar"
@@ -603,7 +611,7 @@
     {
       "page": "02-corrected-sessions/001-*.md",
       "image": "uriam",
-      "where": "after-text:Kalten, Tristan a oslobodený",
+      "where": "after-text:ktorý sa ukázal byť nejakým druhom kúzelníka",
       "size": "small",
       "align": "center",
       "caption": "Uriam",
@@ -612,7 +620,7 @@
     {
       "page": "02-corrected-sessions/001-*.md",
       "image": "bronwyn",
-      "where": "after-text:Kalten, Tristan a oslobodený",
+      "where": "after-text:ktorý sa ukázal byť nejakým druhom kúzelníka",
       "size": "medium",
       "align": "center",
       "caption": "Bronwyn",
@@ -678,7 +686,7 @@
       "page": "02-corrected-sessions/005-*.md",
       "image": "alathene-fake",
       "where": "after-text:Už sme boli pomaly na odchode",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "Alathene Mesačný svit"
     },
@@ -742,7 +750,7 @@
       "page": "02-corrected-sessions/007-*.md",
       "image": "corylus-thann",
       "where": "after-text:Poobede, keď sme už boli dosť hladní",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "Corylus Thann - jeden z najmocnejších šľachticov Hlbiny"
     },
@@ -750,7 +758,7 @@
       "page": "02-corrected-sessions/007-*.md",
       "image": "methrammar-aerasumeus",
       "where": "after-text:Laeral krátko na to adresovala",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "Princ Methrammar Aerasumeus - náš súper v priateľskom súboji"
     },
@@ -761,6 +769,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Ulkoria Kameňodreň - šéfka Bdelého rádu magikov a strážcov"
+    },
+    {
+      "page": "02-corrected-sessions/009-*.md",
+      "image": "invisible-stalker",
+      "where": "after-text:Útok prišiel nečakane",
+      "size": "medium",
+      "align": "center",
+      "caption": "Neviditeľný stopár zviditeľnený po Kaltenovom zásahu"
     },
     {
       "page": "02-corrected-sessions/010-*.md",
@@ -817,6 +833,14 @@
       "size": "small",
       "align": "center",
       "caption": "Delius Draslen - majster cechu sklárov"
+    },
+    {
+      "page": "02-corrected-sessions/014-*.md",
+      "image": "possesed-butler",
+      "where": "after-text:Prvotný nával posadnutých",
+      "size": "small",
+      "align": "center",
+      "caption": "Posadnuté služobníctvo"
     },
     {
       "page": "02-corrected-sessions/015-*.md",

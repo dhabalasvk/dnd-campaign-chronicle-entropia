@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Podľa [Victoroovej](npc-052-victoro-cassalanter.md) výpovede sa Oswaldo premenil na reťazového diabla a bol uväznený na povale [Vily Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter). Jeho aktuálny stav a poloha nie sú potvrdené.
+Podľa [Victorovej](npc-052-victoro-cassalanter.md) výpovede sa Oswaldo premenil na reťazového diabla a bol uväznený na povale [Vily Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter). Jeho aktuálny stav a poloha nie sú potvrdené.
 
 ## Opis
 
@@ -26,7 +26,7 @@ Najstaršie dieťa [Victora](npc-052-victoro-cassalanter.md) a [Amalie](npc-053-
 
 ## Vzťahy
 
-- **[Amalia](npc-053-amalia-cassalanter.md) Cassalanter:** matka.
+- **[Amalia Cassalanter](npc-053-amalia-cassalanter.md) :** Jeho matka.
 
 ## Postoj k družine
 

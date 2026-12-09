@@ -15,7 +15,7 @@ V sedení 096 sa Keresta obrátila proti [Shar](../../04-world/lore.md#shar) a p
 
 Keresta je oddaná služobnica [Shar](../../04-world/lore.md#shar), až fanatická a práve preto sa vzoprela jej príkazom. Obávala sa, že jej pani sa ženie do záhuby, preto sa rozhodla chrániť ju aj proti jej vôli s vidinou toho, že nakoniec bude odmenená.
 
-V [Vanrakovej](npc-013-vanrak.md) skaze získala moc po tom, čo jej pán [Vanrak](npc-013-vanrak.md) spáchal od zúfalstva samovraždu.
+Vo [Vanrakovej](npc-013-vanrak.md) skaze získala moc po tom, čo jej pán [Vanrak](npc-013-vanrak.md) spáchal od zúfalstva samovraždu.
 
 ## Čo vieme
 
@@ -27,7 +27,7 @@ V [Vanrakovej](npc-013-vanrak.md) skaze získala moc po tom, čo jej pán [Vanra
 - V sedení 095 sa Keresta zapojila do boja proti družine spolu s deviatimi nižšími upírmi a upírom premeneným Yetim.
 - Po rozhovore súhlasila, že družine skúsi pomôcť v [Chráme noci](../../04-world/hlbina/pod-mestom.md#chrám-noci), no za výsledok neručila. (095)
 - Keresta uviedla, že [Vran](npc-001-vran.md) dostal priame poverenie od [Shar](../../04-world/lore.md#shar) a že by o situácii v chráme mohol vedieť viac. (095)
-- [Portia](npc-068-portia-dzuth.md) Dzuth v sedení 097 uviedla, že ju Keresta držala pripútanú v miestnosti [Chrámu noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) niekoľko týždňov. Podľa [Portie](npc-068-portia-dzuth.md) jej Keresta dovolila dávať krv a [Portia](npc-068-portia-dzuth.md) ju považovala za priateľku; po tom, čo [Kaltenova](../party.md#kalten) aura ochrany proti zmámeniu potlačila očarenie, [Portia](npc-068-portia-dzuth.md) si uvedomila, že jej vzťah ku Kereste bol magicky ovplyvnený. Ide o [Portiino](npc-068-portia-dzuth.md) svedectvo.
+- [Portia Dzuth](npc-068-portia-dzuth.md) v sedení 097 uviedla, že ju Keresta držala pripútanú v miestnosti [Chrámu noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) niekoľko týždňov. Podľa [Portie](npc-068-portia-dzuth.md) jej Keresta dovolila dávať krv a [Portia](npc-068-portia-dzuth.md) ju považovala za priateľku; po tom, čo [Kaltenova](../party.md#kalten) aura ochrany proti zmámeniu potlačila očarenie, [Portia](npc-068-portia-dzuth.md) si uvedomila, že jej vzťah ku Kereste bol magicky ovplyvnený. Ide o [Portiino](npc-068-portia-dzuth.md) svedectvo.
 - V sedení 097 družina na soche Keresty našla jej plášť, ktorý [Gorim](../party.md#gorim) identifikoval ako [Plášť netopiera](../party.md#magické-predmety-získané-v-hlbine-a-podhorí). Družina si ho odniesla; vyžaduje zladenie.
 
 ## Priebeh
@@ -38,8 +38,8 @@ V [Vanrakovej](npc-013-vanrak.md) skaze získala moc po tom, čo jej pán [Vanra
 
 ## Vzťahy
 
-- V sedení 096 nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. (094, 096)
-- Podľa zajatého kultistu [Shar](../../04-world/lore.md#shar) viedla miestnych kultistov; rozsah jej právomocí nie je nezávisle overený. (093)
+- **[Umbraxakar](npc-067-umbraxakar.md):** V sedení 096 nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. (094, 096)
+- **Kult [Shar](../../04-world/lore.md#shar):** Viedla miestnych kultistov; rozsah jej právomocí nie je nezávisle overený. (093)
 
 ## Postoj k družine
 

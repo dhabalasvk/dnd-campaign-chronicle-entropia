@@ -21,7 +21,6 @@ Herold [Iggwilv](npc-025-tasha-iggwylv.md), ktorý priviedol družinu na audienc
 - Oznámil, že [Iggwilv](npc-025-tasha-iggwylv.md) je zaneprázdnená a nemôže družinu prijať okamžite. Najprv uviedol termín audiencie o osem dní; po rokovaní ho skrátil o jeden deň.
 - Pri žiadosti o knihy s kúzlami uviedol, že splnenie takej požiadavky prekračuje jeho oprávnenia. [Gorim](../party.md#gorim) ho následne požiadal aspoň o iné knihy o mágii.
 - Družine ponechal dretchov ako služobníkov a zabezpečil jej luxusné ubytovanie, kúpeľ, večeru a vyčistenie výbavy.
-- Autorstvo odkazu zostáva neisté.
 - Uviedol, že družina sa môže po [hrade](../../04-world/locations.md#tashina-citadela) pohybovať, no do priestorov, kde nie je vítaná, ju nepustia.
 - Ráno na [Sviatok žatvy](../../05-timeline/dates/1499-highharvestide.md) ho družina zastihla pri rozhovore s [Harumanom](npc-042-haruman.md). Čiernonoc tvrdil, že [Haruman](npc-042-haruman.md) je vyslancom „inšpiratívnej osobnosti“; jej totožnosť nie je známa. Keď družina spomenula, že nesie dary, Čiernonoc zmenil tón.
 - Cestou jej vysvetlil pravidlá etikety pri audiencii: [Iggwilv](npc-025-tasha-iggwylv.md) má oslovovať ako kráľovnú. Neskôr ju sprevádzal do hlavnej siene a po obede do čitárne, kde sa usadil na ramene [Iggwilv](npc-025-tasha-iggwylv.md) a zmenil farbu na zelenú, aby ladil s jej oblečením.

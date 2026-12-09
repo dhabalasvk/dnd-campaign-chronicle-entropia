@@ -17,10 +17,9 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne.
 
 ## Čo vieme
 
-- Po tom, čo [Gorim](../party.md#gorim) predstavil [Žezlo štyroch mesiacov](../party.md#žezlo-štyroch-mesiacov), Naneatha ho položila na oltár a predniesla modlitbu k [Selune](../../04-world/lore.md#selune). Žezlo zažiarilo jasným modrým svetlom. Naneatha ho vrátila [Gorimovi](../party.md#gorim), pokľakla pred ním, označila ho za svojho pána a požiadala ho o príkazy. Dôvod jej konania nie je známy.
+- Po tom, čo [Gorim](../party.md#gorim) predstavil [Žezlo štyroch mesiacov](../party.md#žezlo-štyroch-mesiacov), Naneatha ho položila na oltár a predniesla modlitbu k [Selune](../../04-world/lore.md#selune). Žezlo zažiarilo jasným modrým svetlom. Naneatha ho vrátila [Gorimovi](../party.md#gorim), pokľakla pred ním, označila ho za svojho pána a požiadala ho o príkazy.
 - Družina ju informovala o [Entropii](../../04-world/lore.md#entropia) a potrebe spojiť sily so [Shar](../../04-world/lore.md#shar).
 - Družina jej odovzdala [Bronwyninu](npc-002-bronwyn.md) zmluvu s Asmodeom a požiadala ju, aby poslala niekoho do [Podivnej minulosti](../../04-world/hlbina/miesta.md#starožitníctvo-podivná-minulosť) vyhľadať a zadržať [Bronwyn](npc-002-bronwyn.md). Nie je potvrdené, či Naneatha túto konkrétnu úlohu prijala alebo či niekoho vyslala.
-- Výsledok nie je známy.
 - Naneatha uviedla, že chrám môže družine poskytnúť ochranné lektvary a pokúsi sa nájsť to, čo bude môcť. Zvitky kúziel chrám nevyrába.
 - Družina ju požiadala, aby medzi obyvateľmi zlepšovala mienku o nej.
 - Bola prekvapená, že [Kalten](../party.md#kalten) ešte žije; liečbu ani odstránenie parazitov zápis nepotvrdzuje. (085)
@@ -32,10 +31,6 @@ Staršia ľudská žena, ktorá pôsobila pevne a rozhodne.
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Prišla s [Alathene](npc-012-alathene-mesacny-svit.md) do [Vily mesačný svit](../../04-world/hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd) a vyšetrila [Kaltena](../party.md#kalten). Uviedla, že parazity sa rozšírili mimo jeho ruky a že chlad spomalil ich šírenie. (085)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Po ďalšom vyšetrení označila [Kaltenov](../party.md#kalten) stav za následok dotyku božstva a vysvetlila svoj názor, že [Keptolo](npc-064-keptolo.md) si naňho robí nárok. Odhadla 12 až 16 hodín bez zásahu a najviac niekoľko dní pri posilňujúcich obradoch. Podieľa sa na príprave polnočného obradu so [Selune](../../04-world/lore.md#selune). (086)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Zúčastnila sa polnočného obradu, počas ktorého [Kalten](../party.md#kalten) zomrel a následne sa vrátil k životu. Po obrade prezrela jeho telo a nezistila známky pavúčej nákazy; na mieste prvého vstupu pavúka zostalo malé materské znamienko. (089)
-
-## Vzťahy
-
-- Jej postoj k družine možno hodnotiť ako spojenecký; ide o interpretáciu jej konania, nie o výslovné vyhlásenie.
 
 ## Postoj k družine
 

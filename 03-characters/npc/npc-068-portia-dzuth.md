@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Po vyslobodení z väzenia v [Chráme noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) pokračovala s družinou. V sedení 098 vstúpila cez zrkadlový portál do záhrady; sprevádzal ju malý goblin s rovnakou runou na čele, ktorý sa jej opakovane pýtal na priania. Ráno mala bolesti brucha a jej správanie sa zmenilo na hysterické. (097, 098, 104, 105)
+Po vyslobodení z väzenia v [Chráme noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) pokračovala s družinou.
 
 ## Opis
 
@@ -26,8 +26,7 @@ Po vyslobodení z väzenia v [Chráme noci](../../04-world/hlbina/pod-mestom.md#
 - [Kalten](../party.md#kalten) ju prebral, vyslobodil z okov a poskytol jej jedlo, vodu a liečenie.
 - Počas ďalšieho prieskumu sa pripojila k družine a bojovala proti štyrom pláštnikom; [Gorim](../party.md#gorim) zaznamenal, že napriek oslabeniu si s obojručným mečom počínala dobre.
 - Družina jej porozprávala o [Iskrivcovi](npc-067-umbraxakar.md) a o udalostiach, ktoré viedli k jeho smrti.
-- Jej ďalší pohyb ani aktuálna poloha nie sú známe. (104)
-- [Gorim](../party.md#gorim) jej odpustil a uznal, že v danom boji by pravdepodobne len zbytočne riskovala život. Následne pokračovala s družinou pri prehľadávaní siene a zúčastnila sa stretnutia s [Halasterom](npc-069-halaster.md). (105)
+- [Gorim](../party.md#gorim) jej odpustil a uznal, že v boji s [Halasterom](npc-069-halaster.md) by pravdepodobne len zbytočne riskovala život. Následne pokračovala s družinou pri prehľadávaní siene a zúčastnila sa stretnutia s [Halasterom](npc-069-halaster.md). (105)
 
 ## Priebeh
 
@@ -36,7 +35,7 @@ Po vyslobodení z väzenia v [Chráme noci](../../04-world/hlbina/pod-mestom.md#
 
 ## Vzťahy
 
-- **[Keresta](npc-066-keresta-delvingstone.md) Delvingstone:** Portia ju pôvodne považovala za priateľku, no po pôsobení [Kaltenovej](../party.md#kalten) aury si uvedomila, že bola očarená.
+- **[Keresta Delvingstone](npc-066-keresta-delvingstone.md):** Portia ju pôvodne považovala za priateľku, no po pôsobení [Kaltenovej](../party.md#kalten) aury si uvedomila, že bola očarená.
 
 ## Postoj k družine
 

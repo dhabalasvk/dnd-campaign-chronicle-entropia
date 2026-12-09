@@ -11,10 +11,6 @@
 
 Seržant hlbinských vojakov, ktorý sa zotavoval v poľnom lazarete po strate nohy a ťažkej horúčke. Po pomoci jesennej eladrinky sa prebral a poskytol družine informácie o žene označovanej ako [Sedmokráska](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md). Jeho ďalší stav nie je známy.
 
-## Opis
-
-Ďalšie vzhľadové charakteristiky nie sú známe.
-
 ## Čo vieme
 
 - Pred povolaním do podzemia slúžil na bráne [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad).
@@ -28,11 +24,6 @@ Seržant hlbinských vojakov, ktorý sa zotavoval v poľnom lazarete po strate n
 ## Priebeh
 
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina ho našla v poľnom lazarete s odňatou nohou a vysokou horúčkou. Po pomoci jesennej eladrinky sa prebral a opísal [ženu s kvetom](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) na šatách, ktorá mala osobitný prístup do [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad). (079)
-
-## Vzťahy
-
-- Jeho postoj k družine nie je známy.
-- Nepotvrdil však, že ich videl spolu alebo že pozná ich vzťah.
 
 ## Postoj k družine
 

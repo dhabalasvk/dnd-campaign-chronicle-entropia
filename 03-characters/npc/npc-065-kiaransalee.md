@@ -18,12 +18,10 @@ V sedeniach 041–042 sa prejavila ako krvavé, levitujúce kostrové vtelenie z
 ## Čo vieme
 
 - Gorim rozpoznal krvavé vtelenie z [Ruagovho](npc-043-ruago-alendar.md) tela ako Kiaransalee. (041)
-- Krvavá hmla okolo vtelenia spôsobovala okolostojacim nekrotické zranenia. (042)
-- Vtelenie počas boja zvolalo: „Konečne, po toľkých rokoch!“ (042)
-- Po vyhlásení „Krvavej žatvy“ začali bytosti v jeho okolí okrem Gorima útočiť na prvú bytosť v dosahu. (042)
-- Vzduch v okolí vtelenia zhustol a následne ho vírivý vzduch roztrhal na kusy. Pôvod tohto javu nie je známy. (042)
+- Po vyhlásení „Krvavej žatvy“ začali bytosti v jeho okolí okrem [Gorima](../party.md#gorim) útočiť na prvú bytosť v dosahu. (042)
+- Vzduch v okolí vtelenia zhustol a následne ho vírivý vzduch roztrhal na kusy. (042)
 - Družina rozpoznala nehmotnú postavu pri polnočnom obrade ako Kiaransalee. Jej útok vážne zranil [Kaltena](../party.md#kalten). (089)
-- Po zásahu svetelného lúča jej výkriky ustali; Gorim sa domnieva, že bola zničená, ale zápis nepotvrdzuje jej definitívnu smrť. (089)
+- Po zásahu svetelného lúča jej výkriky ustali; [Gorim](../party.md#gorim) sa domnieva, že bola zničená, ale zápis nepotvrdzuje jej definitívnu smrť. (089)
 
 ## Priebeh
 
