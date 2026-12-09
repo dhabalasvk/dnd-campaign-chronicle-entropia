@@ -430,6 +430,10 @@
       "file": "session/beholder-symbol.webp",
       "alt": "Symbol beholdera"
     },
+    "beholder-split": {
+      "file": "session/beholder-split.webp",
+      "alt": "Rozpoltenie Beholdera"
+    },
     "black-orb": {
       "file": "session/black-orb.webp",
       "alt": "Čierny orb"
@@ -474,9 +478,9 @@
       "file": "session/giant-spiders.webp",
       "alt": "Obrí pavúci"
     },
-    "illithid-symbol": {
-      "file": "session/illithid-symbol.webp",
-      "alt": "Symbol illithida"
+    "gith-decapitation": {
+      "file": "session/gith-decapitation.webp",
+      "alt": "Githova dekapitácia"
     },
     "golem-symbol": {
       "file": "session/golem-symbol.webp",
@@ -509,6 +513,10 @@
     "chained-keptolo": {
       "file": "session/chained-keptolo.webp",
       "alt": "Uväznený kostlivec"
+    },
+    "illithid-symbol": {
+      "file": "session/illithid-symbol.webp",
+      "alt": "Symbol illithida"
     },
     "labyrinth-symbol": {
       "file": "session/labyrinth-symbol.webp",
@@ -1021,6 +1029,22 @@
       "size": "large",
       "align": "center",
       "caption": "Desivý illithidský Nautiloid"
+    },
+    {
+      "page": "02-corrected-sessions/035-*.md",
+      "image": "beholder-split",
+      "where": "after-text:To čo sa udialo potom sa nedá",
+      "size": "large",
+      "align": "center",
+      "caption": "Kalten Beholdera rozťal ako prezretý melón"
+    },
+    {
+      "page": "02-corrected-sessions/035-*.md",
+      "image": "gith-decapitation",
+      "where": "after-text:Ruka sa zovrela okolo obojku",
+      "size": "large",
+      "align": "center",
+      "caption": "Tristan \"oslobodzuje\" ovládnutého Githa"
     },
     {
       "page": "02-corrected-sessions/036-*.md",
