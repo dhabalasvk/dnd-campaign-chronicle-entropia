@@ -22,7 +22,7 @@ V hrobke sa jeho kostra nachádzala v rozpadajúcom sa brnení.
 - Caladorn dal vybudovať tajnú šachtu z [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) do [Podhoria](../../04-world/hlbina/pod-mestom.md#podhorie) pre prípad, že by bolo potrebné zaútočiť na [Halastera](npc-069-halaster.md). Šachta podľa legendy vedie minimálne po desiaty podzemný obzor z dvadsiatich; jej presný dosah Caladorn nepoznal.
 - [Zlodejský cech](../../04-world/hlbina/skupiny.md#zlodejský-cech) má vybudované cesty do [Podhoria](../../04-world/hlbina/pod-mestom.md#podhorie) na treťom obzore. Do [Podhoria](../../04-world/hlbina/pod-mestom.md#podhorie) sa dá dostať aj cez [Zívajúci portál](../../04-world/hlbina/miesta.md#zívajúci-portál), a to na prvý obzor; [Halaster](npc-069-halaster.md) vie o všetkom, čo sa tam udeje.
 - V jeho hrobke sa nachádzal [skvostný palcát](../../04-world/items.md#predmety-z-krypty-cassalanterovcov), ktorého podobu družina videla aj na obrazoch v dome Cassalanterovcov. [Palcát](../../04-world/items.md#predmety-z-krypty-cassalanterovcov) sa po zničení sochy [Asmodea](../../04-world/lore.md#ostatné-božské-bytosti) zničil a zostala z neho iba rukoväť.
-- Duch Caladorna poďakoval družine za očistenie krypty a zlomenie Asmodeovej moci nad týmto miestom.
+- Duch Caladorna poďakoval družine za očistenie krypty a zlomenie [Asmodeovej](../../04-world/lore.md#ostatné-božské-bytosti) moci nad týmto miestom.
 
 ## Priebeh
 
