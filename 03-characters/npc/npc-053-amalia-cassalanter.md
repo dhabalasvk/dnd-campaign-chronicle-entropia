@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Podľa Trillasa zostala vo Vile mesačný svit. Bola nepríčetná a často hysterická; služobníctvo sa o ňu staralo a ona stále volala manžela a deti.
+Podľa Trillasa zostala vo [Vile mesačný svit](../../04-world/hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd). Bola nepríčetná a často hysterická; služobníctvo sa o ňu staralo a ona stále volala manžela a deti.
 
 ## Opis
 
@@ -17,22 +17,22 @@ Podľa Trillasa zostala vo Vile mesačný svit. Bola nepríčetná a často hyst
 
 ## Čo vieme
 
-- Podľa Gorimovej spomienky sa spolu s Victorem zúčastnila recepcie na Kolbišti triumfu. Na recepcii sa pohybovali vo vlastnej spoločnosti.
-- Victoro uviedol, že s Amaliou mali tri deti: najstaršieho Oswalda a ďalšie dve deti, Terencia a Elzerinu. Tvrdil, že Oswaldo sa premenil na reťazového diabla a Terencio s Elzerinou zomreli a po smrti sa v dome prejavovali ako duchovia. Tieto informácie pochádzajú z Victoroovej výpovede a nie sú nezávisle overené.
+- Podľa Gorimovej spomienky sa spolu s Victorem zúčastnila recepcie na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu). Na recepcii sa pohybovali vo vlastnej spoločnosti.
+- [Victoro](npc-052-victoro-cassalanter.md) uviedol, že s Amaliou mali tri deti: najstaršieho Oswalda a ďalšie dve deti, Terencia a Elzerinu. Tvrdil, že Oswaldo sa premenil na reťazového diabla a Terencio s Elzerinou zomreli a po smrti sa v dome prejavovali ako duchovia. Tieto informácie pochádzajú z Victoroovej výpovede a nie sú nezávisle overené.
 
 ## Priebeh
 
-- **Marpenoth 2nd, 1499 DR:** Družina ju našla s Victorom vo Vile Cassalanter. Zaútočila na Gorima kúzlom piateho stupňa; jeho účinku odolal. (052)
-- **Marpenoth 2nd, 1499 DR:** Počas boja ju Tristan zrazil na zem a družina ju využila ako rukojemníčku. Na konci konfliktu zostala v bezvedomí. (053)
-- **Marpenoth 2nd, 1499 DR:** Kalten ju prebral k vedomiu. Spolu s Victoro a Vajrou sa presunula do rodinnej krypty pod Vilou Cassalanter; jej ďalší osud nie je známy. (054)
-- **Marpenoth 2nd, 1499 DR:** Po zrušení Vypudenia ju Tristan opäť omráčil a družina ju odtiahla k východu z miestnosti v rodinnej krypte. Jej ďalší osud nie je známy. (055)
-- **Marpenoth 2nd, 1499 DR:** Družina ju preniesla cez zatopené chodby pod kryptou. Po prebudení volala Victora a deti; Kalten ju upokojil tým, že Victora hľadajú. Družina ju vzala so sebou a dostala sa s ňou do stôk. (056)
-- **Marpenoth 2nd, 1499 DR:** Družina ju nechala s Vajrou čakať v chodbe pri skrytom vstupe do podzemného komplexu. Amalia bola stále otrasená zo straty manžela. (057)
-- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa zostala vo Vile mesačný svit, bola nepríčetná a často hysterická a stále volala manžela a deti. Ide o Trillasovo sprostredkované hlásenie. (060)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Družina ju našla s [Victorom](npc-052-victoro-cassalanter.md) vo [Vile Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter). Zaútočila na [Gorima](../party.md#gorim) kúzlom piateho stupňa; jeho účinku odolal. (052)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Počas boja ju [Tristan](../party.md#tristan) zrazil na zem a družina ju využila ako rukojemníčku. Na konci konfliktu zostala v bezvedomí. (053)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** [Kalten](../party.md#kalten) ju prebral k vedomiu. Spolu s [Victoro](npc-052-victoro-cassalanter.md) a [Vajrou](npc-010-vajra-safahr.md) sa presunula do rodinnej krypty pod [Vilou Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter); jej ďalší osud nie je známy. (054)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Po zrušení Vypudenia ju [Tristan](../party.md#tristan) opäť omráčil a družina ju odtiahla k východu z miestnosti v rodinnej krypte. Jej ďalší osud nie je známy. (055)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Družina ju preniesla cez zatopené chodby pod kryptou. Po prebudení volala [Victora](npc-052-victoro-cassalanter.md) a deti; [Kalten](../party.md#kalten) ju upokojil tým, že [Victora](npc-052-victoro-cassalanter.md) hľadajú. Družina ju vzala so sebou a dostala sa s ňou do [stôk](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou). (056)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Družina ju nechala s [Vajrou](npc-010-vajra-safahr.md) čakať v chodbe pri skrytom vstupe do podzemného komplexu. Amalia bola stále otrasená zo straty manžela. (057)
+- **Marpenoth 3rd, 1499 DR:** Podľa Trillasa zostala vo [Vile mesačný svit](../../04-world/hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd), bola nepríčetná a často hysterická a stále volala manžela a deti. Ide o Trillasovo sprostredkované hlásenie. (060)
 
 ## Postoj k družine
 
-**Nepriateľský** – Zaútočila na Gorima kúzlom; Gorim jeho účinku odolal.
+**Nepriateľský** – Zaútočila na [Gorima](../party.md#gorim) kúzlom; [Gorim](../party.md#gorim) jeho účinku odolal.
 
 ## Otvorené otázky
 
