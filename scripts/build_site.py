@@ -657,7 +657,7 @@ nav#side ul ul{margin:.1rem 0 .25rem .6rem;padding-left:.7rem;border-left:1px so
 nav#side>ul>li+li{margin-top:.45rem;padding-top:.4rem;border-top:1px solid var(--nav-line)}
 nav#side li{margin:.1rem 0}
 nav#side li>a{display:block;position:relative;padding:.14rem .4rem .14rem 1.1rem;border-radius:5px;color:var(--nav-fg);line-height:1.4;transition:background-color .15s ease,color .15s ease}
-nav#side li>a::before{content:"✧";position:absolute;left:.38rem;top:.12rem;color:var(--nav-muted);font-size:.78em}
+nav#side li>a::before{content:"✧";position:absolute;left:.38rem;top:50%;transform:translateY(-50%);color:var(--nav-muted);font-size:.78em}
 nav#side li>a:hover,nav#side summary:hover{background:color-mix(in srgb,var(--nav-accent) 13%,transparent);text-decoration:none}
 nav#side>ul>li>details>summary,nav#side>ul>li>a{font-family:'Cinzel',Georgia,serif;letter-spacing:.025em}
 nav#side details>summary{list-style:none;cursor:pointer;position:relative;padding:.16rem .4rem .16rem 1.1rem;border-radius:5px;font-weight:600;color:var(--nav-fg);line-height:1.4;transition:background-color .15s ease,color .15s ease}
