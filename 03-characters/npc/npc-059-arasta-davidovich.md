@@ -9,32 +9,32 @@
 
 ## Súhrn
 
-Po boji s Patrinou zostala v Silovej klietke. Družina ju neskôr našla stále uväznenú, zvnútra obalenú pavučinovým kokónom. Potvrdila, že dodrží dohodu a umožní družine aj vojakom bezpečne odísť; zároveň sa vyhrážala každému, kto znovu vstúpi na jej územie. Družina chrám opustila a Arastu tam zanechala.
+Po boji s [Patrinou](npc-050-patrina-velikovna.md) zostala v Silovej klietke. Družina ju neskôr našla stále uväznenú, zvnútra obalenú pavučinovým kokónom. Potvrdila, že dodrží dohodu a umožní družine aj vojakom bezpečne odísť; zároveň sa vyhrážala každému, kto znovu vstúpi na jej územie. Družina chrám opustila a Arastu tam zanechala.
 
 ## Čo vieme
 
-- Zamilovala sa do elfského zajatca Kearana Morského ducha, vzala si ho za manžela a mala s ním niekoľko detí. Keptolo tvrdil, že Kearan neskôr zviedol jej sestru Baldalyn a pomohol jej utiecť na povrch, no potom ju vydal elfom, ktorí ju popravili. Kearan údajne poslal Araste Baldalyninu hlavu ako výsmech.
-- **Tvrdenie Keptola:** Podľa jeho rozprávania Arasta po tejto udalosti zošalela, zabila svoje deti a rituálne ich zjedla. Lolth ju následne premenila na obrovskú pavúčicu a prekliala ju, aby svojimi sieťami zacelila škody, ktoré spôsobila v Hlbinskej hore.
-- **Tvrdenie Keptola:** Arastina nenávisť sa obrátila proti obyvateľom podzemia, najmä mužom. Keptolo uviedol, že ho nedokázala zabiť, a preto ho spútala. Tvrdil tiež, že neskôr začala páriť s tvormi žijúcimi v podzemí a tak vznikli pavúkoidi, ktorých sú tam tisíce.
-- **Tvrdenie Keptola:** Arasta má dúpä v najväčšom chráme Lolth a v posledných stáročiach ho opúšťa len zriedkakedy. Keptolo sa domnieval, že nové vedenie Hlbiny ju chce zneužiť, nie zabiť. Družina tieto informácie nezávisle neoverila.
-- Nemagické šípy a šípky jej podľa Gorimovho pozorovania nedokázali ublížiť; Gorim usúdil, že je voči nemagickým zraneniam imúnna, no jej skutočné odolnosti neboli overené.
-- Podľa jej vysvetlenia to, čo družina považovala za kokón, je v skutočnosti trhlina vedúca do priestoru medzi svetmi, kde sa nachádza armáda Entropie. Arasta uviedla, že trhlina vznikla dávno počas jej zúrivého besnenia. Ide o jej vlastné vysvetlenie; družina pôvod ani cieľ trhliny nezávisle neoverila.
-- Arasta bojovala s gardistami; družina počula Šedé ruky hovoriť o tom, že sa čoskoro unaví. Boj sa na konci sedenia ešte nezačal.
+- Zamilovala sa do elfského zajatca Kearana Morského ducha, vzala si ho za manžela a mala s ním niekoľko detí. [Keptolo](npc-064-keptolo.md) tvrdil, že Kearan neskôr zviedol jej sestru Baldalyn a pomohol jej utiecť na povrch, no potom ju vydal elfom, ktorí ju popravili. Kearan údajne poslal Araste Baldalyninu hlavu ako výsmech.
+- **Tvrdenie [Keptola](npc-064-keptolo.md):** Podľa jeho rozprávania Arasta po tejto udalosti zošalela, zabila svoje deti a rituálne ich zjedla. Lolth ju následne premenila na obrovskú pavúčicu a prekliala ju, aby svojimi sieťami zacelila škody, ktoré spôsobila v [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely).
+- **Tvrdenie [Keptola](npc-064-keptolo.md):** Arastina nenávisť sa obrátila proti obyvateľom podzemia, najmä mužom. [Keptolo](npc-064-keptolo.md) uviedol, že ho nedokázala zabiť, a preto ho spútala. Tvrdil tiež, že neskôr začala páriť s tvormi žijúcimi v podzemí a tak vznikli pavúkoidi, ktorých sú tam tisíce.
+- **Tvrdenie [Keptola](npc-064-keptolo.md):** Arasta má dúpä v najväčšom chráme Lolth a v posledných stáročiach ho opúšťa len zriedkakedy. [Keptolo](npc-064-keptolo.md) sa domnieval, že nové vedenie Hlbiny ju chce zneužiť, nie zabiť. Družina tieto informácie nezávisle neoverila.
+- Nemagické šípy a šípky jej podľa [Gorimovho](../party.md#gorim) pozorovania nedokázali ublížiť; Gorim usúdil, že je voči nemagickým zraneniam imúnna, no jej skutočné odolnosti neboli overené.
+- Podľa jej vysvetlenia to, čo družina považovala za kokón, je v skutočnosti trhlina vedúca do priestoru medzi svetmi, kde sa nachádza armáda [Entropie](../../04-world/lore.md#entropia). Arasta uviedla, že trhlina vznikla dávno počas jej zúrivého besnenia. Ide o jej vlastné vysvetlenie; družina pôvod ani cieľ trhliny nezávisle neoverila.
+- Arasta bojovala s gardistami; družina počula [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) hovoriť o tom, že sa čoskoro unaví. Boj sa na konci sedenia ešte nezačal.
 
 ## Priebeh
 
-- **Marpenoth 4th, 1499 DR (5.10.1499):** Družina našla v starej drowskej strážnici zvyšky sochy s menom Arasta Davidovich a nápisom „Zradkyňa“. (069)
-- **Marpenoth 4th, 1499 DR (5.10.1499):** Keptolo družine porozprával svoju verziu Arastinej minulosti, premeny a súčasného pôsobenia v Hlbinskej hore. Družina Arastu vtedy nevidela a jeho tvrdenia neoverila. (072)
-- **Marpenoth 5th, 1499 DR:** Družina Arastu uvidela v Chrámu Lolth v Hlbinskej hore v znetvorenej pavúčej podobe. Jej vlasy obmotali gardistov a tí sa rozpustili. Družina sa rozhodla zaútočiť na Šedé ruky, aby jej naznačila, že stojí na jej strane. (074)
-- **Marpenoth 5th, 1499 DR:** Arasta zasiahla proti Šedým rukám a ich spojencom. Po boji vysvetlila družine, že musí udržiavať zatvorenú trhlinu do medzipriestoru, a súhlasila so zastavením útokov svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup. (075)
-- **Marpenoth 5th, 1499 DR:** Pred príchodom Patriny zabila viacerých zajatých gardistov, potom zaútočila na eladrinku v Patrininej skupine. Patrina ju uväznila v Silovej klietke; jej ďalší osud nie je známy. (076)
-- **Marpenoth 5th, 1499 DR:** Družina ju našla stále v Silovej klietke. Potvrdila dohodu o bezpečnom odchode družiny a vojakov a pohrozila budúcim návštevníkom svojho územia. Družina ju zanechala v klietke. (078)
+- **[Marpenoth 4th, 1499 DR](../../05-timeline/dates/1499-marpenoth-04.md) (5.10.1499):** Družina našla v starej drowskej strážnici zvyšky sochy s menom Arasta Davidovich a nápisom „Zradkyňa“. (069)
+- **[Marpenoth 4th, 1499 DR](../../05-timeline/dates/1499-marpenoth-04.md) (5.10.1499):** [Keptolo](npc-064-keptolo.md) družine porozprával svoju verziu Arastinej minulosti, premeny a súčasného pôsobenia v [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely). Družina Arastu vtedy nevidela a jeho tvrdenia neoverila. (072)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina Arastu uvidela v [Chrámu Lolth](../../04-world/hlbina/pod-mestom.md#chrám-lolth) v [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely) v znetvorenej pavúčej podobe. Jej vlasy obmotali gardistov a tí sa rozpustili. Družina sa rozhodla zaútočiť na [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky), aby jej naznačila, že stojí na jej strane. (074)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Arasta zasiahla proti Šedým rukám a ich spojencom. Po boji vysvetlila družine, že musí udržiavať zatvorenú trhlinu do medzipriestoru, a súhlasila so zastavením útokov svojich služobníkov na pozície Hlbiňanov. Po jej súhlase sa arachnidi na všetkých frontoch dali na ústup. (075)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Pred príchodom [Patriny](npc-050-patrina-velikovna.md) zabila viacerých zajatých gardistov, potom zaútočila na eladrinku v [Patrininej](npc-050-patrina-velikovna.md) skupine. [Patrina](npc-050-patrina-velikovna.md) ju uväznila v Silovej klietke; jej ďalší osud nie je známy. (076)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina ju našla stále v Silovej klietke. Potvrdila dohodu o bezpečnom odchode družiny a vojakov a pohrozila budúcim návštevníkom svojho územia. Družina ju zanechala v klietke. (078)
 
 ## Vzťahy
 
-- **Lolth:** Podľa Keptola bola Arasta jej veľkňažkou a Lolth ju po zničení drowského sídla premenila a prekliala.
-- **Keptolo:** Podľa jeho vlastného rozprávania ho Arasta spútala po tom, čo vtrhla do domu rozkoší, kde sa zdržiaval.
-- Ich pôvod ani totožnosť s tvormi, ktoré predtým opísal Kansaldi, nie sú potvrdené.
+- **Lolth:** Podľa [Keptola](npc-064-keptolo.md) bola Arasta jej veľkňažkou a Lolth ju po zničení drowského sídla premenila a prekliala.
+- **[Keptolo](npc-064-keptolo.md):** Podľa jeho vlastného rozprávania ho Arasta spútala po tom, čo vtrhla do domu rozkoší, kde sa zdržiaval.
+- Ich pôvod ani totožnosť s tvormi, ktoré predtým opísal [Kansaldi](npc-032-kansaldi.md), nie sú potvrdené.
 
 ## Postoj k družine
 

@@ -10,37 +10,37 @@
 
 ## Súhrn
 
-Podľa informácií oznámených na porade v Marpenoth 7th, 1499 DR zmizol z Prístavu lebiek a jeho vlastní agenti ani agenti lordov ho nedokázali vypátrať. Jeho osud a miesto pobytu sú neznáme.
+Podľa informácií oznámených na porade v [Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md) zmizol z Prístavu lebiek a jeho vlastní agenti ani agenti lordov ho nedokázali vypátrať. Jeho osud a miesto pobytu sú neznáme.
 
 ## Opis
 
-Predstavil sa ako hlava Zlodejského cechu a hovorca biednych a prehliadaných. Družina počula iba jeho hlas vychádzajúci z drevenej sošky zobrazujúcej deformovaného človeka v handrách; jeho fyzický vzhľad nie je známy.
+Predstavil sa ako hlava [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech) a hovorca biednych a prehliadaných. Družina počula iba jeho hlas vychádzajúci z drevenej sošky zobrazujúcej deformovaného človeka v handrách; jeho fyzický vzhľad nie je známy.
 
 ## Čo vieme
 
-- Podľa informácií svojich „malých vtáčikov“ predpokladal, že Agralak sa zdržiava v Hlbinskom hrade. Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich Agralak možno premieňa na bezmyšlienkovitých služobníkov.
-- Podľa jeho posledných informácií mal byť v Hlbinskom hrade väznený aj Elminster; Xanathar predpokladal, že sa ho Agralak pokúša zlomiť a získať jeho znalosti.
-- Podľa Xanatharových informácií mal v Hlbinskom paláci pobývať Laeralin synovec Methramar so svojou suitou.
-- Rozhodol sa preveriť Kaltenovu hypotézu, že ďalší generál Entropie by sa mohol nachádzať v blízkosti väčšej koncentrácie pretvorencov.
-- Varoval družinu pred cestou cez labyrint v Hlbinskej hore. Podľa jeho slov tam žije krvilačné, primitívne a veľmi mocné stvorenie; miesto považoval za nebezpečnejšie než Halasterovo Podhorie. Uviedol, že pozná niekoho, kto labyrint prežil.
-- Bol ochotný uvažovať o dočasnom zapožičaní komunikačnej sošky, no k jej odovzdaniu na stretnutí nedošlo.
+- Podľa informácií svojich „malých vtáčikov“ predpokladal, že [Agralak](npc-031-agralak.md) sa zdržiava v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich [Agralak](npc-031-agralak.md) možno premieňa na bezmyšlienkovitých služobníkov.
+- Podľa jeho posledných informácií mal byť v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) väznený aj [Elminster](npc-014-elminster.md); Xanathar predpokladal, že sa ho [Agralak](npc-031-agralak.md) pokúša zlomiť a získať jeho znalosti.
+- Podľa Xanatharových informácií mal v [Hlbinskom paláci](../../04-world/hlbina/miesta.md#hlbinský-palác) pobývať [Laeralin](npc-015-laeral-striebroruka.md) synovec [Methramar](npc-020-methrammar-aerasumeus.md) so svojou suitou.
+- Rozhodol sa preveriť [Kaltenovu](../party.md#kalten) hypotézu, že ďalší generál [Entropie](../../04-world/lore.md#entropia) by sa mohol nachádzať v blízkosti väčšej koncentrácie pretvorencov.
+- Varoval družinu pred cestou cez labyrint v [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely). Podľa jeho slov tam žije krvilačné, primitívne a veľmi mocné stvorenie; miesto považoval za nebezpečnejšie než [Halasterovo Podhorie](../../04-world/hlbina/pod-mestom.md#podhorie). Uviedol, že pozná niekoho, kto labyrint prežil.
+- Bol ochotný uvažovať o dočasnom zapožičaní [komunikačnej sošky](../party.md#magické-predmety-získané-v-hlbine-a-podhori), no k jej odovzdaniu na stretnutí nedošlo.
 - Naznačil možnosť materiálnej podpory v podobe zvitkov a lektvarov. Konkrétne dodanie ani rozsah pomoci neboli dohodnuté.
 - Priznal, že v podhubí prebieha informačný boj a že družine hovorí len to, čo podľa neho potrebuje počuť; zároveň ju označil za ľahko manipulovateľnú. (078)
-- Družina uvažovala, že môže byť mŕtvy a jeho činnosť mohli prevziať služobníci Entropie; ide o domnienku, nie potvrdený stav. (106)
+- Družina uvažovala, že môže byť mŕtvy a jeho činnosť mohli prevziať služobníci [Entropie](../../04-world/lore.md#entropia); ide o domnienku, nie potvrdený stav. (106)
 
 ## Priebeh
 
-- **Marpenoth 3rd, 1499 DR:** Prostredníctvom komunikačnej sošky sa zúčastnil stretnutia U Trollej lebky a rokoval o spoločnom postupe proti Thannovmu režimu a o príprave preniknutia do Hlbinského hradu. (063)
-- **Marpenoth 3rd, 1499 DR:** Počas úniku družiny zo stretnutia U Trollej lebky Gorim vzal komunikačnú sošku. (064)
-- **Marpenoth 5th, 1499 DR:** Počas cesty družiny k Hlbinskému hradu prijal správu o jej postupe a požiadal o ďalšie hlásenie približne hodinu pred príchodom. (073)
-- **Marpenoth 5th, 1499 DR:** Počas komunikácie so družinou potvrdil, že Solomon Bleskavec pracuje preňho. Priznal, že družine poskytuje selektívne informácie a že v podhubí prebieha informačný boj. Uviedol, že jeho ľudia bojujú v stokách s Tieňovými dýkami; o Sedmokráske tvrdil, že nič nevie. (078)
-- **Marpenoth 5th, 1499 DR:** Beatry uviedla, že Corylus dostal od Oka informáciu o príchode družiny a pripravil na ňu pascu. Gorim identifikoval Oko ako Xanathara; jeho informácia sa dostala ku Corylusovi a potvrdila Xanatharovu zradu. (080)
-- **Marpenoth 7th, 1499 DR:** Na porade sa družina dozvedela, že Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nepoznajú ani jeho vlastní agenti, ani agenti lordov. (106)
+- **[Marpenoth 3rd, 1499 DR](../../05-timeline/dates/1499-marpenoth-03.md):** Prostredníctvom [komunikačnej sošky](../party.md#magické-predmety-získané-v-hlbine-a-podhori) sa zúčastnil stretnutia [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky) a rokoval o spoločnom postupe proti [Thannovmu režimu](../../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) a o príprave preniknutia do [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad). (063)
+- **[Marpenoth 3rd, 1499 DR](../../05-timeline/dates/1499-marpenoth-03.md):** Počas úniku družiny zo stretnutia [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky) [Gorim](../party.md#gorim) vzal [komunikačnú sošku](../party.md#magické-predmety-získané-v-hlbine-a-podhori). (064)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Počas cesty družiny k [Hlbinskému hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) prijal správu o jej postupe a požiadal o ďalšie hlásenie približne hodinu pred príchodom. (073)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Počas komunikácie so družinou potvrdil, že [Solomon Bleskavec](npc-062-solomon-bleskavec.md) pracuje preňho. Priznal, že družine poskytuje selektívne informácie a že v podhubí prebieha informačný boj. Uviedol, že jeho ľudia bojujú v stokách s Tieňovými dýkami; o Sedmokráske tvrdil, že nič nevie. (078)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Beatry](npc-004-beatry.md) uviedla, že [Corylus](npc-051-corylus-thann.md) dostal od Oka informáciu o príchode družiny a pripravil na ňu pascu. [Gorim](../party.md#gorim) identifikoval Oko ako Xanathara; jeho informácia sa dostala ku [Corylusovi](npc-051-corylus-thann.md) a potvrdila Xanatharovu zradu. (080)
+- **[Marpenoth 7th, 1499 DR](../../05-timeline/dates/1499-marpenoth-07.md):** Na porade sa družina dozvedela, že Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nepoznajú ani jeho vlastní agenti, ani agenti lordov. (106)
 
 ## Vzťahy
 
-- **Zlodejský cech:** Predstavil sa ako jeho hlava.
-- **Durnan:** Zúčastnil sa toho istého rokovania; Durnan ponúkol pomoc pri bojovej stránke odporu.
+- **[Zlodejský cech](../../04-world/hlbina/skupiny.md#zlodejský-cech):** Predstavil sa ako jeho hlava.
+- **[Durnan](npc-018-durnan.md):** Zúčastnil sa toho istého rokovania; [Durnan](npc-018-durnan.md) ponúkol pomoc pri bojovej stránke odporu.
 
 ## Postoj k družine
 
