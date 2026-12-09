@@ -1,0 +1,26 @@
+# Teleportačná kríza a čierna sféra pri Jantárovom chráme
+
+- **ID:** thread-003
+- **Stav:** Otvorená
+- **Téma:** Entropia a jej služobníci
+- **Posledný známy stav:** Teleportácia je podľa Elminstera (023) takmer nemožná a na mieste Jantárového chrámu je podľa neho čierna sféra. Príčina krízy ani jej súvis s tvormi prázdnoty či s Entropiou nie sú potvrdené. Vran tvrdí (088), že za stenou temnoty stretol Mordenkainena.
+- **Priebeh:**
+  - 001–003: Družina uviazla pri prenosoch v medzipriestore bez vzduchu. Teleportačný kruh v Čiernoprútovej veži bol po útoku znefunkčnený.
+  - 020: Elminster sa nedokázal spojiť s Mordenkainenom.
+  - 023: Elminster: teleportácia je už nemožná; na mieste Jantárového chrámu je čierna sféra.
+  - 030–032: Pri ceste k hostincu zaznela v Háde silná explózia; družina našla poškodený kočiar a telo bojovníka prázdnoty.
+  - 088–089: Vran sa vrátil z výpravy za stenu temnoty, kde sa podľa neho stretol s Mordenkainenom; po rozdelení o ňom nemá správy.
+- **Tvrdenia a domnienky:**
+  - 002–003: Vajra tvrdí, že tvory prázdnoty útočia na každého, kto použije teleportačné kúzlo. Elminsterov údaj o čiernej sfére je jeho sprostredkované pozorovanie.
+  - 032: Gorim s Kaltenom usúdili, že explóziu spôsobili démoni otvárajúci portál do tejto sféry a že ich prepadli stvorenia prázdnoty (domnienka družiny).
+  - 039: Gorim usúdil, že interiér kočiara vznikol každodenným zoslaním Mordenkainenovej súkromnej svätyne počas roka, čo by vysvetľovalo jeho neúspešný pokus o teleportáciu (jeho záver).
+  - 089: Vran tvrdí, že Mordenkainen pri porušení ochrán Jantárového chrámu nebol pri orbe, ale hľadal materiály na jeho stabilizáciu, a podozrieva Patrinu zo zlyhania ochrán. Jeho výklad nie je overený.
+  - 105: Halaster tvrdí, že Entropia sa usiluje dostať k trhline, ktorá má byť bránou z tohto sveta (pozri [Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)); súvis s teleportačnou krízou nepotvrdil.
+- **Ďalšie kroky:** Preveriť Vranove tvrdenia o Mordenkainenovi a Jantárovom chráme; zistiť, či má kríza súvis s Entropiou.
+- **Otvorené otázky:**
+  - Čo spôsobuje teleportačnú krízu a súvisí s tvormi prázdnoty?
+  - Čo je čierna sféra a čo sa stalo s Jantárovým chrámom?
+  - Prečo sa Elminster nedokázal spojiť s Mordenkainenom?
+  - Súvisí explózia v Háde a telo bojovníka prázdnoty s teleportačnou krízou?
+- **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Vran](../../03-characters/npc/npc-001-vran.md); [Jantárový chrám](../../04-world/locations.md#jantárový-chrám); [Tvory prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty)
+- **Zdroje:** sedenia 001–003, 020, 023, 030–032, 039, 088–089, 105 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

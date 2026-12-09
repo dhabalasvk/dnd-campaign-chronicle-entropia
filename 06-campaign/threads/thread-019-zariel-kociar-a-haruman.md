@@ -1,0 +1,21 @@
+# Zariel, kočiar a Haruman
+
+- **ID:** thread-019
+- **Stav:** Otvorená
+- **Téma:** Hád, Tasha a Dráp
+- **Posledný známy stav:** Zariel (podľa Kaltenovho sprostredkovania, 040) ponúka légiu diablov výmenou za Dráp Revenancera. Dráp družina odovzdala Iggwilv (046); či o tom Zariel vie, nie je známe. Rada povolila oslovenie Zariel (106).
+- **Priebeh:**
+  - 032–033: Tok identifikoval symbol Zariel na kočiari a Goristrovom rohu. Haruman, vodca výpravy z Avernu, vyhlásil družinu za nepriateľa po zabití Narzugona.
+  - 038–039: Družina sa zmocnila Harumanovho lietajúceho kočiara; Kalten zistil, že interiér je zasvätený Zariel.
+  - 040: Kalten sa dotkol hlavy na oltári a podľa vlastných slov s ním komunikovala Zariel. Povedala, že Haruman jej mal získať Dráp, no zlyhal; ponúkla légiu diablov. Bojí sa Entity oslobodenej zo Strahdovej ríše.
+  - 043–044: Kočiar havaroval po útoku linnormov; družina našla ťažko zraneného Harumana.
+  - 106: Rada povolila družine osloviť Tashu a Zariel.
+- **Tvrdenia a domnienky:**
+  - 040: Že komunikovala Zariel a čo chce, je Kaltenovo tvrdenie. Gorim považoval hlavu za hlavu Planetara; Kalten z nej vycítil nečistú energiu (domnienky).
+- **Ďalšie kroky:** Rozhodnúť, či a ako osloviť Zariel ([Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)).
+- **Otvorené otázky:**
+  - Z čoho by pozostávala ponúkaná légia a čo Zariel žiada teraz, keď Dráp nemá?
+  - Čo je Entita zo Strahdovej ríše?
+  - Čo sa stalo s Harumanom a výpravou z Avernu?
+- **Súvisiace záznamy:** [Haruman](../../03-characters/npc/npc-042-haruman.md); [U Brechajúceho démona](../../04-world/locations.md#hostinec-u-brechajúceho-démona); [Goristrov roh s neznámymi symbolmi](../../03-characters/party.md#ostatné-predmety)
+- **Zdroje:** sedenia 032–033, 038–040, 043–044, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

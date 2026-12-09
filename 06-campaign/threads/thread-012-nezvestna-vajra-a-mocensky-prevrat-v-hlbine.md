@@ -1,0 +1,29 @@
+# Corylus Thann a prevrat v Hlbine
+
+- **ID:** thread-012
+- **Stav:** Otvorená
+- **Téma:** Vláda a spiklenci v Hlbine
+- **Posledný známy stav:** Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa Vajry (086) zajali Thanna živého. Jeho výsluch nie je zaznamenaný. Mocenské pomery po prevrate rieši rada s Laeral, Elminsterom, Vajrou a siedmimi zahalenými lordmi (106).
+- **Priebeh:**
+  - 048–050: Po návrate do Hlbiny družina zistila, že Vajra a Elminster zmizli a Hlbinu zahalila tma. Bronwyn oznámila, že Patrina Velikovna prevzala velenie Šedých rúk a titul Čierneho prúta. Družinu s Astris prepadli vrahovia; zajatý mních tvrdil, že pracuje pre Thanna.
+  - 051–053: Družina sledovala voz k Vile Cassalanter a našla tam omámenú Vajru. Po boji (053) bol Victoro vyradený, Kalten získal od neho Čierny prút a odovzdal ho Vajre.
+  - 055–056: Victoro priznal, že Vajru uniesol na Thannov pokyn. Caladorn dal informácie o tajnej ceste do Hlbinského hradu.
+  - 060–065: Vajra pozvala družinu na stretnutie U Trollej lebky; odpor proti Thannovi sa dohodol na prieniku do hradu cez labyrint v hore. Garda zaútočila, družina unikla stokami (Astris, pozri [Astris Všetečná a zmiznutia v Morske štvrti](thread-006-astris-vsetecna-a-zmiznutia-v-morskej.md)).
+  - 065–078: Družina prešla tunelmi pod horou (Sahuagini, Maridi, drowská strážnica, Chrám Lolth); tam stratila Patrinu a získala eladrinov (pozri [Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)).
+  - 078–083: Družina sa spojila s Dragomirom, vstúpila do hradu, odhalila Solomona ([Xanathar a zlodejský cech](thread-020-xanathar-a-zlodejsky-cech.md)) a Beatry ([Sedmokráska a varovanie pred nebezpečenstvom](thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md)). Porazila Agralaka a oslobodila Elminstera ([Pátranie v stokách pod domom sklárskeho majstra](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)). Dragomirovi muži prehľadali hrad; podľa Dragomira Thann utiekol so strážou. Methrammar bol v paláci nájdený mŕtvy.
+  - 084–086: Družina pomohla Laeral vymaniť sa z mentálneho väzenia. Vajra s Šedými rukami zasiahla proti Thannovi; podľa jej hlásenia bol zajatý živý.
+  - 087–088: Na Kolbišti triumfu Elminster predstavil svoju verziu udalostí a Kalten príbeh družiny. Pri útoku siedmich ozbrojencov bola Vajra zasiahnutá a po antitoxíne sa prebrala; Asasín a Drowka boli odovzdaní strážam. Večerná porada dohodla obranu mesta.
+  - 106: Rada s Laeral, Elminsterom, Vajrou a siedmimi zahalenými lordmi prijala Halasterov plán ([Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)).
+- **Tvrdenia a domnienky:**
+  - 050: Astris uviedla, že Thann má byť novým lordom veliteľom stráží a gardy; Gorim usúdil, že Thann stojí za prepadom, lebo mnícha videl v jeho spoločnosti.
+  - 055: Victoro tvrdil, že Vajru potreboval na záchranu svojich detí (pozri [Pakt Cassalanterovcov a osud ich detí](thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md)). Nie je známy dôvod.
+  - 082: Kalten sa dozvedel, že Thann si prisvojil titul Ochrancu Hlbiny a môže byť v jednej z veží hradu.
+  - 083: Methrammar pred smrťou tvrdil, že Laeral zachránil; v prijímacej sieni sedela neidentifikovaná žena na tróne. Jej totožnosť ani Laeralin stav (pred 084) nie sú známe.
+- **Ďalšie kroky:** Zistiť výsledok Thannovho výsluchu a kto zorganizoval útok na Kolbišti triumfu.
+- **Otvorené otázky:**
+  - Čo sa stalo s Thannom po zajatí a kto bol jeho zadávateľ?
+  - Kto bola žena na tróne v paláci?
+  - Kto zorganizoval útok na Kolbišti triumfu a čo vypovedali Asasín a Drowka?
+  - Kto sú siedmi zahalení lordi a aké majú postavenie?
+- **Súvisiace záznamy:** [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad); [U Trollej lebky](../../04-world/hlbina/miesta.md#hostince-a-krčmy); [Vila Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter); [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky); [Elminster](../../03-characters/npc/npc-014-elminster.md)
+- **Zdroje:** sedenia 048–053, 055–056, 060–088, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

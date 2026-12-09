@@ -1,0 +1,28 @@
+# Agralak a Illithidi
+
+- **ID:** thread-007
+- **Stav:** Otvorená
+- **Téma:** Entropia a jej služobníci
+- **Posledný známy stav:** Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pani Entropia ho môže vzkriesiť; vzkriesenie nenastalo. Či existujú ďalší Illithidi, ktorí s Agralakom spolupracovali, nie je známe.
+- **Priebeh:**
+  - 013–016: Pri večeri u Dellových rodičov družina zistila, že dom ukrýva stoky; pod ním našla Krakena, chuulov, zmutované humanoidné bytosti a dusivé spóry.
+  - 017: V jaskyni stretla Illithidov, lady Illinu Draslen a väzňov čakajúcich na premenu. Illina zahynula; Kalten ju oživil zvitkom a vypočul, no neprezradila, komu slúži. Družina oslobodila väzňov. Gorim cez Trebbeho oko videl pri zelenej vode prastarého Illithida s knihou.
+  - 020: Podľa Uriama Šedé ruky zaútočili na Illithidovo hniezdo a zajali Agralaka aj Illinu; Bronwyn v 048 potvrdila odvedenie Agralaka na výsluch (sprostredkované správy).
+  - 034–037: Nad hostincom U Brechajúceho démona sa objavila loď Illithidov; podľa kronikárskeho záznamu zotročili Ruaga a jeho ľudí. Družina zničila mozog lode a ona sa zrútila.
+  - 081–082: V Agralakovej veži vykonával Agralak rituál nad Elminsterom v magickej kopule. Družina Agralaka porazila, jeho telo sa rozpadlo; Elminster bol oslobodený.
+  - 083: Dragomir oznámil, že Agralak zničil myseľ takmer šesťsto vojakov.
+- **Tvrdenia a domnienky:**
+  - 018: Lorinth tvrdil, že slaadi a Illithidi slúžia Agralakovi, ktorý má veľkú moc nad mysľou, a že existujú ďalší podobní Illithidi s nebezpečnými plánmi.
+  - 055: Vajra uviedla, že zajatie Agralaka časovo súviselo so zmenou Laeralinho správania; to sa líši od Bronwynina hlásenia o väzení v hrade. Rozpor nie je vysvetlený.
+  - 063, 080: Xanathar tvrdil, že sa Agralak zdržiava v Hlbinskom hrade a mení agentov na služobníkov; Beatry (po Väčšej obnove) povedala, že sa ukrýva v najbližšej veži.
+  - 082: Elminster sa domnieva, že Agralak sa bude dať vzkriesiť. Gorim predpokladal, že prastarý Illithid z jeho videnia je Agralak; nepotvrdené.
+  - 084: Laeral uviedla, že ju Agralak vlákal do mysle a otrávil jej myšlienky, a že jej prezradil Entropiin zámer dostať sa cez oslabenú matériu pod Chrámom Lolth (pozri [Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)).
+  - 088: Gorim sa domnieva, že neznáma bytosť, ktorá prenikla do Hlbiny, môže byť Agralak; Vran tvrdí, že Agralak mohol byť kedysi strážcom uväzneným s Entropiou. Žiadne nie je potvrdené.
+- **Ďalšie kroky:** Zistiť, či Entropia Agralaka vzkriesi, a preveriť, či sú vojaci v hrade pozmenení Agralakom.
+- **Otvorené otázky:**
+  - Je Agralak naozaj pánom slaadov a totožný s Illithidom z Gorimovho videnia?
+  - Kto sú ďalší Illithidi, o ktorých hovoril Lorinth, a aké majú plány?
+  - Čo sa stalo s Illinou Draslen vo väzení?
+  - Dá sa Agralak vzkriesiť a kto je neznáma bytosť v Južnej štvrti?
+- **Súvisiace záznamy:** [Agralak](../../03-characters/npc/npc-031-agralak.md); [Illina Draslen](../../03-characters/npc/npc-029-illina-draslen.md); [Elminster](../../03-characters/npc/npc-014-elminster.md); [Stoky pod Hlbinou](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou); [Strieborný roh](../../03-characters/party.md#magické-predmety-získané-v-hlbine-a-podhorí); [Iounský kameň](../../03-characters/party.md#magické-predmety-získané-v-hlbine-a-podhorí); [Lorinth](../../03-characters/npc/npc-030-lorinth.md)
+- **Zdroje:** sedenia 013–018, 020, 034–037, 055, 063, 080–084, 088 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
