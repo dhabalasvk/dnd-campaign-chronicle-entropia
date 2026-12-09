@@ -30,7 +30,7 @@ Mordenkainen pátral po [slabine Entropie](../../06-campaign/threads/thread-013-
 
 - **[Vran](npc-001-vran.md):** Podľa [Vranovho](npc-001-vran.md) rozprávania spolu v ríši [Entropie](../../04-world/lore.md#entropia) pátrali po [slabine Entropie](../../06-campaign/threads/thread-013-temnota-postupujuca-z-vychodu.md). Pri útoku jej služobníkov sa rozdelili a odvtedy [Vran](npc-001-vran.md) o Mordenkainenovi nemá správy. (088, 089)
 - **[Tasha](npc-025-tasha-iggwylv.md):** Podľa brožúrky, ktorú čítal [Gorim](../party.md#gorim), s ňou Mordenkainen často spolupracoval, aj v prospech všeobecného blaha. (045)
-- **[Patrina](npc-050-patrina-velikovna.md) Velikovna:** Podľa [Vranovho](npc-001-vran.md) rozprávania sa s ňou striedal na stráži pri sfére v [Jantárovom chráme](../../04-world/locations.md#jantárový-chrám). [Vran](npc-001-vran.md) ju podozrieval z prelomenia ochrán; jej zodpovednosť nie je potvrdená. (089)
+- **[Patrina Velikovna](npc-050-patrina-velikovna.md):** Podľa [Vranovho](npc-001-vran.md) rozprávania sa s ňou striedal na stráži pri sfére v [Jantárovom chráme](../../04-world/locations.md#jantárový-chrám). [Vran](npc-001-vran.md) ju podozrieval z prelomenia ochrán; jej zodpovednosť nie je potvrdená. (089)
 
 ## Postoj k družine
 

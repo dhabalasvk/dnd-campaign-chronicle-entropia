@@ -17,7 +17,6 @@ Elfka. Podľa [Gorimovho](../party.md#gorim) zápisu je starou známou [Kaltena]
 
 ## Čo vieme
 
-- Dôvody neuviedla.
 - [Gorim](../party.md#gorim) ju opísal ako nevyspytateľnú a sebeckú a vyslovil domnienku, že pravdepodobne slúži [Entropii](../../04-world/lore.md#entropia). Jej prípadná služba [Entropii](../../04-world/lore.md#entropia) nie je potvrdená.
 - O [Agralakovi](npc-031-agralak.md) uviedla, že nič nevie. Jej vyjadrenie nedokazuje, že [Agralak](npc-031-agralak.md) nie je zapojený do aktuálnej krízy.
 - [Bronwyn](npc-002-bronwyn.md) v sedení 049 oznámila družine, že Patrina prevzala titul [Čierneho prúta](../../04-world/hlbina/skupiny.md#úrad-čierneho-prúta) a velenie [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky). (049)

@@ -10,7 +10,7 @@
 
 ## Súhrn
 
-Cestuje s družinou smerom k [Tashinej citadele](../../04-world/locations.md#tashina-citadela). V sedení 044 spolu s [Aslaug](npc-040-aslaug.md) bojoval proti útočiacim [linnormom](../../04-world/lore.md#linnormy-a-nidhogg); [Svenda](npc-038-svend-halfdanson.md) už niesla [Aslaug](npc-040-aslaug.md).
+Cestoval s družinou smerom k [Tashinej citadele](../../04-world/locations.md#tashina-citadela). V sedení 044 spolu s [Aslaug](npc-040-aslaug.md) bojoval proti útočiacim [linnormom](../../04-world/lore.md#linnormy-a-nidhogg). Po príchode do [Tashinej citadely](../../04-world/locations.md#tashina-citadela) sa s ním už družina nerozprávala.
 
 ## Čo vieme
 
@@ -23,7 +23,7 @@ Cestuje s družinou smerom k [Tashinej citadele](../../04-world/locations.md#tas
 
 ## Priebeh
 
-- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Predstavil sa družine ako Mualio, Osamelý lovec. Vysvetlil, že chce pomôcť goliášskym klanom v Háde a požiadať Tashu o ochranu. Po vypočutí [Svendovho](npc-038-svend-halfdanson.md) osudu sa mu ospravedlnil a ponúkol svoje služby. Družina ho pozvala na spoločnú cestu. (043)
+- **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Predstavil sa družine ako Mualio, Osamelý lovec. Vysvetlil, že chce pomôcť goliášskym klanom v [Háde](../../04-world/locations.md#hádes) a požiadať [Tashu](npc-025-tasha-iggwylv.md) o ochranu. Po vypočutí [Svendovho](npc-038-svend-halfdanson.md) osudu sa mu ospravedlnil a ponúkol svoje služby. Družina ho pozvala na spoločnú cestu. (043)
 - **[Eleint 29th, 1499 DR](../../05-timeline/dates/1499-eleint-29.md):** Pomáhal [Kaltenovi](../party.md#kalten) viesť koč počas úteku pred [linnormami](../../04-world/lore.md#linnormy-a-nidhogg). Po havárii niesol [Svenda](npc-038-svend-halfdanson.md) na chrbte a pokračoval s družinou cez snehovú búrku smerom k [Tashinej pevnosti](../../04-world/locations.md#tashina-citadela). (043)
 - **[Eleint 29th, 1499 DR](../../05-timeline/dates/1499-eleint-29.md):** Pokračoval s družinou cez snehovú víchricu a spolu s [Aslaug](npc-040-aslaug.md) bojoval proti útočiacim [linnormom](../../04-world/lore.md#linnormy-a-nidhogg). (044)
 

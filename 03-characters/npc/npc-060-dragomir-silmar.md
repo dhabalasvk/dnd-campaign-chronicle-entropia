@@ -17,12 +17,12 @@ Starší muž so šedivejúcimi vlasmi a impozantnou postavou, oblečený v plne
 
 ## Čo vieme
 
-- [Kansaldi Ohnivé oko](npc-032-kansaldi.md) ho označil za senešala Dragomira Silmara a veliteľa [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad). Podľa Kansaldiho je brilantným veliteľom a vyniká bystrým umom.
+- [Kansaldi Ohnivé oko](npc-032-kansaldi.md) ho označil za senešala Dragomira Silmara a veliteľa [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad). Podľa [Kansaldiho](npc-032-kansaldi.md) je brilantným veliteľom a vyniká bystrým umom.
 - Dragomir velil z veliteľského stanovišťa a vydával pokyny na zastavenie prielomu.
 - Po tom, čo [Kalten](../party.md#kalten) vysvetlil družininu situáciu, Dragomir súhlasil, že rozkazy, ktoré dostáva, nedávajú zmysel. Uviedol, že dovtedy veril, že cieľom operácie proti [Araste](npc-059-arasta-davidovich.md) je jej zabitie, nie ovládnutie.
 - [Kalten](../party.md#kalten) mu vysvetlil, prečo sa družina pokúša dostať do [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) a že podľa jej informácií sa tam nachádzajú [Agralak](npc-031-agralak.md) a väznený [Elminster](npc-014-elminster.md). Dragomir ich po rozpoznaní [Kaltena](../party.md#kalten) nezadržal, ale odviedol do súkromného stanu na rozhovor. Po vypočutí informácií o [Araste](npc-059-arasta-davidovich.md) a [Šedých rukách](../../04-world/hlbina/skupiny.md#šedé-ruky) sa rozhodol družine pomôcť.
 - Súhlasil so stiahnutím svojich vojakov z tunelov do [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) a navrhol presun do [hradných pivníc a kobiek](../../04-world/hlbina/miesta.md#hlbinský-hrad), kde sa družina aj vojaci môžu zotaviť. Poskytol informácie o troch vežiach vojnového štábu a ich strážení. Po tom, čo sa dozvedel o [Xanatharových](npc-058-xanathar.md) informáciách o [Elminsterovi](npc-014-elminster.md), povedal, že [Xanatharovi](npc-058-xanathar.md) nemožno dôverovať, no napokon súhlasil, že bude dôverovať úsudku družiny. (078)
-- V sedení 079 osobne preveril vraždu v [hradných kobkách](../../04-world/hlbina/miesta.md#hlbinský-hrad) a vyhlásil, že zavraždenú vojačku ani [Solomona](npc-062-solomon-bleskavec.md) nepozná a že nepatria k jeho mužom či ženám. [Solomona](npc-062-solomon-bleskavec.md) si odviedol; družina ho odovzdala s požiadavkou, aby ho Dragomir zatkol a postavil pred súd. Poskytol družine človeka, ktorý poznal hrad a pomáhal pri prieskume. Výsledok týchto plánov nie je známy.
+- V sedení 079 osobne preveril vraždu v [hradných kobkách](../../04-world/hlbina/miesta.md#hlbinský-hrad) a vyhlásil, že zavraždenú vojačku ani [Solomona](npc-062-solomon-bleskavec.md) nepozná a že nepatria k jeho mužom či ženám. [Solomona](npc-062-solomon-bleskavec.md) si odviedol; družina ho odovzdala s požiadavkou, aby ho Dragomir zatkol a postavil pred súd. Poskytol družine človeka, ktorý poznal hrad a pomáhal pri prieskume.
 - V sedení 083 sa stretol s družinou po porážke [Agralaka](npc-031-agralak.md). Podľa Dragomirovej správy [Agralak](npc-031-agralak.md) zničil myseľ takmer šesťsto vojakov, približne polovice hradnej posádky.
 
 ## Priebeh
@@ -34,7 +34,6 @@ Starší muž so šedivejúcimi vlasmi a impozantnou postavou, oblečený v plne
 
 ## Vzťahy
 
-- Presný vzťah medzi nimi nepozná. (079)
 - **[Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky):** Dragomir uviedol, že ich pravidelne posiela do [Chrámu Lolth](../../04-world/hlbina/pod-mestom.md#chrám-lolth); podľa jeho dovtedajšieho presvedčenia mala operácia viesť k zabitiu [Arasty](npc-059-arasta-davidovich.md).
 
 ## Postoj k družine
@@ -43,7 +42,7 @@ Starší muž so šedivejúcimi vlasmi a impozantnou postavou, oblečený v plne
 
 ## Otvorené otázky
 
-- Aký je jeho skutočný vplyv na velenie v Hlbine po prevrate?
+- Aký je jeho skutočný vplyv na velenie v [Hlbine](../../04-world/hlbina.md) po prevrate?
 - Čo vie o [Patrine](npc-050-patrina-velikovna.md) a o skutočnom cieli operácie proti [Araste](npc-059-arasta-davidovich.md)?
 
   <sub>Zdroj: [Sedenie 074 – Dohoda s Dragomirom](../../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [Sedenie 078 – Xanatharove machinácie](../../02-corrected-sessions/078-05.06.2023-Xanatharove_machinacie.md); [Sedenie 079 – Sedmokráskyna identita a plán útoku na hrad](../../02-corrected-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md); [Sedenie 083 – Smer palác](../../02-corrected-sessions/083-27.07.2023-Smer_palac.md)</sub>

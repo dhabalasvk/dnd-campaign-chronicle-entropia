@@ -134,7 +134,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
-| npc-053 | [Amalia Cassalanter](npc/npc-053-amalia-cassalanter.md) | minor | neznáma | Victoroova manželka, matka detí Cassalanterovcov |
+| npc-053 | [Amalia Cassalanter](npc/npc-053-amalia-cassalanter.md) | minor | neznáma | Victorova manželka, matka detí Cassalanterovcov |
 | npc-024 | [Astris Všetečná](npc/npc-024-astris-vsetecna.md) | important | neznáma | Novinárka; priznala spoluprácu s Thannom |
 | npc-002 | [Bronwyn](npc/npc-002-bronwyn.md) | important | nezvestná | Trpaslíčia kontakt družiny, zmluva s Asmodeom |
 | npc-062 | [Solomon Bleskavec](npc/npc-062-solomon-bleskavec.md) | minor | zadržaný | Vrah vojačky, Xanatharov agent |

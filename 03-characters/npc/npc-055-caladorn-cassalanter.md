@@ -26,7 +26,7 @@ V hrobke sa jeho kostra nachádzala v rozpadajúcom sa brnení.
 
 ## Priebeh
 
-- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Družina oslobodila ducha Caladorna v krypte pod [Vilou Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter). Caladorn sa predstavil ako [Victoroov](npc-052-victoro-cassalanter.md) otec, poďakoval družine a poskytol jej informácie o Hlbinskom hrade, [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely) a cestách do [Podhoria](../../04-world/hlbina/pod-mestom.md#podhorie). (055)
+- **[Marpenoth 2nd, 1499 DR](../../05-timeline/dates/1499-marpenoth-02.md):** Družina oslobodila ducha Caladorna v krypte pod [Vilou Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter). Caladorn sa predstavil ako [Victorov](npc-052-victoro-cassalanter.md) otec, poďakoval družine a poskytol jej informácie o Hlbinskom hrade, [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely) a cestách do [Podhoria](../../04-world/hlbina/pod-mestom.md#podhorie). (055)
 
 ## Vzťahy
 

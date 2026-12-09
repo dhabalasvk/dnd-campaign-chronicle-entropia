@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Počas [polnočného obradu](../../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) v [Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md) sa zjavil z [Kaltena](../party.md#kalten) a zaútočil naňho. Po zásahu mohutného svetelného lúča jeho výkriky ustali a v kocke zostal popol. Gorim usúdil, že Keptolo bol zničený, no jeho definitívny osud nie je potvrdený. (089)
+Počas [polnočného obradu](../../06-campaign/threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) v [Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md) sa zjavil z [Kaltena](../party.md#kalten) a zaútočil naňho. Po zásahu mohutného svetelného lúča jeho výkriky ustali a v kocke zostal popol. [Gorim](../party.md#gorim) usúdil, že Keptolo bol zničený, no jeho definitívny osud nie je potvrdený. (089)
 
 ## Opis
 
@@ -18,7 +18,7 @@ Pri prvom stretnutí bol levitujúci, kostrovitý a pripútaný povrazmi pripom�
 ## Čo vieme
 
 - Družina ho oslobodila zo zajatia a odovzdala mu [Corellonovo](npc-007-corellon-larethian.md) požehnanie, ktoré zregenerovalo jeho telo. Keptolo jej ponúkol pomoc, no odmietol priblížiť sa k dúpätiu bytosti, ktorá ho uväznila. (071)
-- Keptolo sa predstavil ako boh a družina ho tak prijala. V sedení 072 rozprával svoju verziu príbehu [Arasty Davidovich](npc-059-arasta-davidovich.md), Kearana Morského ducha a Baldalyn; jeho tvrdenia o Araste, pavúkoidoch a plánoch nového vedenia Hlbiny neboli nezávisle overené.
+- Keptolo sa predstavil ako boh a družina ho tak prijala. V sedení 072 rozprával svoju verziu príbehu [Arasty Davidovich](npc-059-arasta-davidovich.md), Kearana Morského ducha a Baldalyn; jeho tvrdenia o Araste, pavúkoidoch a plánoch nového vedenia [Hlbiny](../../04-world/hlbina.md) neboli nezávisle overené.
 - Ponúkol družine malého pavúka ako sprievodcu na cestu k povrchu. Pavúk sa zavŕtal [Kaltenovi](../party.md#kalten) pod kožu; Keptolo tvrdil, že umožní mentálnu komunikáciu a bude vnímať okolie [Kaltenovými](../party.md#kalten) zmyslami. (072)
 - V sedení 089 tvrdil, že [Kalten](../party.md#kalten) mu patrí a že ho chcel získať ako mocný nástroj. [Kaltena](../party.md#kalten) počas rituálu napadol a pokúsil sa ho po smrti znovu povolať ako svojho služobníka.
 

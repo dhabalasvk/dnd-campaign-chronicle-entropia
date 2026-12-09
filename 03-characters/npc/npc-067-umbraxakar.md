@@ -16,7 +16,7 @@ Družina ho v sedení 096 porazila. Po jeho smrti opadli tiene a ukázala sa pod
 - [Portia](npc-068-portia-dzuth.md) tiež sprostredkovala rozhovor strážcov, podľa ktorých bol drak zakliaty a zmenilo ho zúfalstvo; ak by z neho spadol „plášť zúfalstva“, mal by sa prebudiť tvor pod ním. Ide o nepriame tvrdenie, ktoré družina nemá potvrdené.
 - Uviedla, že pri rituáli, ktorý mal preniesť chrám do Tieňopádu, využívali jeho spomienky. Ide o [Kerestino](npc-066-keresta-delvingstone.md) tvrdenie; družina Umbraxakara nevidela a tieto informácie nezávisle neoverila. (094)
 - Družina mala dojem, že ho drak stráži, ale účel oválu ani vzťah draka k nemu neboli potvrdené. (095)
-- [Portia](npc-068-portia-dzuth.md) Dzuth v sedení 097 uviedla, že [Keresta](npc-066-keresta-delvingstone.md) predhadzovala jej zajatých spoločníkov Umbraxakarovi ako potravu a [Portia](npc-068-portia-dzuth.md) musela sledovať, ako ich požiera. Podľa [Portiinho](npc-068-portia-dzuth.md) svedectva bola poslednou preživšou a [Keresta](npc-066-keresta-delvingstone.md) ju následne držala ako zdroj krvi.
+- [Portia Dzuth](npc-068-portia-dzuth.md) v sedení 097 uviedla, že [Keresta](npc-066-keresta-delvingstone.md) predhadzovala jej zajatých spoločníkov Umbraxakarovi ako potravu a [Portia](npc-068-portia-dzuth.md) musela sledovať, ako ich požiera. Podľa [Portiinho](npc-068-portia-dzuth.md) svedectva bola poslednou preživšou a [Keresta](npc-066-keresta-delvingstone.md) ju následne držala ako zdroj krvi.
 
 ## Priebeh
 
@@ -25,8 +25,8 @@ Družina ho v sedení 096 porazila. Po jeho smrti opadli tiene a ukázala sa pod
 
 ## Vzťahy
 
-- V sedení 096 nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. (096)
-- [Gorim](../party.md#gorim) usúdil, že ide o tú istú bytosť, ktorú predtým poznal ako Iskrivca; jeho spojenie s [Vanrakom](npc-013-vanrak.md) považoval za vzťah [verného druha a najlepšieho priateľa](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md).
+- **[Keresta Delvingstone](npc-066-keresta-delvingstone.md):** V sedení 096 nad jeho telom smútila a uviedla, že sa poznali dlho a boli dobrými priateľmi. (096)
+- **[Vanrak](npc-013-vanrak.md):** [Gorim](../party.md#gorim) usúdil, že ide o tú istú bytosť, ktorú predtým poznal ako Iskrivca; jeho spojenie s [Vanrakom](npc-013-vanrak.md) považoval za vzťah [verného druha a najlepšieho priateľa](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md).
 
 ## Postoj k družine
 
