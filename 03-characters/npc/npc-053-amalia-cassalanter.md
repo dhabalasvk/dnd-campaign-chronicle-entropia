@@ -17,7 +17,7 @@ Podľa Trillasa zostala vo [Vile mesačný svit](../../04-world/hlbina/miesta.md
 
 ## Čo vieme
 
-- Podľa Gorimovej spomienky sa spolu s [Victorem](npc-052-victoro-cassalanter.md) zúčastnila recepcie na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu). Na recepcii sa pohybovali vo vlastnej spoločnosti.
+- Podľa [Gorimovej](../party.md#gorim) spomienky sa spolu s [Victorem](npc-052-victoro-cassalanter.md) zúčastnila recepcie na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu). Na recepcii sa pohybovali vo vlastnej spoločnosti.
 - [Victoro](npc-052-victoro-cassalanter.md) uviedol, že s Amaliou mali tri deti: najstaršieho Oswalda a ďalšie dve deti, Terencia a Elzerinu. Tvrdil, že [Oswaldo](npc-054-oswaldo-cassalanter.md) sa premenil na reťazového diabla a Terencio s Elzerinou zomreli a po smrti sa v dome prejavovali ako duchovia. Tieto informácie pochádzajú z [Victoroovej](npc-052-victoro-cassalanter.md) výpovede a nie sú nezávisle overené.
 
 ## Priebeh
