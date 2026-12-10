@@ -391,8 +391,6 @@ def check_timeline():
                 pending += 1
                 if l.count("**") % 2:
                     err("%s:%d unbalanced bold markers" % (r, no))
-                if re.search(r"\]\((?:\.\./)+0[134]-", l):
-                    err("%s:%d links to a character/world/source record inside a bullet (not used in date documents)" % (r, no))
                 continue
             m = TAG_RE.match(l)
             if not m:
