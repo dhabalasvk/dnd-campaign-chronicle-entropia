@@ -94,6 +94,14 @@
       "file": "monster/bone-behemoth.webp",
       "alt": "Kostený behemoth"
     },
+    "erinyes": {
+      "file": "monster/erinyes.webp",
+      "alt": "Erinyea"
+    },
+    "goristro": {
+      "file": "monster/goristro.webp",
+      "alt": "Goristro"
+    },
     "halaster-fish": {
       "file": "monster/halaster-fish.webp",
       "alt": "Zmutovaná ryba"
@@ -102,6 +110,10 @@
       "file": "monster/hollow-knight.webp",
       "alt": "Medzihviezdny bojovník"
     },
+    "hooded-monk": {
+      "file": "monster/hooded-monk.webp",
+      "alt": "Mních"
+    },
     "chuul": {
       "file": "monster/chuul.webp",
       "alt": "Chuul"
@@ -109,6 +121,14 @@
     "invisible-stalker": {
       "file": "monster/invisible-stalker.webp",
       "alt": "Neviditeľný stopár"
+    },
+    "iron-golem": {
+      "file": "monster/iron-golem.webp",
+      "alt": "Železný golem"
+    },
+    "nergaliid": {
+      "file": "monster/nergaliid.webp",
+      "alt": "Nergaliid"
     },
     "oinoloth": {
       "file": "monster/oinoloth.webp",
@@ -121,6 +141,10 @@
     "stone-golem": {
       "file": "monster/stone-golem.webp",
       "alt": "Kamenný golem"
+    },
+    "troll-amalgam": {
+      "file": "monster/troll-amalgam.webp",
+      "alt": "Trolia amalganácia"
     },
     "umbraxakar": {
       "file": "monster/umbraxakar.webp",
@@ -618,6 +642,10 @@
       "file": "waterdeep/waterdeep-castle.webp",
       "alt": "Hlbinský hrad"
     },
+    "waterdeep-dark": {
+      "file": "waterdeep/waterdeep-dark.webp",
+      "alt": "Temnota v Hlbine"
+    },
     "waterdeep-palace": {
       "file": "waterdeep/waterdeep-palace.webp",
       "alt": "Hlbinský palác"
@@ -932,17 +960,23 @@
       "where": "after-text:Skúmaním sme zistili",
       "size": "small",
       "align": "center",
-      "caption": "Padlý solar",
-      "group": "session-023"
+      "caption": "Padlý solar"
     },
     {
-      "page": "02-corrected-sessions/023-*.md",
-      "image": "ssazaram",
-      "where": "after-text:Skúmaním sme zistili",
-      "size": "small",
+      "page": "02-corrected-sessions/024-*.md",
+      "image": "iron-golem",
+      "where": "after-text:Golem zapustený do steny okamžite ožil",
+      "size": "medium",
       "align": "center",
-      "caption": "Kostra licha",
-      "group": "session-023"
+      "caption": "Aktivovaný železný golem"
+    },
+    {
+      "page": "02-corrected-sessions/025-*.md",
+      "image": "ssazaram",
+      "where": "after-text:Lich sa volal Ssazaram",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zdvorilý lich Ssazaram"
     },
     {
       "page": "02-corrected-sessions/026-*.md",
@@ -983,6 +1017,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Zregenerovaný Sorikin vo vlastnej podobe"
+    },
+    {
+      "page": "02-corrected-sessions/029-*.md",
+      "image": "troll-amalgam",
+      "where": "after-text:Útok otvoril obludne veľký mutant",
+      "size": "medium",
+      "align": "center",
+      "caption": "Rozbesnená trolia amalganácia"
     },
     {
       "page": "02-corrected-sessions/030-*.md",
@@ -1115,6 +1157,30 @@
       "caption": "Skutočný Dráp Revenancera"
     },
     {
+      "page": "02-corrected-sessions/038-*.md",
+      "image": "erinyes",
+      "where": "after-text:S Kaltenom sme si pripravili lektvary",
+      "size": "medium",
+      "align": "center",
+      "caption": "Otravná Erinyea"
+    },
+    {
+      "page": "02-corrected-sessions/039-*.md",
+      "image": "nergaliid",
+      "where": "after-text:Vnútri koča som sa ocitol vedľa Kaltena",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ropušiak Nergaliid"
+    },
+    {
+      "page": "02-corrected-sessions/040-*.md",
+      "image": "zariel",
+      "where": "after-text:Povedal mi, že prostredníctvom hlavy",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zariel, vládkyňa Avernu"
+    },
+    {
       "page": "02-corrected-sessions/041-*.md",
       "image": "kiaransalee-symbol",
       "where": "after-text:Len čo prišiel k sebe",
@@ -1124,19 +1190,19 @@
     },
     {
       "page": "02-corrected-sessions/041-*.md",
-      "image": "kiaransalee-avatar",
-      "where": "after-text:Potiaľto náš plán",
-      "size": "medium",
-      "align": "center",
-      "caption": "Levitujúci krvavý kostlivec - vtelenie Kiaransalee"
-    },
-    {
-      "page": "02-corrected-sessions/041-*.md",
       "image": "mualio-lonehunter",
       "where": "after-text:A do toho všetkého",
       "size": "small",
       "align": "center",
       "caption": "\"Len nejaký horal\""
+    },
+    {
+      "page": "02-corrected-sessions/042-*.md",
+      "image": "kiaransalee-avatar",
+      "where": "after-text:Krvavé vtelenie Kiaransalee",
+      "size": "medium",
+      "align": "center",
+      "caption": "Levitujúci krvavý kostlivec - vtelenie Kiaransalee"
     },
     {
       "page": "02-corrected-sessions/044-*.md",
@@ -1177,6 +1243,38 @@
       "size": "medium",
       "align": "center",
       "caption": "Iggwilv počúva naše rozprávanie"
+    },
+    {
+      "page": "02-corrected-sessions/047-*.md",
+      "image": "goristro",
+      "where": "after-text:Potom sme sa večer uložili spať",
+      "size": "medium",
+      "align": "center",
+      "caption": "Goristro praje dobrú nocku!"
+    },
+    {
+      "page": "02-corrected-sessions/048-*.md",
+      "image": "waterdeep-dark",
+      "where": "after-text:Tí tu totiž neboli žiadni",
+      "size": "medium",
+      "align": "center",
+      "caption": "Na Hlbinu padla temnota"
+    },
+    {
+      "page": "02-corrected-sessions/050-*.md",
+      "image": "hooded-monk",
+      "where": "after-text:Zo striech sa na Astrisiných spoločníkov",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jeden z útočiacich mníchov"
+    },
+    {
+      "page": "02-corrected-sessions/051-*.md",
+      "image": "cassalanter-crest",
+      "where": "after-text:Zadarilo sa a zistil som",
+      "size": "small",
+      "align": "center",
+      "caption": "Erb rodu Cassalanter"
     },
     {
       "page": "02-corrected-sessions/052-*.md",
