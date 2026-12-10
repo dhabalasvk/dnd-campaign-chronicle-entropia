@@ -22,6 +22,10 @@
       "file": "item/emblem-of-waterdeep.webp",
       "alt": "Odznak hliadky Hlbiny"
     },
+    "lantern-of-revealing": {
+      "file": "item/lantern-of-revealing.webp",
+      "alt": "Lampáš odhalenia"
+    },
     "ring-of-invisibility": {
       "file": "item/ring-of-invisibility.webp",
       "alt": "Prsteň neviditeľnosti"
@@ -90,6 +94,10 @@
       "file": "lore/yggdrasil.webp",
       "alt": "Yggdrasil"
     },
+    "autumn-eladrin": {
+      "file": "monster/autumn-eladrin.webp",
+      "alt": "Jesenný eladrin"
+    },
     "bone-behemoth": {
       "file": "monster/bone-behemoth.webp",
       "alt": "Kostený behemoth"
@@ -138,9 +146,33 @@
       "file": "monster/possesed-butler.webp",
       "alt": "Posadnutý sluha"
     },
+    "regular-guardist": {
+      "file": "monster/regular-guardist.webp",
+      "alt": "Bežný gardista"
+    },
+    "shadow-dragon": {
+      "file": "monster/shadow-dragon.webp",
+      "alt": "Iluzórny tieňový drak"
+    },
+    "skittering-horror": {
+      "file": "monster/skittering-horror.webp",
+      "alt": "Hrôzolez"
+    },
+    "spring-eladrin": {
+      "file": "monster/spring-eladrin.webp",
+      "alt": "Jarný eladrin"
+    },
     "stone-golem": {
       "file": "monster/stone-golem.webp",
       "alt": "Kamenný golem"
+    },
+    "summer-eladrin": {
+      "file": "monster/summer-eladrin.webp",
+      "alt": "Letný eladrin"
+    },
+    "su-monster": {
+      "file": "monster/su-monster.webp",
+      "alt": "Su monštrum"
     },
     "troll-amalgam": {
       "file": "monster/troll-amalgam.webp",
@@ -153,6 +185,10 @@
     "vorvolaka": {
       "file": "monster/vorvolaka.webp",
       "alt": "Vorvolaka"
+    },
+    "winter-eladrin": {
+      "file": "monster/winter-eladrin.webp",
+      "alt": "Zimný eladrin"
     },
     "adimus": {
       "file": "npc/adimus.webp",
@@ -1399,6 +1435,22 @@
       "caption": "Durnan, nečakaný vodca Červených šatiek"
     },
     {
+      "page": "02-corrected-sessions/064-*.md",
+      "image": "regular-guardist",
+      "where": "after-text:Vyrútili sme sa z Trollej lebky",
+      "size": "medium",
+      "align": "center",
+      "caption": "Bežní gardisti nemali proti nám šancu"
+    },
+    {
+      "page": "02-corrected-sessions/065-*.md",
+      "image": "lantern-of-revealing",
+      "where": "after-text:My sme sa začali zamýšľať",
+      "size": "small",
+      "align": "center",
+      "caption": "Lampáš odhalenia"
+    },
+    {
       "page": "02-corrected-sessions/066-*.md",
       "image": "underwater-tunnels",
       "where": "after-text:Po tejto prestávke sme sa ponorili",
@@ -1439,6 +1491,14 @@
       "caption": "Neodbytný Čierny Klepetnatec"
     },
     {
+      "page": "02-corrected-sessions/069-*.md",
+      "image": "su-monster",
+      "where": "after-text:Konečne som ale začal uvažovať racionálne",
+      "size": "medium",
+      "align": "center",
+      "caption": "Su monštrá neradno podceniť, hlavne v situáciách jeden proti mnohým"
+    },
+    {
       "page": "02-corrected-sessions/070-*.md",
       "image": "kansaldi-fire-eyes",
       "where": "after-text:Vo dverách sa objavil chlap",
@@ -1461,6 +1521,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Zregenerovaný Keptolo"
+    },
+    {
+      "page": "02-corrected-sessions/072-*.md",
+      "image": "skittering-horror",
+      "where": "after-text:Spočiatku to vyzeralo nádejne",
+      "size": "large",
+      "align": "center",
+      "caption": "Hrôzolez v celej svojej kráse"
     },
     {
       "page": "02-corrected-sessions/073-*.md",
@@ -1501,6 +1569,50 @@
       "size": "medium",
       "align": "center",
       "caption": "Desivá Arasta v podobe obrovského pavúka"
+    },
+    {
+      "page": "02-corrected-sessions/075-*.md",
+      "image": "shadow-dragon",
+      "where": "after-text:Ale čo to robí ten pekelník",
+      "size": "large",
+      "align": "center",
+      "caption": "Gorimova pôsobivá ilúzia tieňového draka"
+    },
+    {
+      "page": "02-corrected-sessions/076-*.md",
+      "image": "autumn-eladrin",
+      "where": "after-text:Po ňom vybehla ďalšia elfka",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jesenný eladrin",
+      "group": "session-076a"
+    },
+    {
+      "page": "02-corrected-sessions/076-*.md",
+      "image": "spring-eladrin",
+      "where": "after-text:Po ňom vybehla ďalšia elfka",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jarný eladrin",
+      "group": "session-076a"
+    },
+    {
+      "page": "02-corrected-sessions/076-*.md",
+      "image": "winter-eladrin",
+      "where": "after-text:Ďalšia elfka, tentokrát s pokožkou",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zimný eladrin",
+      "group": "session-076b"
+    },
+    {
+      "page": "02-corrected-sessions/076-*.md",
+      "image": "summer-eladrin",
+      "where": "after-text:Ďalšia elfka, tentokrát s pokožkou",
+      "size": "medium",
+      "align": "center",
+      "caption": "Letný eladrin",
+      "group": "session-076b"
     },
     {
       "page": "02-corrected-sessions/081-*.md",
