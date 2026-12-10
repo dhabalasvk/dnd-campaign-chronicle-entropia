@@ -1,4 +1,4 @@
-## Dátum neznámy – [Halagar](../../04-world/locations.md#halagar-a-brána-dvoch-bratov) a neúspešná teleportácia
+## Dátum neznámy – Halagar a neúspešná teleportácia
 
 - Pred udalosťami zaznamenanými v kampani bol [**Gorim**](../../03-characters/party.md#gorim) približne tisíc rokov väznený v Halagare pomocou kúzla *Uväznenie* (*Imprisonment*). Družina ho napokon vyslobodila.
 - V neznámom čase v Halagare družina porazila mocného zlého čarodejníka [**Uriasa**](../../03-characters/npc/npc-011-urias.md), otca [**Uriama**](../../03-characters/npc/npc-003-uriam.md). [**Urias**](../../03-characters/npc/npc-011-urias.md) však unikol.
