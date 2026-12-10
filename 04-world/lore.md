@@ -148,7 +148,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 - **Stav:** Tvrdenie; identifikácie sú [Gorimove](../03-characters/party.md#gorim), [Kansaldiho](../03-characters/npc/npc-032-kansaldi.md) a Keptola
 - **Pri Aboletovom brlohu (068–070):** [Gorim](../03-characters/party.md#gorim) opísal Klepetnatcov a Hulklingov (potomkov), Aboletha (sliz v okolí míle, skazená voda, ilúzie), Scumov (splodencov Aboletha; telepatia, vidia v tme) a Su monštrá (primáty džungle, psionické blasty). Družina Scumov porazila; [Kansaldi](../03-characters/npc/npc-032-kansaldi.md) tvrdil, že studňa je Abolethovou skrýšou.
 - **Pavúčie tvory (070–073):** [Kansaldi](../03-characters/npc/npc-032-kansaldi.md) opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami (tisíce); [Keptolo](../03-characters/npc/npc-064-keptolo.md) tvrdil, že pavúkoidi vznikli párením [Arasty](../03-characters/npc/npc-059-arasta-davidovich.md) s tvormi podzemia. Družina bojovala s arachnidmi vrátane Driderov pri barikáde (073); nie je potvrdené, ktoré tvory patria ku ktorému opisu.
-- **Skittering Horror (072):** Hmyz pretvorený skazenou mágiou; družina ho porazila.
+- **Hrôzolez (072):** Hmyz pretvorený skazenou mágiou; družina ho porazila.
 - **Hnilobné larvy (067):** Z tiel vojakov gardy; [Gorim](../03-characters/party.md#gorim) ich identifikoval a opísal ich účinky.
 - **Eladrini (076):** [Gorim](../03-characters/party.md#gorim) označil elfov v [Patrininej](../03-characters/npc/npc-050-patrina-velikovna.md) skupine za eladrinov; ovládajú Vílí krok a viažu sa na ročné obdobia.
 
