@@ -66,6 +66,16 @@ jobs:
             echo "state=ok" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Zostavenie webu a kontrola registra línií
+        run: |
+          OUT="$RUNNER_TEMP/entropia-site"
+          python scripts/build_site.py --out "$OUT"
+          test -f "$OUT/06-campaign/active-threads.html"
+          test ! -e "$OUT/06-campaign/INDEX.html"
+          grep -q 'Register podľa skupín' "$OUT/06-campaign/active-threads.html"
+          grep -q '| ID | Línia | Stav | Posledné sedenie |' "$OUT/06-campaign/active-threads.html"
+          ! grep -q 'Prehľad línií' "$OUT/assets/nav.js"
+
       - name: Kontroly a report
         id: checks
         continue-on-error: true
