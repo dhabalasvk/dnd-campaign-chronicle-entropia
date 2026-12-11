@@ -166,6 +166,14 @@
       "file": "monster/spring-eladrin.webp",
       "alt": "Jarný eladrin"
     },
+    "star-spawn-hulk": {
+      "file": "monster/star-spawn-hulk.webp",
+      "alt": "Splodenec hviezd"
+    },
+    "star-spawn-larva-mage": {
+      "file": "monster/star-spawn-larva-mage.webp",
+      "alt": "Larva mág"
+    },
     "stone-golem": {
       "file": "monster/stone-golem.webp",
       "alt": "Kamenný golem"
@@ -237,6 +245,10 @@
     "beatry": {
       "file": "npc/beatry.webp",
       "alt": "Beatry"
+    },
+    "beatry-transformed": {
+      "file": "npc/beatry-transformed.webp",
+      "alt": "Pretvorená Beatry"
     },
     "bronwyn": {
       "file": "npc/bronwyn.webp",
@@ -413,6 +425,10 @@
     "simulacrum-tasha": {
       "file": "npc/simulacrum-tasha.webp",
       "alt": "Simulacrum Tashy"
+    },
+    "solomon-bleskavec": {
+      "file": "npc/solomon-bleskavec.webp",
+      "alt": "Solomon Bleskavec"
     },
     "sorikin": {
       "file": "npc/sorikin.webp",
@@ -1627,6 +1643,38 @@
       "caption": "Gorim v podobe modrého Abišaja"
     },
     {
+      "page": "02-corrected-sessions/078-*.md",
+      "image": "solomon-bleskavec",
+      "where": "after-text:Aby sme do situácie vniesli trochu svetla",
+      "size": "medium",
+      "align": "center",
+      "caption": "Xanatharov vrah Solomon Bleskavec"
+    },
+    {
+      "page": "02-corrected-sessions/079-*.md",
+      "image": "beatry-transformed",
+      "where": "after-text:Začal som prezerať izby",
+      "size": "medium",
+      "align": "center",
+      "caption": "Úbohá Beatry, známa teraz ako Sedmokráska"
+    },
+    {
+      "page": "02-corrected-sessions/080-*.md",
+      "image": "star-spawn-hulk",
+      "where": "after-text:Za jedným rohom sme takto naďabili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Obludný medzihviezdny splodenec"
+    },
+    {
+      "page": "02-corrected-sessions/081-*.md",
+      "image": "star-spawn-larva-mage",
+      "where": "after-text:Jeden škreklúň dobehol až k nám",
+      "size": "medium",
+      "align": "center",
+      "caption": "Odporný Larva mág bol tuhý oriešok"
+    },
+    {
       "page": "02-corrected-sessions/081-*.md",
       "image": "agralak",
       "where": "after-text:Nebol preč dlho.",
@@ -1993,6 +2041,14 @@
       "where": "portrait"
     },
     {
+      "page": "03-characters/npc/npc-004-*.md",
+      "image": "beatry-transformed",
+      "where": "after-text:Po zoslaní Väčšej obnovy",
+      "size": "small",
+      "align": "center",
+      "caption": "Úbohá Beatry ako Sedmokráska"
+    },
+    {
       "page": "03-characters/npc/npc-002-*.md",
       "image": "bronwyn",
       "where": "portrait"
@@ -2214,6 +2270,11 @@
     {
       "page": "03-characters/npc/npc-037-*.md",
       "image": "simulacrum-tasha",
+      "where": "portrait"
+    },
+    {
+      "page": "03-characters/npc/npc-062-*.md",
+      "image": "solomon-bleskavec",
       "where": "portrait"
     },
     {
