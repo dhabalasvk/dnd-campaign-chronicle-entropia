@@ -476,17 +476,17 @@ def collect(site: Site):
         themes = {}
         for pg in thread_pages:
             title = next((ln[2:].strip() for ln in pg.text.splitlines() if ln.startswith("# ")), Path(pg.src).stem)
-            idm = re.search(r"(?m)^- \\*\\*ID:\\*\\*\\s*(thread-\\d+)", pg.text)
-            sm = re.search(r"(?m)^- \\*\\*Stav:\\*\\*\\s*(Aktívn\\w*|Otvoren\\w*|Uzavret\\w*)", pg.text, re.I)
-            tm = re.search(r"(?m)^- \\*\\*Téma:\\*\\*\\s*(.+?)\\s*$", pg.text)
-            src = re.search(r"(?m)^- \\*\\*Zdroje:\\*\\*\\s*(.*)$", pg.text)
+            idm = re.search(r"(?m)^- \*\*ID:\*\*\s*(thread-\d+)", pg.text)
+            sm = re.search(r"(?m)^- \*\*Stav:\*\*\s*(Aktívn\w*|Otvoren\w*|Uzavret\w*)", pg.text, re.I)
+            tm = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", pg.text)
+            src = re.search(r"(?m)^- \*\*Zdroje:\*\*\s*(.*)$", pg.text)
             if not (idm and sm and tm):
                 self_warning = "campaign thread metadata incomplete: %s" % pg.src
                 site.warnings.append(self_warning)
                 continue
             status_word = sm.group(1).lower()
             status = "Aktívna" if status_word.startswith("aktívn") else "Otvorená" if status_word.startswith("otvoren") else "Uzavretá"
-            nums = [int(n) for n in re.findall(r"\\d{3}", src.group(1))] if src else []
+            nums = [int(n) for n in re.findall(r"\d{3}", src.group(1))] if src else []
             themes.setdefault(tm.group(1).strip(), []).append({
                 "id": idm.group(1), "title": title, "file": Path(pg.src).name,
                 "status": status, "last": max(nums) if nums else None
@@ -504,11 +504,11 @@ def collect(site: Site):
                 register.append("| %s | [%s](threads/%s) | %s | %s |" %
                                 (item["id"], title, item["file"], item["status"], last))
             register.append("")
-        marker = "\\n## Pravidlá údržby"
+        marker = "\n## Pravidlá údržby"
         if marker in campaign.text:
-            campaign.text = campaign.text.replace(marker, "\\n" + "\\n".join(register) + marker, 1)
+            campaign.text = campaign.text.replace(marker, "\n" + "\n".join(register) + marker, 1)
         else:
-            campaign.text = campaign.text.rstrip() + "\\n\\n" + "\\n".join(register) + "\\n"
+            campaign.text = campaign.text.rstrip() + "\n\n" + "\n".join(register) + "\n"
 
     for pg in site.pages.values():
         site.by_out[pg.out] = pg
