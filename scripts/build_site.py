@@ -37,7 +37,7 @@ DEFAULTS = {
     "language": "sk",
     "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
     "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md", "06-campaign/thread-groups.md"],
-    "strip_sections": {"06-campaign/active-threads.md": ["Pravidlá údržby"], "03-characters/README.md": ["Pravidlá registra"],
+    "strip_sections": {"06-campaign/active-threads.md": ["Témy", "Pravidlá údržby"], "03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
     "dir_redirects": {"06-campaign/threads": "06-campaign/active-threads.md", "05-timeline/dates": "05-timeline/timeline.md"},
     "noindex": True,
