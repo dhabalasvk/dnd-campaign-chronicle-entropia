@@ -98,6 +98,10 @@
       "file": "monster/autumn-eladrin.webp",
       "alt": "Jesenný eladrin"
     },
+    "blue-abishai": {
+      "file": "monster/blue-abishai.webp",
+      "alt": "Modrý abišaj"
+    },
     "bone-behemoth": {
       "file": "monster/bone-behemoth.webp",
       "alt": "Kostený behemoth"
@@ -1613,6 +1617,14 @@
       "align": "center",
       "caption": "Letný eladrin",
       "group": "session-076b"
+    },
+    {
+      "page": "02-corrected-sessions/077-*.md",
+      "image": "blue-abishai",
+      "where": "after-text:Ja som sa v zúfalstve svojím",
+      "size": "medium",
+      "align": "center",
+      "caption": "Gorim v podobe modrého Abišaja"
     },
     {
       "page": "02-corrected-sessions/081-*.md",

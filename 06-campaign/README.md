@@ -8,9 +8,9 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 | Línia | ID | Stav | Posledné sedenie |
 |---|---|---|---|
+| [Neznámy muž, Uriasov odkaz a jeho spomienky](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | thread-005 | Uzavretá | 012 |
 | [Zariel, kočiar a Haruman](threads/thread-019-zariel-kociar-a-haruman.md) | thread-019 | Otvorená | 106 |
 | [Urias, Balorova lebka a moc Čierneho prúta](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | thread-001 | Uzavretá | 067 |
-| [Neznámy muž, Uriasov odkaz a jeho spomienky](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | thread-005 | Uzavretá | 012 |
 | [Výprava do Hádu a Dráp Revenancera](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | thread-009 | Uzavretá | 048 |
 
 ## Entropia a jej služobníci
