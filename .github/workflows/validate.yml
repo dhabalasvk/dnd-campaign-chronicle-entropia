@@ -70,34 +70,31 @@ jobs:
         run: |
           OUT="$RUNNER_TEMP/entropia-site"
           python scripts/build_site.py --out "$OUT"
-          test -f "$OUT/06-campaign/active-threads.html"
+          test -f "$OUT/06-campaign/index.html"
+          test ! -e "$OUT/06-campaign/active-threads.html"
           test ! -e "$OUT/06-campaign/INDEX.html"
           test ! -e "$OUT/06-campaign/thread-groups.html"
           python - "$OUT" <<'PY'
           from pathlib import Path
-          import sys
+          import re, sys
           out = Path(sys.argv[1])
-          page = (out / "06-campaign/active-threads.html").read_text(encoding="utf-8")
+          page = (out / "06-campaign/index.html").read_text(encoding="utf-8")
           nav = (out / "assets/nav.js").read_text(encoding="utf-8")
-          import re
-          assert "Register podľa skupín" in page
-          assert all("<th>%s</th>" % h in page for h in ("ID", "Línia", "Stav", "Posledné sedenie"))
-          thread_files = list((Path("06-campaign") / "threads").glob("thread-*.md"))
-          thread_links = re.findall(r'href="threads/thread-[0-9]{3}[^"]*"', page)
-          assert len(thread_links) == len(thread_files)
-
-          config = Path("06-campaign/thread-groups.md").read_text(encoding="utf-8")
-          groups = [m.group(2).strip() for m in re.finditer(r"(?m)^\|\s*(\d+)\s*\|\s*(.*?)\s*\|\s*$", config)]
+          assert all("<th>%s</th>" % h in page for h in ("Línia", "ID", "Stav", "Posledné sedenie"))
+          assert page.index("<th>Línia</th>") < page.index("<th>ID</th>")
+          source = Path("06-campaign/README.md").read_text(encoding="utf-8")
+          groups = re.findall(r"(?m)^##\\s+(.+?)\\s*$", source)
           assert groups and len(groups) == len(set(groups))
-          thread_themes = {
-              re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", p.read_text(encoding="utf-8")).group(1).strip()
-              for p in thread_files
-          }
-          assert thread_themes <= set(groups), f"Groups missing from thread-groups.md: {thread_themes - set(groups)}"
-          page_positions = [page.index(group) for group in groups if group in page]
-          nav_positions = [nav.index(group) for group in groups if group in nav]
-          assert len(page_positions) == len(groups) and page_positions == sorted(page_positions)
-          assert len(nav_positions) == len(groups) and nav_positions == sorted(nav_positions)
+          thread_files = list((Path("06-campaign") / "threads").glob("thread-*.md"))
+          links = re.findall(r"\\[[^\\]]+\\]\\((threads/thread-[0-9]{3}[^)]+)\\)", source)
+          assert len(links) == len(thread_files), (len(links), len(thread_files))
+          assert len(set(links)) == len(links)
+          assert all((Path("06-campaign") / link).is_file() for link in links)
+          assert all(link in page for link in links)
+          page_positions = [page.index(group) for group in groups]
+          nav_positions = [nav.index(group) for group in groups]
+          assert page_positions == sorted(page_positions)
+          assert nav_positions == sorted(nav_positions)
           assert "Prehľad línií" not in nav
           PY
 
