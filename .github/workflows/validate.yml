@@ -80,7 +80,7 @@ jobs:
           nav = (out / "assets/nav.js").read_text(encoding="utf-8")
           assert "Register podľa skupín" in page
           assert all("<th>%s</th>" % h in page for h in ("ID", "Línia", "Stav", "Posledné sedenie"))
-          assert len(__import__("re").findall(r'href="threads/thread-\\d{3}[^"]*"', page)) == 19
+          assert len(__import__("re").findall(r'href="threads/thread-[0-9]{3}[^"]*"', page)) == 19
           assert not (out / "06-campaign/INDEX.html").exists()
           assert "Prehľad línií" not in nav
           PY
