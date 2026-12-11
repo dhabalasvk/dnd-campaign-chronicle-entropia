@@ -36,10 +36,10 @@ DEFAULTS = {
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
     "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
-    "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md", "06-campaign/thread-groups.md"],
-    "strip_sections": {"06-campaign/active-threads.md": ["Témy", "Pravidlá údržby"], "03-characters/README.md": ["Pravidlá registra"],
+    "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
+    "strip_sections": {"03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
-    "dir_redirects": {"06-campaign/threads": "06-campaign/active-threads.md", "05-timeline/dates": "05-timeline/timeline.md"},
+    "dir_redirects": {"06-campaign/threads": "06-campaign/README.md", "05-timeline/dates": "05-timeline/timeline.md"},
     "noindex": True,
     "session_list_format": "{num} – {title}",
     "session_heading_format": "Sedenie {num} – {title}",
@@ -72,24 +72,6 @@ def plain(s: str) -> str:
 
 def read(p: Path) -> str:
     return p.read_bytes().decode("utf-8").replace("\r\n", "\n")
-
-
-def load_thread_group_order():
-    """Read the display order for campaign thread groups from Markdown."""
-    path = ROOT / "06-campaign" / "thread-groups.md"
-    if not path.is_file():
-        raise RuntimeError("missing campaign thread group configuration: %s" % path)
-    rows = []
-    for match in re.finditer(r"(?m)^\|\s*(\d+)\s*\|\s*(.*?)\s*\|\s*$", read(path)):
-        order, name = int(match.group(1)), match.group(2).strip()
-        if not name:
-            raise ValueError("empty campaign thread group name in %s" % path)
-        rows.append((order, name))
-    orders = [order for order, _ in rows]
-    names = [name for _, name in rows]
-    if not rows or len(orders) != len(set(orders)) or len(names) != len(set(names)):
-        raise ValueError("campaign thread groups must have unique order and names in %s" % path)
-    return [name for _, name in sorted(rows)]
 
 
 def fold(s: str) -> str:
@@ -484,49 +466,6 @@ def collect(site: Site):
             lines.append("")
         gp = Page("04-world/README.md", "04-world/index.html", "\n".join(lines))
         site.pages["04-world/README.md"] = gp
-    # generated campaign register: keep the internal INDEX.md out of the website
-    campaign = site.pages.get("06-campaign/active-threads.md")
-    if campaign:
-        thread_pages = [pg for pg in site.pages.values() if pg.src.startswith("06-campaign/threads/")]
-        theme_order = load_thread_group_order()
-        status_order = {"Aktívna": 0, "Otvorená": 1, "Uzavretá": 2}
-        themes = {}
-        for pg in thread_pages:
-            title = next((ln[2:].strip() for ln in pg.text.splitlines() if ln.startswith("# ")), Path(pg.src).stem)
-            idm = re.search(r"(?m)^- \*\*ID:\*\*\s*(thread-\d+)", pg.text)
-            sm = re.search(r"(?m)^- \*\*Stav:\*\*\s*(Aktívn\w*|Otvoren\w*|Uzavret\w*)", pg.text, re.I)
-            tm = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", pg.text)
-            src = re.search(r"(?m)^- \*\*Zdroje:\*\*\s*(.*)$", pg.text)
-            if not (idm and sm and tm):
-                self_warning = "campaign thread metadata incomplete: %s" % pg.src
-                site.warnings.append(self_warning)
-                continue
-            status_word = sm.group(1).lower()
-            status = "Aktívna" if status_word.startswith("aktívn") else "Otvorená" if status_word.startswith("otvoren") else "Uzavretá"
-            nums = [int(n) for n in re.findall(r"\d{3}", src.group(1))] if src else []
-            themes.setdefault(tm.group(1).strip(), []).append({
-                "id": idm.group(1), "title": title, "file": Path(pg.src).name,
-                "status": status, "last": max(nums) if nums else None
-            })
-        register = ["## Register podľa skupín", ""]
-        ordered_themes = [t for t in theme_order if t in themes]
-        ordered_themes += sorted(set(themes) - set(ordered_themes))
-        for theme in ordered_themes:
-            register.extend(["### " + theme, "",
-                             "| ID | Línia | Stav | Posledné sedenie |",
-                             "|---|---|---|---|"])
-            for item in sorted(themes[theme], key=lambda x: (status_order.get(x["status"], 3), x["id"])):
-                last = "%03d" % item["last"] if item["last"] is not None else "?"
-                title = item["title"].replace("|", "/").replace("[", "").replace("]", "")
-                register.append("| %s | [%s](threads/%s) | %s | %s |" %
-                                (item["id"], title, item["file"], item["status"], last))
-            register.append("")
-        marker = "\n## Pravidlá údržby"
-        if marker in campaign.text:
-            campaign.text = campaign.text.replace(marker, "\n" + "\n".join(register) + marker, 1)
-        else:
-            campaign.text = campaign.text.rstrip() + "\n\n" + "\n".join(register) + "\n"
-
     for pg in site.pages.values():
         site.by_out[pg.out] = pg
 
@@ -668,20 +607,23 @@ def nav_tree(site: Site):
         if days:
             kids.append({"t": "Herné dni", "c": days})
         nav.append({"t": "Časová os", "u": tl.out, "c": kids})
-    camp = P.get("06-campaign/active-threads.md")
+    camp = P.get("06-campaign/README.md")
     if camp:
-        themes = {}
-        for pg in P.values():
-            if pg.kind == "thread":
-                m = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", pg.text)
-                themes.setdefault(m.group(1) if m else "Ostatné", []).append(pg)
-        kids = []
-        theme_order = load_thread_group_order()
-        ordered_themes = [th for th in theme_order if th in themes]
-        ordered_themes += sorted(set(themes) - set(ordered_themes))
-        for th in ordered_themes:
-            kids.append({"t": th, "c": [{"t": pg.title, "u": pg.out} for pg in sorted(themes[th], key=lambda x: x.src)]})
-        nav.append({"t": "Dejové línie", "u": camp.out, "c": kids})
+        groups = []
+        current = None
+        for line in camp.text.splitlines():
+            heading = re.match(r"^##\s+(.+?)\s*$", line)
+            if heading:
+                current = {"t": heading.group(1), "c": []}
+                groups.append(current)
+                continue
+            if current:
+                row = re.match(r"^\|\s*\[([^\]]+)\]\((threads/[^)]+)\)\s*\|", line)
+                if row:
+                    target = "06-campaign/" + row.group(2)
+                    pg = P.get(target)
+                    groups[-1]["c"].append({"t": row.group(1), "u": pg.out if pg else target[:-3] + ".html"})
+        nav.append({"t": "Dejové línie", "u": camp.out, "c": groups})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
