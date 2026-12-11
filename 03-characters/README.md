@@ -146,7 +146,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | ID | Meno | Kat. | Stav | Rola |
 |---|---|---|---|---|
 | npc-031 | [Agralak](npc/npc-031-agralak.md) | major | porazený | Illithid, hlavný nepriateľ v hrade |
-| npc-045 | [Chronepsis](npc/npc-045-chronepsis.md) | major | neznámy | Greatwyrm, ničiteľ v službách Entropie |
+| npc-045 | [Chronepsis](npc/npc-045-chronepsis.md) | major | neznámy | Veľdrak, ničiteľ v službách Entropie |
 | npc-051 | [Corylus Thann](npc/npc-051-corylus-thann.md) | major | zajatý | Hlavný protivník v Hlbine; zajatý Šedými rukami |
 | npc-027 | [Delius Draslen](npc/npc-027-delius-draslen.md) | minor | mŕtvy | Hlava cechu sklárov zabitá Kaltenom |
 | npc-029 | [Illina Draslen](npc/npc-029-illina-draslen.md) | minor | väznená (sprostredkovane) | Nekromantka, manželka Deliusa Draslena |

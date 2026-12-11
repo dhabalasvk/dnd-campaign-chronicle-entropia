@@ -4,7 +4,7 @@
 - **Kategória:** major
 - **Skupina:** Služobníci Entropie
 - **Stav:** neznámy
-- **Rola:** Greatwyrm, ničiteľ v službách Entropie
+- **Rola:** Veľdrak, ničiteľ v službách Entropie
 - **Prvý výskyt:** Sedenie 082
 
 ## Súhrn
@@ -17,7 +17,7 @@ Gigantický drak, ktorého krídla pri prvom pozorovaní tvorila temnota a za kt
 
 ## Čo vieme
 
-- **[Elminster](npc-014-elminster.md)** ho označil za greatwyrma a zbraň hromadného ničenia. Uviedol, že proti nemu by mohli pomôcť konvenčné zbrane a [Kráčajúce sochy](../../04-world/hlbina/sprava.md#kráčajúce-sochy); išlo o úvahu, nie o overený postup. (082, 083)
+- **[Elminster](npc-014-elminster.md)** ho označil za veľdraka a zbraň hromadného ničenia. Uviedol, že proti nemu by mohli pomôcť konvenčné zbrane a [Kráčajúce sochy](../../04-world/hlbina/sprava.md#kráčajúce-sochy); išlo o úvahu, nie o overený postup. (082, 083)
 - **[Vran](npc-001-vran.md)** uviedol, že Chronepsis mohol byť jedným zo strážcov dobrovoľne uväznených spolu s [Entropiou](../../04-world/lore.md#entropia), ktorých stáročia jej vplyvu pretvorili na jej služobníkov. Ide o [Vranovo](npc-001-vran.md) podanie, nie potvrdený pôvod. (088)
 
 ## Priebeh
