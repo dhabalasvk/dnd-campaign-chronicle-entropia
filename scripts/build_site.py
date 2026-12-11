@@ -36,10 +36,10 @@ DEFAULTS = {
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
     "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
-    "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md"],
-    "strip_sections": {"06-campaign/active-threads.md": ["Pravidlá údržby"], "03-characters/README.md": ["Pravidlá registra"],
+    "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
+    "strip_sections": {"03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
-    "dir_redirects": {"06-campaign/threads": "06-campaign/INDEX.md", "05-timeline/dates": "05-timeline/timeline.md"},
+    "dir_redirects": {"06-campaign/threads": "06-campaign/README.md", "05-timeline/dates": "05-timeline/timeline.md"},
     "noindex": True,
     "session_list_format": "{num} – {title}",
     "session_heading_format": "Sedenie {num} – {title}",
@@ -607,19 +607,23 @@ def nav_tree(site: Site):
         if days:
             kids.append({"t": "Herné dni", "c": days})
         nav.append({"t": "Časová os", "u": tl.out, "c": kids})
-    camp = P.get("06-campaign/active-threads.md")
+    camp = P.get("06-campaign/README.md")
     if camp:
-        themes = {}
-        for pg in P.values():
-            if pg.kind == "thread":
-                m = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", pg.text)
-                themes.setdefault(m.group(1) if m else "Ostatné", []).append(pg)
-        kids = []
-        if "06-campaign/INDEX.md" in P:
-            kids.append({"t": "Prehľad línií", "u": P["06-campaign/INDEX.md"].out})
-        for th in sorted(themes):
-            kids.append({"t": th, "c": [{"t": pg.title, "u": pg.out} for pg in sorted(themes[th], key=lambda x: x.src)]})
-        nav.append({"t": "Dejové línie", "u": camp.out, "c": kids})
+        groups = []
+        current = None
+        for line in camp.text.splitlines():
+            heading = re.match(r"^##\s+(.+?)\s*$", line)
+            if heading:
+                current = {"t": heading.group(1), "c": []}
+                groups.append(current)
+                continue
+            if current:
+                row = re.match(r"^\|\s*\[([^\]]+)\]\((threads/[^)]+)\)\s*\|", line)
+                if row:
+                    target = "06-campaign/" + row.group(2)
+                    pg = P.get(target)
+                    groups[-1]["c"].append({"t": row.group(1), "u": pg.out if pg else target[:-3] + ".html"})
+        nav.append({"t": "Dejové línie", "u": camp.out, "c": groups})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
