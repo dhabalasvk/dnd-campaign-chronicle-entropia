@@ -4,11 +4,6 @@ Stručný prehľad aktuálne známych cieľov družiny, rozpracovaných vyšetro
 
 Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že družina sa línii práve venuje.
 
-## Navigácia
-
-- [Index línií](INDEX.md): jeden riadok na líniu zoskupený podľa témy (ID, stav, posledné sedenie, začiatok aktuálneho stavu). Generovaný súbor.
-- Línie sú samostatné súbory v [threads/](threads/) (`thread-NNN-nazov.md`). Čítaj len tie, ktorých sa úloha týka.
-
 ## Témy
 
 Línie sú zoskupené do piatich tém (pole `Téma` v každom súbore):
