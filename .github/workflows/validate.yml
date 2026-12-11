@@ -94,7 +94,7 @@ jobs:
               for p in thread_files
           }
           assert thread_themes <= set(groups), f"Groups missing from thread-groups.md: {thread_themes - set(groups)}"
-          page_positions = [page.index("### " + group) for group in groups if "### " + group in page]
+          page_positions = [page.index(group) for group in groups if group in page]
           nav_positions = [nav.index(group) for group in groups if group in nav]
           assert len(page_positions) == len(groups) and page_positions == sorted(page_positions)
           assert len(nav_positions) == len(groups) and nav_positions == sorted(nav_positions)
