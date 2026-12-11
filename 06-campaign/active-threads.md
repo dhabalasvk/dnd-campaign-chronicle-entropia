@@ -6,15 +6,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 
 ## Témy
 
-Línie sú zoskupené do piatich tém (pole `Téma` v každom súbore):
-
-| Téma | Čo sem patrí |
-|---|---|
-| Hád, Tasha a Dráp | výprava do Tashinej veže, Dráp Revenancera, Urias a Čierny prút, Zariel a Haruman |
-| Entropia a jej služobníci | Entropia, stena temnoty, Agralak a Illithidi, teleportačná kríza |
-| Shar, Selune a Podhorie | Vanrak a Chrám noci, Lorinth a Shadar-kai, Kaltenova záchrana a Selune |
-| Vláda a spiklenci v Hlbine | Thann a prevrat, Cassalanterovci, Bronwyn, Xanathar, Sedmokráska, Astris |
-| Staré záhady | menšie línie z prvých sedení, ktoré zatiaľ nikam nevedú |
+Skupiny a ich poradie pre register aj ľavý navigačný panel sú definované v [thread-groups.md](thread-groups.md). Hodnota poľa `Téma` v každom súbore línie sa musí presne zhodovať s názvom jednej zo skupín v tomto súbore. Pri pridaní alebo premenovaní skupiny uprav tento zoznam; názvy skupín sa neudržiavajú v generátore stránky.
 
 ## Pravidlá údržby
 
