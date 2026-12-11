@@ -9,7 +9,7 @@ Kronika D&D kampane **Entropia**: čo sa stalo, kto je kto, aký je svet a kam s
 - **Rýchly prehľad príbehu:** [skrátená časová os](../05-timeline/timeline-short.md) (len dôležité udalosti, deň po dni).
 - **Kto sú hrdinovia:** [družina](../03-characters/party.md).
 - **Kto je kto:** [register postáv](../03-characters/README.md) rozdelený do tematických skupín.
-- **Hlavné dejové línie:** [prehľad línií](../06-campaign/INDEX.md) a ich [témy](../06-campaign/active-threads.md).
+- **Hlavné dejové línie:** [dejové línie](../06-campaign/active-threads.md).
 - **Hľadáš konkrétnu vec?** Použi vyhľadávanie hore (skratka: klávesa `/`).
 
 ## Obsah
