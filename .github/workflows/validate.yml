@@ -83,7 +83,7 @@ jobs:
           assert all("<th>%s</th>" % h in page for h in ("Línia", "ID", "Stav", "Posledné sedenie"))
           assert page.index("<th>Línia</th>") < page.index("<th>ID</th>")
           source = Path("06-campaign/README.md").read_text(encoding="utf-8")
-          groups = re.findall(r"(?m)^##\s+(.+?)\\s*$", source)
+          groups = re.findall(r"(?m)^##\s+(.+?)\s*$", source)
           assert groups and len(groups) == len(set(groups))
           thread_files = list((Path("06-campaign") / "threads").glob("thread-*.md"))
           links = re.findall(r"\[[^\]]+\]\((threads/thread-[0-9]{3}[^)]+)\)", source)
