@@ -36,7 +36,7 @@ DEFAULTS = {
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
     "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
-    "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
+    "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md", "06-campaign/thread-groups.md"],
     "strip_sections": {"06-campaign/active-threads.md": ["Pravidlá údržby"], "03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
     "dir_redirects": {"06-campaign/threads": "06-campaign/active-threads.md", "05-timeline/dates": "05-timeline/timeline.md"},
@@ -72,6 +72,24 @@ def plain(s: str) -> str:
 
 def read(p: Path) -> str:
     return p.read_bytes().decode("utf-8").replace("\r\n", "\n")
+
+
+def load_thread_group_order():
+    """Read the display order for campaign thread groups from Markdown."""
+    path = ROOT / "06-campaign" / "thread-groups.md"
+    if not path.is_file():
+        raise RuntimeError("missing campaign thread group configuration: %s" % path)
+    rows = []
+    for match in re.finditer(r"(?m)^\|\s*(\d+)\s*\|\s*(.*?)\s*\|\s*$", read(path)):
+        order, name = int(match.group(1)), match.group(2).strip()
+        if not name:
+            raise ValueError("empty campaign thread group name in %s" % path)
+        rows.append((order, name))
+    orders = [order for order, _ in rows]
+    names = [name for _, name in rows]
+    if not rows or len(orders) != len(set(orders)) or len(names) != len(set(names)):
+        raise ValueError("campaign thread groups must have unique order and names in %s" % path)
+    return [name for _, name in sorted(rows)]
 
 
 def fold(s: str) -> str:
@@ -470,8 +488,7 @@ def collect(site: Site):
     campaign = site.pages.get("06-campaign/active-threads.md")
     if campaign:
         thread_pages = [pg for pg in site.pages.values() if pg.src.startswith("06-campaign/threads/")]
-        theme_order = ["Hád, Tasha a Dráp", "Entropia a jej služobníci", "Shar, Selune a Podhorie",
-                       "Vláda a spiklenci v Hlbine", "Staré záhady"]
+        theme_order = load_thread_group_order()
         status_order = {"Aktívna": 0, "Otvorená": 1, "Uzavretá": 2}
         themes = {}
         for pg in thread_pages:
@@ -659,8 +676,7 @@ def nav_tree(site: Site):
                 m = re.search(r"(?m)^- \*\*Téma:\*\*\s*(.+?)\s*$", pg.text)
                 themes.setdefault(m.group(1) if m else "Ostatné", []).append(pg)
         kids = []
-        theme_order = ["Hád, Tasha a Dráp", "Entropia a jej služobníci", "Shar, Selune a Podhorie",
-                       "Vláda a spiklenci v Hlbine", "Staré záhady"]
+        theme_order = load_thread_group_order()
         ordered_themes = [th for th in theme_order if th in themes]
         ordered_themes += sorted(set(themes) - set(ordered_themes))
         for th in ordered_themes:
