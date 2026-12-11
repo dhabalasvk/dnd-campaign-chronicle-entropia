@@ -3,18 +3,19 @@
 - **ID:** thread-017
 - **Stav:** Otvorená
 - **Téma:** Vláda a spiklenci v Hlbine
-- **Posledný známy stav:** Beatry zomrela (080) a z jej tela vyšiel chápadlovitý tvor. Kto alebo čo je „Sedmokráska“, nie je známe.
+- **Posledný známy stav:** Družina v sedení 079 identifikovala Beatry ako ženu hľadanú pod označením Sedmokráska. Beatry zomrela v sedení 080 a z jej tela vyšiel chápadlovitý tvor. Pôvod tvora a úloha Beatry v Corylusovom okolí zostávajú neznáme.
 - **Priebeh:**
-  - 078: Neznáma vojačka sa pokúsila družine odovzdať správu: „Ste v smrteľnom nebezpečenstve. Sedmokráska, hľadajte sedmokrásku. Je to…“ a zomrela. Solomon Bleskavec ju zavraždil; družina ho zadržala ([Xanathar a zlodejský cech](thread-020-xanathar-a-zlodejsky-cech.md)).
-  - 079: Seržant Kelan opísal ženu s kvetom na šatách s dekrétom na vstup do hradu; Dragomir ju videl v spoločnosti Thanna. Družina cez Trebbeho oko našla v hrade pokrivenú ženu s kvetom, v ktorej Gorim rozpoznal Beatry.
-  - 080: Po Väčšej obnove Beatry hovorila jasne, povedala, kde sa ukrývajú Agralak a Corylus, a zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
+  - 078: Neznáma žena sa pokúsila družine odovzdať správu: „Ste v smrteľnom nebezpečenstve. Sedmokráska, hľadajte sedmokrásku. Je to…“ a zomrela. Solomon Bleskavec ju zavraždil; družina ho zadržala ([Xanathar a zlodejský cech](thread-020-xanathar-a-zlodejsky-cech.md)).
+  - 079: Seržant Kelan opísal ženu s kvetom na šatách, ktorá mala dekrét umožňujúci vstup do hradu vrátane zakázaných častí a troch veží. Podľa Kelana sa v hrade začala objavovať po tom, čo sa Corylus stal ochrancom Hlbiny; často prespávala v úradníckej časti a navštevovala jednu z veží. Dragomir uviedol, že ju viackrát videl v Corylusovej prítomnosti. Trebbeho oko ju našlo v izbe pre návštevníkov hradu a Gorim ju rozpoznal ako Beatry. Tým družina stotožnila Beatry so Sedmokráskou.
+  - 080: Po Väčšej obnove Beatry hovorila jasne, povedala, kde sa ukrývajú Agralak a Corylus, a opísala tvora vloženého do svojej hlavy. Tvrdila, že Corylus nariadil, aby ju tvor neovládol a nechal ju trpieť za údajnú zradu. Uviedla, že občas nosila správy Laeral a že Corylus dostal od „Oka“ informáciu o príchode družiny, preto na ňu pripravil pascu. Beatry zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
 - **Tvrdenia a domnienky:**
-  - 078: Solomon tvrdil, že vojačka bola Agralakova agentka; Xanathar tvrdil, že o Sedmokráske nič nevie. Ani jedno nie je potvrdené; tetovanie Shar na tele vojačky nepreukazuje jej príslušnosť.
-  - 079–080: Označenie „Sedmokráska“ môže byť prezývka alebo odkaz na kvet; spojenie ženy s Beatry a Thannom nie je potvrdené. Gorim usúdil, že tvor z Beatry môže byť neznáma illithidská bytosť.
+  - 078: Solomon tvrdil, že umierajúca žena bola Agralakova agentka; Xanathar tvrdil, že o Sedmokráske nič nevie. Ani jedno nie je potvrdené; tetovanie Shar na tele ženy samo osebe nepreukazuje jej príslušnosť.
+  - 079: Kelanove informácie o pohybe ženy po hrade a Dragomirovo pozorovanie jej prítomnosti pri Corylusovi sú ich vlastné svedectvá. Samy osebe nepreukazujú, akú úlohu pre Corylusa vykonávala.
+  - 080: Beatryino tvrdenie o Corylusovom príkaze a o informácii od „Oka“ nebolo nezávisle overené. Gorim usúdil, že tvor mohol byť illithidskou bytosťou; jeho pôvod nie je známy.
 - **Otvorené otázky:**
-  - Čo alebo kto je Sedmokráska a je ňou Beatry?
-  - Čo chcela vojačka povedať a kto ju poslal?
+  - Čo chcela umierajúca žena povedať a kto ju poslal?
   - Prečo ju Solomon zavraždil?
-  - Aký je pôvod tvora vloženého do Beatry a kto to urobil?
+  - Akú úlohu mala Beatry ako Sedmokráska v Corylusovom okolí a čo robila v jednej z veží?
+  - Aký bol pôvod tvora vloženého do Beatry a kto to urobil?
 - **Súvisiace záznamy:** [Beatry](../../03-characters/npc/npc-004-beatry.md); [Kelan](../../03-characters/npc/npc-063-kelan.md); [Solomon Bleskavec](../../03-characters/npc/npc-062-solomon-bleskavec.md); [Xanathar](../../03-characters/npc/npc-058-xanathar.md); [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad)
 - **Zdroje:** sedenia 078–080 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

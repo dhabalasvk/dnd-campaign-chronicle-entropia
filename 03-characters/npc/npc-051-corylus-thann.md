@@ -46,6 +46,6 @@ Corylus zdá sa nedisponuje takými vysokými morálnymi štandardami ako jeho p
 ## Otvorené otázky
 
 - Čo sa s ním stalo po zajatí (pozri [Nezvestná Vajra a mocenský prevrat v Hlbine](../../06-campaign/threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md))?
-- Aký bol jeho vzťah k [Beatry](npc-004-beatry.md) a Sedmokráske?
+- Aký bol jeho skutočný vzťah k [Beatry](npc-004-beatry.md), ktorú družina identifikovala ako Sedmokrásku?
 
   <sub>Zdroj: sedenia 020, 050, 054, 055, 064, 079, 080, 083, 084, 086 (názvy a odkazy: [SESSIONS.md](../../05-timeline/SESSIONS.md))</sub>
