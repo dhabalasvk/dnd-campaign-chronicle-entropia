@@ -9,37 +9,40 @@
 
 ## Súhrn
 
-Po zoslaní Väčšej obnovy sa Beatry podarilo na krátky čas zbaviť mentálneho blúznenia a poskytla družine informácie o [Agralakovi](npc-031-agralak.md), [Corylusovi Thannovi](npc-051-corylus-thann.md) a pasci pripravenej na družinu. Následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila.
+Družina stotožnila Beatry so ženou, ktorú hľadala pod označením [Sedmokráska](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md); [Gorim](../party.md#gorim) ju rozpoznal v pokrivenej žene nájdenej v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). (079) Pred smrťou poskytla družine dôležité svedectvo o dianí v [hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad), rozložení síl a pripravenej pasci. (080)
 
 ## Opis
 
-V sedení 003 je uvedené, že v boji používala palcát.
+Pri stretnutí v dome sklárskeho majstra mala plátové brnenie a celotvárovú prilbu. V [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) ju družina našla v pokrivenej, zhrbenej podobe; držala si hlavu, knísala sa a trhala od bolesti. Na odeve mala kvet, podľa ktorého družina hľadala [Sedmokrásku](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md). Neskôr sa opierala o palicu. [Gorim](../party.md#gorim) usudzoval, že jej premena mohla byť dôsledkom transmutácie, nie kliatby; príčina však nebola potvrdená. (014, 079, 080)
 
 ## Čo vieme
 
-- Pomáhala v boji na nádvorí [Čiernoprútovej](../../04-world/hlbina/miesta.md#čiernoprútova-veža) veže aj na jej druhom poschodí.
-- Podľa [Gorimovho](../party.md#gorim) pozorovania nebola pod vplyvom kúzla; príčina jej stavu nie je známa.
-- Totožnosť týchto ľudí ani ďalšie okolnosti nie sú známe. [Gorimovo](../party.md#gorim) podozrenie padlo na [Corylusa Thana](npc-051-corylus-thann.md), jej predchádzajúceho zamestnávateľa, no spojenie nie je potvrdené.
-- V sedení 080 ju družina našla v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad), pomohla jej obnoviť jasnú myseľ a vypočula jej svedectvo.
-- Žena sedela na posteli, držala si hlavu a občas sa trhala od bolesti. (079)
-- Beatry uviedla, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá; podľa nej [Corylus Thann](npc-051-corylus-thann.md) výslovne zakázal, aby ju ovládol, aby mohla trpieť za údajnú zradu. (080)
+- Podľa seržanta [Kelana](npc-063-kelan.md) mala žena označovaná ako [Sedmokráska](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) dekrét, ktorý jej umožňoval vstup do [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) vrátane zakázaných častí a troch veží. Chodievala do mesta aj do [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad), často v ňom prespávala v úradníckej časti a navštevovala jednu z veží; ktorú, [Kelan](npc-063-kelan.md) nevedel. V [hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) sa začala objavovať po tom, čo sa [Corylus Thann](npc-051-corylus-thann.md) stal ochrancom [Hlbiny](../../04-world/hlbina.md). (079)
+- [Dragomir](npc-060-dragomir-silmar.md) uviedol, že ženu niekoľkokrát videl v prítomnosti [Corylusa Thanna](npc-051-corylus-thann.md). (079)
+- Beatry povedala, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá; na temene mala jazvu so stehmi. Po jej smrti z nej vyšiel chápadlovitý tvor. Jeho pôvod ani presná povaha neboli potvrdené; [Gorim](../party.md#gorim) usudzoval, že by mohlo ísť o neznámu [illithidskú bytosť](../../04-world/lore.md#illithidi). (080)
+- Beatry vysvetlila, že [Agralak](npc-031-agralak.md) potrebuje na velenie armády ľudí schopných samostatne myslieť, pretože sám nie je taktik. (080)
 
 ## Priebeh
 
-- **Dátum neznámy:** Cestovala s družinou pri neúspešnej teleportácii z [Halagaru](../../04-world/locations.md#halagar-a-brána-dvoch-bratov). (001)
-- **[Eleint 19th, 1499 DR](../../05-timeline/dates/1499-eleint-19.md):** Bojovala pri obrane [Čiernoprútovej veže](../../04-world/hlbina/miesta.md#čiernoprútova-veža). Po nájdení [Della](npc-009-dell-draslen.md) zostala pri ňom spolu s [Uriamom](npc-003-uriam.md). (003)
-- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina ju našla v plátovom brnení a celotvárovej prilbe v dome sklárskeho majstra. Po prebudení bola vydesená a prosila o smrť; [Kalten](../party.md#kalten) ju opätovne omráčil. Družina ju vzala so sebou a neskôr uložila do komory v dome. (014)
-- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Podľa [Vajriných](npc-010-vajra-safahr.md) slov si Beatry vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie na [Corylusa Thana](npc-051-corylus-thann.md), no totožnosť únoscov nebola potvrdená. (020)
-- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Družina ju prostredníctvom Trebbeho oka našla v izbe pre návštevníkov [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) v pokrivenej podobe. [Kalten](../party.md#kalten) a [Gorim](../party.md#gorim) ju rozpoznali ako Beatry. (079)
-- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Po zoslaní Väčšej obnovy poskytla družine informácie o [Agralakovi](npc-031-agralak.md), [Corylusovi](npc-051-corylus-thann.md) a pasci vo vežiach. Následne zomrela; z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila. (080)
+- **Dátum neznámy:** Cestovala s družinou z [Halagaru](../../04-world/locations.md#halagar-a-brána-dvoch-bratov) spolu s [Bronwyn](npc-002-bronwyn.md) a [Uriamom](npc-003-uriam.md). (001)
+- **[Eleint 19th, 1499 DR](../../05-timeline/dates/1499-eleint-19.md):** Pomáhala družine pri obrane [Čiernoprútovej veže](../../04-world/hlbina/miesta.md#čiernoprútova-veža); v boji použila palcát. Po nájdení [Della](npc-009-dell-draslen.md) zostala pri ňom spolu s [Uriamom](npc-003-uriam.md). (003)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina ju našla v dome sklárskeho majstra a po krátkom boji ju spoznala pod prilbou. Po prebudení bola vydesená, jej myseľ pôsobila rozorvane a prosila družinu o smrť. [Kalten](../party.md#kalten) ju znovu omráčil; družina ju vzala so sebou a uložila do komory v dome. (014)
+- **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** [Vajra](npc-010-vajra-safahr.md) družine povedala, že Beatry si vzali ľudia pracujúci pre jedného zo zahalených lordov. Družina vyslovila podozrenie, že za tým stojí [Corylus Thann](npc-051-corylus-thann.md), ktorého považovala za Beatryinho predchádzajúceho zamestnávateľa; podozrenie nebolo potvrdené. (020)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Po varovaní od umierajúcej ženy, ktorá družine odkázala, aby hľadala [Sedmokrásku](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md), začala družina po tejto žene pátrať. Trebbeho oko ju našlo v izbe pre návštevníkov [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad); [Gorim](../party.md#gorim) a [Kalten](../party.md#kalten) ju rozpoznali ako Beatry. (078, 079)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Po Väčšej obnove sa jej myseľ vyjasnila a začala s družinou hovoriť. Poskytla informácie o rozložení síl v [hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) a upozornila na pascu pripravenú na družinu. Krátko nato Beatry zomrela a z jej tela vyšiel chápadlovitý tvor, ktorého družina zabila. (080)
+
+## Vzťahy
+
+- **[Corylus Thann](npc-051-corylus-thann.md):** Beatry ho označovala za dobrého pána a tvrdila, že nariadil vloženie tvora do jej hlavy, aby trpela za údajnú zradu. Uviedla tiež, že „Oko“ upozornilo [Corylusa](npc-051-corylus-thann.md) na príchod družiny a on preto pripravil pascu. Skutočný charakter ich vzťahu ani pravdivosť jej výpovede nie sú nezávisle potvrdené. (080)
+- **[Laeral Striebroruká](npc-015-laeral-striebroruka.md):** Beatry uviedla, že jej občas nosila správy. (080)
 
 ## Postoj k družine
 
-**Naklonený** – Cestovala a bojovala po boku družiny; ďalšie hodnotenie vzťahu zápisy neuvádzajú.
+**Naklonený** – Po Väčšej obnove spolupracovala s družinou a poskytla jej informácie o [hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) a pripravenej pasci. (080)
 
 ## Otvorené otázky
 
-- Kto vložil tvora do jej hlavy a čo ju premenilo (pozri [Sedmokráska a varovanie pred nebezpečenstvom](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md))?
-- Kto je Sedmokráska a mala Beatry s ňou súvis?
+- Akú úlohu mala Beatry ako [Sedmokráska](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) v [Corylusovom](npc-051-corylus-thann.md) okolí a čo robila v jednej z veží [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad)? (079, 080)
+- Kto a prečo jej vložil tvora do hlavy a aký bol jeho pôvod? (080)
 
-  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 020 – Kubickou kockou do basy](../../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 079 – Sedmokráskyna identita a plán útoku na hrad](../../02-corrected-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)</sub>
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 020 – Kubickou kockou do basy](../../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 078 – Xanatharove machinácie](../../02-corrected-sessions/078-05.06.2023-Xanatharove_machinacie.md); [Sedenie 079 – Sedmokráskyna identita a plán útoku na hrad](../../02-corrected-sessions/079-18.06.2023-Sedmokraskyna_identita_a_plan_utoku_na_hrad.md); [Sedenie 080 – Posledný rozhovor s Beatry](../../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)</sub>
