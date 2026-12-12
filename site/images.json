@@ -78,6 +78,10 @@
       "file": "lore/nautiloid.webp",
       "alt": "Nautiloid"
     },
+    "selune": {
+      "file": "lore/selune.webp",
+      "alt": "Bohyňa Selune"
+    },
     "selune-symbol": {
       "file": "lore/selune-symbol.webp",
       "alt": "Symbol Selune"
@@ -105,6 +109,10 @@
     "bone-behemoth": {
       "file": "monster/bone-behemoth.webp",
       "alt": "Kostený behemoth"
+    },
+    "clockwork-behir": {
+      "file": "monster/clockwork-behir.webp",
+      "alt": "Mechanický behir"
     },
     "erinyes": {
       "file": "monster/erinyes.webp",
@@ -174,6 +182,10 @@
       "file": "monster/star-spawn-larva-mage.webp",
       "alt": "Larva mág"
     },
+    "steel-predator": {
+      "file": "monster/steel-predator.webp",
+      "alt": "Oceľový predátor"
+    },
     "stone-golem": {
       "file": "monster/stone-golem.webp",
       "alt": "Kamenný golem"
@@ -194,6 +206,10 @@
       "file": "monster/umbraxakar.webp",
       "alt": "Umbraxakar"
     },
+    "vampire-yeti": {
+      "file": "monster/vampire-yeti.webp",
+      "alt": "Upírsky Yeti"
+    },
     "vorvolaka": {
       "file": "monster/vorvolaka.webp",
       "alt": "Vorvolaka"
@@ -201,6 +217,10 @@
     "winter-eladrin": {
       "file": "monster/winter-eladrin.webp",
       "alt": "Zimný eladrin"
+    },
+    "wraith": {
+      "file": "monster/wraith.webp",
+      "alt": "Prízrak"
     },
     "adimus": {
       "file": "npc/adimus.webp",
@@ -618,6 +638,10 @@
       "file": "session/mace-of-disruption.webp",
       "alt": "Caladornov zlatý palcát"
     },
+    "mad-battle-at-cassalanters": {
+      "file": "session/mad-battle-at-cassalanters.webp",
+      "alt": "Boj vo vile Cassalanter"
+    },
     "marid-cave": {
       "file": "session/marid-cave.webp",
       "alt": "Jaskyňa Maridov"
@@ -646,6 +670,10 @@
       "file": "session/shadowy-figure.webp",
       "alt": "Tieňová postava"
     },
+    "shar-cultist": {
+      "file": "session/shar-cultist.webp",
+      "alt": "Sharin kultista"
+    },
     "sword-symbol": {
       "file": "session/sword-symbol.webp",
       "alt": "Symbol meča"
@@ -661,6 +689,10 @@
     "city-watch": {
       "file": "waterdeep/city-watch.webp",
       "alt": "Mestská hliadka"
+    },
+    "field-of-triumph": {
+      "file": "waterdeep/field-of-triumph.webp",
+      "alt": "Kolbište triumfu"
     },
     "god-catcher": {
       "file": "waterdeep/god-catcher.webp",
@@ -705,6 +737,10 @@
     "waterdeep-castle": {
       "file": "waterdeep/waterdeep-castle.webp",
       "alt": "Hlbinský hrad"
+    },
+    "waterdeep-crowd": {
+      "file": "waterdeep/waterdeep-crowd.webp",
+      "alt": "Dav v Hlbine"
     },
     "waterdeep-dark": {
       "file": "waterdeep/waterdeep-dark.webp",
@@ -1367,6 +1403,14 @@
       "group": "cassalanter"
     },
     {
+      "page": "02-corrected-sessions/053-*.md",
+      "image": "mad-battle-at-cassalanters",
+      "where": "after-text:Potom sa k slovu dostal opäť",
+      "size": "large",
+      "align": "center",
+      "caption": "Vizualizácia celého boja zachyteného v jednom obrázku"
+    },
+    {
       "page": "02-corrected-sessions/054-*.md",
       "image": "siamorph-symbol",
       "where": "after-text:Kaltenovi v tomto všetkom",
@@ -1434,7 +1478,7 @@
       "page": "02-corrected-sessions/061-*.md",
       "image": "naneatha-suaril",
       "where": "after-text:Vnútri sa okrem návštevníkov pohybovali",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "Predstavená chrámu Naneatha Suaril"
     },
@@ -1715,6 +1759,30 @@
       "caption": "Tiene sa zbiehali k Learal, ako by ju chceli zadusiť"
     },
     {
+      "page": "02-corrected-sessions/085-*.md",
+      "image": "waterdeep-crowd",
+      "where": "after-text:Správa o tom, že sa v paláci",
+      "size": "large",
+      "align": "center",
+      "caption": "K palácu sa zbehli davy ľudí"
+    },
+    {
+      "page": "02-corrected-sessions/086-*.md",
+      "image": "selune",
+      "where": "after-text:Počas nášho rozhovoru",
+      "size": "medium",
+      "align": "center",
+      "caption": "Prijme Selune Kaltana za svojho šampióna?"
+    },
+    {
+      "page": "02-corrected-sessions/087-*.md",
+      "image": "field-of-triumph",
+      "where": "after-text:Po niekoľkých okamihoch",
+      "size": "large",
+      "align": "center",
+      "caption": "Preplnené Kolbište triumfu napäto čaká na veľké oznámenie"
+    },
+    {
       "page": "02-corrected-sessions/088-*.md",
       "image": "vran",
       "where": "after-text:Kalten s Tristanom pri týchto",
@@ -1797,6 +1865,22 @@
       "group": "session-091"
     },
     {
+      "page": "02-corrected-sessions/092-*.md",
+      "image": "shar-cultist",
+      "where": "after-text:Šestica oblečená v obradných rúchach",
+      "size": "small",
+      "align": "center",
+      "caption": "Kultista Shar s maskou na tvári"
+    },
+    {
+      "page": "02-corrected-sessions/093-*.md",
+      "image": "wraith",
+      "where": "after-text:Kalten vyskúšal kľúč",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jeden zo šestice útočiacich prízrakov"
+    },
+    {
       "page": "02-corrected-sessions/094-*.md",
       "image": "moonstar-symbol",
       "where": "after-text:Teraz sme si mohli prezrieť",
@@ -1811,6 +1895,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Keresta"
+    },
+    {
+      "page": "02-corrected-sessions/095-*.md",
+      "image": "vampire-yeti",
+      "where": "after-text:Na začiatku boja sme netušili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Útočiaci upírsky Yeti"
     },
     {
       "page": "02-corrected-sessions/096-*.md",
@@ -1901,6 +1993,22 @@
       "caption": "Servilius sa bojí"
     },
     {
+      "page": "02-corrected-sessions/102-*.md",
+      "image": "clockwork-behir",
+      "where": "after-text:Bleskurýchlo sme sa snažili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Mechanický behir"
+    },
+    {
+      "page": "02-corrected-sessions/102-*.md",
+      "image": "steel-predator",
+      "where": "after-text:Druhý stroj, ten, ktorý nás",
+      "size": "medium",
+      "align": "center",
+      "caption": "Oceľový predátor"
+    },
+    {
       "page": "02-corrected-sessions/103-*.md",
       "image": "halaster-statue",
       "where": "after-text:Zablyslo sa nám pred očami",
@@ -1925,12 +2033,12 @@
       "caption": "Starý mág sústreďujúci sa na stabilizáciu orbu"
     },
     {
-      "page": "02-corrected-sessions/103-*.md",
+      "page": "02-corrected-sessions/104-*.md",
       "image": "halaster-14",
-      "where": "after-text:Radšej sme ho už ďalej nevyrušovali",
+      "where": "after-text:Netrvalo to dlho a prvotný výbuch",
       "size": "medium",
       "align": "center",
-      "caption": "Starý vyziabnutý čadodej"
+      "caption": "Halaster vyzeral byť nad hrobom, zdanie však klamalo"
     },
     {
       "page": "02-corrected-sessions/105-*.md",
@@ -2591,10 +2699,10 @@
     },
     {
       "page": "04-world/lore.md",
-      "image": "shar-symbol",
-      "where": "left-of-fields:Mocné božstvo známe ako",
-      "size": "small",
-      "caption": "Symbol Shar"
+      "image": "selune",
+      "where": "after:Selune",
+      "size": "medium",
+      "align": "center"
     },
     {
       "page": "04-world/lore.md",
@@ -2602,6 +2710,13 @@
       "where": "left-of-fields:Prastará bohyňa mesiaca",
       "size": "small",
       "caption": "Symbol Selune"
+    },
+    {
+      "page": "04-world/lore.md",
+      "image": "shar-symbol",
+      "where": "left-of-fields:Mocné božstvo známe ako",
+      "size": "small",
+      "caption": "Symbol Shar"
     },
     {
       "page": "04-world/lore.md",
