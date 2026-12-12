@@ -1,4 +1,4 @@
-# Neznámy muž, [Uriasov](../../03-characters/npc/npc-011-urias.md) odkaz a jeho spomienky
+# Neznámy muž, Uriasov odkaz a jeho spomienky
 
 - **ID:** thread-005
 - **Stav:** Uzavretá

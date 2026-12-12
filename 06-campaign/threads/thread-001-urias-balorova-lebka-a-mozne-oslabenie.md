@@ -1,4 +1,4 @@
-# [Urias](../../03-characters/npc/npc-011-urias.md), [Balorova lebka](../../04-world/items.md#balorova-lebka-železná-lebka) a moc [Čierneho prúta](../../04-world/items.md#čierny-prút)
+# Urias, Balorova lebka a moc Čierneho prúta
 
 - **ID:** thread-001
 - **Stav:** Uzavretá

@@ -1,4 +1,4 @@
-# [Zariel](../../03-characters/npc/npc-044-zariel.md), kočiar a [Haruman](../../03-characters/npc/npc-042-haruman.md)
+# Zariel, kočiar a Haruman
 
 - **ID:** thread-019
 - **Stav:** Otvorená

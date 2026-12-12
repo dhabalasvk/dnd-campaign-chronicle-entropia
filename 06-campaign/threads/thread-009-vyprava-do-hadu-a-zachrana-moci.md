@@ -1,4 +1,4 @@
-# Výprava do [Hádu](../../04-world/lore.md#hádes) a [Dráp Revenancera](../../04-world/items.md#dráp-revenancera)
+# Výprava do Hádu a Dráp Revenancera
 
 - **ID:** thread-009
 - **Stav:** Uzavretá
