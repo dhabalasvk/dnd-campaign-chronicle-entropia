@@ -626,6 +626,10 @@
       "file": "session/matrix-halaster-statue.webp",
       "alt": "Socha Halastera pri jazierku"
     },
+    "messy-study": {
+      "file": "session/messy-study.webp",
+      "alt": "Rozhádzaná pracovňa"
+    },
     "old-man-catafalc": {
       "file": "session/old-man-catafalc.webp",
       "alt": "Starec na katafalku"
@@ -637,6 +641,10 @@
     "riadiace-stredisko": {
       "file": "session/riadiace-stredisko.webp",
       "alt": "Riadiace stredisko"
+    },
+    "shadowy-figure": {
+      "file": "session/shadowy-figure.webp",
+      "alt": "Tieňová postava"
     },
     "sword-symbol": {
       "file": "session/sword-symbol.webp",
@@ -1691,6 +1699,22 @@
       "caption": "Chronepsis - veľdrak ničiteľ"
     },
     {
+      "page": "02-corrected-sessions/083-*.md",
+      "image": "messy-study",
+      "where": "after-text:Medzičasom sme dorazili do veže",
+      "size": "large",
+      "align": "center",
+      "caption": "Rozhádzaná miestnosť velenia mesta"
+    },
+    {
+      "page": "02-corrected-sessions/084-*.md",
+      "image": "shadowy-figure",
+      "where": "after-text:Tu vstala z trónu, stiahla si z hlavy",
+      "size": "medium",
+      "align": "center",
+      "caption": "Tiene sa zbiehali k Learal, ako by ju chceli zadusiť"
+    },
+    {
       "page": "02-corrected-sessions/088-*.md",
       "image": "vran",
       "where": "after-text:Kalten s Tristanom pri týchto",
@@ -2043,7 +2067,7 @@
     {
       "page": "03-characters/npc/npc-004-*.md",
       "image": "beatry-transformed",
-      "where": "after-text:Po zoslaní Väčšej obnovy",
+      "where": "after-text:Družina stotožnila Beatry",
       "size": "small",
       "align": "center",
       "caption": "Úbohá Beatry ako Sedmokráska"
