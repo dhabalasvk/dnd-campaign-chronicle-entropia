@@ -14,7 +14,7 @@ Línií: 20 (aktívnych 3, otvorených 11, uzavretých 6).
 | [thread-001](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | Urias, Balorova lebka a moc Čierneho prúta | Uzavretá | 067 | 5.8 KiB | Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneh… |
 | [thread-005](threads/thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md) | Neznámy muž, Uriasov odkaz a jeho spomienky | Uzavretá | 012 | 1.6 KiB | Epizóda je súčasťou línie Urias, Balorova lebka a moc Čierneho prúta. Muž bol podľa družiny očarovaný Uriasom; jeho spo… |
 | [thread-009](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | Výprava do Hádu a Dráp Revenancera | Uzavretá | 048 | 7.7 KiB | Družina cez Kubickú bránu vstúpila do Tashinej veže (020), dohodla sa so Simulacrom Tashy (027), v hostinci U Brechajúc… |
-| [thread-021](threads/thread-021-sorikin-ssazaram-a-svend.md) | Sorikin, Ssazaram a Svend | Uzavretá | 042 | 2.5 KiB | Družina zachránila Sorikina z väzenia v Háde, no neskôr odhalila, že sa zaňho vydával lich Ssazaram, ktorý skutočného S… |
+| [thread-021](threads/thread-021-sorikin-ssazaram-a-svend.md) | Sorikin, Ssazaram a Svend | Uzavretá | 042 | 2.6 KiB | Družina zachránila Sorikina z väzenia v Háde, no neskôr odhalila, že sa zaňho vydával lich Ssazaram, ktorý skutočného S… |
 
 ## Entropia a jej služobníci
 
