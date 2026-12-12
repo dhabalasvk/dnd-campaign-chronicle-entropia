@@ -2,7 +2,7 @@
 
 - **ID:** thread-005
 - **Stav:** Uzavretá
-- **Téma:** [Hád](../../04-world/lore.md#hádes), [Tasha](../../03-characters/npc/npc-025-tasha-iggwylv.md) a [Dráp](../../04-world/items.md#dráp-revenancera)
+- **Téma:** Hád, Tasha a Dráp
 - **Výsledok:** Epizóda je súčasťou línie [Urias, Balorova lebka a moc Čierneho prúta](thread-001-urias-balorova-lebka-a-mozne-oslabenie.md). Muž bol podľa družiny očarovaný [Uriasom](../../03-characters/npc/npc-011-urias.md); jeho spomienky sa podľa zápisov neskúmali a [Urias](../../03-characters/npc/npc-011-urias.md) sa osobne objavil až v sedení 046.
 - **Priebeh:**
   - 011: Muž oslovil družinu, vyčítal jej zmarenie pokusu o získanie [Balorovej lebky](../../04-world/items.md#balorova-lebka-železná-lebka) a dal jej dva dni na rozmyslenie. Po prebratí opísal prácu v kováčskej dielni v severnej štvrti a to, že si pamätá len oslovenie na ulici.

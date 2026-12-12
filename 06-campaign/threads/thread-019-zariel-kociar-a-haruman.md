@@ -2,7 +2,7 @@
 
 - **ID:** thread-019
 - **Stav:** Otvorená
-- **Téma:** [Hád](../../04-world/lore.md#hádes), [Tasha](../../03-characters/npc/npc-025-tasha-iggwylv.md) a [Dráp](../../04-world/items.md#dráp-revenancera)
+- **Téma:** Hád, Tasha a Dráp
 - **Posledný známy stav:** [Zariel](../../03-characters/npc/npc-044-zariel.md) (podľa [Kaltenovho](../../03-characters/party.md#kalten) sprostredkovania, 040) ponúka légiu diablov výmenou za [Dráp Revenancera](../../04-world/items.md#dráp-revenancera). [Dráp](../../04-world/items.md#dráp-revenancera) družina odovzdala [Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md) (046); či o tom [Zariel](../../03-characters/npc/npc-044-zariel.md) vie, nie je známe. Rada povolila oslovenie [Zariel](../../03-characters/npc/npc-044-zariel.md) (106).
 - **Priebeh:**
   - 032–033: [Tok](../../03-characters/npc/npc-039-krasavec-tok.md) identifikoval symbol [Zariel](../../03-characters/npc/npc-044-zariel.md) na kočiari a [Goristrovom rohu](../../03-characters/party.md#ostatné-predmety). [Haruman](../../03-characters/npc/npc-042-haruman.md), vodca výpravy z [Avernu](../../04-world/factions.md#výprava-z-avernu), vyhlásil družinu za nepriateľa po zabití Narzugona.
