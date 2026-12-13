@@ -3,27 +3,27 @@
 - **ID:** thread-013
 - **Stav:** Aktívna
 - **Téma:** Entropia a jej služobníci
-- **Posledný známy stav:** Hlbinu zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala Halasterov plán: falošná trhlina pri Zívajúcom portáli a maskovanie auru skutočnej trhliny. Mythal sa nedarí stabilizovať dlhšie než pár sekúnd. Družine bolo povolené oslovenie Tashy a Zariel. Útok Entropie sa očakáva, jeho načasovanie nie je známe.
+- **Posledný známy stav:** [Hlbinu](../../04-world/hlbina.md) zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala [Halasterov](../../03-characters/npc/npc-069-halaster.md) plán: falošná trhlina pri Zívajúcom portáli a maskovanie auru skutočnej trhliny. Mythal sa nedarí stabilizovať dlhšie než pár sekúnd. Družine bolo povolené oslovenie [Tashy](../../03-characters/npc/npc-025-tasha-iggwylv.md) a Zariel. Útok [Entropie](../../04-world/lore.md#entropia) sa očakáva, jeho načasovanie nie je známe.
 - **Priebeh:**
-  - 047: Tasha predstavila svoj výklad: Entropia je uväznená Shar a Selune so štyrmi pobočníkmi a väzenie sa rúca; odporučila vyhľadať uctievačov Shar a Selune a prisľúbila informácie o prázdnote.
-  - 049: Bronwyn hlásila postupujúcu stenu temnoty z východu; družina videla sivú clonu.
-  - 075–077: Arasta tvrdila, že drží zatvorenú trhlinu do medzipriestoru, kde je Entropiina armáda. Patrinu pohltila trhlina v realite.
-  - 082–083: Zo steny temnoty sa objavila tvár Entropie a drak Chronepsis, ktorého Elminster označil za jazdca Entropie.
-  - 084: Laeral: podľa Agralaka chce Entropia opustiť Materiálnu sféru cez oslabenú matériu pod Chrámom Lolth. Gorim navrhol Elminsterovi opätovný pokus o kontaktovanie [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md); Elminster súhlasil.
-  - 086–088: Vajra pripravila verejnú ukážku Kráčajúcich sôch (od nej upustila). Chronepsis zaútočil na Kolbište triumfu; Vajra zastavila balvan. Stena sa zastavila pred mestom, no niečo sa oddelilo a zmizlo v Južnej štvrti.
-  - 104–105: Halaster najprv odmietol pomoc a zaútočil; po boji vystúpil z jeho tela duch. Neskôr uviedol, že je aktívnych viac jeho klonov, a prisľúbil pomoc proti Entropii.
-  - 106: Rada prijala Halasterov plán; Elminster, Vajra a Ulkoria pracujú na Mythale; Kalten obnovuje podporu chrámov, Tristan organizuje civilnú obranu.
+  - 047: [Tasha](../../03-characters/npc/npc-025-tasha-iggwylv.md) predstavila svoj výklad: [Entropia](../../04-world/lore.md#entropia) je uväznená [Shar](../../04-world/lore.md#shar) a [Selune](../../04-world/lore.md#selune) so štyrmi pobočníkmi a väzenie sa rúca; odporučila vyhľadať uctievačov [Shar](../../04-world/lore.md#shar) a [Selune](../../04-world/lore.md#selune) a prisľúbila informácie o prázdnote.
+  - 049: [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md) hlásila postupujúcu stenu temnoty z východu; družina videla sivú clonu.
+  - 075–077: [Arasta](../../03-characters/npc/npc-059-arasta-davidovich.md) tvrdila, že drží zatvorenú trhlinu do medzipriestoru, kde je [Entropiina](../../04-world/lore.md#entropia) armáda. [Patrinu](../../03-characters/npc/npc-050-patrina-velikovna.md) pohltila trhlina v realite.
+  - 082–083: Zo steny temnoty sa objavila tvár [Entropie](../../04-world/lore.md#entropia) a drak [Chronepsis](../../03-characters/npc/npc-045-chronepsis.md), ktorého [Elminster](../../03-characters/npc/npc-014-elminster.md) označil za jazdca [Entropie](../../04-world/lore.md#entropia).
+  - 084: [Laeral](../../03-characters/npc/npc-015-laeral-striebroruka.md): podľa [Agralaka](../../03-characters/npc/npc-031-agralak.md) chce [Entropia](../../04-world/lore.md#entropia) opustiť Materiálnu sféru cez oslabenú matériu pod [Chrámom Lolth](../../04-world/hlbina/pod-mestom.md#chrám-lolth). [Gorim](../../03-characters/party.md#gorim) navrhol [Elminsterovi](../../03-characters/npc/npc-014-elminster.md) opätovný pokus o kontaktovanie [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md); [Elminster](../../03-characters/npc/npc-014-elminster.md) súhlasil.
+  - 086–088: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) pripravila verejnú ukážku Kráčajúcich sôch (od nej upustila). [Chronepsis](../../03-characters/npc/npc-045-chronepsis.md) zaútočil na [Kolbište triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu); [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) zastavila balvan. Stena sa zastavila pred mestom, no niečo sa oddelilo a zmizlo v Južnej štvrti.
+  - 104–105: [Halaster](../../03-characters/npc/npc-069-halaster.md) najprv odmietol pomoc a zaútočil; po boji vystúpil z jeho tela duch. Neskôr uviedol, že je aktívnych viac jeho klonov, a prisľúbil pomoc proti [Entropii](../../04-world/lore.md#entropia).
+  - 106: Rada prijala [Halasterov](../../03-characters/npc/npc-069-halaster.md) plán; [Elminster](../../03-characters/npc/npc-014-elminster.md), [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) a [Ulkoria](../../03-characters/npc/npc-016-ulkoria-kamenodren.md) pracujú na Mythale; [Kalten](../../03-characters/party.md#kalten) obnovuje podporu chrámov, [Tristan](../../03-characters/party.md#tristan) organizuje civilnú obranu.
 - **Tvrdenia a domnienky:**
   - 047: Tashin výklad (uväznenie, štyria pobočníci, riziko zásahu Aoa) nie je nezávisle potvrdený.
-  - 083: Elminster: proti Chronepsisovi môžu pomôcť konvenčné zbrane a Kráčajúce sochy; úvaha, nie overený postup.
-  - 088: Vran tvrdí, že stena temnoty je okrajový prejav ríše Entropie a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. Gorim sa domnieva, že neznáma bytosť v Južnej štvrti môže byť Agralak ([Pátranie v stokách pod domom sklárskeho majstra](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)).
-  - 105: Halaster tvrdí, že Entropia sa usiluje o trhlinu stráženú Arastou a že skaza mesta je pre ňu prekážka. Jeho výklad nie je overený a nevie, ako Entropiu poraziť a spútať.
-- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k Zívajúcemu portálu, presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([Zariel, kočiar a Haruman](thread-019-zariel-kociar-a-haruman.md)) a pokúsiť sa kontaktovať [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md).
+  - 083: [Elminster](../../03-characters/npc/npc-014-elminster.md): proti Chronepsisovi môžu pomôcť konvenčné zbrane a Kráčajúce sochy; úvaha, nie overený postup.
+  - 088: [Vran](../../03-characters/npc/npc-001-vran.md) tvrdí, že stena temnoty je okrajový prejav ríše [Entropie](../../04-world/lore.md#entropia) a že vytváranie mocných služobníkov oslabuje bariéru jej väzenia. [Gorim](../../03-characters/party.md#gorim) sa domnieva, že neznáma bytosť v Južnej štvrti môže byť [Agralak](../../03-characters/npc/npc-031-agralak.md) ([Pátranie v stokách pod domom sklárskeho majstra](thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)).
+  - 105: [Halaster](../../03-characters/npc/npc-069-halaster.md) tvrdí, že [Entropia](../../04-world/lore.md#entropia) sa usiluje o trhlinu stráženú [Arastou](../../03-characters/npc/npc-059-arasta-davidovich.md) a že skaza mesta je pre ňu prekážka. Jeho výklad nie je overený a nevie, ako [Entropiu](../../04-world/lore.md#entropia) poraziť a spútať.
+- **Ďalšie kroky:** Maskovať auru skutočnej trhliny, dokončiť Mythal, opevniť prístupy k [Zívajúcemu portálu](../../04-world/hlbina/miesta.md#zívajúci-portál), presunúť civilistov na sever, obsadiť brány, osloviť Tashu a Zariel ([Zariel, kočiar a Haruman](thread-019-zariel-kociar-a-haruman.md)) a pokúsiť sa kontaktovať [Mordenkainena](../../03-characters/npc/npc-071-mordenkainen.md).
 - **Otvorené otázky:**
   - Aký je pôvod a účel steny temnoty a čo je za ňou?
-  - Dokáže Mythal zastaviť Chronepsisa?
-  - Čo je trhlina strážená Arastou a bude Halasterov plán fungovať?
+  - Dokáže Mythal zastaviť [Chronepsisa](../../03-characters/npc/npc-045-chronepsis.md)?
+  - Čo je trhlina strážená [Arastou](../../03-characters/npc/npc-059-arasta-davidovich.md) a bude [Halasterov](../../03-characters/npc/npc-069-halaster.md) plán fungovať?
   - Kto je neznáma bytosť v Južnej štvrti?
-  - Čo sa stalo s Arastou v Silovej klietke a s Patrinou?
+  - Čo sa stalo s [Arastou](../../03-characters/npc/npc-059-arasta-davidovich.md) v Silovej klietke a s Patrinou?
 - **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Mordenkainen](../../03-characters/npc/npc-071-mordenkainen.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad)
 - **Zdroje:** sedenia 047, 049, 075–077, 082–084, 086–088, 104–106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
