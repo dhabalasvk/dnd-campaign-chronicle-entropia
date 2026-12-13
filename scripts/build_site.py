@@ -843,7 +843,7 @@ def page_html(site: Site, pg: Page, nav, prev_next):
     built = datetime.datetime.now(datetime.timezone.utc).strftime("%-d. %-m. %Y") if os.name != "nt" else datetime.datetime.now().strftime("%d. %m. %Y")
     return """<!doctype html>
 <html lang="%(lang)s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>%(title)s</title>%(robots)s<script>(function(){var t=null;try{t=localStorage.getItem('entropia-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&amp;family=Cinzel:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="%(root)sassets/style.css"></head>
+<title>%(title)s</title>%(robots)s<link rel="icon" type="image/svg+xml" href="%(root)sfavicon.svg"><script>(function(){var t=null;try{t=localStorage.getItem('entropia-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&amp;family=Cinzel:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="%(root)sassets/style.css"></head>
 <body data-root="%(root)s" data-page="%(out)s">
 <header class="top"><button id="menu" aria-label="Menu">☰ Menu</button><a class="brand" href="%(root)sindex.html">%(site)s<small>%(sub)s</small></a>
 <div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div><button id="theme-toggle" type="button" aria-label="Prepnúť na tmavý režim" title="Prepnúť na tmavý režim" aria-pressed="false">☾</button></header>
@@ -1172,6 +1172,9 @@ def build(out_dir: Path, strict: bool):
     (out_dir / "assets" / "site.js").write_text(JS, encoding="utf-8")
     apply_images(site, out_dir)
     (out_dir / "assets" / "nav.js").write_text("window.NAV=%s;" % json.dumps(nav, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    favicon = ROOT / "site" / "favicon.svg"
+    if favicon.exists():
+        shutil.copy2(favicon, out_dir / "favicon.svg")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")
     if cfg.get("noindex"):
         (out_dir / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
