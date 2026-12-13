@@ -47,6 +47,6 @@ Línií: 20 (aktívnych 3, otvorených 11, uzavretých 6).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 071 | 2.0 KiB | Obchod bol vyplienený a majiteľ Kasvin Čiernoruký zavraždený a predtým mučený (009). Kto útok vykonal, nie je známe; Ka… |
-| [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 1.0 KiB | Cech prekladateľov odovzdal družine preklad so slovami „koleno“, „prach“, „lízať“ a „entropia“. Odosielateľ prekladu an… |
-| [thread-011](threads/thread-011-unik-z-domu-dellovych-rodicov.md) | Únik z domu Dellových rodičov | Uzavretá | 014 | 0.9 KiB | Družina získala späť vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Pátranie po tom, čo sa v dome dialo,… |
+| [thread-004](threads/thread-004-prepadnutie-tajuplnych-tajomstiev-a-osud-kasvina.md) | Prepadnutie Tajuplných tajomstiev a osud Kasvina | Otvorená | 071 | 2.9 KiB | Obchod bol vyplienený a majiteľ Kasvin Čiernoruký zavraždený a predtým mučený (009). Kto útok vykonal, nie je známe; Ka… |
+| [thread-010](threads/thread-010-preklad-neznameho-jazyka.md) | Preklad neznámeho jazyka | Otvorená | 011 | 1.3 KiB | Cech prekladateľov odovzdal družine preklad so slovami „koleno“, „prach“, „lízať“ a „entropia“. Odosielateľ prekladu an… |
+| [thread-011](threads/thread-011-unik-z-domu-dellovych-rodicov.md) | Únik z domu Dellových rodičov | Uzavretá | 014 | 1.0 KiB | Družina získala späť vybavenie, unikla z domu a neskôr sa doň vrátila na prieskum. Pátranie po tom, čo sa v dome dialo,… |
