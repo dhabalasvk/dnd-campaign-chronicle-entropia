@@ -6,24 +6,24 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `hlbina.md` - 25 riadkov, 0 záznamov
 - `hlbina/sprava.md` - 90 riadkov, 12 záznamov
-- `hlbina/skupiny.md` - 67 riadkov, 8 záznamov
-- `hlbina/miesta.md` - 150 riadkov, 17 záznamov
-- `hlbina/pod-mestom.md` - 81 riadkov, 6 záznamov
+- `hlbina/skupiny.md` - 74 riadkov, 9 záznamov
+- `hlbina/miesta.md` - 153 riadkov, 17 záznamov
+- `hlbina/pod-mestom.md` - 80 riadkov, 6 záznamov
 - `locations.md` - 68 riadkov, 7 záznamov
-- `factions.md` - 49 riadkov, 5 záznamov
+- `factions.md` - 40 riadkov, 4 záznamov
 - `items.md` - 64 riadkov, 7 záznamov
-- `lore.md` - 156 riadkov, 14 záznamov
+- `lore.md` - 155 riadkov, 14 záznamov
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
 |---|---|---|---|---|
 | Agaironov Mythal | Mágia a magické javy | lore.md | 68-74 | Tvrdenie; informácie od [Elminstera](..… |
-| Aurinax a Hlbinská pokladnica | Mágia a magické javy | lore.md | 75-81 | Tvrdenie; informácie od [Elminstera](..… |
+| Aurinax | Mágia a magické javy | lore.md | 75-81 | Tvrdenie; informácie od [Elminstera](..… |
 | Balorova lebka (železná lebka) | Artefakty hlavnej línie | items.md | 7-13 | Odovzdaná do [Čiernoprútovej veže](hlbi… |
-| Bdelý rád magikov a strážcov | Skupiny v meste | hlbina/skupiny.md | 16-24 | Potvrdené; existencia; časť informácií … |
-| Cech prekladateľov a tlmočníkov | Skupiny v meste | hlbina/skupiny.md | 53-59 | Potvrdené; existencia |
-| Cech sklárov | Skupiny v meste | hlbina/skupiny.md | 46-52 | Potvrdené; existencia; rozsah činnosti … |
-| Chrám Lolth | Pod mestom | hlbina/pod-mestom.md | 21-29 | Potvrdené; navštívené družinou |
-| Chrám noci | Podhorie | hlbina/pod-mestom.md | 62-70 | Potvrdené; preskúmaný len čiastočne |
+| Bdelý rád magikov a strážcov | Skupiny v meste | hlbina/skupiny.md | 7-15 | Potvrdené; existencia; časť informácií … |
+| Cech prekladateľov a tlmočníkov | Skupiny v meste | hlbina/skupiny.md | 16-22 | Potvrdené; existencia |
+| Cech sklárov | Skupiny v meste | hlbina/skupiny.md | 23-29 | Potvrdené; existencia; rozsah činnosti … |
+| Chrám Lolth | Pod mestom | hlbina/pod-mestom.md | 7-15 | Potvrdené; navštívené družinou |
+| Chrám noci | Podhorie | hlbina/pod-mestom.md | 32-40 | Potvrdené; preskúmaný len čiastočne |
 | Ctihodný rytier | Kráčajúce sochy | hlbina/sprava.md | 63-66 |  |
 | Demonomicon | Artefakty hlavnej línie | items.md | 22-29 | Originál si prezrel [Elminster](../03-c… |
 | Dom mesiaca | Chrámy a svätyne | hlbina/miesta.md | 52-59 | Potvrdené |
@@ -31,32 +31,32 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Entropia | Božstvá a mocnosti | lore.md | 13-24 | Tvrdenie; kozmologický výklad pochádza … |
 | Grif | Kráčajúce sochy | hlbina/sprava.md | 67-70 |  |
 | Halagar a Brána dvoch bratov | Pred príchodom do Hlbiny | locations.md | 7-14 | Potvrdené |
-| Halasterova sústava mimo obzory | Podhorie | hlbina/pod-mestom.md | 71-81 | Potvrdené pozorovanie; poloha a povaha … |
-| Hlbinská hora a podmorské tunely | Pod mestom | hlbina/pod-mestom.md | 14-20 | Potvrdené; návšteva družinou |
+| Halasterova sústava mimo obzory | Podhorie | hlbina/pod-mestom.md | 41-52 | Potvrdené pozorovanie; poloha a povaha … |
+| Hlbinská hora a podmorské tunely | Pod mestom | hlbina/pod-mestom.md | 16-22 | Potvrdené; návšteva družinou |
 | Hlbinská pokladnica | Miesta v meste | hlbina/miesta.md | 34-41 | Tvrdenie; poloha a charakteristika podľ… |
 | Hlbinská výprava a organizácia, ktorá vyslala Uriama | Pôvodné a neznáme skupiny | factions.md | 7-13 | Potvrdené; existencia; názov a ciele ne… |
-| Hlbinský hrad | Miesta v meste | hlbina/miesta.md | 25-33 | Potvrdené; vnútorné pomery pozorovala d… |
-| Hlbinský palác | Miesta v meste | hlbina/miesta.md | 16-24 | Potvrdené |
-| Hostinec U Brechajúceho démona | Hádes | locations.md | 53-61 | Potvrdené; navštívený družinou; vlastní… |
+| Hlbinský hrad | Miesta v meste | hlbina/miesta.md | 16-24 | Potvrdené; vnútorné pomery pozorovala d… |
+| Hlbinský palác | Miesta v meste | hlbina/miesta.md | 25-33 | Potvrdené |
+| Hostinec U Brechajúceho démona | Hádes | locations.md | 36-44 | Potvrdené; navštívený družinou; vlastní… |
 | Hádes | Svety | lore.md | 94-100 | Tvrdenie; informácie od [Elminstera](..… |
-| Illithidi | Tvory a hrozby | lore.md | 130-136 | Tvrdenie; [Lorinth](../03-characters/np… |
+| Illithidi | Tvory a hrozby | lore.md | 118-124 | Tvrdenie; [Lorinth](../03-characters/np… |
 | Jantárový chrám | Pred príchodom do Hlbiny | locations.md | 15-21 | Tvrdenie; poloha podľa [Elminstera](../… |
 | Jastrabí muž | Kráčajúce sochy | hlbina/sprava.md | 71-74 |  |
 | Kolbište triumfu | Miesta v meste | hlbina/miesta.md | 42-49 | Potvrdené |
 | Kubická brána | Artefakty hlavnej línie | items.md | 38-44 | Zničená; explodovala pred [Čiernoprútov… |
-| Kult uctievačov Krakena | Pôvodné a neznáme skupiny | factions.md | 23-30 | Tvrdenie; existencia kultu uvedená v zá… |
+| Kult uctievačov Krakena | Skupiny v meste | hlbina/skupiny.md | 37-44 | Tvrdenie; existencia kultu uvedená v zá… |
 | Lapač bohov | Kráčajúce sochy | hlbina/sprava.md | 75-78 |  |
-| Linnormy a Nidhogg | Svety | lore.md | 108-115 | Tvrdenie; [Gorimove](../03-characters/p… |
+| Linnormy a Nidhogg | Svety | lore.md | 101-108 | Tvrdenie; [Gorimove](../03-characters/p… |
 | Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 45-51 | Bez čarovnej moci; u Maridov Yomoda a G… |
-| Maskova väzenská veža | Hádes | locations.md | 36-44 | Potvrdené; navštívená družinou; poloha,… |
+| Maskova väzenská veža | Hádes | locations.md | 45-53 | Potvrdené; navštívená družinou; poloha,… |
 | Minulosť mesta | Správa, spoločnosť a obrana | hlbina/sprava.md | 52-60 | Tvrdenie; rozprávanie [Vajry](../../03-… |
-| Morská štvrť, prístav a priekopa | Ďalšie miesta | hlbina/miesta.md | 129-135 | Tvrdenie; zmiznutia podľa [Astris](../.… |
+| Morská štvrť, prístav a priekopa | Ďalšie miesta | hlbina/miesta.md | 111-117 | Tvrdenie; zmiznutia podľa [Astris](../.… |
 | Myth Eithné | Pred príchodom do Hlbiny | locations.md | 22-29 | Potvrdené miesto; charakteristika mesta… |
 | Mágia, teleportácia a ochrany | Mágia a magické javy | lore.md | 82-91 | Potvrdené pozorovania; väčšina výkladov… |
-| Nautiloid | Tvory a hrozby | lore.md | 137-145 | Potvrdené pozorovania; Vrak; jeho ďalší… |
+| Nautiloid | Tvory a hrozby | lore.md | 125-133 | Potvrdené pozorovania; Vrak; jeho ďalší… |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 27-44 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 19-26 | Tvrdenie; [Gorimovo](../../03-character… |
-| Obzory Podhoria | Podhorie | hlbina/pod-mestom.md | 32-61 | Tvrdenie; opis obzorov podľa [Alathene]… |
+| Obzory Podhoria | Podhorie | hlbina/pod-mestom.md | 53-80 | Tvrdenie; opis obzorov podľa [Alathene]… |
 | Ostatné božské bytosti | Božstvá a mocnosti | lore.md | 52-65 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Ostatné chrámy a svätyne | Chrámy a svätyne | hlbina/miesta.md | 60-68 | Potvrdené |
 | Ostatné hostince, krčmy a výčapy | Hostince a krčmy | hlbina/miesta.md | 101-108 | Potvrdené |
@@ -65,30 +65,30 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Sahuagin pokorný | Kráčajúce sochy | hlbina/sprava.md | 79-82 |  |
 | Selune | Božstvá a mocnosti | lore.md | 25-37 | Tvrdenie; informácie pochádzajú od [Tas… |
 | Shar | Božstvá a mocnosti | lore.md | 38-51 | Tvrdenie; informácie pochádzajú od [Tas… |
-| Skupina z Podtemna | Skupiny z Hádu | factions.md | 42-49 | Potvrdené; existencia a stretnutia; pôv… |
+| Skupina z Podtemna | Skupiny z Hádu | factions.md | 25-32 | Potvrdené; existencia a stretnutia; pôv… |
 | Správa a mocenské pomery | Správa, spoločnosť a obrana | hlbina/sprava.md | 7-18 | Potvrdené; rozdelenie právomocí medzi j… |
-| Starožitníctvo Podivná minulosť | Ďalšie miesta | hlbina/miesta.md | 111-119 | Potvrdené |
-| Stoky pod Hlbinou | Pod mestom | hlbina/pod-mestom.md | 7-13 | Potvrdené; rozsah neznámy |
-| Stratená nevinnosť | Hádes | locations.md | 62-68 | Tvrdenie; uvádza ju iba [Tok](../03-cha… |
-| Tajuplné tajomstvá | Ďalšie miesta | hlbina/miesta.md | 120-128 | Potvrdené; osud majiteľa a obchodu nezn… |
-| Tashina citadela | Hádes | locations.md | 45-52 | Potvrdené; navštívená družinou; poloha … |
-| Temný úsvit | Skupiny v meste | hlbina/skupiny.md | 60-67 | Tvrdenie; opísala ju [Vajra](../../03-c… |
+| Starožitníctvo Podivná minulosť | Ďalšie miesta | hlbina/miesta.md | 118-126 | Potvrdené |
+| Stoky pod Hlbinou | Pod mestom | hlbina/pod-mestom.md | 23-29 | Potvrdené; rozsah neznámy |
+| Stratená nevinnosť | Hádes | locations.md | 54-60 | Tvrdenie; uvádza ju iba [Tok](../03-cha… |
+| Tajuplné tajomstvá | Ďalšie miesta | hlbina/miesta.md | 127-135 | Potvrdené; osud majiteľa a obchodu nezn… |
+| Tashina citadela | Hádes | locations.md | 61-68 | Potvrdené; navštívená družinou; poloha … |
+| Temný úsvit | Skupiny v meste | hlbina/skupiny.md | 54-61 | Tvrdenie; opísala ju [Vajra](../../03-c… |
 | Tvory a služobníci prázdnoty | Pôvodné a neznáme skupiny | factions.md | 14-22 | Potvrdené; existencia a stretnutia; pôv… |
-| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 146-156 | Tvrdenie; identifikácie sú [Gorimove](.… |
-| Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 118-129 | Tvrdenie; identifikácie sú [Gorimove](.… |
-| U Trollej lebky | Hostince a krčmy | hlbina/miesta.md | 93-100 | Potvrdené |
-| U červenookej sovy | Hostince a krčmy | hlbina/miesta.md | 86-92 | Potvrdené |
+| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 134-144 | Tvrdenie; identifikácie sú [Gorimove](.… |
+| Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 145-155 | Tvrdenie; identifikácie sú [Gorimove](.… |
+| U Trollej lebky | Hostince a krčmy | hlbina/miesta.md | 78-85 | Potvrdené |
+| U Červenookej sovy | Hostince a krčmy | hlbina/miesta.md | 71-77 | Potvrdené |
 | Veľký opilec | Kráčajúce sochy | hlbina/sprava.md | 83-86 |  |
-| Vila Cassalanter | Ďalšie miesta | hlbina/miesta.md | 144-150 | Potvrdené |
-| Vila mesačný svit a Pokladnica hviezd | Ďalšie miesta | hlbina/miesta.md | 136-143 | Potvrdené |
-| Výprava z Avernu | Skupiny z Hádu | factions.md | 33-41 | Potvrdené; existencia a stretnutia; pôv… |
-| Yggdrasil | Svety | lore.md | 101-107 | Tvrdenie; väčšina údajov od [Gorima](..… |
+| Vila Cassalanter | Ďalšie miesta | hlbina/miesta.md | 136-144 | Potvrdené |
+| Vila mesačný svit a Pokladnica hviezd | Ďalšie miesta | hlbina/miesta.md | 145-153 | Potvrdené |
+| Výprava z Avernu | Skupiny z Hádu | factions.md | 33-40 | Potvrdené; existencia a stretnutia; pôv… |
+| Yggdrasil | Svety | lore.md | 109-115 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Zasnená dáma | Kráčajúce sochy | hlbina/sprava.md | 87-90 |  |
-| Zlodejský cech | Skupiny v meste | hlbina/skupiny.md | 32-38 | Potvrdené; existencia; rozsah vplyvu po… |
-| Zlomený drevec | Hostince a krčmy | hlbina/miesta.md | 79-85 | Potvrdené |
-| Zívajúci portál | Hostince a krčmy | hlbina/miesta.md | 71-78 | Potvrdené |
-| Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 25-31 | Potvrdené; samostatná organizácia nie j… |
-| Červené šatky | Skupiny v meste | hlbina/skupiny.md | 39-45 | Potvrdené; existencia; ciele neznáme |
+| Zlodejský cech | Skupiny v meste | hlbina/skupiny.md | 69-74 | Potvrdené; existencia; rozsah vplyvu po… |
+| Zlomený drevec | Hostince a krčmy | hlbina/miesta.md | 94-100 | Potvrdené |
+| Zívajúci portál | Hostince a krčmy | hlbina/miesta.md | 86-93 | Potvrdené |
+| Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 62-68 | Potvrdené; samostatná organizácia nie j… |
+| Červené šatky | Skupiny v meste | hlbina/skupiny.md | 30-36 | Potvrdené; existencia; ciele neznáme |
 | Čiernoprútova veža | Miesta v meste | hlbina/miesta.md | 7-15 | Potvrdené |
 | Čierny prút | Artefakty hlavnej línie | items.md | 14-21 | Obnovený; u [Vajry Safahr](../03-charac… |
-| Šedé ruky | Skupiny v meste | hlbina/skupiny.md | 7-15 | Potvrdené; existencia a základné postav… |
+| Šedé ruky | Skupiny v meste | hlbina/skupiny.md | 45-53 | Potvrdené; existencia a základné postav… |

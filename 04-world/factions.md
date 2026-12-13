@@ -20,15 +20,15 @@ Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej [Hlbine](
 
   <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 002 – Myth Eithné](../02-corrected-sessions/002-03.01.2021-Myth_Eithne.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)</sub>
 
-### Kult uctievačov Krakena
-
-- **Stav:** Tvrdenie; existencia kultu uvedená v zápise
-- **Vodca:** [Kraken](../03-characters/npc/npc-028-kraken.md)
-- **Popis:** Podľa zápisu sa okolo [Krakena](../03-characters/npc/npc-028-kraken.md) v stokách vytvoril kult; stúpenci sa približovali k družine z okolitých tunelov. Počet a totožnosť nie sú známe; k priamemu stretu nedošlo.
-
-  <sub>Zdroj: [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md)</sub>
-
 ## Skupiny z Hádu
+
+### Skupina z Podtemna
+
+- **Stav:** Potvrdené; existencia a stretnutia; pôvod a ciele neznáme
+- **Vodca:** [Ruago Alendar](../03-characters/npc/npc-043-ruago-alendar.md)
+- **Popis:** Skupina prišla do hostinca [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona) rokovať o výmene [Drápu Revenancera](items.md#dráp-revenancera) za [Demonomicon](items.md#demonomicon) ; po neúspechu zaútočila (033–034). Členmi boli drowka, duergar, gith, flind a vlkodlaci s obojkami. Kronikársky záznam uvádza, že [Ruaga](../03-characters/npc/npc-043-ruago-alendar.md) a jeho ľudí zotročili [Illithidi](lore.md#illithidi). [Ruago](../03-characters/npc/npc-043-ruago-alendar.md) zmizol; neskôr sa na jeho mieste objavilo vtelenie [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md) (041–042).
+
+  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávania a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 041 – Ako sa Ssazaram prepočítal](../02-corrected-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>
 
 ### Výprava z Avernu
 
@@ -38,11 +38,3 @@ Skupiny a organizácie, ktoré pôsobia mimo mesta; skupiny v samotnej [Hlbine](
 - **Tvrdenia:** Podľa [Kaltenovho](../03-characters/party.md#kalten) sprostredkovania mal [Haruman](../03-characters/npc/npc-042-haruman.md) získať pre [Zariel](../03-characters/npc/npc-044-zariel.md) [Dráp Revenancera](items.md#dráp-revenancera), no zlyhal (040). Že démoni so [Zarielinými](../03-characters/npc/npc-044-zariel.md) značkami z 032 patria k výprave, zápis priamo neuvádza. Pozri [Zariel, kočiar a Haruman](../06-campaign/threads/thread-019-zariel-kociar-a-haruman.md).
 
   <sub>Zdroj: [Sedenie 032 – Rozhovory u démona (nie s démonmi)](../02-corrected-sessions/032-26.10.2021-Rozhovory_u_demona_(nie_s_demonmi).md); [Sedenie 033 – Ťažké vyjednávania a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 038 – Z lovcov sa stávajú lovení](../02-corrected-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md); [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md); [Sedenie 040 – Ssazaramove ultimátum](../02-corrected-sessions/040-20.01.2022-Ssazaramove_ultimatum.md); [Sedenie 043 – S Linnormami za pätami](../02-corrected-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)</sub>
-
-### Skupina z Podtemna
-
-- **Stav:** Potvrdené; existencia a stretnutia; pôvod a ciele neznáme
-- **Vodca:** [Ruago Alendar](../03-characters/npc/npc-043-ruago-alendar.md)
-- **Popis:** Skupina prišla do hostinca [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona) rokovať o výmene [Drápu Revenancera](items.md#dráp-revenancera) za [Demonomicon](items.md#demonomicon) ; po neúspechu zaútočila (033–034). Členmi boli drowka, duergar, gith, flind a vlkodlaci s obojkami. Kronikársky záznam uvádza, že [Ruaga](../03-characters/npc/npc-043-ruago-alendar.md) a jeho ľudí zotročili [Illithidi](lore.md#illithidi). [Ruago](../03-characters/npc/npc-043-ruago-alendar.md) zmizol; neskôr sa na jeho mieste objavilo vtelenie [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md) (041–042).
-
-  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávania a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 041 – Ako sa Ssazaram prepočítal](../02-corrected-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md); [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>

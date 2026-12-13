@@ -18,11 +18,10 @@
   - 050: [Astris](../../03-characters/npc/npc-024-astris-vsetecna.md) uviedla, že [Thann](../../03-characters/npc/npc-051-corylus-thann.md) má byť novým lordom veliteľom stráží a gardy; [Gorim](../../03-characters/party.md#gorim) usúdil, že [Thann](../../03-characters/npc/npc-051-corylus-thann.md) stojí za prepadom, lebo mnícha videl v jeho spoločnosti.
   - 055: [Victoro](../../03-characters/npc/npc-052-victoro-cassalanter.md) tvrdil, že [Vajru](../../03-characters/npc/npc-010-vajra-safahr.md) potreboval na záchranu svojich detí (pozri [Pakt Cassalanterovcov a osud ich detí](thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md)). Nie je známy dôvod.
   - 082: Kalten sa dozvedel, že [Thann](../../03-characters/npc/npc-051-corylus-thann.md) si prisvojil titul Ochrancu [Hlbiny](../../04-world/hlbina.md) a môže byť v jednej z veží hradu.
-  - 083: [Methrammar](../../03-characters/npc/npc-020-methrammar-aerasumeus.md) pred smrťou tvrdil, že [Laeral](../../03-characters/npc/npc-015-laeral-striebroruka.md) zachránil; v prijímacej sieni sedela neidentifikovaná žena na tróne. Jej totožnosť ani [Laeralin](../../03-characters/npc/npc-015-laeral-striebroruka.md) stav (pred 084) nie sú známe.
+  - 083: [Methrammar](../../03-characters/npc/npc-020-methrammar-aerasumeus.md) pred smrťou tvrdil, že [Laeral](../../03-characters/npc/npc-015-laeral-striebroruka.md) zachránil.
 - **Ďalšie kroky:** Zistiť výsledok Thannovho výsluchu a kto zorganizoval útok na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu).
 - **Otvorené otázky:**
   - Čo sa stalo s [Thannom](../../03-characters/npc/npc-051-corylus-thann.md) po zajatí a kto bol jeho zadávateľ?
-  - Kto bola žena na tróne v paláci?
   - Kto zorganizoval útok na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu) a čo vypovedali Asasín a Drowka?
   - Kto sú siedmi zahalení lordi a aké majú postavenie?
 - **Súvisiace záznamy:** [Corylus Thann](../../03-characters/npc/npc-051-corylus-thann.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Hlbinský hrad](../../04-world/hlbina/miesta.md#hlbinský-hrad); [U Trollej lebky](../../04-world/hlbina/miesta.md#hostince-a-krčmy); [Vila Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter); [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky); [Elminster](../../03-characters/npc/npc-014-elminster.md)

@@ -72,7 +72,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
   <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md); [Sedenie 087 – Prepadnutie v Kolbišti triumfu](../02-corrected-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md); [Sedenie 106 – Na Hlbinu padá temnota](../02-corrected-sessions/106-22.11.2026-Na_Hlbinu_pada_temnota.md)</sub>
 
-### Aurinax a Hlbinská pokladnica
+### Aurinax
 
 - **Stav:** Tvrdenie; informácie od [Elminstera](../03-characters/npc/npc-014-elminster.md)
 - **Popis:** Zlatý drak Aurinax stráži podľa [Elminstera](../03-characters/npc/npc-014-elminster.md) [Hlbinskú pokladnicu](hlbina/miesta.md#hlbinská-pokladnica) pod [Hlbinským palácom](hlbina/miesta.md#hlbinský-palác) a niekedy ju opúšťal v podobe trpaslíka Baroka Zvonivého kladiva. Mapu podzemia družina získala v sedení 083. V pokladnici je podľa neho Agaironova palica; dotyk drakom spôsobí, že naň ochrana Mythalu nepôsobí. Túto znalosť podľa neho odovzdal nepriateľom [Corylus](../03-characters/npc/npc-051-corylus-thann.md) Thann a jeho titul Ochrancu [Hlbiny](hlbina.md) mu môže umožniť prikázať Aurinaxovi palicu vydať (nepotvrdené). Aurinaxov učeň Chadvik v opitosti prezradil tajomstvo ochrany palice, bol unesený a palica ukradnutá; Aurinax ju získal späť. Ashardalon pohltil esencie a prežil splynutím s Balorom; opustil Faerûn. Všetko sú [Elminsterove](../03-characters/npc/npc-014-elminster.md) rozprávania.
@@ -98,13 +98,6 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
   <sub>Zdroj: [Sedenie 006 – Mnohé stretnutia](../02-corrected-sessions/006-10.02.2021-Mnohe_stretnutia.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md); [Sedenie 028 – Na ceste k Brechajúcemu démonovi](../02-corrected-sessions/028-22.09.2021-Na_ceste_k_Brechajucemu_demonovi.md)</sub>
 
-### Yggdrasil
-
-- **Stav:** Tvrdenie; väčšina údajov od [Gorima](../03-characters/party.md#gorim), [Keptola](../03-characters/npc/npc-064-keptolo.md) a [Keresty](../03-characters/npc/npc-066-keresta-delvingstone.md)
-- **Popis:** Strom života, Strom sveta. Mal by byť 37 kilometrov vysoký s 24 kilometrov širokou korunou v najširšom bode, kmeň je pri koreni hrubý 1,2 kilometra a v miestach kde začínajú vyrastať prvé vetvy by mal byť široký 370 metrov. Podľa legiend, jeho posvätné drevo by malo byť imúnne voči ohňu (avšak spadnuté vetvy by už nemali disponovať týmito vlastnosťami). Na konci mnohých vetiev by sa mali nachádzať dvojcestné portáli vedúce do jednotlivých svetov astrálnej pláne. Podľa povestí jeden z portálov vedie priamo do Sigilu. Pri jeho koreňoch sídli [Nidhogg](lore.md#linnormy-a-nidhogg), prastarý a gigantický had, ktorý večne bojuje s koreňmi Yggdrasilu. Ako rýchlo ich tento trhá, tak rýchlo vyrastajú nové a nové výhonky miesto zničených. Podľa ďalších legiend, by sa malo dať prejsť po jeho kmeni a vetvách až k spomínaným portálom. Malo by to byť jednoduchšie, ako sa môže zdať na prvý pohľad, pretože Yggdrasil by mal mať vlastnú gravitáciu, ktorá umožňuje kráčať po jeho nezmernom kmeni. Taktiež sa ale hovorí, že bezpečnejšie, aj keď pomalšie, je použitie lezeckého vybavenia (napríklad skôb a topánok s bodcami), pretože táto gravitácia sa na rôznych miestach mení. Na miestach, kde sa strom vetví, navyše vznikajú víry, ktoré môžu nešťastného lezca náhlou zmenou gravitácie odvrhnúť od kmeňa a tento má potom kopu času rozmýšľať nad tým, ako dlho bude trvať jeho pád.
-
-  <sub>Zdroj: [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
-
 ### Linnormy a Nidhogg
 
 - **Stav:** Tvrdenie; [Gorimove](../03-characters/party.md#gorim) identifikácie
@@ -113,19 +106,14 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
   <sub>Zdroj: [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [Sedenie 043 – S Linnormami za pätami](../02-corrected-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)</sub>
 
+### Yggdrasil
+
+- **Stav:** Tvrdenie; väčšina údajov od [Gorima](../03-characters/party.md#gorim), [Keptola](../03-characters/npc/npc-064-keptolo.md) a [Keresty](../03-characters/npc/npc-066-keresta-delvingstone.md)
+- **Popis:** Strom života, Strom sveta. Mal by byť 37 kilometrov vysoký s 24 kilometrov širokou korunou v najširšom bode, kmeň je pri koreni hrubý 1,2 kilometra a v miestach kde začínajú vyrastať prvé vetvy by mal byť široký 370 metrov. Podľa legiend, jeho posvätné drevo by malo byť imúnne voči ohňu (avšak spadnuté vetvy by už nemali disponovať týmito vlastnosťami). Na konci mnohých vetiev by sa mali nachádzať dvojcestné portáli vedúce do jednotlivých svetov astrálnej pláne. Podľa povestí jeden z portálov vedie priamo do Sigilu. Pri jeho koreňoch sídli [Nidhogg](lore.md#linnormy-a-nidhogg), prastarý a gigantický had, ktorý večne bojuje s koreňmi Yggdrasilu. Ako rýchlo ich tento trhá, tak rýchlo vyrastajú nové a nové výhonky miesto zničených. Podľa ďalších legiend, by sa malo dať prejsť po jeho kmeni a vetvách až k spomínaným portálom. Malo by to byť jednoduchšie, ako sa môže zdať na prvý pohľad, pretože Yggdrasil by mal mať vlastnú gravitáciu, ktorá umožňuje kráčať po jeho nezmernom kmeni. Taktiež sa ale hovorí, že bezpečnejšie, aj keď pomalšie, je použitie lezeckého vybavenia (napríklad skôb a topánok s bodcami), pretože táto gravitácia sa na rôznych miestach mení. Na miestach, kde sa strom vetví, navyše vznikajú víry, ktoré môžu nešťastného lezca náhlou zmenou gravitácie odvrhnúť od kmeňa a tento má potom kopu času rozmýšľať nad tým, ako dlho bude trvať jeho pád.
+
+  <sub>Zdroj: [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+
 ## Tvory a hrozby
-
-### Tvory z prázdnoty a splodenci hviezd
-
-- **Stav:** Tvrdenie; identifikácie sú [Gorimove](../03-characters/party.md#gorim)
-- **Neznámy démon v [Kasvinovom](../03-characters/npc/npc-021-kasvin-ciernoruky.md) tele (009–011):** Vynoril sa z mŕtveho gnóma a družina ho porazila; meno nie je známe.
-- **Deformovaní humanoidi (014):** V knižnici domu sklárskeho majstra; [Gorim](../03-characters/party.md#gorim) ich označil za tvory z prázdnoty medzi hviezdami, pritiahnuté do prírodnej sféry a ukotvené v ľuďoch, ktoré ich po niekoľkých hodinách premenia na monštrá. Ďalší podobný v [Agralakovej](../03-characters/npc/npc-031-agralak.md) veži (081).
-- **Mäsovitá bytosť (023, 025):** [Gorim](../03-characters/party.md#gorim) ju z cely v [Háde](locations.md#hádes) označil za tvora z priestoru medzi hviezdami; po oslobodení ju družina zadržala *Silovou stenou* a porazila.
-- **Larva mág (081):** [Gorim](../03-characters/party.md#gorim) ho zaradil k najvyšším kastám splodencov hviezd; bledí škrati sú ich nízki služobníci.
-- **Neznáma rastlinná obluda (081):** V [Agralakovej](../03-characters/npc/npc-031-agralak.md) veži; po porážke zvädol porast. Telá, ktoré z nej vyliezli, mali insignie hlbinských vojakov.
-- **Emisár splodencov hviezd (082):** Podľa [Gorima](../03-characters/party.md#gorim) nižšia vývojová fáza chápadlovitej masy z [väzenia v Háde](locations.md#maskova-väzenská-veža).
-
-  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 023 – Najzapascovanejšia chodba v tejto sfére existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
 
 ### Illithidi
 
@@ -153,3 +141,15 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 - **Eladrini (076):** [Gorim](../03-characters/party.md#gorim) označil elfov v [Patrininej](../03-characters/npc/npc-050-patrina-velikovna.md) skupine za eladrinov; ovládajú Vílí krok a viažu sa na ročné obdobia.
 
   <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md); [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [Sedenie 071 – Oslobodenie Keptola](../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
+
+### Tvory z prázdnoty a splodenci hviezd
+
+- **Stav:** Tvrdenie; identifikácie sú [Gorimove](../03-characters/party.md#gorim)
+- **Neznámy démon v [Kasvinovom](../03-characters/npc/npc-021-kasvin-ciernoruky.md) tele (009–011):** Vynoril sa z mŕtveho gnóma a družina ho porazila; meno nie je známe.
+- **Deformovaní humanoidi (014):** V knižnici domu sklárskeho majstra; [Gorim](../03-characters/party.md#gorim) ich označil za tvory z prázdnoty medzi hviezdami, pritiahnuté do prírodnej sféry a ukotvené v ľuďoch, ktoré ich po niekoľkých hodinách premenia na monštrá. Ďalší podobný v [Agralakovej](../03-characters/npc/npc-031-agralak.md) veži (081).
+- **Mäsovitá bytosť (023, 025):** [Gorim](../03-characters/party.md#gorim) ju z cely v [Háde](locations.md#hádes) označil za tvora z priestoru medzi hviezdami; po oslobodení ju družina zadržala *Silovou stenou* a porazila.
+- **Larva mág (081):** [Gorim](../03-characters/party.md#gorim) ho zaradil k najvyšším kastám splodencov hviezd; bledí škrati sú ich nízki služobníci.
+- **Neznáma rastlinná obluda (081):** V [Agralakovej](../03-characters/npc/npc-031-agralak.md) veži; po porážke zvädol porast. Telá, ktoré z nej vyliezli, mali insignie hlbinských vojakov.
+- **Emisár splodencov hviezd (082):** Podľa [Gorima](../03-characters/party.md#gorim) nižšia vývojová fáza chápadlovitej masy z [väzenia v Háde](locations.md#maskova-väzenská-veža).
+
+  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 023 – Najzapascovanejšia chodba v tejto sfére existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
