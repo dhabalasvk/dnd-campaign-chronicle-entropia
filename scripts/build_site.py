@@ -742,6 +742,7 @@ h2,h3{clear:both}
  .search{order:2;flex:1 1 8rem;min-width:5rem;max-width:none;width:auto;margin-left:auto}
  #theme-toggle{order:3}
  nav#side{top:3.4rem}
+}
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
 """
 
