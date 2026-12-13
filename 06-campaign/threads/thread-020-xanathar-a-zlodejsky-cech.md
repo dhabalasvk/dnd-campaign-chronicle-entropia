@@ -3,19 +3,19 @@
 - **ID:** thread-020
 - **Stav:** Aktívna
 - **Téma:** Vláda a spiklenci v Hlbine
-- **Posledný známy stav:** Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nie je známe (106). Rada neposkytla vysvetlenie; družina poverila Vrana, aby vyhľadal Lorintha a získal jeho pomoc pri pátraní po Xanatharovi.
+- **Posledný známy stav:** [Xanathar](../../03-characters/npc/npc-058-xanathar.md) zmizol z Prístavu lebiek a jeho miesto pobytu nie je známe (106). Rada neposkytla vysvetlenie; družina poverila Vrana, aby vyhľadal [Lorintha](../../03-characters/npc/npc-030-lorinth.md) a získal jeho pomoc pri pátraní po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md).
 - **Priebeh:**
-  - 050: Astris označila Xanathara za vodcu Zlodejského cechu, jednej z posledných nepodrobených organizácií v Hlbine.
-  - 062–065: Xanathar rokoval cez komunikačnú sošku; Gorim sošku vzal. Cech pomohol družine stokami do prístavnej štvrte.
-  - 078: Xanathar potvrdil, že Solomon Bleskavec pracuje preňho, a priznal informačný boj; družina mu prestala dôverovať.
-  - 089: Durnan sľúbil sledovať možné sabotáže Zlodejského cechu.
-  - 106: Družina našla zavraždeného veľmajstra cechu runotepcov so symbolom Xanathara vyrezaným na čele; cechmajstri sú terčom vrážd. Xanathar zmizol; Červené šatky nemali dosť členov na sledovanie cechu.
+  - 050: [Astris](../../03-characters/npc/npc-024-astris-vsetecna.md) označila [Xanathara](../../03-characters/npc/npc-058-xanathar.md) za vodcu [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech), jednej z posledných nepodrobených organizácií v [Hlbine](../../04-world/hlbina.md).
+  - 062–065: [Xanathar](../../03-characters/npc/npc-058-xanathar.md) rokoval cez [komunikačnú sošku](../../03-characters/party.md#magické-predmety-získané-v-hlbine-a-podhorí); [Gorim](../../03-characters/party.md#gorim) sošku vzal. Cech pomohol družine stokami do prístavnej štvrte.
+  - 078: [Xanathar](../../03-characters/npc/npc-058-xanathar.md) potvrdil, že [Solomon](../../03-characters/npc/npc-062-solomon-bleskavec.md) Bleskavec pracuje preňho, a priznal informačný boj; družina mu prestala dôverovať.
+  - 089: [Durnan](../../03-characters/npc/npc-018-durnan.md) sľúbil sledovať možné sabotáže [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech).
+  - 106: Družina našla zavraždeného veľmajstra cechu runotepcov so symbolom [Xanathara](../../03-characters/npc/npc-058-xanathar.md) vyrezaným na čele; cechmajstri sú terčom vrážd. [Xanathar](../../03-characters/npc/npc-058-xanathar.md) zmizol; [Červené šatky](../../04-world/hlbina/skupiny.md#červené-šatky) nemali dosť členov na sledovanie cechu.
 - **Tvrdenia a domnienky:**
-  - 106: Možnosť, že je Xanathar mŕtvy a jeho činnosť prevzali služobníci Entropie, je domnienka družiny.
-- **Ďalšie kroky:** Vran má vyhľadať Lorintha a pátrať po Xanatharovi.
+  - 106: Možnosť, že je [Xanathar](../../03-characters/npc/npc-058-xanathar.md) mŕtvy a jeho činnosť prevzali služobníci Entropie, je domnienka družiny.
+- **Ďalšie kroky:** Vran má vyhľadať [Lorintha](../../03-characters/npc/npc-030-lorinth.md) a pátrať po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md).
 - **Otvorené otázky:**
-  - Kde je Xanathar a žije?
-  - Kto vraždí cechmajstrov a prečo používa Xanatharov symbol?
-  - Aká je úloha Zlodejského cechu v obrane Hlbiny?
+  - Kde je [Xanathar](../../03-characters/npc/npc-058-xanathar.md) a žije?
+  - Kto vraždí cechmajstrov a prečo používa [Xanatharov](../../03-characters/npc/npc-058-xanathar.md) symbol?
+  - Aká je úloha [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech) v obrane [Hlbiny](../../04-world/hlbina.md)?
 - **Súvisiace záznamy:** [Xanathar](../../03-characters/npc/npc-058-xanathar.md); [Zlodejský cech](../../04-world/hlbina/skupiny.md#zlodejský-cech); [Červené šatky](../../04-world/hlbina/skupiny.md#červené-šatky); [Solomon Bleskavec](../../03-characters/npc/npc-062-solomon-bleskavec.md)
 - **Zdroje:** sedenia 050, 062–065, 078, 089, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

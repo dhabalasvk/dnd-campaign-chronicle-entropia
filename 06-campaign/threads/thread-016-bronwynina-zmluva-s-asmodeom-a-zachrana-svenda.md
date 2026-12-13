@@ -3,19 +3,19 @@
 - **ID:** thread-016
 - **Stav:** Otvorená
 - **Téma:** Vláda a spiklenci v Hlbine
-- **Posledný známy stav:** Bronwyn utiekla pred zákonom (062); jej pobyt nie je známy. Družina odovzdala jej zmluvu Naneathe Suaril a požiadala o jej zadržanie (061). Svend je v Bronwynej opatere a jeho stav družina neoverila.
+- **Posledný známy stav:** [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md) utiekla pred zákonom (062); jej pobyt nie je známy. Družina odovzdala jej zmluvu [Naneathe](../../03-characters/npc/npc-057-naneatha-suaril.md) Suaril a požiadala o jej zadržanie (061). [Svend](../../03-characters/npc/npc-038-svend-halfdanson.md) je v Bronwynej opatere a jeho stav družina neoverila.
 - **Priebeh:**
-  - 049: Družina zverila Svenda do dlhodobejšej opatery Bronwyn a dala jej peniaze na jeho výchovu.
-  - 056: Vajra rozpoznala medzi 31 zmluvami zmluvu s menom Bronwyn: výmenou za rozvoj trpasličej komunity sľúbila Asmodeovi odovzdať to, čo dostane od priateľov do úschovy. Družina zmenila priority: najprv zachrániť Svenda a konfrontovať Bronwyn.
-  - 061–062: Družina odovzdala zmluvu Naneathe Suaril; Naneatha ponúkla pomoc. Na plagáte hľadaných našla Bronwynu podobizeň s odmenou 750 zlatých drakov.
-  - 063: Ulkoria povedala, že ju Bronwyn nedávno kontaktovala; prisľúbila ju vyhľadať.
-  - 085: Durnan môže Ulkorii poslať správu s pozvaním do paláca; družina to ako cestu k obnoveniu pátrania prijala, odoslanie nie je potvrdené.
+  - 049: Družina zverila [Svenda](../../03-characters/npc/npc-038-svend-halfdanson.md) do dlhodobejšej opatery [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md) a dala jej peniaze na jeho výchovu.
+  - 056: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) rozpoznala medzi 31 zmluvami zmluvu s menom [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md): výmenou za rozvoj trpasličej komunity sľúbila [Asmodeovi](../../04-world/lore.md#ostatné-božské-bytosti) odovzdať to, čo dostane od priateľov do úschovy. Družina zmenila priority: najprv zachrániť [Svenda](../../03-characters/npc/npc-038-svend-halfdanson.md) a konfrontovať [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md).
+  - 061–062: Družina odovzdala zmluvu [Naneathe](../../03-characters/npc/npc-057-naneatha-suaril.md) Suaril; [Naneatha](../../03-characters/npc/npc-057-naneatha-suaril.md) ponúkla pomoc. Na plagáte hľadaných našla [Bronwynu](../../03-characters/npc/npc-002-bronwyn.md) podobizeň s odmenou 750 zlatých drakov.
+  - 063: [Ulkoria](../../03-characters/npc/npc-016-ulkoria-kamenodren.md) povedala, že ju [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md) nedávno kontaktovala; prisľúbila ju vyhľadať.
+  - 085: [Durnan](../../03-characters/npc/npc-018-durnan.md) môže [Ulkorii](../../03-characters/npc/npc-016-ulkoria-kamenodren.md) poslať správu s pozvaním do paláca; družina to ako cestu k obnoveniu pátrania prijala, odoslanie nie je potvrdené.
 - **Tvrdenia a domnienky:**
-  - 056: Družina usúdila, že predmetom záväzku môže byť Svend; zmluva ho nemenuje.
-- **Ďalšie kroky:** Zistiť, či Dom mesiaca vyslal niekoho po Bronwyn, a overiť stav Svenda.
+  - 056: Družina usúdila, že predmetom záväzku môže byť [Svend](../../03-characters/npc/npc-038-svend-halfdanson.md); zmluva ho nemenuje.
+- **Ďalšie kroky:** Zistiť, či Dom mesiaca vyslal niekoho po [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md), a overiť stav [Svenda](../../03-characters/npc/npc-038-svend-halfdanson.md).
 - **Otvorené otázky:**
-  - Čo mala Bronwyn odovzdať Asmodeovi a je to Svend?
-  - Bola zmluva platná a splnila ju Bronwyn?
-  - Kde sú Bronwyn a Svend?
+  - Čo mala [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md) odovzdať [Asmodeovi](../../04-world/lore.md#ostatné-božské-bytosti) a je to [Svend](../../03-characters/npc/npc-038-svend-halfdanson.md)?
+  - Bola zmluva platná a splnila ju [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md)?
+  - Kde sú [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md) a [Svend](../../03-characters/npc/npc-038-svend-halfdanson.md)?
 - **Súvisiace záznamy:** [Bronwyn](../../03-characters/npc/npc-002-bronwyn.md); [Svend Halfdanson](../../03-characters/npc/npc-038-svend-halfdanson.md); [Naneatha Suaril](../../03-characters/npc/npc-057-naneatha-suaril.md); [Zmluvy s diablom z krypty Cassalanterovcov](../../04-world/items.md#predmety-z-krypty-cassalanterovcov)
 - **Zdroje:** sedenia 049, 056, 061–063, 085 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
