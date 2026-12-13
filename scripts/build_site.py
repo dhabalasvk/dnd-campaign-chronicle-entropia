@@ -650,6 +650,7 @@ header.top .brand small{display:block;margin-top:.12rem;font-family:'Alegreya',G
 #menu{display:none;font:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:.25rem .55rem;color:var(--fg);cursor:pointer}
 #theme-toggle{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:2.35rem;height:2.35rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:1.15rem/1 sans-serif;cursor:pointer}
 #theme-toggle:hover{background:var(--side)}
+#theme-toggle svg{display:block;width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
 #theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .search{position:relative;flex:1;max-width:30rem;margin-left:auto}
 .search input{width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;font-size:.95rem}
@@ -761,7 +762,9 @@ if(themeButton){
   document.documentElement.setAttribute('data-theme',theme);
   if(save){try{localStorage.setItem('entropia-theme',theme)}catch(e){}}
   var dark=theme==='dark';
-  themeButton.textContent=dark?'☀':'☾';
+  themeButton.innerHTML=dark
+   ?'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>'
+   :'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path></svg>';
   themeButton.setAttribute('aria-label',dark?'Prepnúť na svetlý režim':'Prepnúť na tmavý režim');
   themeButton.setAttribute('title',dark?'Prepnúť na svetlý režim':'Prepnúť na tmavý režim');
   themeButton.setAttribute('aria-pressed',dark?'true':'false');
@@ -851,7 +854,7 @@ def page_html(site: Site, pg: Page, nav, prev_next):
 <title>%(title)s</title>%(robots)s<link rel="icon" type="image/svg+xml" href="%(root)sfavicon.svg"><script>(function(){var t=null;try{t=localStorage.getItem('entropia-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&amp;family=Cinzel:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="%(root)sassets/style.css"></head>
 <body data-root="%(root)s" data-page="%(out)s">
 <header class="top"><button id="menu" aria-label="Menu">☰ Menu</button><a class="brand" href="%(root)sindex.html">%(site)s<small>%(sub)s</small></a>
-<div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div><button id="theme-toggle" type="button" aria-label="Prepnúť na tmavý režim" title="Prepnúť na tmavý režim" aria-pressed="false">☾</button></header>
+<div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div><button id="theme-toggle" type="button" aria-label="Prepnúť na tmavý režim" title="Prepnúť na tmavý režim" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"></path></svg></button></header>
 <div class="layout"><nav id="side" aria-label="Navigácia"></nav>
 <main><article>%(crumbs)s%(pager_top)s%(body)s%(pager)s</article></main></div>
 <footer>%(footer)s · Aktualizované %(built)s</footer>
