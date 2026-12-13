@@ -724,7 +724,7 @@ h2,h3{clear:both}
 @media (max-width:40rem){.fig-portrait{float:none;width:100%;max-width:18rem;margin:1rem 0}.fig-side-layout{flex-direction:column}.fig-side-image{flex-basis:auto;width:min(100%,18rem);max-width:100%}}
 @media (max-width:60rem){
  .layout{display:block}
- header.top{position:relative;display:flex;align-items:center;gap:.45rem;padding:.5rem 3.25rem .5rem .65rem;min-width:0;flex-wrap:wrap}
+ header.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:.45rem;padding:.5rem 3.25rem .5rem .65rem;min-width:0;flex-wrap:wrap}
  #menu{order:0;display:inline-block;flex:0 0 auto;white-space:nowrap;padding:.3rem .5rem;font-size:.9rem}
  header.top .brand{order:1;flex:1 1 8rem;min-width:0;max-width:none;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.95rem,4.4vw,1.15rem);letter-spacing:.015em}
  header.top .brand small{display:none}
