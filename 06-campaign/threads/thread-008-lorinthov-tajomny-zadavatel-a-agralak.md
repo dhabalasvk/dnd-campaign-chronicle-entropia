@@ -3,7 +3,7 @@
 - **ID:** thread-008
 - **Stav:** Aktívna
 - **Téma:** Shar, Selune a Podhorie
-- **Posledný známy stav:** [Elminster](../../03-characters/npc/npc-014-elminster.md) oznámil (106), že [Lorinth](../../03-characters/npc/npc-030-lorinth.md) a jeho Shadar-kai sa stiahli; družina poverila [Vrana](../../03-characters/npc/npc-001-vran.md), aby ich vyhľadal a požiadal o pomoc pri pátraní po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md). [Lorinthov zadávateľ](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) ostáva neznámy.
+- **Posledný známy stav:** [Elminster](../../03-characters/npc/npc-014-elminster.md) oznámil (106), že [Lorinth](../../03-characters/npc/npc-030-lorinth.md) a jeho Shadar-kai sa stiahli; družina poverila [Vrana](../../03-characters/npc/npc-001-vran.md), aby ich vyhľadal a požiadal o pomoc pri pátraní po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md). Lorinthov zadávateľ ostáva neznámy.
 - **Priebeh:**
   - 006–007: Špeh, ktorý družinu sledoval, zomrel, keď sa mu otvoril portál a odsekol mu nohy; mal tetovanie so symbolom [Shar](../../04-world/lore.md#shar).
   - 018: [Lorinth](../../03-characters/npc/npc-030-lorinth.md) sa predstavil ako Shadar-kai a mal rovnaké tetovanie. Družinu eskortoval k tajnému východu a požiadal ju o utajenie stretnutia. O zadávateľovi odmietol hovoriť.
