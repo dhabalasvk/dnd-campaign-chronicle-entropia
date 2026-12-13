@@ -28,9 +28,9 @@ Línií: 20 (aktívnych 3, otvorených 11, uzavretých 6).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinth, Shadar-kai a tajomný zadávateľ | Aktívna | 106 | 2.2 KiB | Elminster oznámil (106), že Lorinth a jeho Shadar-kai sa stiahli; družina poverila Vrana, aby ich vyhľadal a požiadal o… |
-| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrak, Chrám noci a avatar Shar | Otvorená | 104 | 3.2 KiB | Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran… |
-| [thread-018](threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) | Kaltenova záchrana a Keptolov nárok | Otvorená | 093 | 2.6 KiB | Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý … |
+| [thread-008](threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) | Lorinth, Shadar-kai a tajomný zadávateľ | Aktívna | 106 | 3.6 KiB | Elminster oznámil (106), že Lorinth a jeho Shadar-kai sa stiahli; družina poverila Vrana, aby ich vyhľadal a požiadal o… |
+| [thread-014](threads/thread-014-vanrakov-osud-v-podhori.md) | Vanrak, Chrám noci a avatar Shar | Otvorená | 104 | 6.0 KiB | Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran… |
+| [thread-018](threads/thread-018-kaltenova-zachrana-a-keptolov-narok.md) | Kaltenova záchrana a Keptolov nárok | Otvorená | 093 | 4.7 KiB | Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý … |
 
 ## Vláda a spiklenci v Hlbine
 
