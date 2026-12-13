@@ -750,7 +750,7 @@ function build(items,ul){items.forEach(function(it){var li=el('li');
   d.appendChild(s);var u=el('ul');build(it.c,u);d.appendChild(u);li.appendChild(d)}
  else{var a=el('a',{href:encodeURI(root+it.u)},it.t);if(it.u===cur)a.className='cur';li.appendChild(a)}
  ul.appendChild(li)})}
-function expand(){var a=document.querySelector('nav#side a.cur');if(a){var p=a.parentNode;while(p&&p.id!=='side'){if(p.tagName==='DETAILS')p.open=true;p=p.parentNode}a.scrollIntoView({block:'center'})}}
+function expand(){var a=document.querySelector('nav#side a.cur');if(a){var p=a.parentNode;while(p&&p.id!=='side'){if(p.tagName==='DETAILS')p.open=true;p=p.parentNode}var side=document.getElementById('side');if(side){var r=a.getBoundingClientRect(),s=side.getBoundingClientRect();side.scrollTop+=r.top-s.top-(side.clientHeight-r.height)/2}}}
 var side=document.getElementById('side');
 if(side&&window.NAV){var ul=el('ul');build(window.NAV,ul);side.appendChild(ul);expand()}
 var mb=document.getElementById('menu');if(mb)mb.onclick=function(){document.body.classList.toggle('menu')};
