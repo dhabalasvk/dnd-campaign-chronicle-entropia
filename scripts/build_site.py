@@ -639,8 +639,8 @@ def nav_tree(site: Site):
 
 
 CSS = r"""
-:root{--bg:#fbfaf7;--fg:#1f2328;--muted:#656d76;--line:#e3dfd6;--accent:#7a3b1e;--accent2:#a4562b;--card:#ffffff;--code:#f1ede4;--side:#f4f1ea;--hl:#fff3c4}
-@media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e6e1d8;--muted:#9aa0a6;--line:#2c3036;--accent:#e0a070;--accent2:#f0b88a;--card:#1d2025;--code:#262a30;--side:#1a1d21;--hl:#4a3f12}}
+:root{--bg:#fbfaf7;--fg:#1f2328;--muted:#656d76;--line:#e3dfd6;--accent:#7a3b1e;--accent2:#a4562b;--card:#ffffff;--code:#f1ede4;--side:#f4f1ea;--hl:#fff3c4;color-scheme:light}
+:root[data-theme="dark"]{--bg:#16181c;--fg:#e6e1d8;--muted:#9aa0a6;--line:#2c3036;--accent:#e0a070;--accent2:#f0b88a;--card:#1d2025;--code:#262a30;--side:#1a1d21;--hl:#4a3f12;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Georgia,"Iowan Old Style","Palatino Linotype",serif}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
@@ -648,6 +648,9 @@ header.top{position:sticky;top:0;z-index:20;display:flex;gap:.8rem;align-items:c
 header.top .brand{font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:1.35rem;letter-spacing:.035em;line-height:1.15;color:var(--accent);white-space:nowrap}
 header.top .brand small{display:block;margin-top:.12rem;font-family:'Alegreya',Georgia,serif;font-weight:500;font-size:.82rem;letter-spacing:.01em;line-height:1.3;color:var(--muted)}
 #menu{display:none;font:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:.25rem .55rem;color:var(--fg);cursor:pointer}
+#theme-toggle{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:2.35rem;height:2.35rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:1.15rem/1 sans-serif;cursor:pointer}
+#theme-toggle:hover{background:var(--side)}
+#theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .search{position:relative;flex:1;max-width:30rem;margin-left:auto}
 .search input{width:100%;padding:.45rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;font-size:.95rem}
 #results{display:none;position:absolute;right:0;left:0;top:100%;margin-top:.3rem;max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
@@ -722,6 +725,7 @@ h2,h3{clear:both}
  .layout{display:block}
  header.top{gap:.45rem;padding:.5rem .65rem;min-width:0}
  #menu{display:inline-block;flex:0 0 auto;white-space:nowrap;padding:.3rem .5rem;font-size:.9rem}
+ #theme-toggle{width:2.15rem;height:2.15rem}
  header.top .brand{flex:1 1 auto;min-width:max-content;max-width:none;overflow:visible;text-overflow:clip;font-size:clamp(.75rem,3.6vw,1rem);letter-spacing:.015em}
  header.top .brand small{display:none}
  .search{flex:0 1 6rem;min-width:4rem;max-width:8rem;width:6rem;margin-left:auto}
@@ -749,6 +753,22 @@ function expand(){var a=document.querySelector('nav#side a.cur');if(a){var p=a.p
 var side=document.getElementById('side');
 if(side&&window.NAV){var ul=el('ul');build(window.NAV,ul);side.appendChild(ul);expand()}
 var mb=document.getElementById('menu');if(mb)mb.onclick=function(){document.body.classList.toggle('menu')};
+var themeButton=document.getElementById('theme-toggle');
+if(themeButton){
+ var theme=document.documentElement.getAttribute('data-theme')||'light';
+ function applyTheme(next,save){
+  theme=next;
+  document.documentElement.setAttribute('data-theme',theme);
+  if(save){try{localStorage.setItem('entropia-theme',theme)}catch(e){}}
+  var dark=theme==='dark';
+  themeButton.textContent=dark?'☀':'☾';
+  themeButton.setAttribute('aria-label',dark?'Prepnúť na svetlý režim':'Prepnúť na tmavý režim');
+  themeButton.setAttribute('title',dark?'Prepnúť na svetlý režim':'Prepnúť na tmavý režim');
+  themeButton.setAttribute('aria-pressed',dark?'true':'false');
+ }
+ applyTheme(theme,false);
+ themeButton.addEventListener('click',function(){applyTheme(theme==='dark'?'light':'dark',true)});
+}
 var inp=document.getElementById('q'),box=document.getElementById('results'),idx=null,loading=false;
 function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function load(cb){if(idx){cb();return}if(loading)return;loading=true;var s=el('script',{src:root+'search-index.js'});s.onload=function(){idx=window.SEARCH||[];idx.forEach(function(r){r.f=fold(r.x);r.g=fold(r.t)});cb()};document.head.appendChild(s)}
@@ -823,10 +843,10 @@ def page_html(site: Site, pg: Page, nav, prev_next):
     built = datetime.datetime.now(datetime.timezone.utc).strftime("%-d. %-m. %Y") if os.name != "nt" else datetime.datetime.now().strftime("%d. %m. %Y")
     return """<!doctype html>
 <html lang="%(lang)s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>%(title)s</title>%(robots)s<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&amp;family=Cinzel:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="%(root)sassets/style.css"></head>
+<title>%(title)s</title>%(robots)s<script>(function(){var t=null;try{t=localStorage.getItem('entropia-theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;600;700&amp;family=Cinzel:wght@500;600;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="%(root)sassets/style.css"></head>
 <body data-root="%(root)s" data-page="%(out)s">
 <header class="top"><button id="menu" aria-label="Menu">☰ Menu</button><a class="brand" href="%(root)sindex.html">%(site)s<small>%(sub)s</small></a>
-<div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div></header>
+<div class="search"><input id="q" type="search" placeholder="Hľadať v kronike (stlač /)" autocomplete="off"><div id="results"></div></div><button id="theme-toggle" type="button" aria-label="Prepnúť na tmavý režim" title="Prepnúť na tmavý režim" aria-pressed="false">☾</button></header>
 <div class="layout"><nav id="side" aria-label="Navigácia"></nav>
 <main><article>%(crumbs)s%(pager_top)s%(body)s%(pager)s</article></main></div>
 <footer>%(footer)s · Aktualizované %(built)s</footer>
