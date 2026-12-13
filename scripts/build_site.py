@@ -732,6 +732,9 @@ h2,h3{clear:both}
  .search{order:3;flex:1 0 100%;min-width:0;max-width:none;width:100%;margin-left:0}
  .search input{min-width:0;width:100%;padding:.5rem .65rem;font-size:.9rem}
  nav#side{display:none;position:fixed;top:6.4rem;left:0;right:0;bottom:0;z-index:19;width:auto;height:auto;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--card);border-top:1px solid var(--line);border-right:0;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+ body.menu nav#side{display:block}
+ body.menu{overflow:hidden}
+ main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
 }
 @media (max-width:60rem) and (orientation:landscape){
  header.top{flex-wrap:nowrap}
@@ -739,11 +742,6 @@ h2,h3{clear:both}
  .search{order:2;flex:1 1 8rem;min-width:5rem;max-width:none;width:auto;margin-left:auto}
  #theme-toggle{order:3}
  nav#side{top:3.4rem}
-
- body.menu nav#side{display:block}
- body.menu{overflow:hidden}
- main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
-}
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
 """
 
