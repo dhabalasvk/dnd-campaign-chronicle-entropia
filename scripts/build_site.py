@@ -737,11 +737,11 @@ h2,h3{clear:both}
  main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
 }
 @media (max-width:44rem){
- header.top{flex-wrap:wrap}
- header.top .brand{font-size:clamp(.95rem,4.4vw,1.15rem)}
- #theme-toggle{order:2}
- .search{order:3;flex:1 0 100%;min-width:0;width:100%;margin-left:0}
- nav#side{top:6.4rem}
+ header.top{flex-wrap:nowrap}
+ header.top .brand{font-size:clamp(.85rem,4.1vw,1.05rem)}
+ #theme-toggle{order:3}
+ .search{order:2;flex:1 1 5rem;min-width:4.5rem;width:auto;margin-left:auto}
+ nav#side{top:3.4rem}
 }
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
 """
