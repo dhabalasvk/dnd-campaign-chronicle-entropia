@@ -133,7 +133,7 @@ class Site:
         rel = quote(posixpath.relpath(tgt.out, posixpath.dirname(cur.out) or "."), safe="/.-_~()")
         if frag:
             self.anchor_checks.append((cur, tgt, frag))
-            return rel + "#" + frag, False, True
+            return rel + "#" + quote(frag, safe="-._~"), False, True
         return rel, False, True
 
     # ---------------------------------------------------------------- inline
@@ -641,7 +641,7 @@ def nav_tree(site: Site):
 CSS = r"""
 :root{--bg:#fbfaf7;--fg:#1f2328;--muted:#656d76;--line:#e3dfd6;--accent:#7a3b1e;--accent2:#a4562b;--card:#ffffff;--code:#f1ede4;--side:#f4f1ea;--hl:#fff3c4;color-scheme:light}
 :root[data-theme="dark"]{--bg:#16181c;--fg:#e6e1d8;--muted:#9aa0a6;--line:#2c3036;--accent:#e0a070;--accent2:#f0b88a;--card:#1d2025;--code:#262a30;--side:#1a1d21;--hl:#4a3f12;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}h1[id],h2[id],h3[id],h4[id]{scroll-margin-top:4.5rem}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Georgia,"Iowan Old Style","Palatino Linotype",serif}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 header.top{position:sticky;top:0;z-index:20;display:flex;gap:.8rem;align-items:center;padding:.55rem 1rem;background:var(--card);border-bottom:1px solid var(--line)}
