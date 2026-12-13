@@ -790,6 +790,31 @@ if(inp){inp.addEventListener('focus',function(){load(function(){if(inp.value)run
  inp.addEventListener('input',function(){load(run)});
  document.addEventListener('click',function(e){if(!box.contains(e.target)&&e.target!==inp)box.style.display='none'});
  document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();inp.focus()}if(e.key==='Escape'){box.style.display='none';inp.blur()}})}
+// Some mobile browsers occasionally finish loading without applying the URL fragment.
+function restoreFragmentPosition(){
+ var hash=window.location.hash;
+ if(!hash||hash==='#')return;
+ var id;
+ try{id=decodeURIComponent(hash.slice(1))}catch(e){id=hash.slice(1)}
+ var target=document.getElementById(id);
+ if(!target)return;
+ var rect=target.getBoundingClientRect();
+ var margin=parseFloat(window.getComputedStyle(target).scrollMarginTop)||0;
+ if(Math.abs(rect.top-margin)<=24)return;
+ window.scrollTo(0,window.pageYOffset+rect.top-margin);
+}
+function scheduleFragmentRestore(){
+ window.requestAnimationFrame(function(){
+  window.requestAnimationFrame(restoreFragmentPosition);
+ });
+}
+window.addEventListener('load',scheduleFragmentRestore);
+window.addEventListener('pageshow',function(event){
+ // Preserve the browser-restored scroll position when returning from the back-forward cache.
+ if(event.persisted&&window.pageYOffset>0)return;
+ scheduleFragmentRestore();
+});
+if(document.readyState==='complete')scheduleFragmentRestore();
 function initSoundCloud(){
  var frames=document.querySelectorAll('.soundcloud iframe');
  if(!frames.length)return;
