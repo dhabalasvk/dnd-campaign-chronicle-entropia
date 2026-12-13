@@ -12,6 +12,7 @@ Stav sa uvádza podľa posledného dostupného zápisu, nie ako tvrdenie, že dr
 | [Zariel, kočiar a Haruman](threads/thread-019-zariel-kociar-a-haruman.md) | thread-019 | Otvorená | 106 |
 | [Urias, Balorova lebka a moc Čierneho prúta](threads/thread-001-urias-balorova-lebka-a-mozne-oslabenie.md) | thread-001 | Uzavretá | 067 |
 | [Výprava do Hádu a Dráp Revenancera](threads/thread-009-vyprava-do-hadu-a-zachrana-moci.md) | thread-009 | Uzavretá | 048 |
+| [Sorikin, Ssazaram a Svend](threads/thread-021-sorikin-ssazaram-a-svend.md) | thread-021 | Uzavretá | 042 |
 
 ## Entropia a jej služobníci
 

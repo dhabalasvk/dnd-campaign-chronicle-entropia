@@ -3,25 +3,25 @@
 - **ID:** thread-001
 - **Stav:** Uzavretá
 - **Téma:** Hád, Tasha a Dráp
-- **Výsledok:** Moc Čierneho prúta sa obnovila: Gorim v sedení 054 vrátil duše dávnych nositeľov z Uriasovej lintirovej tyče do Čierneho prúta (totožného s Palicou Khelbena Arunsuna) a Vajra mala fyzický prút pri sebe. Uriasa odsúdila Iggwilv na večné utrpenie a démoni ho odviedli na neznáme miesto (046).
+- **Výsledok:** Moc [Čierneho prúta](../../04-world/items.md#čierny-prút) sa obnovila: [Gorim](../../03-characters/party.md#gorim) v sedení 054 vrátil duše dávnych nositeľov z [Uriasovej lintirovej tyče](../../04-world/items.md#lintirová-tyč-uriasova-palica) do [Čierneho prúta](../../04-world/items.md#čierny-prút) (totožného s [Palicou Khelbena Arunsuna](../../04-world/items.md#čierny-prút)); [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) mala fyzický prút pri sebe. [Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md) odsúdila [Uriasa](../../03-characters/npc/npc-011-urias.md) na večné utrpenie a démoni ho odviedli na neznáme miesto (046).
 - **Priebeh:**
-  - 009–010: V obchode Tajuplné tajomstvá našla družina zavraždeného Kasvina a železnú Balorovu lebku. Vajra zistila, že lebka uchovávala duše bývalých Čiernych prútov, čím Čierny prút slabol; ampulka z nej bola nedávno vybratá.
-  - 011–012: Neznámy muž, ktorého podľa družiny ovládal Urias, vyčítal družine zmarenie pokusu o získanie lebky a dal jej dva dni na rozmyslenie. Pri návrate na miesto stretnutia bola družina prepadnutá (podrobnosti v [Neznámy muž, Uriasov odkaz a jeho spomienku](thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md)).
-  - 019–020: Vajra poverila družinu výpravou do Hádu, aby pomohla zachrániť moc Čierneho prúta (priebeh v [Výprava do Hádu a záchrana moci Čierneho prúta](thread-009-vyprava-do-hadu-a-zachrana-moci.md)). Pri odchode napadli družinu golemy veže; Čierny prút podľa Gorima takmer stratil moc.
-  - 027: Simulacrum Tashy ponúklo pomoc pri hľadaní Uriasa výmenou za Dráp Revenancera.
-  - 046: Družina odovzdala Dráp Iggwilv. Urias predstúpil s lintirovou tyčou, do ktorej bola prenesená moc Čierneho prúta spolu s dušami jeho dávnych nositeľov; podľa zápisu ich mučil. Iggwilv ho odsúdila na večné utrpenie.
-  - 047: Iggwilv dovolila Gorimovi tyč odniesť. Gorim ju identifikoval ako predmet s vlastnosťami Barly moci.
-  - 052–053: Družina našla Vajru vo Vile Cassalanter. Kalten získal od Victora fyzický Čierny prút a odovzdal ho Vajre, ktorej stav sa po jeho prevzatí viditeľne zlepšil.
-  - 054: Gorim zoslal na lintirovú tyč Rozptýlenie mágie na 9. stupni. Duše sa vrátili do Čierneho prúta, jeho moc sa obnovila a tyč stratila čarovnú moc.
-  - 062: Vajra mala fyzický Čierny prút pri sebe na stretnutí U Trollej lebky.
-  - 067: Lintirovú tyč (Uriasovu palicu), ktorá už nemala čarovnú moc, odovzdala družina Maridom ako odškodné za zabitých Sahuaginov.
+  - 009–010: V [Tajuplných tajomstvách](../../04-world/hlbina/miesta.md#tajuplné-tajomstvá) našla družina zavraždeného [Kasvina](../../03-characters/npc/npc-021-kasvin-ciernoruky.md) a železnú [Balorovu lebku](../../04-world/items.md#balorova-lebka-železná-lebka). [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) zistila, že lebka uchovávala duše bývalých [Čiernych prútov](../../04-world/items.md#čierny-prút), čím prút slabol; ampulka z lebky bola nedávno vybratá.
+  - 011–012: Neznámy muž, ktorého podľa družiny ovládal [Urias](../../03-characters/npc/npc-011-urias.md), vyčítal družine zmarenie pokusu o získanie lebky a dal jej dva dni na rozmyslenie. Pri návrate na miesto stretnutia bola družina prepadnutá (podrobnosti v [Neznámy muž, Uriasov odkaz a jeho spomienku](thread-005-neznamy-muz-uriasov-odkaz-a-jeho.md)).
+  - 019–020: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) poverila družinu výpravou do [Hádu](../../04-world/lore.md#hádes), aby pomohla zachrániť moc [Čierneho prúta](../../04-world/items.md#čierny-prút) (priebeh v [Výprava do Hádu a záchrana moci Čierneho prúta](thread-009-vyprava-do-hadu-a-zachrana-moci.md)). Pri odchode napadli družinu golemy veže; [Čierny prút](../../04-world/items.md#čierny-prút) podľa [Gorima](../../03-characters/party.md#gorim) takmer stratil moc.
+  - 027: [Simulacrum Tashy](../../03-characters/npc/npc-037-simulacrum-tashy.md) ponúklo pomoc pri hľadaní [Uriasa](../../03-characters/npc/npc-011-urias.md) výmenou za [Dráp Revenancera](../../04-world/items.md#dráp-revenancera).
+  - 046: Družina odovzdala [Dráp](../../04-world/items.md#dráp-revenancera) [Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md). [Urias](../../03-characters/npc/npc-011-urias.md) predstúpil s [lintirovou tyčou](../../04-world/items.md#lintirová-tyč-uriasova-palica), do ktorej bola prenesená moc [Čierneho prúta](../../04-world/items.md#čierny-prút) spolu s dušami jeho dávnych nositeľov; podľa zápisu ich mučil. [Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md) ho odsúdila na večné utrpenie.
+  - 047: [Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md) dovolila [Gorimovi](../../03-characters/party.md#gorim) tyč odniesť. [Gorim](../../03-characters/party.md#gorim) ju identifikoval ako predmet s vlastnosťami Barly moci.
+  - 052–053: Družina našla [Vajru](../../03-characters/npc/npc-010-vajra-safahr.md) vo [Vile Cassalanter](../../04-world/hlbina/miesta.md#vila-cassalanter). [Kalten](../../03-characters/party.md#kalten) získal od [Victora](../../03-characters/npc/npc-052-victoro-cassalanter.md) fyzický prút a odovzdal ho [Vajre](../../03-characters/npc/npc-010-vajra-safahr.md); jej stav sa po prevzatí viditeľne zlepšil.
+  - 054: [Gorim](../../03-characters/party.md#gorim) zoslal na [lintirovú tyč](../../04-world/items.md#lintirová-tyč-uriasova-palica) Rozptýlenie mágie na 9. stupni. Duše sa vrátili do [Čierneho prúta](../../04-world/items.md#čierny-prút), jeho moc sa obnovila a tyč stratila čarovnú moc.
+  - 062: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) mala fyzický [Čierny prút](../../04-world/items.md#čierny-prút) pri sebe na stretnutí [U Trollej lebky](../../04-world/hlbina/miesta.md#u-trollej-lebky).
+  - 067: Lintirovú tyč ([Uriasovu](../../03-characters/npc/npc-011-urias.md) palicu), ktorá už nemala čarovnú moc, odovzdala družina Maridom ako odškodné za zabitých Sahuaginov.
 - **Tvrdenia a domnienky:**
-  - 011: Že sa Urias usiluje zachrániť svet a v Oku videl jeho skazu, tvrdil očarovaný muž; pravdivosť nie je potvrdená. Že je Urias zamilovaný do Tashy, je interpretácia družiny.
-  - 020: Že Čierny prút stratil takmer všetku moc, usúdil Gorim.
-  - 027: Simulacrum Tashy tvrdilo, že Uriasa vôbec nepozná.
+  - 011: Že sa [Urias](../../03-characters/npc/npc-011-urias.md) usiluje zachrániť svet a v Oku videl jeho skazu, tvrdil očarovaný muž; pravdivosť nie je potvrdená. Že je [Urias](../../03-characters/npc/npc-011-urias.md) zamilovaný do [Tashy](../../03-characters/npc/npc-025-tasha-iggwylv.md), je interpretácia družiny.
+  - 020: Že [Čierny prút](../../04-world/items.md#čierny-prút) stratil takmer všetku moc, usúdil [Gorim](../../03-characters/party.md#gorim).
+  - 027: [Simulacrum Tashy](../../03-characters/npc/npc-037-simulacrum-tashy.md) tvrdilo, že [Uriasa](../../03-characters/npc/npc-011-urias.md) vôbec nepozná.
 - **Nevyriešené:**
-  - Kam démoni Uriasa odviedli a aký je jeho osud?
-  - Aký bol vzťah Uriasa a Tashy a prečo sa rozišli?
-  - Kto a prečo vybral ampulku z Balorovej lebky?
+  - Kam démoni [Uriasa](../../03-characters/npc/npc-011-urias.md) odviedli a aký je jeho osud?
+  - Aký bol vzťah [Uriasa](../../03-characters/npc/npc-011-urias.md) a [Tashy](../../03-characters/npc/npc-025-tasha-iggwylv.md) a prečo sa rozišli?
+  - Kto a prečo vybral ampulku z [Balorovej lebky](../../04-world/items.md#balorova-lebka-železná-lebka)?
 - **Súvisiace záznamy:** [Urias](../../03-characters/npc/npc-011-urias.md); [Uriam](../../03-characters/npc/npc-003-uriam.md); [Vajra Safahr](../../03-characters/npc/npc-010-vajra-safahr.md); [Tasha/Iggwilv](../../03-characters/npc/npc-025-tasha-iggwylv.md); [Čierny prút](../../04-world/items.md#čierny-prút); [Kasvin Čiernoruký](../../03-characters/npc/npc-021-kasvin-ciernoruky.md)
 - **Zdroje:** sedenia 009–012, 019–020, 027, 046–047, 052–054, 062, 067 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
