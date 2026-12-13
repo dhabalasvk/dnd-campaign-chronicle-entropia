@@ -3,22 +3,22 @@
 - **ID:** thread-008
 - **Stav:** Aktívna
 - **Téma:** Shar, Selune a Podhorie
-- **Posledný známy stav:** Elminster oznámil (106), že Lorinth a jeho Shadar-kai sa stiahli; družina poverila Vrana, aby ich vyhľadal a požiadal o pomoc pri pátraní po Xanatharovi. Lorinthov zadávateľ ostáva neznámy.
+- **Posledný známy stav:** [Elminster](../../03-characters/npc/npc-014-elminster.md) oznámil (106), že [Lorinth](../../03-characters/npc/npc-030-lorinth.md) a jeho Shadar-kai sa stiahli; družina poverila [Vrana](../../03-characters/npc/npc-001-vran.md), aby ich vyhľadal a požiadal o pomoc pri pátraní po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md). [Lorinthov zadávateľ](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) ostáva neznámy.
 - **Priebeh:**
-  - 006–007: Špeh, ktorý družinu sledoval, zomrel, keď sa mu otvoril portál a odsekol mu nohy; mal tetovanie so symbolom Shar.
-  - 018: Lorinth sa predstavil ako Shadar-kai a mal rovnaké tetovanie. Družinu eskortoval k tajnému východu a požiadal ju o utajenie stretnutia. O zadávateľovi odmietol hovoriť.
-  - 055: Vajra uviedla, že shadar-kaiovia z Temného úsvitu ju ukrývali v stokách.
-  - 058–060: V laboratóriu shadar-kai uctievači Shar (aj Lorinth) tvrdili, že Rytier temnoty je avatar Shar; družina prisahala avatara zastaviť (pozri [Vanrakov osud v Podhorí](thread-014-vanrakov-osud-v-podhori.md)).
-  - 085: Alathene oznámila, že agentov Shar videli na Slimačej ulici; Durnan nemá kontakty medzi Shadar-kai.
-  - 106: Elminster uviedol, že Lorinth a jeho Shadar-kai sa stiahli; Vran bol poverený ich nájsť.
+  - 006–007: Špeh, ktorý družinu sledoval, zomrel, keď sa mu otvoril portál a odsekol mu nohy; mal tetovanie so symbolom [Shar](../../04-world/lore.md#shar).
+  - 018: [Lorinth](../../03-characters/npc/npc-030-lorinth.md) sa predstavil ako Shadar-kai a mal rovnaké tetovanie. Družinu eskortoval k tajnému východu a požiadal ju o utajenie stretnutia. O zadávateľovi odmietol hovoriť.
+  - 055: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) uviedla, že shadar-kaiovia z [Temného úsvitu](../../04-world/hlbina/skupiny.md#temný-úsvit) ju ukrývali v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou).
+  - 058–060: V laboratóriu shadar-kai uctievači [Shar](../../04-world/lore.md#shar) (aj [Lorinth](../../03-characters/npc/npc-030-lorinth.md)) tvrdili, že [Rytier temnoty](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md) je avatar [Shar](../../04-world/lore.md#shar); družina prisahala avatara zastaviť (pozri [Vanrakov osud v Podhorí](thread-014-vanrakov-osud-v-podhori.md)).
+  - 085: [Alathene](../../03-characters/npc/npc-012-alathene-mesacny-svit.md) oznámila, že agentov [Shar](../../04-world/lore.md#shar) videli na Slimačej ulici; [Durnan](../../03-characters/npc/npc-018-durnan.md) nemá kontakty medzi Shadar-kai.
+  - 106: [Elminster](../../03-characters/npc/npc-014-elminster.md) uviedol, že [Lorinth](../../03-characters/npc/npc-030-lorinth.md) a jeho Shadar-kai sa stiahli; [Vran](../../03-characters/npc/npc-001-vran.md) bol poverený ich nájsť.
 - **Tvrdenia a domnienky:**
-  - 018: Lorinth tvrdil, že ho proti Agralakovi a jeho stúpencom poveril tajomný zadávateľ, ktorý o družine vedel a poslal za ňou špeha.
-  - 055: Vajra sa obáva, že Temný úsvit plánuje privolať avatara Shar. Ide o jej obavu.
-  - 085: Že agenti Shar sú Shadar-kai alebo Lorinthovi ľudia, nie je potvrdené.
-- **Ďalšie kroky:** Vran má vyhľadať Lorintha a požiadať o pomoc pri pátraní po Xanatharovi.
+  - 018: [Lorinth](../../03-characters/npc/npc-030-lorinth.md) tvrdil, že ho proti [Agralakovi](../../03-characters/npc/npc-031-agralak.md) a jeho stúpencom poveril tajomný zadávateľ, ktorý o družine vedel a poslal za ňou špeha.
+  - 055: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) sa obáva, že [Temný úsvit](../../04-world/hlbina/skupiny.md#temný-úsvit) plánuje privolať avatara [Shar](../../04-world/lore.md#shar). Ide o jej obavu.
+  - 085: Že agenti [Shar](../../04-world/lore.md#shar) sú Shadar-kai alebo [Lorinthovi](../../03-characters/npc/npc-030-lorinth.md) ľudia, nie je potvrdené.
+- **Ďalšie kroky:** [Vran](../../03-characters/npc/npc-001-vran.md) má vyhľadať [Lorintha](../../03-characters/npc/npc-030-lorinth.md) a požiadať o pomoc pri pátraní po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md).
 - **Otvorené otázky:**
-  - Kto je Lorinthov zadávateľ a aký je jeho vzťah k Shar?
-  - Čo plánuje Temný úsvit a kam sa Shadar-kai stiahli?
-  - Je zadávateľ spojený s Entropiou, alebo s Halasterom?
+  - Kto je [Lorinthov zadávateľ](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) a aký je jeho vzťah k [Shar](../../04-world/lore.md#shar)?
+  - Čo plánuje [Temný úsvit](../../04-world/hlbina/skupiny.md#temný-úsvit) a kam sa Shadar-kai stiahli?
+  - Je zadávateľ spojený s [Entropiou](../../04-world/lore.md#entropia), alebo s [Halasterom](../../03-characters/npc/npc-069-halaster.md)?
 - **Súvisiace záznamy:** [Lorinth](../../03-characters/npc/npc-030-lorinth.md); [Temný úsvit](../../04-world/hlbina/skupiny.md#temný-úsvit); [Vran](../../03-characters/npc/npc-001-vran.md); [Agralak](../../03-characters/npc/npc-031-agralak.md)
 - **Zdroje:** sedenia 006–007, 018, 055, 058–060, 085, 106 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

@@ -3,26 +3,26 @@
 - **ID:** thread-014
 - **Stav:** Otvorená
 - **Téma:** Shar, Selune a Podhorie
-- **Posledný známy stav:** Vanrakov osud ostáva neznámy. Družina prešla Chrámom noci na 18. obzore Podhoria; Keresta sa obrátila proti Shar a Vran zničil onyxový trón. Či je Vanrak avatar Shar (Rytier noci), nie je potvrdené.
+- **Posledný známy stav:** [Vanrakov](../../03-characters/npc/npc-013-vanrak.md) osud ostáva neznámy. Družina prešla [Chrámom noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) na 18. obzore [Podhoria](../../04-world/hlbina/pod-mestom.md#obzory-podhoria); [Keresta](../../03-characters/npc/npc-066-keresta-delvingstone.md) sa obrátila proti [Shar](../../04-world/lore.md#shar) a [Vran](../../03-characters/npc/npc-001-vran.md) zničil onyxový trón. Či je [Vanrak](../../03-characters/npc/npc-013-vanrak.md) avatar [Shar](../../04-world/lore.md#shar) ([Rytier noci](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)), nie je potvrdené.
 - **Priebeh:**
-  - 005: Podľa Uriama Vanrak, predok Alathene, pred približne 300 rokmi uctieval Shar a útočil na Hlbinu.
-  - 055–057: Vajra sprostredkovala informáciu o Plameni temnoty (údajne stratený arcikňaz Shar); Vajra spomenula Chrám noci, ktorý podľa nej Vanrak vypálil. Chrám noci je v Podhorí.
-  - 060–061: Lorinth potvrdil, že Rytier noci je avatar Shar. Alathene opísala Podhorie: Vanrakova skaza a Chrám noci sú na 18. obzore (pôvodný údaj o 15. obzore je chybný).
-  - 085–089: Alathene cíti rastúcu moc Rytiera temnoty a pripomenula družine prísahu zastaviť avatara. Vran sa vrátil a povedal, že ho Shar požiadala očistiť Chrám noci.
-  - 090–094: Družina s Vranom zostúpila do Podhoria, v Chráme noci porazila kultistov Shar a stretla veľkňažku Kerestu Delvingstone.
-  - 095–098: Družina porazila tieňového draka Umbraxakara; Keresta sa obrátila proti Shar. Vran zničil onyxový trón a vrátil sa do normálneho stavu. Portia Dzuth bola vyslobodená.
-  - 104: Pri stretnutí s Halasterom sa Vanrakov osud nezistil.
+  - 005: Podľa [Uriama](../../03-characters/npc/npc-003-uriam.md) [Vanrak](../../03-characters/npc/npc-013-vanrak.md), predok [Alathene](../../03-characters/npc/npc-012-alathene-mesacny-svit.md), pred približne 300 rokmi uctieval [Shar](../../04-world/lore.md#shar) a útočil na [Hlbinu](../../04-world/hlbina.md).
+  - 055–057: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) sprostredkovala informáciu o Plameni temnoty (údajne stratený arcikňaz [Shar](../../04-world/lore.md#shar)); [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) spomenula [Chrám noci](../../04-world/hlbina/pod-mestom.md#chrám-noci), ktorý podľa nej [Vanrak](../../03-characters/npc/npc-013-vanrak.md) vypálil. [Chrám noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) je v [Podhorí](../../04-world/hlbina/pod-mestom.md#obzory-podhoria).
+  - 060–061: [Lorinth](../../03-characters/npc/npc-030-lorinth.md) potvrdil, že [Rytier noci](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md) je avatar [Shar](../../04-world/lore.md#shar). [Alathene](../../03-characters/npc/npc-012-alathene-mesacny-svit.md) opísala [Podhorie](../../04-world/hlbina/pod-mestom.md#obzory-podhoria): [Vanrakova](../../03-characters/npc/npc-013-vanrak.md) skaza a [Chrám noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) sú na 18. obzore (pôvodný údaj o 15. obzore je chybný).
+  - 085–089: [Alathene](../../03-characters/npc/npc-012-alathene-mesacny-svit.md) cíti rastúcu moc Rytiera temnoty a pripomenula družine prísahu zastaviť avatara. [Vran](../../03-characters/npc/npc-001-vran.md) sa vrátil a povedal, že ho [Shar](../../04-world/lore.md#shar) požiadala očistiť [Chrám noci](../../04-world/hlbina/pod-mestom.md#chrám-noci).
+  - 090–094: Družina s [Vranom](../../03-characters/npc/npc-001-vran.md) zostúpila do [Podhoria](../../04-world/hlbina/pod-mestom.md#obzory-podhoria), v [Chráme noci](../../04-world/hlbina/pod-mestom.md#chrám-noci) porazila kultistov [Shar](../../04-world/lore.md#shar) a stretla veľkňažku [Kerestu](../../03-characters/npc/npc-066-keresta-delvingstone.md) Delvingstone.
+  - 095–098: Družina porazila tieňového draka [Umbraxakara](../../03-characters/npc/npc-067-umbraxakar.md); [Keresta](../../03-characters/npc/npc-066-keresta-delvingstone.md) sa obrátila proti [Shar](../../04-world/lore.md#shar). [Vran](../../03-characters/npc/npc-001-vran.md) zničil onyxový trón a vrátil sa do normálneho stavu. [Portia Dzuth](../../03-characters/npc/npc-068-portia-dzuth.md) bola vyslobodená.
+  - 104: Pri stretnutí s [Halasterom](../../03-characters/npc/npc-069-halaster.md) sa [Vanrakov](../../03-characters/npc/npc-013-vanrak.md) osud nezistil.
 - **Tvrdenia a domnienky:**
-  - 092–093: Gorim sa domnieva, že muž z vízií je Vanrak, a že rukoväť patrí jeho meču Sintilmorn. V víziách padli slová „Čierne džungle“ a „Iskrivec“ (význam neznámy).
-  - 094: Keresta tvrdila, že Vanrak spáchal samovraždu vlastným Slnečným mečom; zajatý kultista Shar tvrdil, že je Vanrak dávno mŕtvy. Obe informácie sú nepotvrdené. Gorim sa domnieva, že Iskrivec je Vanrakov bronzový drak.
-  - 094: Keresta poprela, že avatar Shar už existuje; to je v rozpore s Lorinthovým tvrdením ([Lorinthov tajomný zadávateľ a Agralak](thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)). Rozpor zatiaľ nie je vysvetlený.
-  - 060: Že Vanrak je Rytier noci, je domnienka Alathene a družiny.
-- **Ďalšie kroky:** Preveriť Kerestino postavenie po obrátení proti Shar a ďalšie stopy po Vanrakovi.
+  - 092–093: [Gorim](../../03-characters/party.md#gorim) sa domnieva, že muž z vízií je [Vanrak](../../03-characters/npc/npc-013-vanrak.md), a že rukoväť patrí jeho meču Sintilmorn. V víziách padli slová „Čierne džungle“ a „[Iskrivec](../../03-characters/npc/npc-067-umbraxakar.md)“ (význam neznámy).
+  - 094: [Keresta](../../03-characters/npc/npc-066-keresta-delvingstone.md) tvrdila, že [Vanrak](../../03-characters/npc/npc-013-vanrak.md) spáchal samovraždu vlastným Slnečným mečom; zajatý kultista [Shar](../../04-world/lore.md#shar) tvrdil, že je [Vanrak](../../03-characters/npc/npc-013-vanrak.md) dávno mŕtvy. Obe informácie sú nepotvrdené. [Gorim](../../03-characters/party.md#gorim) sa domnieva, že [Iskrivec](../../03-characters/npc/npc-067-umbraxakar.md) je [Vanrakov](../../03-characters/npc/npc-013-vanrak.md) bronzový drak.
+  - 094: [Keresta](../../03-characters/npc/npc-066-keresta-delvingstone.md) poprela, že avatar [Shar](../../04-world/lore.md#shar) už existuje; to je v rozpore s Lorinthovým tvrdením ([Lorinthov tajomný zadávateľ a Agralak](thread-008-lorinthov-tajomny-zadavatel-a-agralak.md)). Rozpor zatiaľ nie je vysvetlený.
+  - 060: Že [Vanrak](../../03-characters/npc/npc-013-vanrak.md) je [Rytier noci](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md), je domnienka [Alathene](../../03-characters/npc/npc-012-alathene-mesacny-svit.md) a družiny.
+- **Ďalšie kroky:** Preveriť Kerestino postavenie po obrátení proti [Shar](../../04-world/lore.md#shar) a ďalšie stopy po [Vanrakovi](../../03-characters/npc/npc-013-vanrak.md).
 - **Otvorené otázky:**
-  - Aký bol Vanrakov osud a čo sa stalo s jeho nasledovníkmi a chrámom Shar?
-  - Kto je Iskrivec a kde sú Čierne džungle?
+  - Aký bol [Vanrakov](../../03-characters/npc/npc-013-vanrak.md) osud a čo sa stalo s jeho nasledovníkmi a chrámom [Shar](../../04-world/lore.md#shar)?
+  - Kto je [Iskrivec](../../03-characters/npc/npc-067-umbraxakar.md) a kde sú Čierne džungle?
   - Aký bol skutočný cieľ Kerestinho rituálu a prenesenia chrámu do Tieňopádu?
-  - Existuje avatar Shar a kto je Rytier noci?
-  - Aké spomienky sa Vranovi vrátia po oslobodení spod vplyvu Shar?
+  - Existuje avatar [Shar](../../04-world/lore.md#shar) a kto je [Rytier noci](../../06-campaign/threads/thread-014-vanrakov-osud-v-podhori.md)?
+  - Aké spomienky sa [Vranovi](../../03-characters/npc/npc-001-vran.md) vrátia po oslobodení spod vplyvu [Shar](../../04-world/lore.md#shar)?
 - **Súvisiace záznamy:** [Vanrak](../../03-characters/npc/npc-013-vanrak.md); [Keresta Delvingstone](../../03-characters/npc/npc-066-keresta-delvingstone.md); [Umbraxakar](../../03-characters/npc/npc-067-umbraxakar.md); [Portia Dzuth](../../03-characters/npc/npc-068-portia-dzuth.md); [Alathene Mesačný svit](../../03-characters/npc/npc-012-alathene-mesacny-svit.md); [Vran](../../03-characters/npc/npc-001-vran.md); [Lorinth](../../03-characters/npc/npc-030-lorinth.md)
 - **Zdroje:** sedenia 005, 055–057, 060–061, 085–098, 104 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))

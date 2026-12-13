@@ -3,21 +3,21 @@
 - **ID:** thread-018
 - **Stav:** Otvorená
 - **Téma:** Shar, Selune a Podhorie
-- **Posledný známy stav:** Polnočný obrad v Pokladnici hviezd (089): Keptolo a nehmotná postava rozpoznaná ako Kiaransalee napadli Kaltena, ktorý zomrel. Po svetelnom lúči bol Kalten zhojený a pavúčia nákaza zmizla. Gorim sa domnieva, že Keptolo aj Kiaransalee boli zničení; potvrdené to nie je. Kiaransalee sa predtým prejavila v krvavom vtelení, ktoré družina zničila v sedení 042. Či Selune Kaltena prijala za šampióna, nie je potvrdené.
+- **Posledný známy stav:** Polnočný obrad v [Pokladnici hviezd](../../04-world/hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd) (089): [Keptolo](../../03-characters/npc/npc-064-keptolo.md) a nehmotná postava rozpoznaná ako [Kiaransalee](../../03-characters/npc/npc-065-kiaransalee.md) napadli [Kaltena](../../03-characters/party.md#kalten), ktorý zomrel. Po svetelnom lúči bol [Kalten](../../03-characters/party.md#kalten) zhojený a pavúčia nákaza zmizla. [Gorim](../../03-characters/party.md#gorim) sa domnieva, že [Keptolo](../../03-characters/npc/npc-064-keptolo.md) aj [Kiaransalee](../../03-characters/npc/npc-065-kiaransalee.md) boli zničení; potvrdené to nie je. [Kiaransalee](../../03-characters/npc/npc-065-kiaransalee.md) sa predtým prejavila v krvavom vtelení, ktoré družina zničila v sedení 042. Či [Selune](../../04-world/lore.md#selune) [Kaltena](../../03-characters/party.md#kalten) prijala za šampióna, nie je potvrdené.
 - **Priebeh:**
-  - 071–072: Oslobodené božstvo Keptolo dalo Kaltenovi pavúka za sprievodcu; ten sa zavŕtal pod kožu.
-  - 085–086: Parazity sa rozšírili po tele; Naneatha Suaril vysvetlila stav ako dotyk božstva a že si Keptolo robí nárok pre Kaltenov súhlas s pavúkom. Bez zásahu zostávalo 12 až 16 hodín. Kalten sa rozhodol usilovať o Seluninu priazeň.
-  - 088: Elminster, Laeral a Vajra podporili plán a odporučili radu Tashy, ak by zlyhal.
-  - 089: Pri obrade Keptolo zaútočil, Kalten zomrel a po svetelnom lúči ožil; telo bolo zhojené. Kalten uviedol, že ho oslovila Selune a poradila mu odpúšťať a nebojovať proti zlu zlom.
-  - 090–093: Kalten pociťoval úzkosť z tvorov noci. Pri liečení v Podhorí sa na družinu na chvíľu tlačila temnota; jav nebol vysvetlený.
+  - 071–072: Oslobodené božstvo [Keptolo](../../03-characters/npc/npc-064-keptolo.md) dalo [Kaltenovi](../../03-characters/party.md#kalten) pavúka za sprievodcu; ten sa zavŕtal pod kožu.
+  - 085–086: Parazity sa rozšírili po tele; [Naneatha Suaril](../../03-characters/npc/npc-057-naneatha-suaril.md) vysvetlila stav ako dotyk božstva a že si [Keptolo](../../03-characters/npc/npc-064-keptolo.md) robí nárok pre [Kaltenov](../../03-characters/party.md#kalten) súhlas s pavúkom. Bez zásahu zostávalo 12 až 16 hodín. [Kalten](../../03-characters/party.md#kalten) sa rozhodol usilovať o [Seluninu](../../04-world/lore.md#selune) priazeň.
+  - 088: [Elminster](../../03-characters/npc/npc-014-elminster.md), [Laeral](../../03-characters/npc/npc-015-laeral-striebroruka.md) a [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) podporili plán a odporučili radu [Tashy](../../03-characters/npc/npc-025-tasha-iggwylv.md), ak by zlyhal.
+  - 089: Pri obrade [Keptolo](../../03-characters/npc/npc-064-keptolo.md) zaútočil, [Kalten](../../03-characters/party.md#kalten) zomrel a po svetelnom lúči ožil; telo bolo zhojené. [Kalten](../../03-characters/party.md#kalten) uviedol, že ho oslovila [Selune](../../04-world/lore.md#selune) a poradila mu odpúšťať a nebojovať proti zlu zlom.
+  - 090–093: [Kalten](../../03-characters/party.md#kalten) pociťoval úzkosť z tvorov noci. Pri liečení v [Podhorí](../../04-world/hlbina/pod-mestom.md#obzory-podhoria) sa na družinu na chvíľu tlačila temnota; jav nebol vysvetlený.
 - **Tvrdenia a domnienky:**
-  - 086: Keptolov nárok je výklad Naneathy. Gorim navrhol, že Selune môže Kaltenovi prepožičať moc len dočasne; nie je to potvrdený zámer Selune.
-  - 089: Počas rituálu Keptolo tvrdil, že Kalten je jeho a chce ho ako nástroj. Gorim sa domnieva, že Keptolo a Kiaransalee boli zničené.
-  - 093: Jav temnoty pri bráne v Podhorí nie je spojený s Keptolom ani s Kaltenovým stavom.
-- **Ďalšie kroky:** Zistiť, aké trvalé zmeny priniesol rituál a či Selune Kaltena prijala.
+  - 086: [Keptolov](../../03-characters/npc/npc-064-keptolo.md) nárok je výklad [Naneathy](../../03-characters/npc/npc-057-naneatha-suaril.md). [Gorim](../../03-characters/party.md#gorim) navrhol, že [Selune](../../04-world/lore.md#selune) môže [Kaltenovi](../../03-characters/party.md#kalten) prepožičať moc len dočasne; nie je to potvrdený zámer [Selune](../../04-world/lore.md#selune).
+  - 089: Počas rituálu [Keptolo](../../03-characters/npc/npc-064-keptolo.md) tvrdil, že [Kalten](../../03-characters/party.md#kalten) je jeho a chce ho ako nástroj. [Gorim](../../03-characters/party.md#gorim) sa domnieva, že [Keptolo](../../03-characters/npc/npc-064-keptolo.md) a [Kiaransalee](../../03-characters/npc/npc-065-kiaransalee.md) boli zničené.
+  - 093: Jav temnoty pri bráne v [Podhorí](../../04-world/hlbina/pod-mestom.md#obzory-podhoria) nie je spojený s [Keptolom](../../03-characters/npc/npc-064-keptolo.md) ani s Kaltenovým stavom.
+- **Ďalšie kroky:** Zistiť, aké trvalé zmeny priniesol rituál a či [Selune](../../04-world/lore.md#selune) [Kaltena](../../03-characters/party.md#kalten) prijala.
 - **Otvorené otázky:**
-  - Boli Keptolo a Kiaransalee definitívne zničení?
-  - Prijala Selune Kaltena za šampióna a ako sa k tomu postaví Lamius?
-  - Aké trvalé zmeny priniesol Kaltenov návrat?
-- **Súvisiace záznamy:** [Keptolo](../../04-world/lore.md#božstvá-a-mocnosti); [Naneatha Suaril](../../03-characters/npc/npc-057-naneatha-suaril.md); [Alathene Mesačný svit](../../03-characters/npc/npc-012-alathene-mesacny-svit.md); [Pokladnica hviezd](../../04-world/hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd); [Kalten – prehľad družiny](../../03-characters/party.md#kalten)
+  - Boli [Keptolo](../../03-characters/npc/npc-064-keptolo.md) a [Kiaransalee](../../03-characters/npc/npc-065-kiaransalee.md) definitívne zničení?
+  - Prijala [Selune](../../04-world/lore.md#selune) [Kaltena](../../03-characters/party.md#kalten) za šampióna a ako sa k tomu postaví [Lamius](../../04-world/lore.md#ostatné-božské-bytosti)?
+  - Aké trvalé zmeny priniesol [Kaltenov](../../03-characters/party.md#kalten) návrat?
+- **Súvisiace záznamy:** [Keptolo](../../03-characters/npc/npc-064-keptolo.md); [Naneatha Suaril](../../03-characters/npc/npc-057-naneatha-suaril.md); [Alathene Mesačný svit](../../03-characters/npc/npc-012-alathene-mesacny-svit.md); [Pokladnica hviezd](../../04-world/hlbina/miesta.md#vila-mesačný-svit-a-pokladnica-hviezd); [Kalten – prehľad družiny](../../03-characters/party.md#kalten)
 - **Zdroje:** sedenia 071–072, 085–086, 088–093 (názvy a odkazy na zápisy: [SESSIONS.md](../../05-timeline/SESSIONS.md))
