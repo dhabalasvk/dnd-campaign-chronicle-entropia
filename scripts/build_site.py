@@ -726,7 +726,7 @@ h2,h3{clear:both}
  .layout{display:block}
  header.top{gap:.45rem;padding:.5rem .65rem;min-width:0;flex-wrap:wrap}
  #menu{order:0;display:inline-block;flex:0 0 auto;white-space:nowrap;padding:.3rem .5rem;font-size:.9rem}
- header.top .brand{order:1;flex:1 1 0;min-width:0;max-width:none;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.72rem,3.6vw,.95rem);letter-spacing:.015em}
+ header.top .brand{order:1;flex:1 1 0;min-width:0;max-width:none;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.95rem,4.4vw,1.15rem);letter-spacing:.015em}
  header.top .brand small{display:none}
  #theme-toggle{order:2;width:2.15rem;height:2.15rem}
  .search{order:3;flex:1 0 100%;min-width:0;max-width:none;width:100%;margin-left:0}
@@ -735,6 +735,13 @@ h2,h3{clear:both}
  body.menu nav#side{display:block}
  body.menu{overflow:hidden}
  main{padding:1rem 1rem 2.5rem}footer{max-width:84rem;margin:0 auto;padding:1.2rem 1rem 2rem}.field{grid-template-columns:1fr}.fl{margin-bottom:-.1rem}
+}
+@media (max-width:60rem) and (orientation:landscape){
+ header.top{flex-wrap:nowrap}
+ header.top .brand{font-size:clamp(.9rem,2.6vw,1.05rem)}
+ .search{order:2;flex:1 1 8rem;min-width:5rem;max-width:none;width:auto;margin-left:auto}
+ #theme-toggle{order:3}
+ nav#side{top:3.4rem}
 }
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
 """
