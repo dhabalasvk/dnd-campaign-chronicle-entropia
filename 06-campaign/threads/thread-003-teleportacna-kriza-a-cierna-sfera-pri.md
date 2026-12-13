@@ -11,15 +11,15 @@
   - 030–032: Pri ceste k hostincu zaznela v [Háde](../../04-world/lore.md#hádes) silná explózia; družina našla poškodený kočiar a telo [bojovníka prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty).
   - 088–089: [Vran](../../03-characters/npc/npc-001-vran.md) sa vrátil z výpravy za stenu temnoty, kde sa podľa neho stretol s [Mordenkainenom](../../03-characters/npc/npc-071-mordenkainen.md); po rozdelení o ňom nemá správy.
 - **Tvrdenia a domnienky:**
-  - 002–003: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) tvrdí, že [tvory prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty) útočia na každého, kto použije teleportačné kúzlo. Elminsterov údaj o čiernej sfére je jeho sprostredkované pozorovanie.
+  - 002–003: [Vajra](../../03-characters/npc/npc-010-vajra-safahr.md) tvrdí, že [tvory prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty) útočia na každého, kto použije teleportačné kúzlo. [Elminsterov](../../03-characters/npc/npc-014-elminster.md) údaj o čiernej sfére je jeho sprostredkované pozorovanie.
   - 032: [Gorim](../../03-characters/party.md#gorim) s [Kaltenom](../../03-characters/party.md#kalten) usúdili, že explóziu spôsobili démoni otvárajúci portál do tejto sféry a že ich prepadli stvorenia prázdnoty (domnienka družiny).
-  - 039: [Gorim](../../03-characters/party.md#gorim) usúdil, že interiér kočiara vznikol každodenným zoslaním Mordenkainenovej súkromnej svätyne počas roka, čo by vysvetľovalo jeho neúspešný pokus o teleportáciu (jeho záver).
+  - 039: [Gorim](../../03-characters/party.md#gorim) usúdil, že interiér kočiara vznikol každodenným zoslaním [Mordenkainenovej](../../03-characters/npc/npc-071-mordenkainen.md) súkromnej svätyne počas roka, čo by vysvetľovalo jeho neúspešný pokus o teleportáciu (jeho záver).
   - 089: [Vran](../../03-characters/npc/npc-001-vran.md) tvrdí, že [Mordenkainen](../../03-characters/npc/npc-071-mordenkainen.md) pri porušení ochrán [Jantárového chrámu](../../04-world/locations.md#jantárový-chrám) nebol pri orbe, ale hľadal materiály na jeho stabilizáciu, a podozrieva [Patrinu](../../03-characters/npc/npc-050-patrina-velikovna.md) zo zlyhania ochrán. Jeho výklad nie je overený.
   - 105: [Halaster](../../03-characters/npc/npc-069-halaster.md) tvrdí, že [Entropia](../../04-world/lore.md#entropia) sa usiluje dostať k trhline, ktorá má byť bránou z tohto sveta (pozri [Temnota postupujúca z východu](thread-013-temnota-postupujuca-z-vychodu.md)); súvis s teleportačnou krízou nepotvrdil.
 - **Ďalšie kroky:** Preveriť [Vranove](../../03-characters/npc/npc-001-vran.md) tvrdenia o [Mordenkainenovi](../../03-characters/npc/npc-071-mordenkainen.md) a [Jantárovom chráme](../../04-world/locations.md#jantárový-chrám); zistiť, či má kríza súvis s [Entropiou](../../04-world/lore.md#entropia).
 - **Otvorené otázky:**
   - Čo spôsobuje teleportačnú krízu a súvisí s [tvormi prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty)?
-  - Čo je čierna sféra a čo sa stalo s Jantárovým chrámom?
+  - Čo je čierna sféra a čo sa stalo s [Jantárovým chrámom](../../04-world/locations.md#jantárový-chrám)?
   - Prečo sa [Elminster](../../03-characters/npc/npc-014-elminster.md) nedokázal spojiť s [Mordenkainenom](../../03-characters/npc/npc-071-mordenkainen.md)?
   - Súvisí explózia v [Háde](../../04-world/lore.md#hádes) a telo [bojovníka prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty) s teleportačnou krízou?
 - **Súvisiace záznamy:** [Elminster](../../03-characters/npc/npc-014-elminster.md); [Vran](../../03-characters/npc/npc-001-vran.md); [Jantárový chrám](../../04-world/locations.md#jantárový-chrám); [Tvory prázdnoty](../../04-world/factions.md#tvory-a-služobníci-prázdnoty)
