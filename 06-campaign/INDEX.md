@@ -20,9 +20,9 @@ Línií: 20 (aktívnych 3, otvorených 11, uzavretých 6).
 
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
-| [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Entropia, stena temnoty a obrana Hlbiny | Aktívna | 106 | 3.7 KiB | Hlbinu zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala Halasterov plán: falošná trhlina pri … |
-| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 105 | 2.9 KiB | Teleportácia je podľa Elminstera (023) takmer nemožná a na mieste Jantárového chrámu je podľa neho čierna sféra. Príčin… |
-| [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Agralak a Illithidi | Otvorená | 088 | 3.7 KiB | Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pa… |
+| [thread-013](threads/thread-013-temnota-postupujuca-z-vychodu.md) | Entropia, stena temnoty a obrana Hlbiny | Aktívna | 106 | 6.2 KiB | Hlbinu zo všetkých strán vrátane mora obklopuje stena temnoty (106). Rada prijala Halasterov plán: falošná trhlina pri … |
+| [thread-003](threads/thread-003-teleportacna-kriza-a-cierna-sfera-pri.md) | Teleportačná kríza a čierna sféra pri Jantárovom chráme | Otvorená | 105 | 4.7 KiB | Teleportácia je podľa Elminstera (023) takmer nemožná a na mieste Jantárového chrámu je podľa neho čierna sféra. Príčin… |
+| [thread-007](threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md) | Agralak a Illithidi | Otvorená | 088 | 6.7 KiB | Agralak bol porazený v sedení 082 a Elminster oslobodený. Elminster verí, že Agralak nie je definitívne mŕtvy a jeho pa… |
 
 ## Shar, Selune a Podhorie
 
