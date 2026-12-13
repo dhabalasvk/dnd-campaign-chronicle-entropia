@@ -17,7 +17,7 @@
   - 085: Že agenti [Shar](../../04-world/lore.md#shar) sú Shadar-kai alebo [Lorinthovi](../../03-characters/npc/npc-030-lorinth.md) ľudia, nie je potvrdené.
 - **Ďalšie kroky:** [Vran](../../03-characters/npc/npc-001-vran.md) má vyhľadať [Lorintha](../../03-characters/npc/npc-030-lorinth.md) a požiadať o pomoc pri pátraní po [Xanatharovi](../../03-characters/npc/npc-058-xanathar.md).
 - **Otvorené otázky:**
-  - Kto je [Lorinthov zadávateľ](../../06-campaign/threads/thread-008-lorinthov-tajomny-zadavatel-a-agralak.md) a aký je jeho vzťah k [Shar](../../04-world/lore.md#shar)?
+  - Kto je Lorinthov zadávateľ a aký je jeho vzťah k [Shar](../../04-world/lore.md#shar)?
   - Čo plánuje [Temný úsvit](../../04-world/hlbina/skupiny.md#temný-úsvit) a kam sa Shadar-kai stiahli?
   - Je zadávateľ spojený s [Entropiou](../../04-world/lore.md#entropia), alebo s [Halasterom](../../03-characters/npc/npc-069-halaster.md)?
 - **Súvisiace záznamy:** [Lorinth](../../03-characters/npc/npc-030-lorinth.md); [Temný úsvit](../../04-world/hlbina/skupiny.md#temný-úsvit); [Vran](../../03-characters/npc/npc-001-vran.md); [Agralak](../../03-characters/npc/npc-031-agralak.md)
