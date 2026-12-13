@@ -839,6 +839,11 @@ def page_html(site: Site, pg: Page, nav, prev_next):
         pager = '<div class="pager">%s%s</div>' % (a, b)
 
     pager_top = pager.replace('class="pager"', 'class="pager pager-top"')
+    analytics_token = str(cfg.get("cloudflare_web_analytics_token", "")).strip()
+    analytics = ""
+    if analytics_token:
+        beacon_config = json.dumps({"token": analytics_token}, separators=(",", ":"))
+        analytics = '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="%s"></script>' % html.escape(beacon_config, quote=True)
     title = cfg["title"] if pg.kind == "home" else "%s · %s" % (pg.title, cfg["title"])
     built = datetime.datetime.now(datetime.timezone.utc).strftime("%-d. %-m. %Y") if os.name != "nt" else datetime.datetime.now().strftime("%d. %m. %Y")
     return """<!doctype html>
@@ -850,10 +855,10 @@ def page_html(site: Site, pg: Page, nav, prev_next):
 <div class="layout"><nav id="side" aria-label="Navigácia"></nav>
 <main><article>%(crumbs)s%(pager_top)s%(body)s%(pager)s</article></main></div>
 <footer>%(footer)s · Aktualizované %(built)s</footer>
-<script src="%(root)sassets/nav.js"></script><script src="%(root)sassets/site.js"></script>
+<script src="%(root)sassets/nav.js"></script><script src="%(root)sassets/site.js"></script>%(analytics)s
 </body></html>
 """ % {"lang": cfg["language"], "title": html.escape(title), "root": rootp, "out": pg.out, "site": html.escape(cfg["title"]),
-       "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "pager_top": pager_top, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built}
+       "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "pager_top": pager_top, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built, "analytics": analytics}
 
 
 def _norm_text(h: str) -> str:
