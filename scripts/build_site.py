@@ -858,7 +858,7 @@ def page_html(site: Site, pg: Page, nav, prev_next):
 <script src="%(root)sassets/nav.js"></script><script src="%(root)sassets/site.js"></script>%(analytics)s
 </body></html>
 """ % {"lang": cfg["language"], "title": html.escape(title), "root": rootp, "out": pg.out, "site": html.escape(cfg["title"]),
-       "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "pager_top": pager_top, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built}
+       "sub": html.escape(cfg["subtitle"]), "robots": '<meta name="robots" content="noindex,nofollow">' if cfg.get("noindex") else "", "crumbs": crumbs, "pager_top": pager_top, "body": body, "pager": pager, "footer": html.escape(cfg["footer"]), "built": built, "analytics": analytics}
 
 
 def _norm_text(h: str) -> str:
