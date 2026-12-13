@@ -728,8 +728,8 @@ h2,h3{clear:both}
  #menu{order:0;display:inline-block;flex:0 0 auto;white-space:nowrap;padding:.3rem .5rem;font-size:.9rem}
  header.top .brand{order:1;flex:1 1 10rem;min-width:10rem;max-width:none;overflow:hidden;text-overflow:ellipsis;font-size:clamp(.95rem,4.4vw,1.15rem);letter-spacing:.015em}
  header.top .brand small{display:none}
- #theme-toggle{order:2;width:2.15rem;height:2.15rem}
- .search{order:3;flex:1 1 12rem;min-width:12rem;max-width:none;width:auto;margin-left:0}
+ .search{order:2;flex:1 1 12rem;min-width:12rem;max-width:none;width:auto;margin-left:0}
+ #theme-toggle{order:3;width:2.15rem;height:2.15rem}
  .search input{min-width:0;width:100%;padding:.5rem .65rem;font-size:.9rem}
  nav#side{display:none;position:fixed;top:3.4rem;left:0;right:0;bottom:0;z-index:19;width:auto;height:auto;overflow-y:auto;overscroll-behavior:contain;padding:1rem .8rem 2rem;background:var(--card);border-top:1px solid var(--line);border-right:0;box-shadow:0 10px 24px rgba(0,0,0,.2)}
  body.menu nav#side{display:block}
