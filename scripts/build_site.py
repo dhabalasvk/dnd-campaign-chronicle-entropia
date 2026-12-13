@@ -741,6 +741,7 @@ h2,h3{clear:both}
  header.top .brand{font-size:clamp(.95rem,4.4vw,1.15rem)}
  #theme-toggle{order:2}
  .search{order:3;flex:1 0 100%;min-width:0;width:100%;margin-left:0}
+ nav#side{top:6.4rem}
 }
 @media print{header.top,nav#side,.pager,.anchor{display:none}.layout{display:block}main{padding:0}}
 """
