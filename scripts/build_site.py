@@ -917,6 +917,33 @@ def find_fields_blocks(page_html: str, snippet: str):
     return out
 
 
+def webp_dimensions(path: Path):
+    """Read intrinsic dimensions from a WebP header without external dependencies."""
+    try:
+        with path.open("rb") as image:
+            header = image.read(30)
+    except OSError:
+        return None
+    if len(header) < 30 or header[:4] != b"RIFF" or header[8:12] != b"WEBP":
+        return None
+
+    chunk = header[12:16]
+    if chunk == b"VP8X":
+        width = 1 + int.from_bytes(header[24:27], "little")
+        height = 1 + int.from_bytes(header[27:30], "little")
+    elif chunk == b"VP8L" and header[20] == 0x2F:
+        b1, b2, b3, b4 = header[21:25]
+        width = 1 + b1 + ((b2 & 0x3F) << 8)
+        height = 1 + (b2 >> 6) + (b3 << 2) + ((b4 & 0x0F) << 10)
+    elif chunk == b"VP8 " and header[23:26] == bytes((0x9D, 0x01, 0x2A)):
+        width = int.from_bytes(header[26:28], "little") & 0x3FFF
+        height = int.from_bytes(header[28:30], "little") & 0x3FFF
+    else:
+        return None
+
+    return (width, height) if width > 0 and height > 0 else None
+
+
 def apply_images(site: Site, out_dir: Path):
     """Insert images configured in site/images.json (kept outside the chronicle files, so they are never a source for AI)."""
     p = ROOT / "site" / "images.json"
@@ -984,8 +1011,14 @@ def apply_images(site: Site, out_dir: Path):
                     site.warnings.append("site/images.json: unknown image id '%s' in group '%s'" % (iid, group))
                     valid_group = False
                     break
-                if not (folder / info["file"]).exists():
+                image_path = folder / info["file"]
+                if not image_path.exists():
                     site.warnings.append("site/images.json: file %s/%s does not exist (image '%s')" % (folder.name, info["file"], iid))
+                    valid_group = False
+                    break
+                dimensions = webp_dimensions(image_path)
+                if not dimensions:
+                    site.warnings.append("site/images.json: cannot read WebP dimensions for image '%s' (%s)" % (iid, info["file"]))
                     valid_group = False
                     break
 
@@ -1003,6 +1036,8 @@ def apply_images(site: Site, out_dir: Path):
                     caption_align = "center"
                 group_images.append({
                     "file": info["file"],
+                    "width": dimensions[0],
+                    "height": dimensions[1],
                     "alt": alt,
                     "caption": cap,
                     "caption_align": caption_align,
@@ -1043,8 +1078,8 @@ def apply_images(site: Site, out_dir: Path):
                     if item["align"] in ("left", "center", "right"):
                         cls.append("fig-" + item["align"])
                     caption = item["caption"]
-                    fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
-                        " ".join(cls), rel, rel, item["alt"],
+                    fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></a>%s</figure>' % (
+                        " ".join(cls), rel, rel, item["alt"], item["width"], item["height"],
                         '<figcaption style="text-align:%s">%s</figcaption>' % (item["caption_align"], html.escape(caption)) if caption else "")
                     figures.append(fig)
                 gallery = '<div class="fig-gallery" data-image-group="%s">%s</div>' % (
@@ -1060,8 +1095,13 @@ def apply_images(site: Site, out_dir: Path):
         if not info or not info.get("file"):
             site.warnings.append("site/images.json: unknown image id '%s' in 'places'" % iid)
             continue
-        if not (folder / info["file"]).exists():
+        image_path = folder / info["file"]
+        if not image_path.exists():
             site.warnings.append("site/images.json: file %s/%s does not exist (image '%s')" % (folder.name, info["file"], iid))
+            continue
+        dimensions = webp_dimensions(image_path)
+        if not dimensions:
+            site.warnings.append("site/images.json: cannot read WebP dimensions for image '%s' (%s)" % (iid, info["file"]))
             continue
         pats = pl.get("page")
         pats = [pats] if isinstance(pats, str) else list(pats or [])
@@ -1087,8 +1127,8 @@ def apply_images(site: Site, out_dir: Path):
                 cls.append("fig-portrait")
             if align in ("left", "center", "right") and not where.startswith("left-of-fields:"):
                 cls.append("fig-" + align)
-            fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>%s</figure>' % (
-                " ".join(cls), rel, rel, alt,
+            fig = '<figure class="%s"><a href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></a>%s</figure>' % (
+                " ".join(cls), rel, rel, alt, dimensions[0], dimensions[1],
                 '<figcaption style="text-align:%s">%s</figcaption>' % (caption_align, html.escape(cap)) if cap else "")
             if where.startswith("left-of-fields:"):
                 snippet = where[len("left-of-fields:"):].strip()
