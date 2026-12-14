@@ -68,22 +68,6 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)</sub>
 
-### Deformovaní humanoidi v kanáloch
-
-- **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Družina v podzemí narazila na zmutovaných humanoidov, ktorí vyzerali, akoby ich niekto skrížil s rybami a ďalšími morskými živočíchmi. Dvaja sa pohybovali v blízkosti kultu krakena; družina sa im vyhla ilúziou a bez boja ustúpila. Neskôr bojovala so štyrmi chuulmi.
-- **Sedenia:** 016
-
-  <sub>Zdroj: [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
-
-### Chápadlovitá aberácia
-
-- **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Tvor sa vynoril z Beatryinho tela. Zápis ho opisuje ako chápadlovitú aberáciu bez presnejšieho určenia.
-- **Sedenia:** 080
-
-  <sub>Zdroj: [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)</sub>
-
 ### Medzihviezdna aberácia
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
@@ -137,7 +121,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Dretchovia
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Démonickí strážcovia cely a ďalší dretchovia napadli družinu počas odpočinku. V sedeniach 021–022 sa zapojili aj do väčšieho boja v Háde.
+- **Popis:** Družina ich stretla vo väčších skupinách ako strážcov cely a mučiarne v Háde. Boli početní, no po prekvapivom útoku ich družina rýchlo premohla; zápisy neuvádzajú ďalšie osobitné schopnosti.
 - **Sedenia:** 020, 021, 022
 
   <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md); [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)</sub>
@@ -145,7 +129,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Nycalothovia
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Družina bojovala s dvoma nycalothmi počas záchrannej výpravy v Háde.
+- **Popis:** Družina bojovala s dvoma nycalothmi v mučiarni v Háde. Boli to húževnatí protivníci s tvrdými údermi; Tristan ich vďaka bojovému amoku a Kavanovej kopiji dokázal udržať na uzde.
 - **Sedenia:** 021
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
@@ -153,7 +137,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Tieňoví démoni
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Počas boja v Háde sa objavili traja tieňoví démoni.
+- **Popis:** Traja tieňoví démoni sa zúčastnili boja v mučiarni v Háde. Vznášali sa ako tiene a ich útoky sa družine darilo odvracať; zápis nepotvrdzuje, že by niekoho zasiahli.
 - **Sedenia:** 021
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
@@ -161,7 +145,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Yagnoloth
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Jeden yagnoloth sa zapojil do boja v Háde.
+- **Popis:** Yagnoloth používal elektrizujúce útoky, ktoré boli pre Kaltena aj Gorima nebezpečné. Jeho blesk zasiahol oboch a spôsobil im vážne zranenia; Kalten ho napokon zabil.
 - **Sedenia:** 021
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
@@ -169,7 +153,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Oinoloth
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Jeden oinoloth sa zapojil do boja v Háde.
+- **Popis:** Oinoloth počas boja v Háde vytvoril medzi Gorimom a zvyškom družiny ohnivú stenu. Predtým, než ho Tristan porazil, sa ukázal ako nebezpečný protivník schopný oddeliť družinu od seba.
 - **Sedenia:** 021
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
@@ -217,7 +201,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Erinyea
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Erinye sa zapojila do útoku na družinu pri pekelnom kočiari.
+- **Popis:** Erinyea sa vznášala vo vzduchu a ostreľovala družinu z výšky približne dvadsiatich stôp. Tristan ju zasiahol spektrálnou spŕškou, ktorá ju oslepila a odoslala do inej sféry.
 - **Sedenia:** 038
 
   <sub>Zdroj: [Sedenie 038 – Z lovcov sa stávajú lovení](../02-corrected-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)</sub>
@@ -225,7 +209,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Padlý anjel
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Padlý anjel strážil pekelný kočiar. Zápis neuvádza jeho meno ani bližšiu identifikáciu.
+- **Popis:** Padlý anjel strážil pekelný kočiar a vedel lietať. Tristana sa mu podarilo zraziť k zemi, no Gorima paralyzoval a následne naňho zaútočil veľkou kosou.
 - **Sedenia:** 038
 
   <sub>Zdroj: [Sedenie 038 – Z lovcov sa stávajú lovení](../02-corrected-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)</sub>
@@ -233,7 +217,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Impovia
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Impovia sa zapojili do boja počas krádeže pekelného kočiara.
+- **Popis:** V kočiari sa nachádzalo vyše tucta impov, ktorí sa podieľali na vyhrabávaní a obsluhe pekelného voza. V boji útočili škorpióními chvostmi s jedom a boli imúnni voči ohňu.
 - **Sedenia:** 039
 
   <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
@@ -241,7 +225,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Nergaliid
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Nergaliid sa objavil medzi protivníkmi pri krádeži pekelného kočiara.
+- **Popis:** Veľký žabovitý démon sa nachádzal v sieni vnútri pekelného kočiara. Dokázal sa mocným skokom premiestniť medzi protivníkov a bol imúnny voči ohňu; Gorimove Spaľujúce lúče naňho preto neúčinkovali. Kalten ho napokon zabil jediným mocným sekom.
 - **Sedenia:** 039
 
   <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
@@ -249,7 +233,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Zelení abišaji
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Družina bojovala s dvoma zelenými abišajmi.
+- **Popis:** Dva zelené abišaje sa zapojili do boja vnútri pekelného kočiara. Ovládali nebezpečnú mágiu vrátane kúziel útočiacich na myseľ; jeden z nich sa pokúsil zoslať kúzlo šiestej úrovne. Bojovali z horúceho oparu nad magickým symbolom, ktorý zraňoval aj družinu.
 - **Sedenia:** 039
 
   <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
@@ -281,7 +265,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Ostnatý diabol
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Ostnatý diabol sa objavil medzi protivníkmi v boji proti Asmodeovmu kultu.
+- **Popis:** Nízko postavený diabol vyšiel z jedného z ohnivých portálov v Cassalanterovej krypte. Kalten ho bez problémov zabil jediným úderom Asperia.
 - **Sedenia:** 055
 
   <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)</sub>
@@ -289,7 +273,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Meregon
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Jeden Meregon sa objavil medzi protivníkmi v boji proti Asmodeovmu kultu.
+- **Popis:** Meregon vyšiel z ohnivého portálu v Cassalanterovej krypte. Hoci patril k nižšej kaste, bol silnejší než predchádzajúci diabol; Kalten ho zničil dvoma mocnými sekmi Asperia.
 - **Sedenia:** 055
 
   <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)</sub>
@@ -317,7 +301,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Slaadi
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Družina bojovala s modrým a zeleným slaadom.
+- **Popis:** Družina bojovala s modrým a zeleným slaadom, ktorí prenasledovali Lorintha a jeho druhov. Obaja útočili zblízka; modrý slaad Gorima pohrýzol. Slúžili prastarému Illithidovi Agralakovi, ako uviedol Lorinth.
 - **Sedenia:** 018
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)</sub>
@@ -325,7 +309,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Dvojhlavý krokodíl
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Obrovský dvojhlavý krokodíl sa objavil v kanáli.
+- **Popis:** Obrovský dvojhlavý krokodíl sa ukrýval v kanáli a nečakane zaútočil na Tristana. Zovrel ho do čeľustí a držal ho, kým ho Kalten nezabil dvoma mocnými údermi obojručného meča.
 - **Sedenia:** 018
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)</sub>
@@ -333,7 +317,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Trollovia
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Menší trollovia zaútočili spolu s ľudožravými barbarmi na zimnú osadu. Ich telá sa po zraneniach dokázali znovu obnovovať, preto Gorim využil ich citlivosť na oheň a Tristan bojoval horiacou kopijou. Trollovia a ich spojenci požierali ľudské obete.
+- **Popis:** Menší trollovia zaútočili spolu s ľudožravými barbarmi na zimnú osadu. Gorim si spomenul na ich citlivosť na oheň a Tristan bojoval horiacou kopijou. Trollovia a ich spojenci požierali ľudské obete.
 - **Sedenia:** 029
 
   <sub>Zdroj: [Sedenie 029 – Prepadnutie v zimnej osade](../02-corrected-sessions/029-30.09.2021-Prepadnutie_v_zimnej_osade.md)</sub>
@@ -421,7 +405,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Medveďodlak
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Medveďodlak bol jedným zo šiestich Šedých plášťov, s ktorými sa družina stretla v Hlbine.
+- **Popis:** Jeden zo Šedých plášťov sa počas boja premenil na veľkého medveďa. V medvedej podobe útočil pazúrmi a papuľou; jeho uhryznutie dokázalo Tristana kriticky zraniť. Bol pomalší a nemotorný, ale mal značnú výdrž.
 - **Sedenia:** 048
 
   <sub>Zdroj: [Sedenie 048 – Vrelé uvítanie v Hlbine](../02-corrected-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)</sub>
@@ -437,7 +421,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Žraloky
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Žraloky napadli družinu v podmorských tuneloch.
+- **Popis:** Žraloky sa pridali k boju po tom, čo ich privolal obrovský Sahuagin. Útočili hryzením a zameriavali sa na zranenú korisť; pach krvi ich dokázal priviesť do takého šialenstva, že jeden žralok roztrhal vlastného doráňaného druha.
 - **Sedenia:** 066
 
   <sub>Zdroj: [Sedenie 066 – V podmorských tuneloch Sahuaginov](../02-corrected-sessions/066-05.01.2023-V_podmorskych_tuneloch_Sahuaginov.md)</sub>
@@ -445,15 +429,24 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Obrovské kraby
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Dva obrovské kraby sa stretli s družinou po vynorení z podmorských tunelov.
+- **Popis:** Dva obrovské kraby sa ukrývali na stenách podmorského tunela a prepadli družinu z bezprostrednej blízkosti. Útočili mohutnými klepetami, ktorými dokázali korisť zovrieť a pomliaždiť; ich telá boli také veľké, že ich Tristan nedokázal zraziť štítom k zemi.
 - **Sedenia:** 066
 
   <sub>Zdroj: [Sedenie 066 – V podmorských tuneloch Sahuaginov](../02-corrected-sessions/066-05.01.2023-V_podmorskych_tuneloch_Sahuaginov.md)</sub>
 
+### Pláštnici
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **Popis:** Štyri okrídlené tvory vyleteli z trhliny pri oltári v Chráme noci. Útočili chvostmi a pokúšali sa obete omotať; družine sa podarilo zabrániť tomu, aby niekoho zachytili.
+- **Sedenia:** 097
+
+  <sub>Zdroj: [Sedenie 097 – Portia Dzuth a prázdne komnaty](../02-corrected-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)</sub>
+
+
 ### Čierny klepetnatec
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Mohutný panciernatý tvor s mätúcim pohľadom. Zápis ho takto pomenúva, no neuvádza presnejšie zaradenie.
+- **Popis:** Mohutný zelenošedý, takmer čierny tvor s tvrdým pancierom, ktorý vypĺňal celú chodbu. Jeho pohľad vyvolával krátkodobé pomätenie mysle; preto sa mu Tristan vyhýbal pohľadom. Útočil hryzadlami a drápmi a jeho pancier odolával úderom. V okolí sa zdržiaval celý klan, ktorý sa vedel prebúravať cez steny a chrániť spoločné hniezdisko.
 - **Sedenia:** 068
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)</sub>
@@ -469,7 +462,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Scumi
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Splodenci Aboletha. Gorim uviedol, že komunikujú telepaticky a vidia v tme. V boji dokázali protivníkov zovrieť chápadlami a útočiť aj psychicky; družina s nimi bojovala v sedení 070.
+- **Popis:** Splodenci Aboletha, ktorí šíria jeho moc v jeho doméne. Ovládajú telepatiu, vidia v temnote a odolávajú psychickým zraneniam. Útočia zbraňami, psychickými zášľahmi a chápadlami namiesto nôh, ktorými dokážu obeť znehybniť a ťahať k studni. Každých desať minút sa potrebujú namočiť, inak schradnú; Aboleth ich plne ovláda a dva druhy si navzájom posilňujú útoky.
 - **Sedenia:** 070
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
@@ -535,7 +528,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Hnilobné larvy
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Larvy sa vyvalili z tiel mŕtvych gardistov a napadli družinu. V zápise sú opísané ako roj drobných tvorov; ich presný druh ani ďalšie schopnosti neboli určené.
+- **Popis:** Z tiel mŕtvych protivníkov, ktoré družina vytiahla z vody, sa vyvalili klbká zubatých červov a okamžite zaútočili. Ich panciere družinu ochránili a Gorim ich väčšinu zabil jedným úderom; presný druh lariev nebol určený.
 - **Sedenia:** 067
 
   <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
@@ -563,7 +556,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Prízraky
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Prízraky napadli družinu počas konfrontácie s Laeral a ďalších šesť sa objavilo pri pátraní po Chráme noci. Zápisy ich bližšie neurčujú; neuvádzam konkrétny nemŕtvy podtyp.
+- **Popis:** Šesť prízrakov vystúpilo zo závoja pri vstupe do Chrámu noci a prepadlo družinu zozadu. Ich útoky spôsobovali silné nekrotické zranenia; boli odolné voči hromovému poškodeniu. Družina ich zničila v boji pri bráne.
 - **Sedenia:** 084, 093
 
   <sub>Zdroj: [Sedenie 084 – Konfrontácia s Laeral](../02-corrected-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md); [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
@@ -579,7 +572,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Upíri a upíri premenenci
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** V sedení 092 družina bojovala s dvoma upírmi premenencami; v sedení 095 sa stretla s deviatimi nižšími upírmi v Kerestinej skupine.
+- **Popis:** V sedení 092 družina bojovala s dvoma upírmi premenencami; v sedení 095 sa stretla s deviatimi nižšími upírmi v Kerestinej skupine. Nižší upíri útočili pazúrmi, ktorými dokázali obeť znehybniť, a následne ju hrýzli veľkými tesákmi. Ich sila slabla v blízkosti Kaltenovej božskej moci.
 - **Sedenia:** 092, 095
 
   <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 095 – Prevracanie kabátov](../02-corrected-sessions/095-23.12.2023-Prevracanie_kabatov.md)</sub>
@@ -587,7 +580,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Yeti premenený na upíra
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Yeti premenený na upíra sa objavil medzi protivníkmi v sedení 095.
+- **Popis:** Upíri premenený Yeti bol najnebezpečnejším členom Kerestinej skupiny. Vychrlil ľadový dych na družinu a pokúsil sa Tristana zmraziť pohľadom; ten cítil tuhnutie končatín, ale odolal. Družina ho vyradila ako prvého.
 - **Sedenia:** 095
 
   <sub>Zdroj: [Sedenie 095 – Prevracanie kabátov](../02-corrected-sessions/095-23.12.2023-Prevracanie_kabatov.md)</sub>
@@ -595,7 +588,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Tiene
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** V boji s Umbraxakarom sa objavilo pätnásť tieňov, z ktorých šesť bolo vyzbrojených tieňovými čepeľami.
+- **Popis:** V boji s Umbraxakarom sa objavilo pätnásť tieňov, z ktorých šesť bolo vyzbrojených tieňovými čepeľami. Dokázali splynúť s temnotou a nečakane zaútočiť; ich zásahy spôsobovali nekrotické zranenia a vysávali silu obetí. Niektoré sa pokúšali obete objať a ochromiť ich strachom.
 - **Sedenia:** 096
 
   <sub>Zdroj: [Sedenie 096 – Plány Shar sú v troskách](../02-corrected-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)</sub>
@@ -603,7 +596,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Hmotné tiene
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Družina bojovala s tromi hmotnými tieňmi vyzbrojenými dýkami.
+- **Popis:** Družina bojovala s tromi hmotnými tieňmi vyzbrojenými dýkami. Ich zásahy spôsobovali okrem bodných zranení aj nekrózu a vysávali silu obetí.
 - **Sedenia:** 097
 
   <sub>Zdroj: [Sedenie 097 – Portia Dzuth a prázdne komnaty](../02-corrected-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)</sub>
