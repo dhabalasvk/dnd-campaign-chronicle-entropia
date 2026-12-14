@@ -185,7 +185,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 041 – Ako sa Ssazaram prepočítal](../02-corrected-sessions/041-10.02.2022-Ako_sa_Ssazaram_prepocital.md)</sub>
 
 ### Sedenie 042 – Súboj s avatarom Kiaransalee
-- Krvavé vtelenie Kiaransalee.
+- Krvavé vtelenie [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md).
 - [Nemŕtvi služobníci Krásavca Toka vrátane zombie](../04-world/lore.md#nemŕtvi-služobníci-a-zombie).
 - Do boja sa zapojila aj Aslaug na strane družiny.
 
