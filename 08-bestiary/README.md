@@ -311,6 +311,14 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá](../02-corrected-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)</sub>
 
+### Sedenie 080 – Posledný rozhovor s Beatry
+- Chápadlovitá aberácia, ktorá sa vynorila z Beatryinho tela.
+- Štyria Agralakom ovládnutí strážcovia s červenými očami a sčernetými rukami.
+- Ďalší ovládnutí vojaci Agralaka, ktorým čelili eladrini v chodbách hradu.
+- Medzihviezdna aberácia – nahý obrovský tvor s priesvitnými tkanivami, ktorý odrážal psychické zranenia a útočil na družinu.
+
+  <sub>Zdroj: [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)</sub>
+
 ### Sedenie 081 – Cesta na vrchol Agralakovej veže
 - Škreklúni a larva mág.
 - Neznáma rastlinná obluda.
@@ -326,7 +334,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
  
 ### Sedenie 084 – Konfrontácia s Laeral
 - Laeral Striebroruká, ovládaná temnotou, ktorá zaútočila na družinu.
-- Prízraky (wraiths) spojené s temnotou, ktoré napadli družinu v sále.
+- Prízraky spojené s temnotou, ktoré napadli družinu v sále.
 - Ďalší besovia/prízračné bytosti, ktoré sa objavili počas konfliktu; zápis ich bližšie neidentifikuje.
 
   <sub>Zdroj: [Sedenie 084 – Konfrontácia s Laeral](../02-corrected-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)</sub>
