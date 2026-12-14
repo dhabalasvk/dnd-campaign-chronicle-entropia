@@ -42,6 +42,12 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)</sub>
 
+### Sedenie 009 – Tajuplné tajomstvá
+- Päť Neviditeľných stopárov.
+- Démon, ktorý sa uvoľnil z tela gnóma Kasvina Čiernorukého.
+
+  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
+
 ### Sedenie 012 – Prepadnutie v Kradmej uličke
 - Skupina nájomných útočníkov: bojovníčka s rapírom, dvaja mágovia, tulák s otrávenými zbraňami, bojovník s glaivou a klerik.
 - Časť útočníkov bola porazená alebo zajatá, niektorým sa podarilo uniknúť.
@@ -77,12 +83,6 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)</sub>
  
-### Sedenie 009 – Tajuplné tajomstvá
-- Päť Neviditeľných stopárov.
-- Démon, ktorý sa uvoľnil z tela gnóma Kasvina Čiernorukého.
-
-  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
-
 ### Sedenie 018 – Konečne na povrchu a zatknutí
 - Modrý a zelený slaad.
 - Obrovský dvojhlavý krokodíl z kanála.
@@ -188,6 +188,11 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)</sub>
 
+### Sedenie 047 – Entropia a Asperius sa predstavujú
+- Goristro – mocný démon, ktorý v noci napadol družinu v Iggwilvinej pevnosti.
+
+  <sub>Zdroj: [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
+
 ### Sedenie 048 – Vrelé uvítanie v Hlbine
 - Medveďodlak.
 
@@ -207,11 +212,6 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../02-corrected-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)</sub>
  
-### Sedenie 047 – Entropia a Asperius sa predstavujú
-- Goristro – mocný démon, ktorý v noci napadol družinu v Iggwilvinej pevnosti.
-
-  <sub>Zdroj: [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
-
 ### Sedenie 053 – Boj o Vilu Cassalanter
 - Victoro a Amalia Cassalanterovci.
 - Ozbrojenci rodu Cassalanterovcov: elfskí strelci, obrnenec s obojručným mečom a ďalší strážcovia.
@@ -386,6 +386,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Mechanoidi a mechanické behiry.
 
   <sub>Zdroj: [Sedenie 102 – Bezpečnostné protokoly spustené](../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)</sub>
+
 
 ### Sedenie 104 – Pád Pána Jaskyne
 - Halaster Čiernoplášť – konkrétne telo/klon velemága, s ktorým družina bojovala a ktoré porazila.
