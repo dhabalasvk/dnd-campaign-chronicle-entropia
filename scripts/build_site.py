@@ -35,7 +35,7 @@ DEFAULTS = {
     "title": "Kronika Entropia",
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
-    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media", "08-bestiary"],
+    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media", "08-combat-chronology"],
     "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
     "strip_sections": {"03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
@@ -490,8 +490,8 @@ def classify(pg: Page):
         pg.kind, pg.section = "thread", "Dejové línie"
     elif s.startswith("06-campaign/"):
         pg.kind, pg.section = "other", "Dejové línie"
-    elif s.startswith("08-bestiary/"):
-        pg.kind, pg.section = "other", "Beštiár"
+    elif s.startswith("08-combat-chronology/"):
+        pg.kind, pg.section = "other", "Chronológia súbojov"
     else:
         pg.kind, pg.section = "home", "Domov"
 
@@ -592,7 +592,8 @@ def nav_tree(site: Site):
                 for k in ["04-world/hlbina/sprava.md", "04-world/hlbina/skupiny.md",
                           "04-world/hlbina/miesta.md", "04-world/hlbina/pod-mestom.md"] if k in P]
         world.append({"t": hub.title, "u": hub.out, "c": kids})
-    world.extend([{"t": P[k].title, "u": P[k].out}
+    world.extend([{"t": P[k].title, "u": P[k].out,
+                   **({"c": [{"t": "Beštiár", "u": P[k].out + "#beštiár"}]} if k == "04-world/lore.md" else {})}
                   for k in ["04-world/locations.md", "04-world/factions.md", "04-world/items.md", "04-world/lore.md"] if k in P])
     if world:
         nav.append({"t": "Svet", "u": "04-world/index.html", "c": world})
@@ -626,9 +627,9 @@ def nav_tree(site: Site):
                     pg = P.get(target)
                     groups[-1]["c"].append({"t": row.group(1), "u": pg.out if pg else target[:-3] + ".html"})
         nav.append({"t": "Dejové línie", "u": camp.out, "c": groups})
-    bestiary = P.get("08-bestiary/README.md")
-    if bestiary:
-        nav.append({"t": "Beštiár", "u": bestiary.out})
+    chronology = P.get("08-combat-chronology/README.md")
+    if chronology:
+        nav.append({"t": "Chronológia súbojov", "u": chronology.out})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
