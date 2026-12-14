@@ -148,11 +148,17 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
 ### Tvory podzemia Hlbinskej hory
 
-Pozri [Beštiár](lore.md#beštiár), kde sú opísané príšery z podzemia, s ktorými družina bojovala. Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Aboleth a ďalší obyvatelia podzemia](lore.md#aboleth-a-ďalší-obyvatelia-podzemia).
+- **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch podzemia.
+- **Popis:** Príšery z podzemia, s ktorými družina bojovala, sú opísané v [Beštiári](lore.md#beštiár). Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Aboleth a ďalší obyvatelia podzemia](lore.md#aboleth-a-ďalší-obyvatelia-podzemia).
+
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 074 – Dohoda s Dragomirom](../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
 
 ### Tvory z prázdnoty a splodenci hviezd
 
-Pozri [Beštiár](lore.md#beštiár), kde sú zaznamenané príšery z prázdnoty a splodenci hviezd, s ktorými družina bojovala. Tvor z cely v Háde, ktorého družina pozorovala, ale neporazila, je opísaný v [Mäsovitá bytosť z cely v Háde](lore.md#mäsovitá-bytosť-z-cely-v-háde).
+- **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch z prázdnoty.
+- **Popis:** Príšery z prázdnoty a splodenci hviezd, s ktorými družina bojovala, sú opísaní v [Beštiári](lore.md#beštiár). Tvor z cely v Háde, ktorého družina pozorovala, ale neporazila, je opísaný v [Mäsovitá bytosť z cely v Háde](lore.md#mäsovitá-bytosť-z-cely-v-háde).
+
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md); [Sedenie 081 – Cesta na vrchol Agralakovej veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
 
 ## Beštiár
 
