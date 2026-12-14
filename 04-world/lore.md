@@ -133,17 +133,26 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
 ### Aboleth a ďalší obyvatelia podzemia
 
-- **Stav:** Tvrdenia a pozorovania; tieto tvory nie sú zaradené do Beštiára, pretože zápisy neuvádzajú, že by s nimi družina bojovala.
+- **Stav:** Tvrdenie; poznatky o týchto tvoroch pochádzajú z Gorimovho a Kansaldiho opisu. Zápisy neuvádzajú, že by s nimi družina bojovala.
 - **Popis:** Gorim opísal Aboletha ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj Hulklingov (potomkov Aboletha). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji.
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
 
 ### Mäsovitá bytosť z cely v Háde
 
-- **Stav:** Pozorovaná; družina s ňou nebojovala.
+- **Stav:** Potvrdené; družina ju pozorovala, ale nebojovala s ňou.
 - **Popis:** Gorim ju najprv pozoroval cez magický senzor ako mäsovitú hrudu s množstvom očí (023). Po otvorení cely sa za družinou valila chodbami; Gorim jej cestu zablokoval Silovou stenou a tvor zmizol v tme. Podľa zápisu sa napokon stretol s odporom démonov na prízemí a jeho „armáda“ podobných slizov tam zahynula (025). Družina ho neporazila, preto nie je zaradený do Beštiára.
 
   <sub>Zdroj: [Sedenie 023 – Najzapascovanejšia chodba v tejto sfere existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
+
+
+### Tvory podzemia Hlbinskej hory
+
+Pozri [Beštiár](lore.md#beštiár), kde sú opísané príšery z podzemia, s ktorými družina bojovala. Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Aboleth a ďalší obyvatelia podzemia](lore.md#aboleth-a-ďalší-obyvatelia-podzemia).
+
+### Tvory z prázdnoty a splodenci hviezd
+
+Pozri [Beštiár](lore.md#beštiár), kde sú zaznamenané príšery z prázdnoty a splodenci hviezd, s ktorými družina bojovala. Tvor z cely v Háde, ktorého družina pozorovala, ale neporazila, je opísaný v [Mäsovitá bytosť z cely v Háde](lore.md#mäsovitá-bytosť-z-cely-v-háde).
 
 ## Beštiár
 
