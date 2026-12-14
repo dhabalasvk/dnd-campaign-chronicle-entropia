@@ -143,7 +143,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 031 – Konečne v taverne (s lichom miesto démona)
 - [Narzugon](../04-world/lore.md#narzugon) na nočnej more.
-- [Reťazoví diabli](../04-world/lore.md#reťazoví-diabli) a traja démonickí loveckí psi.
+- [Reťazoví diabli](../04-world/lore.md#reťazoví-diabli) a traja [démonickí loveckí psi](../04-world/lore.md#démonickí-psi).
 
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
  
@@ -186,7 +186,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 042 – Súboj s avatarom Kiaransalee
 - Krvavé vtelenie [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md).
-- [Nemŕtvi služobníci Krásavca Toka vrátane zombie](../04-world/lore.md#nemŕtvi-služobníci-a-zombie).
+- [Nemŕtvi služobníci Krásavca Toka vrátane [zombie](../04-world/lore.md#zombie-z-rastlinnej-obludy)](../04-world/lore.md#nemŕtvi-služobníci-a-[zombie](../04-world/lore.md#zombie-z-rastlinnej-obludy)).
 - Do boja sa zapojila aj Aslaug na strane družiny.
 
   <sub>Zdroj: [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>
@@ -287,7 +287,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 073 – S pavúčikom naprieč Hlbinskou horou
 - [Pavúčie tvory](../04-world/lore.md#arachnidi) vrátane [Dravúkov](../04-world/lore.md#dravúky).
-- Obrovská stonožka.
+- [Obrovská stonožka](../04-world/lore.md#gigantická-stonožka).
 - [Obrovský červ](../04-world/lore.md#obrovský-červ).
 - Zápis nerozlišuje spoľahlivo všetky druhy pavúčích tvorov.
 
@@ -295,7 +295,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 074 – Dohoda s Dragomirom
 - [Arachnidi](../04-world/lore.md#arachnidi) – pavúkoidné tvory útočiace na barikádu.
-- Väčšie arachnidy vrátane arachnidieho mága a veľkého [škorpiónieho hybrida](../04-world/lore.md#arachnidi).
+- Väčšie [arachnidy](../04-world/lore.md#arachnidi) vrátane [arachnidieho mága](../04-world/lore.md#arachnidi) a veľkého [škorpiónieho hybrida](../04-world/lore.md#arachnidi).
 - Menšie pavúkoidné tvory s bodlinami a kyselinovým útokom.
 
   <sub>Zdroj: [Sedenie 074 – Dohoda s Dragomirom](../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)</sub>
@@ -333,7 +333,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 081 – Cesta na vrchol Agralakovej veže
 - [Neznáma obrovská rastlinná obluda](../04-world/lore.md#rastlinná-obluda) s lianami.
-- Štyri zombie, ktoré rastlina vyvrhla zo svojich útrob.
+- Štyri [zombie](../04-world/lore.md#zombie-z-rastlinnej-obludy), ktoré rastlina vyvrhla zo svojich útrob.
 - [Škreklúni](../04-world/lore.md#škreklúni) a [larva mág](../04-world/lore.md#larva-mág) – služobníci splodencov hviezd.
 - [Znetvorený tvor schopný ohýbať a kolabovať priestor](../04-world/lore.md#znetvorený-tvor-ohýbajúci-priestor); jeho presný druh zápis neuvádza.
 
@@ -394,12 +394,12 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 099 – Halasterova čakáreň
 - Štyri [Vorvolaky](../04-world/lore.md#vorvolaky).
 - Dvaja [kostení behemoti](../04-world/lore.md#kostení-behemoti).
-- Goblini a hobgoblini sa v tomto sedení ako protivníci neobjavili; boj s čistiacou čatou je až v sedení 100.
+- Goblini a [hobgoblini](../04-world/lore.md#hobgoblini) sa v tomto sedení ako protivníci neobjavili; boj s čistiacou čatou je až v sedení 100.
 
   <sub>Zdroj: [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md)</sub>
 
 ### Sedenie 100 – Čistiaca čata
-- Čistiaca čata: päť [goblinov](../04-world/lore.md#goblini) (medzi nimi kúzelníci) a dvaja hobgoblini, z ktorých jeden bol veliteľom.
+- Čistiaca čata: päť [goblinov](../04-world/lore.md#goblini) (medzi nimi kúzelníci) a dvaja [hobgoblini](../04-world/lore.md#hobgoblini), z ktorých jeden bol veliteľom.
 
   <sub>Zdroj: [Sedenie 100 – Čistiaca čata](../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md)</sub>
 
