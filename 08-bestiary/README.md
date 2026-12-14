@@ -78,7 +78,6 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 024 – Inkubus Sorikin a Solar Adimus](../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md)</sub>
 
 ### Sedenie 025 – Interview s lichom a výstup na vrchol veže
-- Neznáma slizká obluda, ktorá prenasledovala družinu.
 - Démonickí strážcovia Iggwilv a menší démonickí kúzelníci.
 
   <sub>Zdroj: [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
@@ -259,6 +258,13 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Prízraky.
 
   <sub>Zdroj: [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
+
+### Sedenie 095 – Prevracanie kabátov
+- Keresta Delvingstone a jej upíri.
+- Deväť nižších upírov.
+- Yeti premenený na upíra.
+
+  <sub>Zdroj: [Sedenie 095 – Prevracanie kabátov](../02-corrected-sessions/095-23.12.2023-Prevracanie_kabatov.md)</sub>
 
 ### Sedenie 096 – Plány Shar sú v troskách
 - Umbraxakar, tieňový drak.
