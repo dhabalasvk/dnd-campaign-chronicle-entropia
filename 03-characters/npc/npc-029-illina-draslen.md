@@ -18,7 +18,7 @@ Manželka [Deliusa Draslena](npc-027-delius-draslen.md). Podľa [Gorimovho](../p
 
 ## Čo vieme
 
-- V jaskyni v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou) sa nachádzala spolu s ďalším bledým [Illithidom](../../04-world/lore.md#illithidi) a skupinou fanatikov.
+- V jaskyni v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou) sa nachádzala spolu s ďalším bledým [Illithidom](../../04-world/bestiary.md#illithidi) a skupinou fanatikov.
 - Počas boja použila nekrotické kúzlo, ktoré zasiahlo družinu a zahubilo väzňov v jednej zo zamrežovaných jám.
 - Pri výsluchu odmietla povedať, komu a prečo slúži. Vyhrážala sa družine aj oslobodeným väzňom mocnými spojencami.
 - Illina neposkytla takmer žiadne informácie.
@@ -26,7 +26,7 @@ Manželka [Deliusa Draslena](npc-027-delius-draslen.md). Podľa [Gorimovho](../p
 ## Priebeh
 
 - **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Družina ju stretla v jaskyni v [stokách](../../04-world/hlbina/pod-mestom.md#stoky-pod-hlbinou). Počas boja zahynula; [Kalten](../party.md#kalten) ju následne nechal oživiť a vypočul. (017)
-- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Podľa informácie od [Uriama](npc-003-uriam.md) ju [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) po útoku na [Illithidovo hniezdo](../../04-world/lore.md#illithidi) odviedli do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Družina pri zásahu nebola. (020)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Podľa informácie od [Uriama](npc-003-uriam.md) ju [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) po útoku na [Illithidovo hniezdo](../../04-world/bestiary.md#illithidi) odviedli do väzenia v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Družina pri zásahu nebola. (020)
 
 ## Vzťahy
 
