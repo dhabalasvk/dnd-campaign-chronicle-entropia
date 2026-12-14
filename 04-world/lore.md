@@ -147,9 +147,9 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
 ## Beštiár
 
-Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa opravených zápisov skutočne bojovala. Informácie pochádzajú výhradne zo zápisov kampane; nejde o doplnenie vlastností z pravidiel D&D ani z iných zdrojov. Ak zápis uvádza len názov alebo stručný opis, záznam to výslovne zachováva. Pomenované postavy s vlastným profilom v registri NPC sa tu neopakujú.
+Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa opravených zápisov skutočne bojovala. Informácie pochádzajú výhradne zo zápisov kampane; nejde o doplnenie vlastností z pravidiel D&D ani z iných zdrojov. Ak zápis uvádza len názov alebo stručný opis, záznam to výslovne zachováva. Pomenované postavy s vlastným profilom v registri NPC sa tu neopakujú. Chronologický prehľad stretnutí je v [Chronológii súbojov](../08-combat-chronology/README.md).
 
-## Aberácie a tvory prázdnoty
+**Aberácie a tvory prázdnoty**
 
 ### Neznáme tvory prázdnoty
 
@@ -271,7 +271,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
 
-## Démoni a diabli
+**Démoni a diabli**
 
 ### Démonickí psi
 
@@ -321,10 +321,10 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
 
-### Ohavy a démonickí kúzelníci
+### Démonickí strážcovia Iggwilv
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Dvaja ohavní strážcovia zabili Solara Adimusa. Družina následne bojovala aj so štyrmi menšími démonmi-kúzelníkmi. Ohavy vysávali životnú energiu; menší démoni používali aj kúzla rozhorúčenia kovu. Zápis ich presný druh neidentifikuje.
+- **Popis:** Dvaja ohavní strážcovia zabili Solara Adimusa. Družina následne bojovala aj so štyrmi menšími démonmi-kúzelníkmi. Strážcovia vysávali životnú energiu; menší démoni používali aj kúzla rozhorúčenia kovu. Zápis ich presný druh neidentifikuje.
 - **Sedenia:** 025
 
   <sub>Zdroj: [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
@@ -361,7 +361,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona)</sub>
 
-### Erinye
+### Erinyea
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **Popis:** Erinye sa zapojila do útoku na družinu pri pekelnom kočiari.
@@ -441,7 +441,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)</sub>
 
-## Podzemné a iné príšery
+**Podzemné a iné príšery**
 
 ### Chuulovia
 
@@ -685,7 +685,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
 
-## Nemŕtvi
+**Nemŕtvi**
 
 ### Nemŕtvi služobníci a zombie
 
@@ -769,7 +769,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md)</sub>
 
-## Humanoidné príšery
+**Humanoidné príšery**
 
 ### Goblini
 
@@ -789,7 +789,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 
 
-## Konštrukty a oživené tvory
+**Konštrukty a oživené tvory**
 
 ### Experimentálny sliz
 
