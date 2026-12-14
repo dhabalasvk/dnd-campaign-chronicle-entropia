@@ -12,47 +12,47 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `locations.md` - 68 riadkov, 7 záznamov
 - `factions.md` - 40 riadkov, 4 záznamov
 - `items.md` - 64 riadkov, 7 záznamov
-- `lore.md` - 851 riadkov, 100 záznamov
+- `lore.md` - 857 riadkov, 100 záznamov
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
 |---|---|---|---|---|
 | Aboleth a ďalší obyvatelia podzemia | Tvory a hrozby | lore.md | 134-140 | Tvrdenie; poznatky o týchto tvoroch poc… |
 | Agaironov Mythal | Mágia a magické javy | lore.md | 68-74 | Tvrdenie; informácie od [Elminstera](..… |
-| Arachnidi | Beštiár | lore.md | 639-646 | Potvrdené; družina s tvorom bojovala |
+| Arachnidi | Beštiár | lore.md | 645-652 | Potvrdené; družina s tvorom bojovala |
 | Aurinax | Mágia a magické javy | lore.md | 75-81 | Tvrdenie; informácie od [Elminstera](..… |
 | Balorova lebka (železná lebka) | Artefakty hlavnej línie | items.md | 7-13 | Odovzdaná do [Čiernoprútovej veže](hlbi… |
 | Bdelý rád magikov a strážcov | Skupiny v meste | hlbina/skupiny.md | 7-15 | Potvrdené; existencia; časť informácií … |
-| Beholder | Beštiár | lore.md | 559-566 | Tvrdenie; druh pochádza zo štylizovanej… |
+| Beholder | Beštiár | lore.md | 565-572 | Tvrdenie; druh pochádza zo štylizovanej… |
 | Cech prekladateľov a tlmočníkov | Skupiny v meste | hlbina/skupiny.md | 16-22 | Potvrdené; existencia |
 | Cech sklárov | Skupiny v meste | hlbina/skupiny.md | 23-29 | Potvrdené; existencia; rozsah činnosti … |
 | Chrám Lolth | Pod mestom | hlbina/pod-mestom.md | 7-15 | Potvrdené; navštívené družinou |
 | Chrám noci | Podhorie | hlbina/pod-mestom.md | 32-40 | Potvrdené; preskúmaný len čiastočne |
-| Chuulovia | Beštiár | lore.md | 455-462 | Potvrdené; družina s tvorom bojovala |
-| Chápadlovitá aberácia | Beštiár | lore.md | 235-242 | Potvrdené; družina s tvorom bojovala |
+| Chuulovia | Beštiár | lore.md | 461-468 | Potvrdené; družina s tvorom bojovala |
+| Chápadlovitá aberácia | Beštiár | lore.md | 241-248 | Potvrdené; družina s tvorom bojovala |
 | Ctihodný rytier | Kráčajúce sochy | hlbina/sprava.md | 63-66 |  |
-| Deformovaní humanoidi v kanáloch | Beštiár | lore.md | 227-234 | Potvrdené; družina s tvorom bojovala |
+| Deformovaní humanoidi v kanáloch | Beštiár | lore.md | 233-240 | Potvrdené; družina s tvorom bojovala |
 | Demonomicon | Artefakty hlavnej línie | items.md | 22-29 | Originál si prezrel [Elminster](../03-c… |
 | Dom mesiaca | Chrámy a svätyne | hlbina/miesta.md | 52-59 | Potvrdené |
-| Dravúky | Beštiár | lore.md | 647-654 | Potvrdené; družina s tvorom bojovala |
-| Dretchovia | Beštiár | lore.md | 293-300 | Potvrdené; družina s tvorom bojovala |
+| Dravúky | Beštiár | lore.md | 653-660 | Potvrdené; družina s tvorom bojovala |
+| Dretchovia | Beštiár | lore.md | 299-306 | Potvrdené; družina s tvorom bojovala |
 | Dráp Revenancera | Artefakty hlavnej línie | items.md | 30-37 | V držbe [Iggwilv](../03-characters/npc/… |
-| Dvojhlavé linnormy | Beštiár | lore.md | 567-574 | Potvrdené; družina s tvorom bojovala |
-| Dvojhlavý krokodíl | Beštiár | lore.md | 479-486 | Potvrdené; družina s tvorom bojovala |
-| Démon z Kasvinovho tela | Beštiár | lore.md | 211-218 | Potvrdené; družina s tvorom bojovala |
-| Démonickí psi | Beštiár | lore.md | 285-292 | Potvrdené; družina s tvorom bojovala |
-| Démonickí strážcovia Iggwilv | Beštiár | lore.md | 333-340 | Potvrdené; družina s tvorom bojovala |
-| Eladrini | Beštiár | lore.md | 671-679 | Potvrdené; družina s tvorom bojovala |
-| Elementáli prázdnoty | Beštiár | lore.md | 179-186 | Potvrdené; družina s tvorom bojovala |
-| Emisár splodencov hviezd | Beštiár | lore.md | 275-284 | Potvrdené; družina s tvorom bojovala |
+| Dvojhlavé linnormy | Beštiár | lore.md | 573-580 | Potvrdené; družina s tvorom bojovala |
+| Dvojhlavý krokodíl | Beštiár | lore.md | 485-492 | Potvrdené; družina s tvorom bojovala |
+| Démon z Kasvinovho tela | Beštiár | lore.md | 217-224 | Potvrdené; družina s tvorom bojovala |
+| Démonickí psi | Beštiár | lore.md | 291-298 | Potvrdené; družina s tvorom bojovala |
+| Démonickí strážcovia Iggwilv | Beštiár | lore.md | 339-346 | Potvrdené; družina s tvorom bojovala |
+| Eladrini | Beštiár | lore.md | 677-685 | Potvrdené; družina s tvorom bojovala |
+| Elementáli prázdnoty | Beštiár | lore.md | 185-192 | Potvrdené; družina s tvorom bojovala |
+| Emisár splodencov hviezd | Beštiár | lore.md | 281-290 | Potvrdené; družina s tvorom bojovala |
 | Entropia | Božstvá a mocnosti | lore.md | 13-24 | Tvrdenie; kozmologický výklad pochádza … |
-| Erinyea | Beštiár | lore.md | 373-380 | Potvrdené; družina s tvorom bojovala |
-| Experimentálny sliz | Beštiár | lore.md | 803-810 | Potvrdené; družina s tvorom bojovala |
-| Flind | Beštiár | lore.md | 535-542 | Tvrdenie; druh pochádza zo štylizovanej… |
-| Gigantická stonožka | Beštiár | lore.md | 655-662 | Potvrdené; družina s tvorom bojovala |
-| Githyanki | Beštiár | lore.md | 543-550 | Tvrdenie; druh pochádza zo štylizovanej… |
-| Goblini | Beštiár | lore.md | 783-790 | Potvrdené; družina s tvorom bojovala |
-| Golemy | Beštiár | lore.md | 811-818 | Potvrdené; družina s tvorom bojovala |
-| Goristro | Beštiár | lore.md | 413-420 | Potvrdené; družina s tvorom bojovala |
+| Erinyea | Beštiár | lore.md | 379-386 | Potvrdené; družina s tvorom bojovala |
+| Experimentálny sliz | Beštiár | lore.md | 809-816 | Potvrdené; družina s tvorom bojovala |
+| Flind | Beštiár | lore.md | 541-548 | Tvrdenie; druh pochádza zo štylizovanej… |
+| Gigantická stonožka | Beštiár | lore.md | 661-668 | Potvrdené; družina s tvorom bojovala |
+| Githyanki | Beštiár | lore.md | 549-556 | Tvrdenie; druh pochádza zo štylizovanej… |
+| Goblini | Beštiár | lore.md | 789-796 | Potvrdené; družina s tvorom bojovala |
+| Golemy | Beštiár | lore.md | 817-824 | Potvrdené; družina s tvorom bojovala |
+| Goristro | Beštiár | lore.md | 419-426 | Potvrdené; družina s tvorom bojovala |
 | Grif | Kráčajúce sochy | hlbina/sprava.md | 67-70 |  |
 | Halagar a Brána dvoch bratov | Pred príchodom do Hlbiny | locations.md | 7-14 | Potvrdené |
 | Halasterova sústava mimo obzory | Podhorie | hlbina/pod-mestom.md | 41-52 | Potvrdené pozorovanie; poloha a povaha … |
@@ -61,120 +61,120 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Hlbinská výprava a organizácia, ktorá vyslala Uriama | Pôvodné a neznáme skupiny | factions.md | 7-13 | Potvrdené; existencia; názov a ciele ne… |
 | Hlbinský hrad | Miesta v meste | hlbina/miesta.md | 16-24 | Potvrdené; vnútorné pomery pozorovala d… |
 | Hlbinský palác | Miesta v meste | hlbina/miesta.md | 25-33 | Potvrdené |
-| Hmotné tiene | Beštiár | lore.md | 757-764 | Potvrdené; družina s tvorom bojovala |
-| Hnilobné larvy | Beštiár | lore.md | 689-698 | Potvrdené; družina s tvorom bojovala |
-| Hobgoblini | Beštiár | lore.md | 791-802 | Potvrdené; družina s tvorom bojovala |
+| Hmotné tiene | Beštiár | lore.md | 763-770 | Potvrdené; družina s tvorom bojovala |
+| Hnilobné larvy | Beštiár | lore.md | 695-704 | Potvrdené; družina s tvorom bojovala |
+| Hobgoblini | Beštiár | lore.md | 797-808 | Potvrdené; družina s tvorom bojovala |
 | Hostinec U Brechajúceho démona | Hádes | locations.md | 36-44 | Potvrdené; navštívený družinou; vlastní… |
-| Hrôzolez | Beštiár | lore.md | 631-638 | Potvrdené; družina s tvorom bojovala |
-| Humanoidní splodenci prázdnoty | Beštiár | lore.md | 219-226 | Potvrdené; družina s tvorom bojovala |
-| Hydroloth | Beštiár | lore.md | 341-348 | Potvrdené; družina s tvorom bojovala |
+| Hrôzolez | Beštiár | lore.md | 637-644 | Potvrdené; družina s tvorom bojovala |
+| Humanoidní splodenci prázdnoty | Beštiár | lore.md | 225-232 | Potvrdené; družina s tvorom bojovala |
+| Hydroloth | Beštiár | lore.md | 347-354 | Potvrdené; družina s tvorom bojovala |
 | Hádes | Svety | lore.md | 94-100 | Tvrdenie; informácie od [Elminstera](..… |
-| Illithidi | Beštiár | lore.md | 463-470 | Potvrdené; družina s tvorom bojovala |
+| Illithidi | Beštiár | lore.md | 469-476 | Potvrdené; družina s tvorom bojovala |
 | Illithidi – všeobecné poznatky | Tvory a hrozby | lore.md | 118-124 | Tvrdenie; [Lorinth](../03-characters/np… |
-| Impovia | Beštiár | lore.md | 389-396 | Potvrdené; družina s tvorom bojovala |
+| Impovia | Beštiár | lore.md | 395-402 | Potvrdené; družina s tvorom bojovala |
 | Jantárový chrám | Pred príchodom do Hlbiny | locations.md | 15-21 | Tvrdenie; poloha podľa [Elminstera](../… |
 | Jastrabí muž | Kráčajúce sochy | hlbina/sprava.md | 71-74 |  |
-| Kerberos | Beštiár | lore.md | 519-526 | Tvrdenie; konkrétne určenie pochádza z … |
+| Kerberos | Beštiár | lore.md | 525-532 | Tvrdenie; konkrétne určenie pochádza z … |
 | Kolbište triumfu | Miesta v meste | hlbina/miesta.md | 42-49 | Potvrdené |
-| Kostení behemoti | Beštiár | lore.md | 773-782 | Potvrdené; družina s tvorom bojovala |
+| Kostení behemoti | Beštiár | lore.md | 779-788 | Potvrdené; družina s tvorom bojovala |
 | Kubická brána | Artefakty hlavnej línie | items.md | 38-44 | Zničená; explodovala pred [Čiernoprútov… |
 | Kult uctievačov Krakena | Skupiny v meste | hlbina/skupiny.md | 37-44 | Tvrdenie; existencia kultu uvedená v zá… |
 | Lapač bohov | Kráčajúce sochy | hlbina/sprava.md | 75-78 |  |
-| Larva mág | Beštiár | lore.md | 259-266 | Potvrdené; družina s tvorom bojovala |
-| Lemure | Beštiár | lore.md | 421-428 | Potvrdené; družina s tvorom bojovala |
+| Larva mág | Beštiár | lore.md | 265-272 | Potvrdené; družina s tvorom bojovala |
+| Lemure | Beštiár | lore.md | 427-434 | Potvrdené; družina s tvorom bojovala |
 | Linnormy a Nidhogg | Svety | lore.md | 101-108 | Tvrdenie; [Gorimove](../03-characters/p… |
 | Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 45-51 | Bez čarovnej moci; u Maridov Yomoda a G… |
-| Loup Garou | Beštiár | lore.md | 511-518 | Tvrdenie; konkrétne určenie pochádza z … |
-| Marilith | Beštiár | lore.md | 349-356 | Potvrdené; družina s tvorom bojovala |
+| Loup Garou | Beštiár | lore.md | 517-524 | Tvrdenie; konkrétne určenie pochádza z … |
+| Marilith | Beštiár | lore.md | 355-362 | Potvrdené; družina s tvorom bojovala |
 | Maskova väzenská veža | Hádes | locations.md | 45-53 | Potvrdené; navštívená družinou; poloha,… |
-| Mechanické behiry | Beštiár | lore.md | 835-842 | Potvrdené; družina s tvorom bojovala |
-| Mechanický pavúk | Beštiár | lore.md | 551-558 | Tvrdenie; druh pochádza zo štylizovanej… |
-| Medveďodlak | Beštiár | lore.md | 575-582 | Potvrdené; družina s tvorom bojovala |
-| Medzihviezdna aberácia | Beštiár | lore.md | 243-250 | Potvrdené; družina s tvorom bojovala |
-| Meregon | Beštiár | lore.md | 445-454 | Potvrdené; družina s tvorom bojovala |
+| Mechanické behiry | Beštiár | lore.md | 841-848 | Potvrdené; družina s tvorom bojovala |
+| Mechanický pavúk | Beštiár | lore.md | 557-564 | Tvrdenie; druh pochádza zo štylizovanej… |
+| Medveďodlak | Beštiár | lore.md | 581-588 | Potvrdené; družina s tvorom bojovala |
+| Medzihviezdna aberácia | Beštiár | lore.md | 249-256 | Potvrdené; družina s tvorom bojovala |
+| Meregon | Beštiár | lore.md | 451-460 | Potvrdené; družina s tvorom bojovala |
 | Minulosť mesta | Správa, spoločnosť a obrana | hlbina/sprava.md | 52-60 | Tvrdenie; rozprávanie [Vajry](../../03-… |
 | Morská štvrť, prístav a priekopa | Ďalšie miesta | hlbina/miesta.md | 111-117 | Tvrdenie; zmiznutia podľa [Astris](../.… |
 | Myth Eithné | Pred príchodom do Hlbiny | locations.md | 22-29 | Potvrdené miesto; charakteristika mesta… |
 | Mágia, teleportácia a ochrany | Mágia a magické javy | lore.md | 82-91 | Potvrdené pozorovania; väčšina výkladov… |
 | Mäsovitá bytosť z cely v Háde | Tvory a hrozby | lore.md | 141-148 | Potvrdené; družina ju pozorovala, ale n… |
-| Narzugon | Beštiár | lore.md | 357-364 | Potvrdené; družina s tvorom bojovala |
+| Narzugon | Beštiár | lore.md | 363-370 | Potvrdené; družina s tvorom bojovala |
 | Nautiloid | Tvory a hrozby | lore.md | 125-133 | Potvrdené pozorovania; vrak; jeho ďalší… |
-| Nemŕtvi služobníci a zombie | Beštiár | lore.md | 699-708 | Potvrdené; družina s tvorom bojovala |
-| Nergaliid | Beštiár | lore.md | 397-404 | Potvrdené; družina s tvorom bojovala |
-| Neviditeľní stopári | Beštiár | lore.md | 203-210 | Potvrdené; družina s tvorom bojovala |
-| Neznáme tvory prázdnoty | Beštiár | lore.md | 163-170 | Potvrdené; družina s tvorom bojovala |
-| Neznámy jednooký tvor | Beštiár | lore.md | 195-202 | Potvrdené; družina s tvorom bojovala |
-| Nycalothovia | Beštiár | lore.md | 301-308 | Potvrdené; družina s tvorom bojovala |
+| Nemŕtvi služobníci a zombie | Beštiár | lore.md | 705-714 | Potvrdené; družina s tvorom bojovala |
+| Nergaliid | Beštiár | lore.md | 403-410 | Potvrdené; družina s tvorom bojovala |
+| Neviditeľní stopári | Beštiár | lore.md | 209-216 | Potvrdené; družina s tvorom bojovala |
+| Neznáme tvory prázdnoty | Beštiár | lore.md | 169-176 | Potvrdené; družina s tvorom bojovala |
+| Neznámy jednooký tvor | Beštiár | lore.md | 201-208 | Potvrdené; družina s tvorom bojovala |
+| Nycalothovia | Beštiár | lore.md | 307-314 | Potvrdené; družina s tvorom bojovala |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 27-44 | Tvrdenie; časť údajov sprostredkovaná, … |
-| Obrovské kraby | Beštiár | lore.md | 599-606 | Potvrdené; družina s tvorom bojovala |
-| Obrovský červ | Beštiár | lore.md | 663-670 | Potvrdené; družina s tvorom bojovala |
+| Obrovské kraby | Beštiár | lore.md | 605-612 | Potvrdené; družina s tvorom bojovala |
+| Obrovský červ | Beštiár | lore.md | 669-676 | Potvrdené; družina s tvorom bojovala |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 19-26 | Tvrdenie; [Gorimovo](../../03-character… |
 | Obzory Podhoria | Podhorie | hlbina/pod-mestom.md | 53-80 | Tvrdenie; opis obzorov podľa [Alathene]… |
-| Oceľový predátor | Beštiár | lore.md | 843-851 | Potvrdené; družina s tvorom bojovala |
-| Oinoloth | Beštiár | lore.md | 325-332 | Potvrdené; družina s tvorom bojovala |
-| Okrídlená diabolská bytosť | Beštiár | lore.md | 171-178 | Potvrdené; družina s tvorom bojovala |
+| Oceľový predátor | Beštiár | lore.md | 849-857 | Potvrdené; družina s tvorom bojovala |
+| Oinoloth | Beštiár | lore.md | 331-338 | Potvrdené; družina s tvorom bojovala |
+| Okrídlená diabolská bytosť | Beštiár | lore.md | 177-184 | Potvrdené; družina s tvorom bojovala |
 | Ostatné božské bytosti | Božstvá a mocnosti | lore.md | 52-65 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Ostatné chrámy a svätyne | Chrámy a svätyne | hlbina/miesta.md | 60-68 | Potvrdené |
 | Ostatné hostince, krčmy a výčapy | Hostince a krčmy | hlbina/miesta.md | 101-108 | Potvrdené |
-| Ostnatý diabol | Beštiár | lore.md | 437-444 | Potvrdené; družina s tvorom bojovala |
-| Oživené predmety | Beštiár | lore.md | 819-826 | Potvrdené; družina s tvorom bojovala |
-| Padlý anjel | Beštiár | lore.md | 381-388 | Potvrdené; družina s tvorom bojovala |
+| Ostnatý diabol | Beštiár | lore.md | 443-450 | Potvrdené; družina s tvorom bojovala |
+| Oživené predmety | Beštiár | lore.md | 825-832 | Potvrdené; družina s tvorom bojovala |
+| Padlý anjel | Beštiár | lore.md | 387-394 | Potvrdené; družina s tvorom bojovala |
 | Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina/sprava.md | 45-51 | Tvrdenie; [Gorimov](../../03-characters… |
 | Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 54-64 | Rôzne; pozri jednotlivé položky |
-| Prízraky | Beštiár | lore.md | 717-724 | Potvrdené; družina s tvorom bojovala |
-| Rastlinná obluda | Beštiár | lore.md | 827-834 | Potvrdené; družina s tvorom bojovala |
-| Reťazoví diabli | Beštiár | lore.md | 365-372 | Potvrdené; družina s tvorom bojovala |
-| Roj potkanov | Beštiár | lore.md | 680-688 | Potvrdené; družina s tvorom bojovala |
+| Prízraky | Beštiár | lore.md | 723-730 | Potvrdené; družina s tvorom bojovala |
+| Rastlinná obluda | Beštiár | lore.md | 833-840 | Potvrdené; družina s tvorom bojovala |
+| Reťazoví diabli | Beštiár | lore.md | 371-378 | Potvrdené; družina s tvorom bojovala |
+| Roj potkanov | Beštiár | lore.md | 686-694 | Potvrdené; družina s tvorom bojovala |
 | Sahuagin pokorný | Kráčajúce sochy | hlbina/sprava.md | 79-82 |  |
-| Sahuagini | Beštiár | lore.md | 583-590 | Potvrdené; družina s tvorom bojovala |
-| Scumi | Beštiár | lore.md | 623-630 | Potvrdené; družina s tvorom bojovala |
+| Sahuagini | Beštiár | lore.md | 589-596 | Potvrdené; družina s tvorom bojovala |
+| Scumi | Beštiár | lore.md | 629-636 | Potvrdené; družina s tvorom bojovala |
 | Selune | Božstvá a mocnosti | lore.md | 25-37 | Tvrdenie; informácie pochádzajú od [Tas… |
 | Shar | Božstvá a mocnosti | lore.md | 38-51 | Tvrdenie; informácie pochádzajú od [Tas… |
 | Skupina z Podtemna | Skupiny z Hádu | factions.md | 25-32 | Potvrdené; existencia a stretnutia; pôv… |
-| Slaadi | Beštiár | lore.md | 471-478 | Potvrdené; družina s tvorom bojovala |
-| Služobníci prázdnoty | Beštiár | lore.md | 187-194 | Potvrdené; družina s tvorom bojovala |
+| Slaadi | Beštiár | lore.md | 477-484 | Potvrdené; družina s tvorom bojovala |
+| Služobníci prázdnoty | Beštiár | lore.md | 193-200 | Potvrdené; družina s tvorom bojovala |
 | Správa a mocenské pomery | Správa, spoločnosť a obrana | hlbina/sprava.md | 7-18 | Potvrdené; rozdelenie právomocí medzi j… |
 | Starožitníctvo Podivná minulosť | Ďalšie miesta | hlbina/miesta.md | 118-126 | Potvrdené |
 | Stoky pod Hlbinou | Pod mestom | hlbina/pod-mestom.md | 23-29 | Potvrdené; rozsah neznámy |
 | Stratená nevinnosť | Hádes | locations.md | 54-60 | Tvrdenie; uvádza ju iba [Tok](../03-cha… |
-| Su monštrá | Beštiár | lore.md | 615-622 | Potvrdené; družina s tvorom bojovala |
+| Su monštrá | Beštiár | lore.md | 621-628 | Potvrdené; družina s tvorom bojovala |
 | Tajuplné tajomstvá | Ďalšie miesta | hlbina/miesta.md | 127-135 | Potvrdené; osud majiteľa a obchodu nezn… |
 | Tashina citadela | Hádes | locations.md | 61-68 | Potvrdené; navštívená družinou; poloha … |
 | Temný úsvit | Skupiny v meste | hlbina/skupiny.md | 54-61 | Tvrdenie; opísala ju [Vajra](../../03-c… |
-| Tiene | Beštiár | lore.md | 749-756 | Potvrdené; družina s tvorom bojovala |
-| Tieňoví démoni | Beštiár | lore.md | 309-316 | Potvrdené; družina s tvorom bojovala |
-| Trollovia | Beštiár | lore.md | 487-494 | Potvrdené; družina s tvorom bojovala |
-| Trollí mutant | Beštiár | lore.md | 495-502 | Potvrdené; družina s tvorom bojovala |
+| Tiene | Beštiár | lore.md | 755-762 | Potvrdené; družina s tvorom bojovala |
+| Tieňoví démoni | Beštiár | lore.md | 315-322 | Potvrdené; družina s tvorom bojovala |
+| Trollovia | Beštiár | lore.md | 493-500 | Potvrdené; družina s tvorom bojovala |
+| Trollí mutant | Beštiár | lore.md | 501-508 | Potvrdené; družina s tvorom bojovala |
 | Tvory a služobníci prázdnoty | Pôvodné a neznáme skupiny | factions.md | 14-22 | Potvrdené; existencia a stretnutia; pôv… |
-| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 149-152 |  |
-| Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 153-156 |  |
-| Tŕňovec | Beštiár | lore.md | 429-436 | Potvrdené; družina s tvorom bojovala |
+| Tvory podzemia Hlbinskej hory | Tvory a hrozby | lore.md | 149-155 | Potvrdené; súhrnný odkaz na záznamy o t… |
+| Tvory z prázdnoty a splodenci hviezd | Tvory a hrozby | lore.md | 156-162 | Potvrdené; súhrnný odkaz na záznamy o t… |
+| Tŕňovec | Beštiár | lore.md | 435-442 | Potvrdené; družina s tvorom bojovala |
 | U Trollej lebky | Hostince a krčmy | hlbina/miesta.md | 78-85 | Potvrdené |
 | U Červenookej sovy | Hostince a krčmy | hlbina/miesta.md | 71-77 | Potvrdené |
-| Upíri a upíri premenenci | Beštiár | lore.md | 733-740 | Potvrdené; družina s tvorom bojovala |
+| Upíri a upíri premenenci | Beštiár | lore.md | 739-746 | Potvrdené; družina s tvorom bojovala |
 | Veľký opilec | Kráčajúce sochy | hlbina/sprava.md | 83-86 |  |
 | Vila Cassalanter | Ďalšie miesta | hlbina/miesta.md | 136-144 | Potvrdené |
 | Vila mesačný svit a Pokladnica hviezd | Ďalšie miesta | hlbina/miesta.md | 145-153 | Potvrdené |
-| Vorvolaky | Beštiár | lore.md | 765-772 | Potvrdené; družina s tvorom bojovala |
+| Vorvolaky | Beštiár | lore.md | 771-778 | Potvrdené; družina s tvorom bojovala |
 | Výprava z Avernu | Skupiny z Hádu | factions.md | 33-40 | Potvrdené; existencia a stretnutia; pôv… |
-| Yagnoloth | Beštiár | lore.md | 317-324 | Potvrdené; družina s tvorom bojovala |
-| Yeti premenený na upíra | Beštiár | lore.md | 741-748 | Potvrdené; družina s tvorom bojovala |
+| Yagnoloth | Beštiár | lore.md | 323-330 | Potvrdené; družina s tvorom bojovala |
+| Yeti premenený na upíra | Beštiár | lore.md | 747-754 | Potvrdené; družina s tvorom bojovala |
 | Yggdrasil | Svety | lore.md | 109-115 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Zasnená dáma | Kráčajúce sochy | hlbina/sprava.md | 87-90 |  |
-| Zelení abišaji | Beštiár | lore.md | 405-412 | Potvrdené; družina s tvorom bojovala |
+| Zelení abišaji | Beštiár | lore.md | 411-418 | Potvrdené; družina s tvorom bojovala |
 | Zlodejský cech | Skupiny v meste | hlbina/skupiny.md | 69-74 | Potvrdené; existencia; rozsah vplyvu po… |
 | Zlomený drevec | Hostince a krčmy | hlbina/miesta.md | 94-100 | Potvrdené |
-| Znetvorený tvor ohýbajúci priestor | Beštiár | lore.md | 251-258 | Potvrdené; družina s tvorom bojovala |
-| Zombie z rastlinnej obludy | Beštiár | lore.md | 709-716 | Potvrdené; družina s tvorom bojovala |
+| Znetvorený tvor ohýbajúci priestor | Beštiár | lore.md | 257-264 | Potvrdené; družina s tvorom bojovala |
+| Zombie z rastlinnej obludy | Beštiár | lore.md | 715-722 | Potvrdené; družina s tvorom bojovala |
 | Zívajúci portál | Hostince a krčmy | hlbina/miesta.md | 86-93 | Potvrdené |
 | Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 62-68 | Potvrdené; samostatná organizácia nie j… |
 | Červené šatky | Skupiny v meste | hlbina/skupiny.md | 30-36 | Potvrdené; existencia; ciele neznáme |
 | Čiernoprútova veža | Miesta v meste | hlbina/miesta.md | 7-15 | Potvrdené |
-| Čierny klepetnatec | Beštiár | lore.md | 607-614 | Potvrdené; družina s tvorom bojovala |
+| Čierny klepetnatec | Beštiár | lore.md | 613-620 | Potvrdené; družina s tvorom bojovala |
 | Čierny prút | Artefakty hlavnej línie | items.md | 14-21 | Obnovený; u [Vajry Safahr](../03-charac… |
-| Ďalšie prízračné bytosti | Beštiár | lore.md | 725-732 | Potvrdené; družina s tvorom bojovala |
-| Ľadový salamander | Beštiár | lore.md | 503-510 | Potvrdené; družina s tvorom bojovala |
-| Šedivý trhač (Gray Render) | Beštiár | lore.md | 527-534 | Tvrdenie; konkrétne určenie pochádza z … |
+| Ďalšie prízračné bytosti | Beštiár | lore.md | 731-738 | Potvrdené; družina s tvorom bojovala |
+| Ľadový salamander | Beštiár | lore.md | 509-516 | Potvrdené; družina s tvorom bojovala |
+| Šedivý trhač (Gray Render) | Beštiár | lore.md | 533-540 | Tvrdenie; konkrétne určenie pochádza z … |
 | Šedé ruky | Skupiny v meste | hlbina/skupiny.md | 45-53 | Potvrdené; existencia a základné postav… |
-| Škreklúni | Beštiár | lore.md | 267-274 | Potvrdené; družina s tvorom bojovala |
-| Žraloky | Beštiár | lore.md | 591-598 | Potvrdené; družina s tvorom bojovala |
+| Škreklúni | Beštiár | lore.md | 273-280 | Potvrdené; družina s tvorom bojovala |
+| Žraloky | Beštiár | lore.md | 597-604 | Potvrdené; družina s tvorom bojovala |
