@@ -129,7 +129,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 - **Stav:** Tvrdenie; poznatky o týchto tvoroch pochádzajú z Gorimovho a Kansaldiho opisu. Zápisy neuvádzajú, že by s nimi družina bojovala.
 - **Popis:** Gorim opísal Aboletha ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj Hulklingov (potomkov Aboletha). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji.
 
-  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
+  <sub>Zdroj: [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
 
 ### Mäsovitá bytosť z cely v Háde
 
@@ -142,7 +142,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Tvory podzemia Hlbinskej hory
 
 - **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch podzemia.
-- **Popis:** Príšery z podzemia, s ktorými družina bojovala, sú opísané v [Beštiári](bestiary.md). Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Aboleth a ďalší obyvatelia podzemia](lore.md#aboleth-a-ďalší-obyvatelia-podzemia).
+- **Popis:** Príšery z podzemia, s ktorými družina bojovala, sú opísané v [Beštiári](bestiary.md). Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Aboleth a ďalší obyvatelia podzemia](lore.md#aboleth-a-ďalší-obyvatelia-podzemia). V kanáloch pri krakenovi družina pozorovala aj dvoch zmutovaných humanoidov s črtami rýb a ďalších morských živočíchov; vyhla sa im a nebojovala s nimi (015).
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 074 – Dohoda s Dragomirom](../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
 
