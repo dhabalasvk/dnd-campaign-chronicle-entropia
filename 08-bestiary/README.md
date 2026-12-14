@@ -67,15 +67,13 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)</sub>
 
-### Sedenie 015 – „Čau, tady Kraken...“
-- Chuulovia v kanáloch pod Hlbinou.
 
-  <sub>Zdroj: [Sedenie 015 – „Čau, tady Kraken...“](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md)</sub>
 
 ### Sedenie 016 – Od Chuulov až k spóram
-- Štyria chuulovia.
+- Štyria Chuulovia. Ich útok sa začal na konci sedenia 015, samotný boj je však opísaný v tomto sedení.
+- Deformovaní humanoidi v kanáloch; družina niekoľkých z nich pobila, pred ďalšími ustúpila.
 
-  <sub>Zdroj: [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
+  <sub>Zdroj: [Sedenie 015 – „Čau, tady Kraken...“](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
 
 ### Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda
 - Illithidi.
@@ -103,11 +101,13 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 021 – Cez démonov za záchranou elfa
 - Dretchovia a strážni démonickí psi.
 - Dvaja Nycalothovia, traja tieňoví démoni, Yagnoloth a Oinoloth.
+- Hlavný súboj pokračoval na začiatku sedenia 022; tamojší opis je pokračovaním tohto stretnutia, nie novým bojom s tými istými démonmi.
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
 
 ### Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže
-- Dretchovia, tieňoví démoni a Nycalothovia.
+- Dvaja ďalší Dretchovia, ktorí sa objavili počas odpočinku a zaútočili na Tristana.
+- Na začiatku sedenia sa dokončil súboj s démonmi zo sedenia 021; Nycalothovia a tieňoví démoni tu nie sú novým stretnutím.
 
   <sub>Zdroj: [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)</sub>
 
@@ -122,22 +122,24 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
 
 ### Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot
-- Hydroloth a Marilith.
-- Aštarot a jej démonické posily.
+- Hydroloth.
+- Marilith.
+- Marilith tvrdila, že je Aštarot, no neskôr priznala, že klamala. Aštarot preto neuvádzam ako samostatného protivníka. Démonické posily, ktoré sa objavili v sedení 027, družina obišla a nebojovala s nimi.
 
-  <sub>Zdroj: [Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot](../02-corrected-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)</sub>
+  <sub>Zdroj: [Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot](../02-corrected-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md); [Sedenie 027 – Zrada Aštarot a službička pre Tashu](../02-corrected-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)</sub>
 
 ### Sedenie 029 – Prepadnutie v zimnej osade
-- Trollovia.
-- Obrovský mutant zložený z tiel trollov.
+- Menší trollovia a niekoľko deformovaných statných barbarov.
+- Obrovský mutant zložený z tiel približne piatich trollov.
 - Ľadový salamander.
+- Súboj s obrovským trollím mutantom pokračoval v sedení 030; nejde o druhého samostatného trolla.
 
   <sub>Zdroj: [Sedenie 029 – Prepadnutie v zimnej osade](../02-corrected-sessions/029-30.09.2021-Prepadnutie_v_zimnej_osade.md)</sub>
 
 ### Sedenie 030 – Na ceste k Brechajúcemu démonovi II
-- Mohutný troll.
+- Pokračovanie súboja s tým istým obrovským trollím mutantom zo sedenia 029. V tomto sedení sa neobjavil nový protivník.
 
-  <sub>Zdroj: [Sedenie 030 – Na ceste k Brechajúcemu démonovi II: Trhlina v časopriestore a démonický lovec](../02-corrected-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md)</sub>
+  <sub>Zdroj: [Sedenie 029 – Prepadnutie v zimnej osade](../02-corrected-sessions/029-30.09.2021-Prepadnutie_v_zimnej_osade.md); [Sedenie 030 – Na ceste k Brechajúcemu démonovi II](../02-corrected-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md)</sub>
 
 ### Sedenie 031 – Konečne v taverne (s lichom miesto démona)
 - Narzugon na nočnej more.
@@ -146,19 +148,25 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
  
 ### Sedenie 033 – Ťažké vyjednávanie a Tokova šou
-- Na konci sedenia Ruago Alendar prikázal svojim dvom spolubojovníkom zaútočiť. Samotný priebeh boja ani ich identita nie sú v tomto zápise opísané, preto ich nešpecifikujem.
+- Ruago Alendar.
+- Dve Loup Garou, jeho spoločníčky.
+- Kerberus a sivý render.
+- Samotný zápis sedenia 033 zaznamenáva Ruagov pokyn na útok; konkrétne zloženie protivníkov dopĺňa literárna rekonštrukcia v sedení 034.
 
-  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)</sub>
+  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
 
-### Sedenie 037 – Na úteku z Illithidskej lode
+### Sedenie 035 – Boj na nautiloide (literárna rekonštrukcia)
 - Flind.
 - Githyanki.
 - Loup Garou.
 - Mechanický pavúk.
-- Illithid.
+- Illithidi.
 - Beholder.
+- Ide o štylizovanú rekonštrukciu boja. Sedenie 037 spätne potvrdzuje, že k boju na nautiloide a pádu lode došlo; samotný zoznam konkrétnych protivníkov pochádza z rekonštrukcie.
 
-  <sub>Zdroj: [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+  <sub>Zdroj: [Sedenie 035 – Svetlonoši v ríši démonov](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+
+
 
 ### Sedenie 038 – Z lovcov sa stávajú lovení
 - Erinyea a padlý anjel strážiaci pekelný kočiar.
@@ -194,7 +202,8 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
 
 ### Sedenie 048 – Vrelé uvítanie v Hlbine
-- Medveďodlak.
+- Šesť Šedých plášťov: veliteľka, dvaja mágovia, bojovník s dvoma krátkymi mečmi, drakorodený strážca a medveďodlak.
+- Červené šatky, ktoré následne zaútočili na Šedé plášte, neboli protivníkmi družiny.
 
   <sub>Zdroj: [Sedenie 048 – Vrelé uvítanie v Hlbine](../02-corrected-sessions/048-14.05.2022-Vrele_uvitanie_v_Hlbine.md)</sub>
 
@@ -207,11 +216,11 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 052 – Operácia Vajra sa začína
 - Dvaja ozbrojení strážcovia a dve ženy v službách Cassalanterovcov, ktoré strážili omámenú Vajru.
 - Muž, ktorý Vajre podával elixír.
-- Reťazový diabol Oswaldo, uväznený v pentagrame.
-- Victoro a Amalia Cassalanterovci – konflikt s nimi pokračoval aj v nasledujúcom sedení.
+- Victoro a Amalia Cassalanterovci, ktorí sa zapojili do boja po tom, čo družina zišla do spálne.
+- Reťazový diabol Oswaldo bol znehybnený v pentagrame a do boja sa nezapojil, preto ho neuvádzam medzi protivníkmi.
 
   <sub>Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../02-corrected-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)</sub>
- 
+
 ### Sedenie 053 – Boj o Vilu Cassalanter
 - Victoro a Amalia Cassalanterovci.
 - Ozbrojenci rodu Cassalanterovcov: elfskí strelci, obrnenec s obojručným mečom a ďalší strážcovia.
@@ -223,10 +232,10 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 053 – Boj o Vilu Cassalanter](../02-corrected-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)</sub>
 
 ### Sedenie 055 – S Caladornom proti Asmodeovmu kultu
-- Mátoha (Lemure), Tŕňovec, Ostnatý diabol a Meregonovia.
+- Lemure, Tŕňovec, Ostnatý diabol a jeden Meregon.
 
   <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)</sub>
- 
+
 ### Sedenie 059 – Selunine skúšky
 - Diana, vyvolená služobníčka Selune – bojová skúška, v ktorej družina bojovala o život.
 
@@ -239,16 +248,17 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada](../02-corrected-sessions/064-22.12.2022-Obliehanie_Trollej_lebky_a_Astrisina_zrada.md)</sub>
 
 ### Sedenie 065 – Od zlodejov cez hradby do boja pod hladinou mora
-- Sahuagini a žraloky.
+- Sahuagini.
 
   <sub>Zdroj: [Sedenie 065 – Od zlodejov cez hradby do boja pod hladinou mora](../02-corrected-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md)</sub>
 
 ### Sedenie 066 – V podmorských tuneloch Sahuaginov
-- Sahuagini vrátane koralmi obrnených bojovníkov a čarodejov.
-- Žraloky privolané Sahuaginmi.
+- Sahuagini vrátane koralmi obrnených bojovníkov, kňažky a mohutného bojovníka.
+- Žraloky.
+- Dva obrovské kraby, s ktorými sa družina stretla po vynorení z podmorských tunelov.
 
   <sub>Zdroj: [Sedenie 066 – V podmorských tuneloch Sahuaginov](../02-corrected-sessions/066-05.01.2023-V_podmorskych_tuneloch_Sahuaginov.md)</sub>
- 
+
 ### Sedenie 067 – Handrkovanie s Maridmi
 - Hnilobné larvy, ktoré sa vyvalili z tiel mŕtvych gardistov a napadli družinu.
 
@@ -265,8 +275,8 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)</sub>
 
 ### Sedenie 070 – Boj s Abolethovými otrokmi
-- Su monštrá.
-- Scumi – splodenci Aboletha.
+- Štyria Scumi – splodenci Aboletha.
+- Kansaldi Ohnivé oko, albínsky bojovník ovládaný Abolethom, ktorý zaútočil na družinu.
 
   <sub>Zdroj: [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
 
@@ -277,10 +287,12 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 073 – S pavúčikom naprieč Hlbinskou horou
 - Pavúčie tvory vrátane Dravúkov.
+- Obrovská stonožka.
+- Obrovský červ.
 - Zápis nerozlišuje spoľahlivo všetky druhy pavúčích tvorov.
 
   <sub>Zdroj: [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
- 
+
 ### Sedenie 074 – Dohoda s Dragomirom
 - Arachnidi – pavúkoidné tvory útočiace na barikádu.
 - Väčšie arachnidy vrátane arachnidieho mága a veľkého škorpiónieho hybrida.
@@ -320,9 +332,10 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)</sub>
 
 ### Sedenie 081 – Cesta na vrchol Agralakovej veže
-- Škreklúni a larva mág.
-- Neznáma rastlinná obluda.
-- Zombie, ktoré sa vynorili z jej útrob.
+- Neznáma obrovská rastlinná obluda s lianami.
+- Štyri zombie, ktoré rastlina vyvrhla zo svojich útrob.
+- Škreklúni a larva mág – služobníci splodencov hviezd.
+- Znetvorený tvor schopný ohýbať a kolabovať priestor; jeho presný druh zápis neuvádza.
 
   <sub>Zdroj: [Sedenie 081 – Cesta na vrchol Agralakovej veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
 
@@ -346,16 +359,17 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 087 – Prepadnutie v Kolbišti triumfu](../02-corrected-sessions/087-27.09.2023-Prepadnutie_v_Kolbisti_triumfu.md)</sub>
 
 ### Sedenie 092 – Kultisti z 18. poschodia
-- Upíri premenenci.
-- Roj potkanov.
-- Kultisti a ďalší ľudskí služobníci Chrámu noci.
+- Šesť kultistov a roj potkanov v prvej potýčke.
+- Dvaja upíri premenenci.
+- Ďalšia skupina dvanástich kultistov a troch rojov potkanov sa objavila na konci sedenia, ale samotný boj s nimi sa odohral až v sedení 093.
 
   <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)</sub>
 
 ### Sedenie 093 – Pátranie po Chráme noci
-- Prízraky.
+- Dvanásť kultistov a tri roje potkanov, ktorých družina stretla na konci sedenia 092; samotný súboj pokračoval v tomto sedení.
+- Šesť prízrakov.
 
-  <sub>Zdroj: [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
+  <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
 
 ### Sedenie 095 – Prevracanie kabátov
 - Keresta Delvingstone a jej upíri.
@@ -373,28 +387,27 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 097 – Portia Dzuth a prázdne komnaty
 - Tri hmotné tiene vyzbrojené dýkami.
-- Ďalšie tiene a stonožky v priľahlých priestoroch.
+- Stonožky v priľahlých priestoroch boli iba vyobrazené na reliéfoch, nie živými protivníkmi.
 
   <sub>Zdroj: [Sedenie 097 – Portia Dzuth a prázdne komnaty](../02-corrected-sessions/097-20.01.2024-Portia_Dzuth_a_prazdne_komnaty.md)</sub>
 
 ### Sedenie 099 – Halasterova čakáreň
-- Vorvolaky.
-- Kostení behemoti.
-- Goblini a hobgoblini.
+- Štyri Vorvolaky.
+- Dvaja kostení behemoti.
+- Goblini a hobgoblini sa v tomto sedení ako protivníci neobjavili; boj s čistiacou čatou je až v sedení 100.
 
   <sub>Zdroj: [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md)</sub>
 
 ### Sedenie 100 – Čistiaca čata
-- Goblini a hobgoblini z ďalšej útočnej skupiny.
-- Hobgobliní vodca a gobliní kúzelníci.
+- Čistiaca čata: päť goblinov (medzi nimi kúzelníci) a dvaja hobgoblini, z ktorých jeden bol veliteľom.
 
   <sub>Zdroj: [Sedenie 100 – Čistiaca čata](../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md)</sub>
 
 ### Sedenie 102 – Bezpečnostné protokoly spustené
-- Mechanoidi a mechanické behiry.
+- Dva mechanické behiry.
+- Jeden oceľový predátor.
 
   <sub>Zdroj: [Sedenie 102 – Bezpečnostné protokoly spustené](../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)</sub>
-
 
 ### Sedenie 104 – Pád Pána Jaskyne
 - Halaster Čiernoplášť – konkrétne telo/klon velemága, s ktorým družina bojovala a ktoré porazila.
@@ -403,5 +416,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ## Poznámky k rozsahu
 - Sedenia, v ktorých sa protivníci iba spomínajú, pozorujú alebo sa im družina vyhne, nie sú zaradené ako súboj.
-- Sedenia 034 a 035 obsahujú literárnu rekonštrukciu, respektíve štylizovanú ukážku príbehu; ich opis bojov preto nie je použitý ako samostatný potvrdený záznam stretnutia.
+- Sedenie 006 nie je uvedené: tieňové ruky sa pokúsili vtiahnuť špeha portálom, družina sa mu snažila pomôcť, ale k boju s rukami nedošlo.
+- Niektoré stretnutia pokračovali cez viac sedení. Pri sedeniach 015–016, 021–022, 029–030 a 092–093 uvádzam, kde sa odohral samotný boj a kde išlo len o jeho pokračovanie.
+- Sedenia 034 a 035 obsahujú literárnu rekonštrukciu, respektíve štylizovanú ukážku príbehu. Ich podrobnosti používam len tam, kde samotný priebeh kampane potvrdzuje, že k danému boju došlo: sedenie 033 potvrdzuje začiatok konfliktu s Ruagom a sedenie 037 spätne potvrdzuje boj na nautiloide. Rekonštrukcie preto nie sú považované za samostatné stretnutia.
 - Zoznam je zostavený podľa dostupných opravených zápisov. Ak sa v budúcnosti doplní alebo opraví opis staršieho sedenia, príslušná položka sa môže aktualizovať.
