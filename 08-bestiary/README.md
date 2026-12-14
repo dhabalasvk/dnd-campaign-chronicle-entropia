@@ -297,6 +297,11 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 102 – Bezpečnostné protokoly spustené](../02-corrected-sessions/102-04.10.2026-Bezpecnostne_protokoly_spustene.md)</sub>
 
+### Sedenie 104 – Pád Pána Jaskyne
+- Halaster Čiernoplášť – konkrétne telo/klon velemága, s ktorým družina bojovala a ktoré porazila.
+
+  <sub>Zdroj: [Sedenie 104 – Pád Pána Jaskyne](../02-corrected-sessions/104-07.11.2026-Pad_Pana_Jaskyne.md)</sub>
+
 ## Poznámky k rozsahu
 - Sedenia, v ktorých sa protivníci iba spomínajú, pozorujú alebo sa im družina vyhne, nie sú zaradené ako súboj.
 - Sedenia 034 a 035 obsahujú literárnu rekonštrukciu, respektíve štylizovanú ukážku príbehu; ich opis bojov preto nie je použitý ako samostatný potvrdený záznam stretnutia.
