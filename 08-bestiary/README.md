@@ -146,6 +146,43 @@ Beštiár neeviduje pomenované individuálne postavy – tie patria do [registr
 
   <sub>Zdroj: [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md); [Sedenie 081 – Cesta na vrchol Agralakovej veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
 
+### Upíri premenenci
+
+- **Stretnutie:** V podzemí Chrámu noci družina bojovala s dvoma upírskymi premencami, ktorí sa kŕmili na obeti. Družina ich rýchlo premohla (092).
+
+  <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)</sub>
+
+### Vorvolaky
+
+- **Stretnutie:** V Halasterovej čakárni družina bojovala so štyrmi Vorvolakmi, ktorí útočili zo stropu. Počas boja sa z hromady kostí sformovali aj kostení behemoti; družina porazila väčšinu Vorvolakov a jedného nechala utiecť (099).
+- **Opis:** Gorim ich identifikoval ako nemŕtvych, ktorí vznikajú z duší obzvlášť zlých ľudí. Podrobnejší opis ich schopností je v zápise.
+
+  <sub>Zdroj: [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md)</sub>
+
+### Kostení behemoti
+
+- **Stretnutie:** Z hromady kostí v jaskyni Vorvolakov sa sformovali dva obrovské kostené behemoty. Družina ich napokon porazila (099).
+
+  <sub>Zdroj: [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md)</sub>
+
+### Prízraky
+
+- **Stretnutie:** V podzemí Chrámu noci družinu napadlo šesť prízrakov, ktoré vystúpili z magického závoja. Družina ich v boji postupne zničila (093).
+
+  <sub>Zdroj: [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
+
+### Potkany
+
+- **Stretnutie:** V rituálnych miestnostiach Chrámu noci družina bojovala s rojmi potkanov, ktoré kultisti používali pri zasväcovacom obrade. Družina ich zahnala a rozohnala (092).
+
+  <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md)</sub>
+
+### Goblini a hobgoblini
+
+- **Stretnutie:** V Halasterovej čakárni družina bojovala so skupinou goblinov a dvoma hobgoblinmi. Niekoľkých protivníkov porazila; zvyšní sa vzdali (099).
+
+  <sub>Zdroj: [Sedenie 099 – Halasterova čakáreň](../02-corrected-sessions/099-08.02.2024-Halasterova_cakaren.md)</sub>
+
 ### Mechanoidi a mechanické behiry
 
 - **Stretnutie:** V Podhorí družina bojovala s mechanickými strážcami vrátane dvoch kovových tvorov napodobňujúcich behira. Tieto mechanické hadovité príšery útočili kovovými zubami a drápmi, zvierali obete a chrlili blesky (102).
