@@ -667,6 +667,15 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md); [Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá](../02-corrected-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)</sub>
 
+
+### Roj potkanov
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **Popis:** Roj potkanov sa zapojil do prvej potýčky v sedení 092; ďalšie tri roje boli súčasťou skupiny, s ktorou družina bojovala v sedení 093.
+- **Sedenia:** 092, 093
+
+  <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
+
 ## Nemŕtvi
 
 ### Nemŕtvi služobníci a zombie
@@ -775,13 +784,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 100 – Čistiaca čata](../02-corrected-sessions/100-06.01.2025-Cistiaca_cata.md)</sub>
 
-### Roj potkanov
 
-- **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Roj potkanov sa zapojil do prvej potýčky v sedení 092; ďalšie tri roje boli súčasťou skupiny, s ktorou družina bojovala v sedení 093.
-- **Sedenia:** 092, 093
-
-  <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
 
 ## Konštrukty a oživené tvory
 
