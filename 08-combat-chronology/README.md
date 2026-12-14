@@ -186,7 +186,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 042 – Súboj s avatarom Kiaransalee
 - Krvavé vtelenie [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md).
-- [Nemŕtvi služobníci Krásavca Toka vrátane [zombie](../04-world/lore.md#zombie-z-rastlinnej-obludy)](../04-world/lore.md#nemŕtvi-služobníci-a-[zombie](../04-world/lore.md#zombie-z-rastlinnej-obludy)).
+- [Nemŕtvi služobníci Krásavca Toka vrátane zombie](../04-world/lore.md#nemŕtvi-služobníci-a-zombie).
 - Do boja sa zapojila aj Aslaug na strane družiny.
 
   <sub>Zdroj: [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>
