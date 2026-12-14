@@ -132,7 +132,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Démonické psy sa objavili pri útoku na vežu, ako strážne psy pri záchrannej výprave a ako lovecké psy pri stretnutí s narzugonom. Zápisy nepotvrdzujú, či išlo vždy o totožný druh.
 - **Sedenia:** 003, 021, 031
 
-  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona)</sub>
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
 
 ### Dretchovia
 
@@ -204,7 +204,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Narzugon sa objavil na nočnej more počas stretnutia pri hostinci U Brechajúceho démona.
 - **Sedenia:** 031
 
-  <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona)</sub>
+  <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
 
 ### Reťazoví diabli
 
@@ -212,7 +212,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Družina bojovala s reťazovými diablami pri hostinci U Brechajúceho démona.
 - **Sedenia:** 031
 
-  <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona)</sub>
+  <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
 
 ### Erinyea
 
@@ -236,7 +236,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Impovia sa zapojili do boja počas krádeže pekelného kočiara.
 - **Sedenia:** 039
 
-  <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares)</sub>
+  <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
 
 ### Nergaliid
 
@@ -244,7 +244,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Nergaliid sa objavil medzi protivníkmi pri krádeži pekelného kočiara.
 - **Sedenia:** 039
 
-  <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares)</sub>
+  <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
 
 ### Zelení abišaji
 
@@ -252,7 +252,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Družina bojovala s dvoma zelenými abišajmi.
 - **Sedenia:** 039
 
-  <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares)</sub>
+  <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
 
 ### Goristro
 
@@ -310,7 +310,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Družina bojovala s illithidmi v podzemí a neskôr aj na nautiloide. V zápisoch sa spomína ich psionické pôsobenie; na nautiloide ovládali zotročených členov posádky pomocou obojkov. V sedení 017 Gorim cez Trebbeho oko videl pri zelenej vode prastarého illithida s knihou a usúdil, že je zodpovedný za premeny väzňov; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. Lorinth neskôr tvrdil (018), že slaadi slúžia Agralakovi a že existujú ďalší podobní illithidi s nebezpečnými plánmi. Ide o Gorimovo vyhodnotenie a Lorinthovo tvrdenie, nie o potvrdené poznatky o pôvode či cieľoch týchto tvorov.
 - **Sedenia:** 017, 035
 
-  <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)</sub>
+  <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Slaadi
 
@@ -358,7 +358,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Loup Garou sa uvádzajú medzi protivníkmi v rekonštrukcii boja s Ruagom a v štylizovanej ukážke boja na nautiloide. Konkrétne druhy v týchto pasážach pochádzajú z literárnych rekonštrukcií.
 - **Sedenia:** 033, 035
 
-  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Kerberos
 
@@ -382,7 +382,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Flind sa uvádza v štylizovanej rekonštrukcii boja na nautiloide; jeho prítomnosť nie je potvrdená priamym opisom sedenia 037.
 - **Sedenia:** 035
 
-  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Githyanki
 
@@ -390,7 +390,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Githyanki sa uvádzajú v štylizovanej rekonštrukcii boja na nautiloide; ich prítomnosť nie je potvrdená priamym opisom sedenia 037.
 - **Sedenia:** 035
 
-  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Mechanický pavúk
 
@@ -398,7 +398,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Mechanický pavúk sa uvádza v štylizovanej rekonštrukcii boja na nautiloide; jeho prítomnosť nie je potvrdená priamym opisom sedenia 037.
 - **Sedenia:** 035
 
-  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Beholder
 
@@ -406,7 +406,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Beholder sa uvádza v štylizovanej rekonštrukcii boja na nautiloide; jeho prítomnosť nie je potvrdená priamym opisom sedenia 037.
 - **Sedenia:** 035
 
-  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
+  <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Dvojhlavé linnormy
 
