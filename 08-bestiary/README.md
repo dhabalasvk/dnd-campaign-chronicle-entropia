@@ -6,6 +6,11 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ## Chronologický prehľad
 
+### Sedenie 001 – Úvodné slovo od Dungeon Mastera
+- Neznáme tvory prázdnoty, ktoré družinu napadli bezprostredne po nevydarenom teleportovaní. Ich druh ani mená zápis neuvádza.
+
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md)</sub>
+
 ### Sedenie 003 – Čiernoprútova veža pod útokom
 - Diabolská bytosť s kožatými krídlami, ktorá viedla útok na vežu; jej skutočná identita nebola potvrdená.
 - Päť elementálov prázdnoty so silovými bičmi.
@@ -19,17 +24,35 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Neznámy jednooký tvor podobný beholderovi prázdnoty, ktorý útočil lúčmi a odrážal kúzla.
 
   <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
+ 
+### Sedenie 005 – Dom Alathene a druhé kroky v Hlbine
+- Rozvášnený dav mešťanov, ktorý zaútočil na dom Alathene a družinu.
+- Dvaja strážcovia domu sa zapojili do potýčky.
+
+  <sub>Zdroj: [Sedenie 005 – Dom Alathene a druhé kroky v Hlbine](../02-corrected-sessions/005-05.02.2021-Dom_Alathene_a_druhe_kroky_v_Hlbine.md)</sub>
 
 ### Sedenie 007 – Deň blyštivých mečov
-- Methrammar Aerasumeus – súboj v aréne.
+- V tomto sedení sa súboj s Methrammarom ešte len pripravoval; samotný súboj je zaznamenaný v nasledujúcom sedení.
 
   <sub>Zdroj: [Sedenie 007 – Deň blyštivých mečov](../02-corrected-sessions/007-18.02.2021-Den_blystivych_mecov.md)</sub>
+
+### Sedenie 008 – Methrammar a Ulkoria
+- Methrammar Aerasumeus – priateľský súboj v aréne.
+- Experimentálny sliz Ulkorie Kameňodrene, ktorý družina zničila.
+
+  <sub>Zdroj: [Sedenie 008 – Methrammar a Ulkoria](../02-corrected-sessions/008-26.02.2021-Methrammar_a_Ulkoria.md)</sub>
 
 ### Sedenie 012 – Prepadnutie v Kradmej uličke
 - Skupina nájomných útočníkov: bojovníčka s rapírom, dvaja mágovia, tulák s otrávenými zbraňami, bojovník s glaivou a klerik.
 - Časť útočníkov bola porazená alebo zajatá, niektorým sa podarilo uniknúť.
 
   <sub>Zdroj: [Sedenie 012 – Prepadnutie v Kradmej uličke](../02-corrected-sessions/012-15.04.2021-Prepadnutie_v_Kradmej_ulicke.md)</sub>
+ 
+### Sedenie 013 – Prekvapenie pri večeri
+- Posadnutí služobníci domu sklárskeho majstra.
+- Cechový majster sklárov a ďalší členovia domácnosti, ktorí sa zapojili do útoku.
+
+  <sub>Zdroj: [Sedenie 013 – Prekvapenie pri večeri](../02-corrected-sessions/013-22.04.2021-Prekvapenie_pri_veceri.md)</sub>
 
 ### Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra
 - Posadnutí sluhovia domu.
@@ -53,6 +76,12 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Illina Draslen – protivníčka uvedená v názve a priebehu sedenia.
 
   <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md)</sub>
+ 
+### Sedenie 009 – Tajuplné tajomstvá
+- Päť Neviditeľných stopárov.
+- Démon, ktorý sa uvoľnil z tela gnóma Kasvina Čiernorukého.
+
+  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md)</sub>
 
 ### Sedenie 018 – Konečne na povrchu a zatknutí
 - Modrý a zelený slaad.
@@ -60,6 +89,16 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Urastený polork s masívnym lukom.
 
   <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md)</sub>
+ 
+### Sedenie 019 – Grilovanie u Vajry
+- Strážne golemy v žalári Čiernoprútovej veže, ktoré sa vzbúrili proti Vajre a zaútočili na družinu.
+
+  <sub>Zdroj: [Sedenie 019 – Grilovanie u Vajry](../02-corrected-sessions/019-30.06.2021-Grilovanie_u_Vajry.md)</sub>
+
+### Sedenie 020 – Kubickou kockou do basy
+- Dretch – démonický strážca cely, ktorého družina premohla.
+
+  <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
 
 ### Sedenie 021 – Cez démonov za záchranou elfa
 - Dretchovia a strážni démonickí psi.
@@ -105,6 +144,11 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Reťazoví diabli a traja démonickí loveckí psi.
 
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
+ 
+### Sedenie 033 – Ťažké vyjednávanie a Tokova šou
+- Na konci sedenia Ruago Alendar prikázal svojim dvom spolubojovníkom zaútočiť. Samotný priebeh boja ani ich identita nie sú v tomto zápise opísané, preto ich nešpecifikujem.
+
+  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md)</sub>
 
 ### Sedenie 037 – Na úteku z Illithidskej lode
 - Flind.
@@ -154,11 +198,27 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Útok bol namierený proti Astris a jej sprievodu; niektorí protivníci padli, ďalší utiekli alebo boli zajatí.
 
   <sub>Zdroj: [Sedenie 050 – Znižovanie stavov v Zlodejskom cechu](../02-corrected-sessions/050-30.05.2022-Znizovanie_stavov_v_Zlodejskom_cechu.md)</sub>
+ 
+### Sedenie 052 – Operácia Vajra sa začína
+- Dvaja ozbrojení strážcovia a dve ženy v službách Cassalanterovcov, ktoré strážili omámenú Vajru.
+- Muž, ktorý Vajre podával elixír.
+- Reťazový diabol Oswaldo, uväznený v pentagrame.
+- Victoro a Amalia Cassalanterovci – konflikt s nimi pokračoval aj v nasledujúcom sedení.
+
+  <sub>Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../02-corrected-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)</sub>
+ 
+### Sedenie 047 – Entropia a Asperius sa predstavujú
+- Goristro – mocný démon, ktorý v noci napadol družinu v Iggwilvinej pevnosti.
+
+  <sub>Zdroj: [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md)</sub>
 
 ### Sedenie 053 – Boj o Vilu Cassalanter
-- Victoro Cassalanter a Amalia Cassalanter.
-- Ozbrojená stráž vily: elfskí strelci, mnísi, mágovia a ďalší bojovníci.
-- Medzi obrancami boli aj lokajka a ďalšie služobníctvo domu.
+- Victoro a Amalia Cassalanterovci.
+- Ozbrojenci rodu Cassalanterovcov: elfskí strelci, obrnenec s obojručným mečom a ďalší strážcovia.
+- Mágovia v službách domu vrátane zneviditeľňujúceho sa blonďavého čarodeja a snedého mága.
+- Dvaja mnísi – bielovlasá starena a mladý mních.
+- Mladá čarodejka a lokajka, ktorá použila Ohnivú guľu.
+- Vitaleho oživlé predmety.
 
   <sub>Zdroj: [Sedenie 053 – Boj o Vilu Cassalanter](../02-corrected-sessions/053-30.06.2022-Boj_o_Vilu_Cassalanter.md)</sub>
 
@@ -166,6 +226,11 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Mátoha (Lemure), Tŕňovec, Ostnatý diabol a Meregonovia.
 
   <sub>Zdroj: [Sedenie 055 – S Caladornom proti Asmodeovmu kultu](../02-corrected-sessions/055-17.08.2022-S_Caladornom_proti_Asmodeovmu_kultu.md)</sub>
+ 
+### Sedenie 059 – Selunine skúšky
+- Diana, vyvolená služobníčka Selune – bojová skúška, v ktorej družina bojovala o život.
+
+  <sub>Zdroj: [Sedenie 059 – Selunine skúšky](../02-corrected-sessions/059-08.10.2022-Selunine_skusky.md)</sub>
 
 ### Sedenie 064 – Obliehanie Trollej lebky a Astrisina zrada
 - Gardisti a vojaci Corylusa Thanna vrátane veliteľa zásahu, ostrieľaných veteránov a mladších strážnikov.
@@ -183,6 +248,16 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Žraloky privolané Sahuaginmi.
 
   <sub>Zdroj: [Sedenie 066 – V podmorských tuneloch Sahuaginov](../02-corrected-sessions/066-05.01.2023-V_podmorskych_tuneloch_Sahuaginov.md)</sub>
+ 
+### Sedenie 067 – Handrkovanie s Maridmi
+- Hnilobné larvy, ktoré sa vyvalili z tiel mŕtvych gardistov a napadli družinu.
+
+  <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
+
+### Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha
+- Čierny klepetnatec – mohutný panciernatý tvor s mätúcim pohľadom, ktorý napadol družinu. Zápis ho takto pomenúva; druh ďalej neidentifikujem.
+
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)</sub>
 
 ### Sedenie 069 – Opičí masaker v starej drowskej strážnici
 - Su monštrá.
@@ -205,25 +280,33 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Zápis nerozlišuje spoľahlivo všetky druhy pavúčích tvorov.
 
   <sub>Zdroj: [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
+ 
+### Sedenie 074 – Dohoda s Dragomirom
+- Arachnidi – pavúkoidné tvory útočiace na barikádu.
+- Väčšie arachnidy vrátane arachnidieho mága a veľkého škorpiónieho hybrida.
+- Menšie pavúkoidné tvory s bodlinami a kyselinovým útokom.
+
+  <sub>Zdroj: [Sedenie 074 – Dohoda s Dragomirom](../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)</sub>
 
 ### Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth
-- Šedé ruky, strelci a ďalší ozbrojení obrancovia chrámu.
-- Tiefling a ďalší magicky nadaní protivníci.
-- Do konfliktu sa zapojila aj Arasta; jej postavenie sa v priebehu udalostí menilo.
+- Sedem príslušníkov Šedých rúk, desať strelcov na vyvýšených pozíciách a deväť živých gardistov, ktorí sa zapojili do boja proti družine.
+- Tiefling – magicky nadaný protivník, ktorý sa pokúsil uniknúť a privolať posily.
+- Ďalší čarodeji a kušiarka Šedých rúk.
+- Arasta v tomto stretnutí nebola protivníkom družiny; družina jej pomohla proti Šedým rukám.
 
   <sub>Zdroj: [Sedenie 075 – Tri pohľady na krviprelievanie v chráme Lolth](../02-corrected-sessions/075-04.05.2023-Tri_pohlady_na_krviprelievanie_v_chrame_Lolth.md)</sub>
 
 ### Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá
 - Patrina Velikovna.
-- Eladrini rôznych sezónnych podôb – bojovníci, lukostrelci a kúzelníci.
+- Eladrini rôznych sezónnych podôb – zlatí, zimní, jarní a jesenní bojovníci, lukostrelci a kúzelníci.
 - Tiefling-kúzelník a klerik.
-- Arasta bojovala na strane družiny; neskôr ju Patrina uväznila Silovou klietkou.
+- Arasta bojovala proti Patrininým spojencom a bola dočasne uväznená Silovou klietkou; nebola protivníkom družiny.
 
   <sub>Zdroj: [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
 
 ### Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá
-- Patrina Velikovna a jej obrazy.
-- Eladrini – zlatí, jarní a zimní.
+- Pokračovanie boja s Patrinou Velikovnou a jej obrazmi.
+- Eladrini – zlatí, jarní a zimní; v tomto sedení sa objavil aj ďalší zlatý eladrin.
 - Tiefling-kúzelník a klerik.
 
   <sub>Zdroj: [Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá](../02-corrected-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)</sub>
@@ -240,6 +323,13 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - Emisár splodencov hviezd, ktorý sa objavil po Agralakovej porážke.
 
   <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
+ 
+### Sedenie 084 – Konfrontácia s Laeral
+- Laeral Striebroruká, ovládaná temnotou, ktorá zaútočila na družinu.
+- Prízraky (wraiths) spojené s temnotou, ktoré napadli družinu v sále.
+- Ďalší besovia/prízračné bytosti, ktoré sa objavili počas konfliktu; zápis ich bližšie neidentifikuje.
+
+  <sub>Zdroj: [Sedenie 084 – Konfrontácia s Laeral](../02-corrected-sessions/084-21.08.2023-Konfrontacia_s_Laeral.md)</sub>
 
 ### Sedenie 087 – Prepadnutie v Kolbišti triumfu
 - Skupina atentátnikov: bojovníčka s obojručným mečom, asasín, trpasličí bojovník s kladivom, elfský kúzelník, útočník v červenom pancieri, drowka a bard.
