@@ -310,6 +310,8 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Družina bojovala s illithidmi v podzemí a neskôr aj na nautiloide. V zápisoch sa spomína ich psionické pôsobenie; na nautiloide ovládali zotročených členov posádky pomocou obojkov. V sedení 017 Gorim cez Trebbeho oko videl pri zelenej vode prastarého illithida s knihou a usúdil, že je zodpovedný za premeny väzňov; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. Lorinth neskôr tvrdil (018), že slaadi slúžia Agralakovi a že existujú ďalší podobní illithidi s nebezpečnými plánmi. Ide o Gorimovo vyhodnotenie a Lorinthovo tvrdenie, nie o potvrdené poznatky o pôvode či cieľoch týchto tvorov.
 - **Sedenia:** 017, 035
 
+- **Súvisiace:** [Pátranie v stokách pod domom sklárskeho majstra](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
+
   <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Slaadi
