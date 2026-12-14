@@ -324,7 +324,6 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 077 – Proti Patrine v chráme Lolth: Časť druhá](../02-corrected-sessions/077-23.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_druha.md)</sub>
 
 ### Sedenie 080 – Posledný rozhovor s Beatry
-- [Chápadlovitá aberácia](../04-world/bestiary.md#chápadlovitá-aberácia), ktorá sa vynorila z Beatryinho tela.
 - Štyria Agralakom ovládnutí strážcovia s červenými očami a sčernetými rukami.
 - Ďalší ovládnutí vojaci Agralaka, ktorým čelili eladrini v chodbách hradu.
 - [Medzihviezdna aberácia](../04-world/bestiary.md#medzihviezdna-aberácia) – nahý obrovský tvor s priesvitnými tkanivami, ktorý odrážal psychické zranenia a útočil na družinu.
