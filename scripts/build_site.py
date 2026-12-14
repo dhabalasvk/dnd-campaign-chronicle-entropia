@@ -460,6 +460,9 @@ def collect(site: Site):
             lines.append("")
             lines.append(desc.get(k, ""))
             lines.append("")
+            if k == "lore.md" and "04-world/bestiary.md" in site.pages:
+                lines.append("- [Beštiár](bestiary.md)")
+                lines.append("")
             for hd in heads[:14]:
                 t = hd[3:].strip()
                 lines.append("- [%s](%s#%s)" % (re.sub(r"[\[\]]", "", t), k, slugify(t)))
@@ -593,7 +596,8 @@ def nav_tree(site: Site):
                           "04-world/hlbina/miesta.md", "04-world/hlbina/pod-mestom.md"] if k in P]
         world.append({"t": hub.title, "u": hub.out, "c": kids})
     world.extend([{"t": P[k].title, "u": P[k].out,
-                   **({"c": [{"t": "Beštiár", "u": P[k].out + "#beštiár"}]} if k == "04-world/lore.md" else {})}
+                   **({"c": [{"t": "Beštiár", "u": P["04-world/bestiary.md"].out}]}
+                      if k == "04-world/lore.md" and "04-world/bestiary.md" in P else {})}
                   for k in ["04-world/locations.md", "04-world/factions.md", "04-world/items.md", "04-world/lore.md"] if k in P])
     if world:
         nav.append({"t": "Svet", "u": "04-world/index.html", "c": world})

@@ -20,7 +20,7 @@ Kronika D&D kampane **Entropia**: čo sa stalo, kto je kto, aký je svet a kam s
 | [Postavy](../03-characters/README.md) | postavy zo sveta kampane, každá s opisom, priebehom a otvorenými otázkami |
 | [Chronológia súbojov](../08-combat-chronology/README.md) | súboje zoradené podľa sedení, s odkazmi na príšery a NPC |
 | [Hlbina](../04-world/hlbina.md) | rozcestník a prehľad kľúčových udalostí mesta; tematické záznamy: [správa a obrana](../04-world/hlbina/sprava.md), [skupiny](../04-world/hlbina/skupiny.md), [miesta](../04-world/hlbina/miesta.md), [pod mestom](../04-world/hlbina/pod-mestom.md) |
-| Svet: [miesta mimo Hlbiny](../04-world/locations.md), [skupiny mimo Hlbiny](../04-world/factions.md), [predmety](../04-world/items.md), [lore a známe súvislosti](../04-world/lore.md) | externé lokality a skupiny, predmety, kozmológia, božstvá, mágia, tvory a hrozby; v rámci lore aj [Beštiár](../04-world/lore.md#beštiár) |
+| Svet: [miesta mimo Hlbiny](../04-world/locations.md), [skupiny mimo Hlbiny](../04-world/factions.md), [predmety](../04-world/items.md), [lore a známe súvislosti](../04-world/lore.md) | externé lokality a skupiny, predmety, kozmológia, božstvá a mágia; prehľad bojovaných príšer je v [Beštiári](../04-world/bestiary.md) |
 | [Časová os](../05-timeline/timeline.md) | udalosti zoradené podľa herných dní, [skrátená verzia](../05-timeline/timeline-short.md) a [zoznam sedení](../05-timeline/SESSIONS.md) |
 | [Dejové línie](../06-campaign/README.md) | čo sa práve rieši, čo je otvorené a čo je uzavreté |
 | [Hudba](../07-media/hudba.md) | skladby spojené s príbehom kampane spolu s ich textami |

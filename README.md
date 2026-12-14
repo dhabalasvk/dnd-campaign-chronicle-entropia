@@ -24,7 +24,7 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 - [Skupiny mimo Hlbiny](04-world/factions.md)
 - [Predmety a významné objekty](04-world/items.md)
 - [Lore a známe súvislosti](04-world/lore.md)
-  - [Beštiár](04-world/lore.md#beštiár)
+  - [Beštiár](04-world/bestiary.md)
 - [Index záznamov sveta](04-world/INDEX.md)
 
 ## Médiá a hudba

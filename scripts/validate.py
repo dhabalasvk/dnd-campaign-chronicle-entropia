@@ -64,7 +64,7 @@ def check_links():
                     warn("%s:%d anchor not found: %s" % (rel(p), no, target))
 
 
-STRICT_CORRECTED = ("03-characters", "04-world", "05-timeline", "06-campaign", "08-bestiary")   # folders whose source references must point to 02-corrected-sessions/
+STRICT_CORRECTED = ("03-characters", "04-world", "05-timeline", "06-campaign", "08-combat-chronology")   # folders whose source references must point to 02-corrected-sessions/
 # Other folders may cite either 01-source-sessions/ or 02-corrected-sessions/ until they are migrated;
 # add a folder name here when its records have been switched to 02-corrected-sessions/.
 
@@ -531,7 +531,7 @@ def check_short_timeline():
 
 WORLD_TAG_RE = re.compile(r"^  <sub>Zdroj: (?:sedenia [\d, ]+ \(|\[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./02-corrected-sessions/)")
 WORLD_LABELS_ALL = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnienka", "Neznáme", "Rozpor")
-WORLD_FILES = ("hlbina.md", "hlbina/sprava.md", "hlbina/skupiny.md", "hlbina/miesta.md", "hlbina/pod-mestom.md", "locations.md", "factions.md", "lore.md", "items.md")
+WORLD_FILES = ("hlbina.md", "hlbina/sprava.md", "hlbina/skupiny.md", "hlbina/miesta.md", "hlbina/pod-mestom.md", "locations.md", "factions.md", "lore.md", "bestiary.md", "items.md")
 
 
 def check_world_sources():
@@ -700,8 +700,8 @@ WORLD_LABELS = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnien
 
 
 def check_world_labels():
-    """Entries in locations/factions/lore must start their **Stav:** with an evidence label (items.md is exempt)."""
-    for f, lvl in (("locations", "## "), ("factions", "## "), ("lore", "### ")):
+    """Entries in locations/factions/lore/bestiary must start their **Stav:** with an evidence label (items.md is exempt)."""
+    for f, lvl in (("locations", "## "), ("factions", "## "), ("lore", "### "), ("bestiary", "### ")):
         p = ROOT / "04-world" / ("%s.md" % f)
         if not p.exists():
             continue
