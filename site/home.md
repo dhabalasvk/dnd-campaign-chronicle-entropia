@@ -18,6 +18,7 @@ Kronika D&D kampane **Entropia**: čo sa stalo, kto je kto, aký je svet a kam s
 |---|---|
 | [Družina](../03-characters/party.md) | Gorim, Kalten a Tristan: pôvod, výbava, najdôležitejšie zmeny |
 | [Postavy](../03-characters/README.md) | postavy zo sveta kampane, každá s opisom, priebehom a otvorenými otázkami |
+| [Beštiár](../08-bestiary/README.md) | všeobecní protivníci, s ktorými družina bojovala, a odkazy na príslušné sedenia |
 | [Hlbina](../04-world/hlbina.md) | rozcestník a prehľad kľúčových udalostí mesta; tematické záznamy: [správa a obrana](../04-world/hlbina/sprava.md), [skupiny](../04-world/hlbina/skupiny.md), [miesta](../04-world/hlbina/miesta.md), [pod mestom](../04-world/hlbina/pod-mestom.md) |
 | Svet: [miesta mimo Hlbiny](../04-world/locations.md), [skupiny mimo Hlbiny](../04-world/factions.md), [predmety](../04-world/items.md), [poznatky o svete](../04-world/lore.md) | externé lokality a skupiny, predmety, kozmológia, božstvá, mágia, tvory a hrozby |
 | [Časová os](../05-timeline/timeline.md) | udalosti zoradené podľa herných dní, [skrátená verzia](../05-timeline/timeline-short.md) a [zoznam sedení](../05-timeline/SESSIONS.md) |

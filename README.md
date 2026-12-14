@@ -1,11 +1,12 @@
 # Entropia – kronika kampane
 
-Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalosti z pohľadu hráčskej družiny a Gorimovho rozprávania. Obsahuje pôvodné zápisy, jazykovo opravené verzie a štruktúrované poznámky o postavách, miestach, frakciách, predmetoch, lore a otvorených dejových líniách.
+Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalosti z pohľadu hráčskej družiny a Gorimovho rozprávania. Obsahuje pôvodné zápisy, jazykovo opravené verzie a štruktúrované poznámky o postavách, svete, beštiári a otvorených dejových líniách.
 
 ## Rýchla navigácia
 
 - [Družina – Gorim, Kalten a Tristan](03-characters/party.md)
 - [Register NPC](03-characters/README.md)
+- [Beštiár – všeobecní protivníci](08-bestiary/README.md)
 - [Aktívne a otvorené dejové línie](06-campaign/README.md) ([index](06-campaign/INDEX.md))
 - [Časová os – index dátumov](05-timeline/timeline.md)
 - [Časová os – skrátená verzia](05-timeline/timeline-short.md)

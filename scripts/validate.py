@@ -64,7 +64,7 @@ def check_links():
                     warn("%s:%d anchor not found: %s" % (rel(p), no, target))
 
 
-STRICT_CORRECTED = ("03-characters", "04-world", "05-timeline", "06-campaign")   # folders whose source references must point to 02-corrected-sessions/
+STRICT_CORRECTED = ("03-characters", "04-world", "05-timeline", "06-campaign", "08-bestiary")   # folders whose source references must point to 02-corrected-sessions/
 # Other folders may cite either 01-source-sessions/ or 02-corrected-sessions/ until they are migrated;
 # add a folder name here when its records have been switched to 02-corrected-sessions/.
 

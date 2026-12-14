@@ -35,7 +35,7 @@ DEFAULTS = {
     "title": "Kronika Entropia",
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
-    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
+    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media", "08-bestiary"],
     "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
     "strip_sections": {"03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
