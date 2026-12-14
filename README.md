@@ -7,7 +7,6 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 - [Družina – Gorim, Kalten a Tristan](03-characters/party.md)
 - [Register NPC](03-characters/README.md)
 - [Chronológia súbojov](08-combat-chronology/README.md)
-- [Beštiár](04-world/lore.md#beštiár)
 - [Aktívne a otvorené dejové línie](06-campaign/README.md) ([index](06-campaign/INDEX.md))
 - [Časová os – index dátumov](05-timeline/timeline.md)
 - [Časová os – skrátená verzia](05-timeline/timeline-short.md)
@@ -25,6 +24,7 @@ Zápisky a ďalšie podklady k D&D 5e kampani Entropia. Kronika zachytáva udalo
 - [Skupiny mimo Hlbiny](04-world/factions.md)
 - [Predmety a významné objekty](04-world/items.md)
 - [Lore a známe súvislosti](04-world/lore.md)
+  - [Beštiár](04-world/lore.md#beštiár)
 - [Index záznamov sveta](04-world/INDEX.md)
 
 ## Médiá a hudba
