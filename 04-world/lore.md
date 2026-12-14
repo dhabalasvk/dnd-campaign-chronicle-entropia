@@ -676,6 +676,15 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
 
+
+### Hnilobné larvy
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **Popis:** Larvy sa vyvalili z tiel mŕtvych gardistov a napadli družinu.
+- **Sedenia:** 067
+
+  <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
+
 ## Nemŕtvi
 
 ### Nemŕtvi služobníci a zombie
@@ -686,13 +695,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>
 
-### Hnilobné larvy
 
-- **Stav:** Potvrdené; družina s tvorom bojovala
-- **Popis:** Larvy sa vyvalili z tiel mŕtvych gardistov a napadli družinu.
-- **Sedenia:** 067
-
-  <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
 
 ### Zombie z rastlinnej obludy
 
