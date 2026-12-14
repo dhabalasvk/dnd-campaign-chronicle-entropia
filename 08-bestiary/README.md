@@ -8,7 +8,7 @@ Beštiár neeviduje pomenované individuálne postavy – tie patria do [registr
 
 ### Chuulovia
 
-- **Stretnutia:** V kanáloch pod Hlb inou sa pri prechode cez mostík vynorilo niekoľko chuulov a zaútočilo na družinu (015). V nasledujúcom sedení družina bojovala so štyrmi chuulmi (016).
+- **Stretnutia:** V kanáloch pod Hlbinou sa pri prechode cez mostík vynorilo niekoľko chuulov a zaútočilo na družinu (015). V nasledujúcom sedení družina bojovala so štyrmi chuulmi (016).
 
   <sub>Zdroj: [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
 
