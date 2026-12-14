@@ -99,15 +99,15 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 020 – Kubickou kockou do basy](../02-corrected-sessions/020-05.07.2021-Kubickou_kockou_do_basy.md)</sub>
 
 ### Sedenie 021 – Cez démonov za záchranou elfa
-- [Dretch](../04-world/lore.md#dretchovia)ovia a strážni [démonickí psi](../04-world/lore.md#démonickí-psi).
-- Dvaja [Nycalothovia](../04-world/lore.md#nycalothovia), traja [[tieňov](../04-world/lore.md#tiene)í démoni](../04-world/lore.md#[tieňov](../04-world/lore.md#tiene)í-démoni), [Yagnoloth](../04-world/lore.md#yagnoloth) a [Oinoloth](../04-world/lore.md#oinoloth).
+- [Dretchovia](../04-world/lore.md#dretchovia) a strážni [démonickí psi](../04-world/lore.md#démonickí-psi).
+- Dvaja [Nycalothovia](../04-world/lore.md#nycalothovia), traja [tieňoví démoni](../04-world/lore.md#tieňoví-démoni), [Yagnoloth](../04-world/lore.md#yagnoloth) a [Oinoloth](../04-world/lore.md#oinoloth).
 - Hlavný súboj pokračoval na začiatku sedenia 022; tamojší opis je pokračovaním tohto stretnutia, nie novým bojom s tými istými démonmi.
 
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
 
 ### Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže
-- Dvaja ďalší [Dretch](../04-world/lore.md#dretchovia)ovia, ktorí sa objavili počas odpočinku a zaútočili na Tristana.
-- Na začiatku sedenia sa dokončil súboj s démonmi zo sedenia 021; [Nycalothovia](../04-world/lore.md#nycalothovia) a [[tieňov](../04-world/lore.md#tiene)í démoni](../04-world/lore.md#[tieňov](../04-world/lore.md#tiene)í-démoni) tu nie sú novým stretnutím.
+- Dvaja ďalší [Dretchovia](../04-world/lore.md#dretchovia), ktorí sa objavili počas odpočinku a zaútočili na Tristana.
+- Na začiatku sedenia sa dokončil súboj s démonmi zo sedenia 021; [Nycalothovia](../04-world/lore.md#nycalothovia) a [tieňoví démoni](../04-world/lore.md#tieňoví-démoni) tu nie sú novým stretnutím.
 
   <sub>Zdroj: [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)</sub>
 
@@ -216,13 +216,13 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 052 – Operácia Vajra sa začína
 - Dvaja ozbrojení strážcovia a dve ženy v službách Cassalanterovcov, ktoré strážili omámenú Vajru.
 - Muž, ktorý Vajre podával elixír.
-- Victoro a [Amalia Cassalanter](../03-characters/npc/npc-053-amalia-cassalanter.md)ovci, ktorí sa zapojili do boja po tom, čo družina zišla do spálne.
+- Victoro a Amalia Cassalanterovci, ktorí sa zapojili do boja po tom, čo družina zišla do spálne.
 - Reťazový diabol Oswaldo bol znehybnený v pentagrame a do boja sa nezapojil, preto ho neuvádzam medzi protivníkmi.
 
   <sub>Zdroj: [Sedenie 052 – Operácia Vajra sa začína](../02-corrected-sessions/052-23.06.2022-Operacia_Vajra_sa_zacina.md)</sub>
 
 ### Sedenie 053 – Boj o Vilu Cassalanter
-- Victoro a [Amalia Cassalanter](../03-characters/npc/npc-053-amalia-cassalanter.md)ovci.
+- Victoro a Amalia Cassalanterovci.
 - Ozbrojenci rodu Cassalanterovcov: elfskí strelci, obrnenec s obojručným mečom a ďalší strážcovia.
 - Mágovia v službách domu vrátane zneviditeľňujúceho sa blonďavého čarodeja a snedého mága.
 - Dvaja mnísi – bielovlasá starena a mladý mních.
@@ -325,8 +325,8 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 080 – Posledný rozhovor s Beatry
 - [Chápadlovitá aberácia](../04-world/lore.md#chápadlovitá-aberácia), ktorá sa vynorila z Beatryinho tela.
-- Štyria [Agralak](../03-characters/npc/npc-031-agralak.md)om ovládnutí strážcovia s červenými očami a sčernetými rukami.
-- Ďalší ovládnutí vojaci [Agralak](../03-characters/npc/npc-031-agralak.md)a, ktorým čelili eladrini v chodbách hradu.
+- Štyria Agralakom ovládnutí strážcovia s červenými očami a sčernetými rukami.
+- Ďalší ovládnutí vojaci Agralaka, ktorým čelili eladrini v chodbách hradu.
 - [Medzihviezdna aberácia](../04-world/lore.md#medzihviezdna-aberácia) – nahý obrovský tvor s priesvitnými tkanivami, ktorý odrážal psychické zranenia a útočil na družinu.
 
   <sub>Zdroj: [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md)</sub>
@@ -341,7 +341,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 082 – Zúčtovanie s Agralakom
 - [Agralak](../03-characters/npc/npc-031-agralak.md).
-- [Emisár splodencov hviezd](../04-world/lore.md#emisár-splodencov-hviezd), ktorý sa objavil po [Agralak](../03-characters/npc/npc-031-agralak.md)ovej porážke.
+- [Emisár splodencov hviezd](../04-world/lore.md#emisár-splodencov-hviezd), ktorý sa objavil po Agralakovej porážke.
 
   <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
  
@@ -379,9 +379,9 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 095 – Prevracanie kabátov](../02-corrected-sessions/095-23.12.2023-Prevracanie_kabatov.md)</sub>
 
 ### Sedenie 096 – Plány Shar sú v troskách
-- [Umbraxakar](../03-characters/npc/npc-067-umbraxakar.md), [tieňov](../04-world/lore.md#tiene)ý drak.
-- Pätnásť [tieňov](../04-world/lore.md#tiene), z toho šesť vyzbrojených [tieňov](../04-world/lore.md#tiene)ými čepeľami.
-- [Keresta Delvingstone](../03-characters/npc/npc-066-keresta-delvingstone.md) bojovala po boku družiny proti [Umbraxakar](../03-characters/npc/npc-067-umbraxakar.md)ovi a tieňom; Vran bol v tomto stretnutí na strane nepriateľa pod vplyvom Shar.
+- [Umbraxakar](../03-characters/npc/npc-067-umbraxakar.md), tieňový drak.
+- Pätnásť [tieňov](../04-world/lore.md#tiene), z toho šesť vyzbrojených tieňovými čepeľami.
+- [Keresta Delvingstone](../03-characters/npc/npc-066-keresta-delvingstone.md) bojovala po boku družiny proti Umbraxakarovi a tieňom; Vran bol v tomto stretnutí na strane nepriateľa pod vplyvom Shar.
 
   <sub>Zdroj: [Sedenie 096 – Plány Shar sú v troskách](../02-corrected-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)</sub>
 
@@ -416,7 +416,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ## Poznámky k rozsahu
 - Sedenia, v ktorých sa protivníci iba spomínajú, pozorujú alebo sa im družina vyhne, nie sú zaradené ako súboj.
-- Sedenie 006 nie je uvedené: [tieňov](../04-world/lore.md#tiene)é ruky sa pokúsili vtiahnuť špeha portálom, družina sa mu snažila pomôcť, ale k boju s rukami nedošlo.
+- Sedenie 006 nie je uvedené: tieňové ruky sa pokúsili vtiahnuť špeha portálom, družina sa mu snažila pomôcť, ale k boju s rukami nedošlo.
 - Niektoré stretnutia pokračovali cez viac sedení. Pri sedeniach 015–016, 021–022, 029–030 a 092–093 uvádzam, kde sa odohral samotný boj a kde išlo len o jeho pokračovanie.
 - Sedenia 034 a 035 obsahujú literárnu rekonštrukciu, respektíve štylizovanú ukážku príbehu. Ich podrobnosti používam len tam, kde samotný priebeh kampane potvrdzuje, že k danému boju došlo: sedenie 033 potvrdzuje začiatok konfliktu s Ruagom a sedenie 037 spätne potvrdzuje boj na nautiloide. Rekonštrukcie preto nie sú považované za samostatné stretnutia.
 - Zoznam je zostavený podľa dostupných opravených zápisov. Ak sa v budúcnosti doplní alebo opraví opis staršieho sedenia, príslušná položka sa môže aktualizovať.
