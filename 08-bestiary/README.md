@@ -150,7 +150,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 033 – Ťažké vyjednávanie a Tokova šou
 - Ruago Alendar.
 - Dve Loup Garou, jeho spoločníčky.
-- Kerberus a sivý render.
+- Kerberos a šedivý trhač (Gray Render).
 - Samotný zápis sedenia 033 zaznamenáva Ruagov pokyn na útok; konkrétne zloženie protivníkov dopĺňa literárna rekonštrukcia v sedení 034.
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
@@ -275,7 +275,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)</sub>
 
 ### Sedenie 070 – Boj s Abolethovými otrokmi
-- Štyria Scumi – splodenci Aboletha.
+- Scumi – splodenci Aboletha.
 - Kansaldi Ohnivé oko, albínsky bojovník ovládaný Abolethom, ktorý zaútočil na družinu.
 
   <sub>Zdroj: [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
