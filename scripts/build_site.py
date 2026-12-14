@@ -490,6 +490,8 @@ def classify(pg: Page):
         pg.kind, pg.section = "thread", "Dejové línie"
     elif s.startswith("06-campaign/"):
         pg.kind, pg.section = "other", "Dejové línie"
+    elif s.startswith("08-bestiary/"):
+        pg.kind, pg.section = "other", "Beštiár"
     else:
         pg.kind, pg.section = "home", "Domov"
 
@@ -624,6 +626,9 @@ def nav_tree(site: Site):
                     pg = P.get(target)
                     groups[-1]["c"].append({"t": row.group(1), "u": pg.out if pg else target[:-3] + ".html"})
         nav.append({"t": "Dejové línie", "u": camp.out, "c": groups})
+    bestiary = P.get("08-bestiary/README.md")
+    if bestiary:
+        nav.append({"t": "Beštiár", "u": bestiary.out})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
