@@ -117,7 +117,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 024 – Inkubus Sorikin a Solar Adimus](../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md)</sub>
 
 ### Sedenie 025 – Interview s lichom a výstup na vrchol veže
-- [Démonickí strážcovia Iggwilv](../04-world/lore.md#ohavy-a-démonickí-kúzelníci) a [menší démonickí kúzelníci](../04-world/lore.md#ohavy-a-démonickí-kúzelníci).
+- [Démonickí strážcovia Iggwilv](../04-world/lore.md#démonickí-strážcovia-iggwilv) a [menší démonickí kúzelníci](../04-world/lore.md#démonickí-strážcovia-iggwilv).
 
   <sub>Zdroj: [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
 
@@ -169,7 +169,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 
 ### Sedenie 038 – Z lovcov sa stávajú lovení
-- [Erinyea](../04-world/lore.md#erinye) a [padlý anjel](../04-world/lore.md#padlý-anjel) strážiaci pekelný kočiar.
+- [Erinyea](../04-world/lore.md#erinyea) a [padlý anjel](../04-world/lore.md#padlý-anjel) strážiaci pekelný kočiar.
 - Ďalší protivníci z Harumanovej družiny sa v okolí kočiara objavili, no do tohto konkrétneho boja sa nezapojili.
 
   <sub>Zdroj: [Sedenie 038 – Z lovcov sa stávajú lovení](../02-corrected-sessions/038-08.01.2022-Z_lovcov_sa_stavaju_loveni.md)</sub>
