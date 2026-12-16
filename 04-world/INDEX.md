@@ -33,7 +33,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Demonomicon | Artefakty hlavnej línie | items.md | 22-29 | Originál si prezrel [Elminster](../03-c… |
 | Dom mesiaca | Chrámy a svätyne | hlbina/miesta.md | 52-59 | Potvrdené |
 | Dravúky | Podzemné a iné príšery | bestiary.md | 486-493 | Potvrdené; družina s tvorom bojovala |
-| Dretchovia | Démoni a diabli | bestiary.md | 121-128 | Potvrdené; družina s tvorom bojovala |
+| Dráčovia | Démoni a diabli | bestiary.md | 121-128 | Potvrdené; družina s tvorom bojovala |
 | Dráp Revenancera | Artefakty hlavnej línie | items.md | 30-37 | V držbe [Iggwilv](../03-characters/npc/… |
 | Dvojhlavé linnormy | Podzemné a iné príšery | bestiary.md | 397-404 | Potvrdené; družina s tvorom bojovala |
 | Dvojhlavý krokodíl | Podzemné a iné príšery | bestiary.md | 309-316 | Potvrdené; družina s tvorom bojovala |
@@ -60,13 +60,12 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Hlbinská výprava a organizácia, ktorá vyslala Uriama | Pôvodné a neznáme skupiny | factions.md | 7-13 | Potvrdené; existencia; názov a ciele ne… |
 | Hlbinský hrad | Miesta v meste | hlbina/miesta.md | 16-24 | Potvrdené; vnútorné pomery pozorovala d… |
 | Hlbinský palác | Miesta v meste | hlbina/miesta.md | 25-33 | Potvrdené |
-| Hmotné tiene | Nemŕtvi | bestiary.md | 596-603 | Potvrdené; družina s tvorom bojovala |
 | Hnilobné larvy | Podzemné a iné príšery | bestiary.md | 528-535 | Potvrdené; družina s tvorom bojovala |
 | Hobgoblini | Humanoidné príšery | bestiary.md | 630-639 | Potvrdené; družina s tvorom bojovala |
 | Hostinec U Brechajúceho démona | Hádes | locations.md | 36-44 | Potvrdené; navštívený družinou; vlastní… |
 | Hrôzolez | Podzemné a iné príšery | bestiary.md | 470-477 | Potvrdené; družina s tvorom bojovala |
 | Humanoidní splodenci prázdnoty | Aberácie a tvory prázdnoty | bestiary.md | 63-70 | Potvrdené; družina s tvorom bojovala |
-| Hydroloth | Démoni a diabli | bestiary.md | 169-176 | Potvrdené; družina s tvorom bojovala |
+| Hydrolot | Démoni a diabli | bestiary.md | 169-176 | Potvrdené; družina s tvorom bojovala |
 | Hádes | Svety | lore.md | 94-100 | Tvrdenie; informácie od [Elminstera](..… |
 | Illithidi | Podzemné a iné príšery | bestiary.md | 291-300 | Potvrdené; družina s tvorom bojovala |
 | Impovia | Démoni a diabli | bestiary.md | 217-224 | Potvrdené; družina s tvorom bojovala |
@@ -79,11 +78,11 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kult uctievačov Krakena | Skupiny v meste | hlbina/skupiny.md | 37-44 | Tvrdenie; existencia kultu uvedená v zá… |
 | Lapač bohov | Kráčajúce sochy | hlbina/sprava.md | 75-78 |  |
 | Larva mág | Aberácie a tvory prázdnoty | bestiary.md | 87-94 | Potvrdené; družina s tvorom bojovala |
-| Lemure | Démoni a diabli | bestiary.md | 249-256 | Potvrdené; družina s tvorom bojovala |
+| Mátoha | Démoni a diabli | bestiary.md | 249-256 | Potvrdené; družina s tvorom bojovala |
 | Linnormy a Nidhogg | Svety | lore.md | 101-108 | Tvrdenie; [Gorimove](../03-characters/p… |
 | Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 45-51 | Bez čarovnej moci; u Maridov Yomoda a G… |
 | Loup Garou | Podzemné a iné príšery | bestiary.md | 341-348 | Tvrdenie; konkrétne určenie pochádza z … |
-| Marilith | Démoni a diabli | bestiary.md | 177-184 | Potvrdené; družina s tvorom bojovala |
+| Marilit | Démoni a diabli | bestiary.md | 177-184 | Potvrdené; družina s tvorom bojovala |
 | Maskova väzenská veža | Hádes | locations.md | 45-53 | Potvrdené; navštívená družinou; poloha,… |
 | Mechanické behiry | Konštrukty a oživené tvory | bestiary.md | 674-681 | Potvrdené; družina s tvorom bojovala |
 | Mechanický pavúk | Podzemné a iné príšery | bestiary.md | 381-388 | Tvrdenie; druh pochádza zo štylizovanej… |
@@ -97,25 +96,24 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Mäsovitá bytosť z cely v Háde | Tvory a hrozby | lore.md | 134-141 | Potvrdené; družina ju pozorovala, ale n… |
 | Narzugon | Démoni a diabli | bestiary.md | 185-192 | Potvrdené; družina s tvorom bojovala |
 | Nautiloid | Tvory a hrozby | lore.md | 118-126 | Potvrdené pozorovania; vrak; jeho ďalší… |
-| Nemŕtvi služobníci a zombie | Nemŕtvi | bestiary.md | 538-547 | Potvrdené; družina s tvorom bojovala |
-| Nergaliid | Démoni a diabli | bestiary.md | 225-232 | Potvrdené; družina s tvorom bojovala |
+| Tokovi nemŕtvi služobníci | Nemŕtvi | bestiary.md | 538-547 | Potvrdené; družina s tvorom bojovala |
+| Nergalid | Démoni a diabli | bestiary.md | 225-232 | Potvrdené; družina s tvorom bojovala |
 | Neviditeľní stopári | Aberácie a tvory prázdnoty | bestiary.md | 47-54 | Potvrdené; družina s tvorom bojovala |
 | Neznáme tvory prázdnoty | Aberácie a tvory prázdnoty | bestiary.md | 7-14 | Potvrdené; družina s tvorom bojovala |
 | Neznámy jednooký tvor | Aberácie a tvory prázdnoty | bestiary.md | 39-46 | Potvrdené; družina s tvorom bojovala |
-| Nycalothovia | Démoni a diabli | bestiary.md | 129-136 | Potvrdené; družina s tvorom bojovala |
+| Nykalotovia | Démoni a diabli | bestiary.md | 129-136 | Potvrdené; družina s tvorom bojovala |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 27-44 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obrovské kraby | Podzemné a iné príšery | bestiary.md | 429-436 | Potvrdené; družina s tvorom bojovala |
 | Obrovský červ | Podzemné a iné príšery | bestiary.md | 502-509 | Potvrdené; družina s tvorom bojovala |
 | Obyvatelia a spoločnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 19-26 | Tvrdenie; [Gorimovo](../../03-character… |
 | Obzory Podhoria | Podhorie | hlbina/pod-mestom.md | 53-80 | Tvrdenie; opis obzorov podľa [Alathene]… |
 | Oceľový predátor | Konštrukty a oživené tvory | bestiary.md | 682-690 | Potvrdené; družina s tvorom bojovala |
-| Oinoloth | Démoni a diabli | bestiary.md | 153-160 | Potvrdené; družina s tvorom bojovala |
+| Oinolot | Démoni a diabli | bestiary.md | 153-160 | Potvrdené; družina s tvorom bojovala |
 | Okrídlená diabolská bytosť | Aberácie a tvory prázdnoty | bestiary.md | 15-22 | Potvrdené; družina s tvorom bojovala |
 | Ostatné božské bytosti | Božstvá a mocnosti | lore.md | 52-65 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Ostatné chrámy a svätyne | Chrámy a svätyne | hlbina/miesta.md | 60-68 | Potvrdené |
 | Ostatné hostince, krčmy a výčapy | Hostince a krčmy | hlbina/miesta.md | 101-108 | Potvrdené |
 | Ostnatý diabol | Démoni a diabli | bestiary.md | 265-272 | Potvrdené; družina s tvorom bojovala |
-| Oživené predmety | Konštrukty a oživené tvory | bestiary.md | 658-665 | Potvrdené; družina s tvorom bojovala |
 | Padlý anjel | Démoni a diabli | bestiary.md | 209-216 | Potvrdené; družina s tvorom bojovala |
 | Pláštnici | Podzemné a iné príšery | bestiary.md | 437-445 | Potvrdené; družina s tvorom bojovala |
 | Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina/sprava.md | 45-51 | Tvrdenie; [Gorimov](../../03-characters… |
@@ -126,11 +124,11 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Roj potkanov | Podzemné a iné príšery | bestiary.md | 519-527 | Potvrdené; družina s tvorom bojovala |
 | Sahuagin pokorný | Kráčajúce sochy | hlbina/sprava.md | 79-82 |  |
 | Sahuagini | Podzemné a iné príšery | bestiary.md | 413-420 | Potvrdené; družina s tvorom bojovala |
-| Scumi | Podzemné a iné príšery | bestiary.md | 462-469 | Potvrdené; družina s tvorom bojovala |
+| Skumi | Podzemné a iné príšery | bestiary.md | 462-469 | Potvrdené; družina s tvorom bojovala |
 | Selune | Božstvá a mocnosti | lore.md | 25-37 | Tvrdenie; informácie pochádzajú od [Tas… |
 | Shar | Božstvá a mocnosti | lore.md | 38-51 | Tvrdenie; informácie pochádzajú od [Tas… |
 | Skupina z Podtemna | Skupiny z Hádu | factions.md | 25-32 | Potvrdené; existencia a stretnutia; pôv… |
-| Slaadi | Podzemné a iné príšery | bestiary.md | 301-308 | Potvrdené; družina s tvorom bojovala |
+| Sládi | Podzemné a iné príšery | bestiary.md | 301-308 | Potvrdené; družina s tvorom bojovala |
 | Služobníci prázdnoty | Aberácie a tvory prázdnoty | bestiary.md | 31-38 | Potvrdené; družina s tvorom bojovala |
 | Správa a mocenské pomery | Správa, spoločnosť a obrana | hlbina/sprava.md | 7-18 | Potvrdené; rozdelenie právomocí medzi j… |
 | Starožitníctvo Podivná minulosť | Ďalšie miesta | hlbina/miesta.md | 118-126 | Potvrdené |
@@ -156,7 +154,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Vila mesačný svit a Pokladnica hviezd | Ďalšie miesta | hlbina/miesta.md | 145-153 | Potvrdené |
 | Vorvolaky | Nemŕtvi | bestiary.md | 604-611 | Potvrdené; družina s tvorom bojovala |
 | Výprava z Avernu | Skupiny z Hádu | factions.md | 33-40 | Potvrdené; existencia a stretnutia; pôv… |
-| Yagnoloth | Démoni a diabli | bestiary.md | 145-152 | Potvrdené; družina s tvorom bojovala |
+| Yagnolot | Démoni a diabli | bestiary.md | 145-152 | Potvrdené; družina s tvorom bojovala |
 | Yeti premenený na upíra | Nemŕtvi | bestiary.md | 580-587 | Potvrdené; družina s tvorom bojovala |
 | Yggdrasil | Svety | lore.md | 109-115 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Zasnená dáma | Kráčajúce sochy | hlbina/sprava.md | 87-90 |  |
@@ -173,7 +171,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Čierny prút | Artefakty hlavnej línie | items.md | 14-21 | Obnovený; u [Vajry Safahr](../03-charac… |
 | Ďalšie prízračné bytosti | Nemŕtvi | bestiary.md | 564-571 | Potvrdené; družina s tvorom bojovala |
 | Ľadový salamander | Podzemné a iné príšery | bestiary.md | 333-340 | Potvrdené; družina s tvorom bojovala |
-| Šedivý trhač (Gray Render) | Podzemné a iné príšery | bestiary.md | 357-364 | Tvrdenie; konkrétne určenie pochádza z … |
+| Šedivý trhač | Podzemné a iné príšery | bestiary.md | 357-364 | Tvrdenie; konkrétne určenie pochádza z … |
 | Šedé ruky | Skupiny v meste | hlbina/skupiny.md | 45-53 | Potvrdené; existencia a základné postav… |
 | Škreklúni | Aberácie a tvory prázdnoty | bestiary.md | 95-102 | Potvrdené; družina s tvorom bojovala |
 | Žraloky | Podzemné a iné príšery | bestiary.md | 421-428 | Potvrdené; družina s tvorom bojovala |

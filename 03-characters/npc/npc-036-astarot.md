@@ -4,7 +4,7 @@
 - **Kategória:** important
 - **Skupina:** Hádes
 - **Stav:** neznáma
-- **Rola:** Marilith z Veže v Háde
+- **Rola:** Marilit z Veže v Háde
 - **Prvý výskyt:** Sedenie 026
 
 ## Súhrn
@@ -13,7 +13,7 @@ Po tom, čo ju družina prepustila, sama napadla [Tristana](../party.md#tristan)
 
 ## Opis
 
-Je to Marilith: hadovité telo, šesť rúk držiacich meče a chvost, ktorým počas boja znehybňovala [Tristana](../party.md#tristan).
+Je to Marilit: hadovité telo, šesť rúk držiacich meče a chvost, ktorým počas boja znehybňovala [Tristana](../party.md#tristan).
 
 ## Čo vieme
 
@@ -27,12 +27,12 @@ Je to Marilith: hadovité telo, šesť rúk držiacich meče a chvost, ktorým p
 
 ## Priebeh
 
-- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Bojovala proti družine spolu s Hydrolothom, vzdala sa a počas výsluchu tvrdila, že je Aštarot. Uviedla, že [Tasha](npc-025-tasha-iggwylv.md) sa môže nachádzať v starom sídle [Masku](../../04-world/lore.md#ostatné-božské-bytosti), pričom navštívená veža mala byť iba jeho žalárom. Družina ju prepustila. (026)
+- **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Bojovala proti družine spolu s Hydrolotom, vzdala sa a počas výsluchu tvrdila, že je Aštarot. Uviedla, že [Tasha](npc-025-tasha-iggwylv.md) sa môže nachádzať v starom sídle [Masku](../../04-world/lore.md#ostatné-božské-bytosti), pričom navštívená veža mala byť iba jeho žalárom. Družina ju prepustila. (026)
 - **[Eleint 25th, 1499 DR](../../05-timeline/dates/1499-eleint-25.md):** Sama napadla [Tristana](../party.md#tristan) pri pokuse družiny uniknúť. [Gorim](../party.md#gorim) usúdil, že priviedla démonické posily. [Simulacrum Tashy](npc-037-simulacrum-tashy.md) prikázalo démonom odísť a oni poslúchli. (027)
 
 ## Vzťahy
 
-- **Hydroloth:** Bojoval po jej boku; presnejšia povaha ich vzťahu nie je známa.
+- **Hydrolot:** Bojoval po jej boku; presnejšia povaha ich vzťahu nie je známa.
 - Jej ďalšie tvrdenie umiestňuje [Tashu](npc-025-tasha-iggwylv.md) do starého sídla [Masku](../../04-world/lore.md#ostatné-božské-bytosti); nič z toho nie je nezávisle potvrdené.
 - Nie je známe, či ide o jej skutočné meno alebo identitu.
 

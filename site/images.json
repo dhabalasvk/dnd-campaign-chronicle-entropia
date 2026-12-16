@@ -102,41 +102,121 @@
       "file": "monster/autumn-eladrin.webp",
       "alt": "Jesenný eladrin"
     },
+    "barbed-devil": {
+      "file": "monster/barbed-devil.webp",
+      "alt": "Ostnatý diabol"
+    },
+    "barghest": {
+      "file": "monster/barghest.webp",
+      "alt": "Démonický pes"
+    },
+    "beholder": {
+      "file": "monster/beholder.webp",
+      "alt": "Beholder"
+    },
     "blue-abishai": {
       "file": "monster/blue-abishai.webp",
       "alt": "Modrý abišaj"
+    },
+    "blue-slaad": {
+      "file": "monster/blue-slaad.webp",
+      "alt": "Modrý slád"
     },
     "bone-behemoth": {
       "file": "monster/bone-behemoth.webp",
       "alt": "Kostený behemoth"
     },
+    "cloaker": {
+      "file": "monster/cloaker.webp",
+      "alt": "Pláštnik"
+    },
     "clockwork-behir": {
       "file": "monster/clockwork-behir.webp",
       "alt": "Mechanický behir"
+    },
+    "corpseflower": {
+      "file": "monster/corpseflower.webp",
+      "alt": "Rastlinná obluda"
+    },
+    "deathpact-angel": {
+      "file": "monster/deathpact-angel.webp",
+      "alt": "Padlý anjel"
+    },
+    "dretch": {
+      "file": "monster/dretch.webp",
+      "alt": "Dráč"
+    },
+    "drider": {
+      "file": "monster/drider.webp",
+      "alt": "Dravúk"
     },
     "erinyes": {
       "file": "monster/erinyes.webp",
       "alt": "Erinyea"
     },
+    "flind": {
+      "file": "monster/flind.webp",
+      "alt": "Flind"
+    },
+    "frost-salamander": {
+      "file": "monster/frost-salamander.webp",
+      "alt": "Ľadový salamander"
+    },
+    "githyanki": {
+      "file": "monster/githyanki.webp",
+      "alt": "Githyanki"
+    },
+    "goblin-psi-commander": {
+      "file": "monster/goblin-psi-commander.webp",
+      "alt": "Gobliní čarodej"
+    },
     "goristro": {
       "file": "monster/goristro.webp",
       "alt": "Goristro"
+    },
+    "gray-render": {
+      "file": "monster/gray-render.webp",
+      "alt": "Šedivý trhač"
+    },
+    "green-abishai": {
+      "file": "monster/green-abishai.webp",
+      "alt": "Zelený abišaj"
+    },
+    "green-slaad": {
+      "file": "monster/green-slaad.webp",
+      "alt": "Zelený slád"
     },
     "halaster-fish": {
       "file": "monster/halaster-fish.webp",
       "alt": "Zmutovaná ryba"
     },
-    "hollow-knight": {
-      "file": "monster/hollow-knight.webp",
-      "alt": "Medzihviezdny bojovník"
+    "halaster-fish": {
+      "file": "monster/halaster-fish.webp",
+      "alt": "Zmutovaná ryba"
+    },
+    "hobgoblin": {
+      "file": "monster/hobgoblin.webp",
+      "alt": "Hobgoblin"
     },
     "hooded-monk": {
       "file": "monster/hooded-monk.webp",
       "alt": "Mních"
     },
+    "hydroloth": {
+      "file": "monster/hydroloth.webp",
+      "alt": "Hydrolot"
+    },
+    "chain-devil": {
+      "file": "monster/chain-devil.webp",
+      "alt": "Reťazový diabol"
+    },
     "chuul": {
       "file": "monster/chuul.webp",
       "alt": "Chuul"
+    },
+    "imp": {
+      "file": "monster/imp.webp",
+      "alt": "Imp"
     },
     "invisible-stalker": {
       "file": "monster/invisible-stalker.webp",
@@ -146,21 +226,69 @@
       "file": "monster/iron-golem.webp",
       "alt": "Železný golem"
     },
+    "lemure": {
+      "file": "monster/lemure.webp",
+      "alt": "Mátoha"
+    },
+    "lesser-star-spawn-emissary": {
+      "file": "monster/lesser-star-spawn-emissary.webp",
+      "alt": "Emisár splodencov hviezd"
+    },
+    "loup-garou": {
+      "file": "monster/loup-garou.webp",
+      "alt": "Loup Garou"
+    },
+    "marid": {
+      "file": "monster/marid.webp",
+      "alt": "Marid"
+    },
+    "megapede": {
+      "file": "monster/megapede.webp",
+      "alt": "Gigantická stonožka"
+    },
+    "merregon": {
+      "file": "monster/merregon.webp",
+      "alt": "Meregon"
+    },
+    "narzugon": {
+      "file": "monster/narzugon.webp",
+      "alt": "Narzugon"
+    },
     "nergaliid": {
       "file": "monster/nergaliid.webp",
-      "alt": "Nergaliid"
+      "alt": "Nergalid"
+    },
+    "nycaloth": {
+      "file": "monster/nycaloth.webp",
+      "alt": "Nykalot"
     },
     "oinoloth": {
       "file": "monster/oinoloth.webp",
-      "alt": "Oinoloth"
+      "alt": "Oinolot"
     },
     "possesed-butler": {
       "file": "monster/possesed-butler.webp",
       "alt": "Posadnutý sluha"
     },
+    "purple-worm": {
+      "file": "monster/purple-worm.webp",
+      "alt": "Obrovský červ"
+    },
     "regular-guardist": {
       "file": "monster/regular-guardist.webp",
       "alt": "Bežný gardista"
+    },
+    "sahuagin-baron": {
+      "file": "monster/sahuagin-baron.webp",
+      "alt": "Sahuagín"
+    },
+    "shadow": {
+      "file": "monster/shadow.webp",
+      "alt": "Tieň"
+    },
+    "shadow-demon": {
+      "file": "monster/shadow-demon.webp",
+      "alt": "Tieňový démon"
     },
     "shadow-dragon": {
       "file": "monster/shadow-dragon.webp",
@@ -170,9 +298,25 @@
       "file": "monster/skittering-horror.webp",
       "alt": "Hrôzolez"
     },
+    "skum": {
+      "file": "monster/skum.webp",
+      "alt": "Skum"
+    },
+    "spectator": {
+      "file": "monster/spectator.webp",
+      "alt": "Neznámy jednooký tvor"
+    },
+    "spined-devil": {
+      "file": "monster/spined-devil.webp",
+      "alt": "Tŕňovec"
+    },
     "spring-eladrin": {
       "file": "monster/spring-eladrin.webp",
       "alt": "Jarný eladrin"
+    },
+    "star-spawn-grue": {
+      "file": "monster/star-spawn-grue.webp",
+      "alt": "Škreklúň"
     },
     "star-spawn-hulk": {
       "file": "monster/star-spawn-hulk.webp",
@@ -198,6 +342,10 @@
       "file": "monster/su-monster.webp",
       "alt": "Su monštrum"
     },
+    "troll": {
+      "file": "monster/troll.webp",
+      "alt": "Troll"
+    },
     "troll-amalgam": {
       "file": "monster/troll-amalgam.webp",
       "alt": "Trolia amalganácia"
@@ -205,6 +353,14 @@
     "umbraxakar": {
       "file": "monster/umbraxakar.webp",
       "alt": "Umbraxakar"
+    },
+    "underworld-cerberus": {
+      "file": "monster/underworld-cerberus.webp",
+      "alt": "Kerberus"
+    },
+    "vampire-spawn": {
+      "file": "monster/vampire-spawn.webp",
+      "alt": "Upírí premenenec"
     },
     "vampire-yeti": {
       "file": "monster/vampire-yeti.webp",
@@ -214,6 +370,10 @@
       "file": "monster/vorvolaka.webp",
       "alt": "Vorvolaka"
     },
+    "werebear": {
+      "file": "monster/werebear.webp",
+      "alt": "Medveďodlak"
+    },
     "winter-eladrin": {
       "file": "monster/winter-eladrin.webp",
       "alt": "Zimný eladrin"
@@ -221,6 +381,14 @@
     "wraith": {
       "file": "monster/wraith.webp",
       "alt": "Prízrak"
+    },
+    "yagnoloth": {
+      "file": "monster/yagnoloth.webp",
+      "alt": "Yagnolot"
+    },
+    "zombie": {
+      "file": "monster/zombie.webp",
+      "alt": "Zombie"
     },
     "adimus": {
       "file": "npc/adimus.webp",
@@ -1041,10 +1209,10 @@
     {
       "page": "02-corrected-sessions/021-*.md",
       "image": "oinoloth",
-      "where": "after-text:Oinoloth vyčaroval medzi mnou",
+      "where": "after-text:Oinolot vyčaroval medzi mnou",
       "size": "small",
       "align": "center",
-      "caption": "Ohyzdný Oinoloth"
+      "caption": "Ohyzdný Oinolot"
     },
     {
       "page": "02-corrected-sessions/022-*.md",
@@ -1092,7 +1260,7 @@
       "where": "after-text:Tak sa stalo, že z",
       "size": "medium",
       "align": "center",
-      "caption": "Marilith"
+      "caption": "Marilit"
     },
     {
       "page": "02-corrected-sessions/027-*.md",
@@ -1270,7 +1438,7 @@
       "where": "after-text:Vnútri koča som sa ocitol vedľa Kaltena",
       "size": "medium",
       "align": "center",
-      "caption": "Ropušiak Nergaliid"
+      "caption": "Ropušiak Nergalid"
     },
     {
       "page": "02-corrected-sessions/040-*.md",
