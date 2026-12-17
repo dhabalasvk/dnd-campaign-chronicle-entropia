@@ -717,7 +717,7 @@ footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem)
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
 .fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
-.fig-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
+.fig-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
 .fig-gallery .fig{width:100%;max-width:100%;margin:0 auto}
 .fig-gallery .fig-small{max-width:14rem}
 .fig-gallery .fig-medium{max-width:26rem}
@@ -1021,15 +1021,15 @@ def apply_images(site: Site, out_dir: Path):
                 item for item in places
                 if isinstance(item, dict) and item.get("group") == group
             ]
-            if len(members) < 2:
-                site.warnings.append("site/images.json: group '%s' must contain at least two images" % group)
+            if not 2 <= len(members) <= 4:
+                site.warnings.append("site/images.json: group '%s' must contain between two and four images (found %d)" % (group, len(members)))
                 continue
 
             first = members[0]
             where = (first.get("where") or "top").strip()
             occurrence = first.get("occurrence", 1)
-            if not where.startswith("after-text:"):
-                site.warnings.append("site/images.json: group '%s' supports only after-text placement" % group)
+            if not (where.startswith("after-text:") or where.startswith("after:")):
+                site.warnings.append("site/images.json: group '%s' supports after:<heading> or after-text:<text> placement" % group)
                 continue
             if any(
                 item.get("page") != first.get("page")
@@ -1096,6 +1096,21 @@ def apply_images(site: Site, out_dir: Path):
             placements = []
             snippet = where.partition(":")[2].strip()
             for pg in matched:
+                if where.startswith("after:"):
+                    hit = next((h for h in pg.headings if h[1].casefold() == snippet.casefold()), None)
+                    if not hit:
+                        site.warnings.append("site/images.json: heading '%s' not found on %s (group '%s')" % (snippet, pg.src, group))
+                        valid_group = False
+                        break
+                    heading_re = r'(<h(\d) id="%s">.*?</h\2>)' % re.escape(html.escape(hit[2]))
+                    heading_match = re.search(heading_re, pg.html)
+                    if not heading_match:
+                        site.warnings.append("site/images.json: could not place group '%s' after heading '%s' on %s" % (group, snippet, pg.src))
+                        valid_group = False
+                        break
+                    placements.append((pg, heading_match.end()))
+                    continue
+
                 found = find_blocks(pg.html, snippet)
                 if not found:
                     site.warnings.append("site/images.json: no paragraph containing '%s' on %s (group '%s')" % (snippet[:50], pg.src, group))
