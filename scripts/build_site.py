@@ -460,9 +460,6 @@ def collect(site: Site):
             lines.append("")
             lines.append(desc.get(k, ""))
             lines.append("")
-            if k == "lore.md" and "04-world/bestiary.md" in site.pages:
-                lines.append("- [Beštiár](bestiary.md)")
-                lines.append("")
             for hd in heads[:14]:
                 t = hd[3:].strip()
                 lines.append("- [%s](%s#%s)" % (re.sub(r"[\[\]]", "", t), k, slugify(t)))
@@ -595,9 +592,7 @@ def nav_tree(site: Site):
                 for k in ["04-world/hlbina/sprava.md", "04-world/hlbina/skupiny.md",
                           "04-world/hlbina/miesta.md", "04-world/hlbina/pod-mestom.md"] if k in P]
         world.append({"t": hub.title, "u": hub.out, "c": kids})
-    world.extend([{"t": P[k].title, "u": P[k].out,
-                   **({"c": [{"t": "Beštiár", "u": P["04-world/bestiary.md"].out}]}
-                      if k == "04-world/lore.md" and "04-world/bestiary.md" in P else {})}
+    world.extend([{"t": P[k].title, "u": P[k].out}
                   for k in ["04-world/locations.md", "04-world/factions.md", "04-world/items.md", "04-world/lore.md"] if k in P])
     if world:
         nav.append({"t": "Svet", "u": "04-world/index.html", "c": world})
@@ -634,6 +629,9 @@ def nav_tree(site: Site):
     chronology = P.get("08-combat-chronology/README.md")
     if chronology:
         nav.append({"t": "Chronológia súbojov", "u": chronology.out})
+    bestiary = P.get("04-world/bestiary.md")
+    if bestiary:
+        nav.append({"t": "Beštiár", "u": bestiary.out})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
