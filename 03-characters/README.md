@@ -158,7 +158,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 |---|---|---|---|---|
 | npc-034 | [Adimus](npc/npc-034-adimus.md) | minor | mŕtvy | Emisár Kelemvora uväznený v Háde |
 | npc-040 | [Aslaug](npc/npc-040-aslaug.md) | important | živá | Búrková obryňa, spojenkyňa družiny |
-| npc-036 | [Aštarot](npc/npc-036-astarot.md) | important | neznáma | Marilith z Veže v Háde |
+| npc-036 | [Aštarot](npc/npc-036-astarot.md) | important | neznáma | Marilit z Veže v Háde |
 | npc-047 | [Čiernonoc](npc/npc-047-ciernonoc.md) | minor | živý | Quasit, herold Iggwilv |
 | npc-042 | [Haruman](npc/npc-042-haruman.md) | important | neznámy | Vodca výpravy z Avernu |
 | npc-041 | [Hendrik](npc/npc-041-hendrik.md) | minor | mŕtvy | Vodca dobrodruhov z Baldurovej brány |

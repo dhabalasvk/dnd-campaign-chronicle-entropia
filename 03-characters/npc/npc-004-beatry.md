@@ -19,7 +19,7 @@ Pri stretnutí v dome sklárskeho majstra mala plátové brnenie a celotvárovú
 
 - Podľa seržanta [Kelana](npc-063-kelan.md) mala žena označovaná ako [Sedmokráska](../../06-campaign/threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) dekrét, ktorý jej umožňoval vstup do [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad) vrátane zakázaných častí a troch veží. Chodievala do mesta aj do [hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad), často v ňom prespávala v úradníckej časti a navštevovala jednu z veží; ktorú, [Kelan](npc-063-kelan.md) nevedel. V [hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) sa začala objavovať po tom, čo sa [Corylus Thann](npc-051-corylus-thann.md) stal ochrancom [Hlbiny](../../04-world/hlbina.md). (079)
 - [Dragomir](npc-060-dragomir-silmar.md) uviedol, že ženu niekoľkokrát videl v prítomnosti [Corylusa Thanna](npc-051-corylus-thann.md). (079)
-- Beatry povedala, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá; na temene mala jazvu so stehmi. Po jej smrti z nej vyšiel chápadlovitý tvor. Jeho pôvod ani presná povaha neboli potvrdené; [Gorim](../party.md#gorim) usudzoval, že by mohlo ísť o neznámu [illithidskú bytosť](../../04-world/lore.md#illithidi). (080)
+- Beatry povedala, že jej do hlavy vložili tvora, ktorý jej bránil prezrádzať tajomstvá; na temene mala jazvu so stehmi. Po jej smrti z nej vyšiel chápadlovitý tvor. Jeho pôvod ani presná povaha neboli potvrdené; [Gorim](../party.md#gorim) usudzoval, že by mohlo ísť o neznámu [illithidskú bytosť](../../04-world/bestiary.md#illithidi). (080)
 - Beatry vysvetlila, že [Agralak](npc-031-agralak.md) potrebuje na velenie armády ľudí schopných samostatne myslieť, pretože sám nie je taktik. (080)
 
 ## Priebeh

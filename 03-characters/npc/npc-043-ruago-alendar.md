@@ -25,7 +25,7 @@ Drow, vodca [skupiny z Podtemna](../../04-world/factions.md#skupina-z-podtemna) 
 ## Priebeh
 
 - **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Rokoval s družinou o výmene [Drápu Revenancera](../../04-world/items.md#dráp-revenancera) za knihu. Po odmietnutí obchodu prikázal svojim spoločníkom zaútočiť. (033)
-- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Počas boja proti družine sa pokúsil uniknúť a napokon zmizol. Nie je známe, či sa teleportoval sám alebo ho teleportoval niekto iný. Kronikársky záznam uvádza, že Ruago a jeho ľudia boli zotročení [Illithidmi](../../04-world/lore.md#illithidi) a ovládaní obojkami. (034)
+- **[Eleint 27th, 1499 DR](../../05-timeline/dates/1499-eleint-27.md):** Počas boja proti družine sa pokúsil uniknúť a napokon zmizol. Nie je známe, či sa teleportoval sám alebo ho teleportoval niekto iný. Kronikársky záznam uvádza, že Ruago a jeho ľudia boli zotročení [Illithidmi](../../04-world/bestiary.md#illithidi) a ovládaní obojkami. (034)
 - **[Eleint 28th, 1499 DR](../../05-timeline/dates/1499-eleint-28.md):** Po prebudení požadoval [Dráp](../../04-world/items.md#dráp-revenancera) a tvrdil, že je jeho právoplatným vlastníkom. Následne jeho telo počas premeny roztrhala bytosť, ktorá sa z neho vydrala von; Ruago zomrel a na jeho mieste sa objavil krvavý levitujúci kostlivec zahalený v krvavej hmle. (041)
 
 ## Vzťahy

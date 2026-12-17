@@ -35,7 +35,7 @@ DEFAULTS = {
     "title": "Kronika Entropia",
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
-    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
+    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media", "08-combat-chronology"],
     "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
     "strip_sections": {"03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
@@ -490,6 +490,8 @@ def classify(pg: Page):
         pg.kind, pg.section = "thread", "Dejové línie"
     elif s.startswith("06-campaign/"):
         pg.kind, pg.section = "other", "Dejové línie"
+    elif s.startswith("08-combat-chronology/"):
+        pg.kind, pg.section = "other", "Chronológia súbojov"
     else:
         pg.kind, pg.section = "home", "Domov"
 
@@ -624,6 +626,12 @@ def nav_tree(site: Site):
                     pg = P.get(target)
                     groups[-1]["c"].append({"t": row.group(1), "u": pg.out if pg else target[:-3] + ".html"})
         nav.append({"t": "Dejové línie", "u": camp.out, "c": groups})
+    chronology = P.get("08-combat-chronology/README.md")
+    if chronology:
+        nav.append({"t": "Chronológia súbojov", "u": chronology.out})
+    bestiary = P.get("04-world/bestiary.md")
+    if bestiary:
+        nav.append({"t": "Beštiár", "u": bestiary.out})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
@@ -707,12 +715,13 @@ footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem)
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
 .fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
-.fig-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
+.fig-gallery{display:grid;grid-template-columns:repeat(var(--image-count,2),minmax(0,1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
 .fig-gallery .fig{width:100%;max-width:100%;margin:0 auto}
 .fig-gallery .fig-small{max-width:14rem}
 .fig-gallery .fig-medium{max-width:26rem}
 .fig-gallery .fig-large{max-width:40rem}
 .fig-gallery .fig img{width:100%;height:auto}
+@media (max-width:60rem){.fig-gallery[data-image-count="3"],.fig-gallery[data-image-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:40rem){.fig-gallery{grid-template-columns:1fr}}
 .fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
 .fig-side-layout{display:flex;align-items:flex-start;gap:1rem;margin:1rem 0}
@@ -1011,15 +1020,15 @@ def apply_images(site: Site, out_dir: Path):
                 item for item in places
                 if isinstance(item, dict) and item.get("group") == group
             ]
-            if len(members) < 2:
-                site.warnings.append("site/images.json: group '%s' must contain at least two images" % group)
+            if not 2 <= len(members) <= 4:
+                site.warnings.append("site/images.json: group '%s' must contain between two and four images (found %d)" % (group, len(members)))
                 continue
 
             first = members[0]
             where = (first.get("where") or "top").strip()
             occurrence = first.get("occurrence", 1)
-            if not where.startswith("after-text:"):
-                site.warnings.append("site/images.json: group '%s' supports only after-text placement" % group)
+            if not (where.startswith("after-text:") or where.startswith("after:")):
+                site.warnings.append("site/images.json: group '%s' supports after:<heading> or after-text:<text> placement" % group)
                 continue
             if any(
                 item.get("page") != first.get("page")
@@ -1086,6 +1095,21 @@ def apply_images(site: Site, out_dir: Path):
             placements = []
             snippet = where.partition(":")[2].strip()
             for pg in matched:
+                if where.startswith("after:"):
+                    hit = next((h for h in pg.headings if h[1].casefold() == snippet.casefold()), None)
+                    if not hit:
+                        site.warnings.append("site/images.json: heading '%s' not found on %s (group '%s')" % (snippet, pg.src, group))
+                        valid_group = False
+                        break
+                    heading_re = r'(<h(\d) id="%s">.*?</h\2>)' % re.escape(html.escape(hit[2]))
+                    heading_match = re.search(heading_re, pg.html)
+                    if not heading_match:
+                        site.warnings.append("site/images.json: could not place group '%s' after heading '%s' on %s" % (group, snippet, pg.src))
+                        valid_group = False
+                        break
+                    placements.append((pg, heading_match.end()))
+                    continue
+
                 found = find_blocks(pg.html, snippet)
                 if not found:
                     site.warnings.append("site/images.json: no paragraph containing '%s' on %s (group '%s')" % (snippet[:50], pg.src, group))
@@ -1117,8 +1141,8 @@ def apply_images(site: Site, out_dir: Path):
                         " ".join(cls), rel, rel, item["alt"], item["width"], item["height"],
                         '<figcaption style="text-align:%s">%s</figcaption>' % (item["caption_align"], html.escape(caption)) if caption else "")
                     figures.append(fig)
-                gallery = '<div class="fig-gallery" data-image-group="%s">%s</div>' % (
-                    html.escape(str(group), quote=True), "".join(figures))
+                gallery = '<div class="fig-gallery" data-image-group="%s" data-image-count="%d" style="--image-count:%d">%s</div>' % (
+                    html.escape(str(group), quote=True), len(figures), len(figures), "".join(figures))
                 pg.html = pg.html[:cut] + "\n" + gallery + "\n" + pg.html[cut:]
 
             if valid_group:

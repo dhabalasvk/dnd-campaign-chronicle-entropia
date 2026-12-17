@@ -1,6 +1,6 @@
 # Lore a známe súvislosti
 
-Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré sa objavili v zápisoch. Záznamy o samotnej Hlbine sú rozdelené medzi [hlavný prehľad a kľúčové udalosti](hlbina.md) a štyri tematické stránky:
+Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré sa objavili v zápisoch. Príšery, s ktorými družina bojovala, majú samostatný [Beštiár](bestiary.md). Záznamy o samotnej Hlbine sú rozdelené medzi [hlavný prehľad a kľúčové udalosti](hlbina.md) a štyri tematické stránky:
 - [Správa a obrana](hlbina/sprava.md)
 - [Skupiny v meste](hlbina/skupiny.md)
 - [Miesta v meste](hlbina/miesta.md)
@@ -101,7 +101,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Linnormy a Nidhogg
 
 - **Stav:** Tvrdenie; [Gorimove](../03-characters/party.md#gorim) identifikácie
-- **Linnormy (036–044):** Po havárii [Nautiloidu](#nautiloid) [Sovička](../03-characters/party.md#tristan) pozorovala obrovského dvojhlavého linnorma, neskôr menšieho, ktorý vošiel do vraku; linnormy prenasledovali družinu a v sedení 043 zničili kočiar. [Gorim](../03-characters/party.md#gorim) ich opísal ako prastaré a nebezpečné, porovnateľné s najmocnejšími drakmi.
+- **Linnormy (036–044):** [Gorim](../03-characters/party.md#gorim) ich považoval za prastaré a nebezpečné tvory porovnateľné s najmocnejšími drakmi a tvrdil, že sú potomkami Nidhogga. Družina ich pozorovala po havárii [Nautiloidu](#nautiloid) a neskôr s nimi bojovala; opis stretnutí je v [Beštiári](bestiary.md#dvojhlavé-linnormy).
 - **[Yggdrasil](lore.md#yggdrasil) a Nidhogg (037):** Siluetu stromu na horizonte [Gorim](../03-characters/party.md#gorim) identifikoval ako [Yggdrasil](lore.md#yggdrasil) s koreňmi požieranými hadom Nidhoggom (linnormy sú podľa neho jeho potomstvo); družina videla len siluetu.
 
   <sub>Zdroj: [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [Sedenie 043 – S Linnormami za pätami](../02-corrected-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)</sub>
@@ -115,41 +115,40 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 
 ## Tvory a hrozby
 
-### Illithidi
-
-- **Stav:** Tvrdenie; [Lorinth](../03-characters/npc/npc-030-lorinth.md) a [Gorim](../03-characters/party.md#gorim)
-- **Popis:** [Lorinth](../03-characters/npc/npc-030-lorinth.md) tvrdil (018), že slaadi slúžia [Agralakovi](../03-characters/npc/npc-031-agralak.md) a že existujú ďalší podobní Illithidi s nebezpečnými plánmi. V sedení 017 [Gorim](../03-characters/party.md#gorim) cez Trebbeho oko videl pri zelenej vode prastarého Illithida s knihou a usúdil, že je za premeny väzňov zodpovedný; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. [Nautiloid](lore.md#nautiloid) Illithidov nad hostincom [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona) družina zničila (035); [Nautiloid](lore.md#nautiloid) a mozog lode pozri [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). Pozri [Agralak a Illithidi](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md).
-
-  <sub>Zdroj: [Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda](../02-corrected-sessions/017-03.06.2021-Boj_s_Illithidmi_(a_Illinou_Draslen)_a_zelena_voda.md); [Sedenie 018 – Konečne na povrchu a zatknutí](../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
-
 ### Nautiloid
 
-- **Stav:** Potvrdené pozorovania; Vrak; jeho ďalší osud je neznámy.
-- **Popis:** Približne sto stôp dlhá lietajúca loď Illithidov, ktorú družina prvýkrát spozorovala nad hostincom [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). [Illithidi](lore.md#illithidi) na nej ovládali zotročených členov posádky pomocou obojkov. Družina sa na loď dostala a bojovala s jej posádkou (034–035).
+- **Stav:** Potvrdené pozorovania; vrak; jeho ďalší osud je neznámy.
+- **Popis:** Približne sto stôp dlhá lietajúca loď illithidov, ktorú družina prvýkrát spozorovala nad hostincom [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). [Illithidi](bestiary.md#illithidi) na nej ovládali zotročených členov posádky pomocou obojkov. Družina sa na loď dostala a bojovala s jej posádkou (034–035).
 - **Vnútorné priestory a fungovanie:** Na palube sa nachádzal mostík, kapitánova kajuta, jedáleň, kajuta kormidelníka, spodná paluba a zabezpečená pokladnica. Loď ovládal veľký mozog, ktorý zároveň zabezpečoval jej energiu. Po jeho zničení loď stratila kontrolu a havarovala v močaristej oblasti ríše démonov (035–036).
-- **Osud:** Družina neskôr zistila, že energia lode bola presmerovaná do pokladnice, kde napájala magické pasce. Po presmerovaní energie späť do lodných systémov sa Nautiloid podarilo opätovne uviesť do vzduchu. Núdzové ovládanie umožňovalo vzlet, úhybné manévre a otvorenie únikového východu. Pri pokuse uniknúť pred Linnormami však loď znovu havarovala. Družina vrak opustila; jeho ďalší osud nie je známy (036–037). Na palube sa nachádzali aj lodné denníky a knihy o astronavigácii v hlbinčine.
+- **Osud:** Družina neskôr zistila, že energia lode bola presmerovaná do pokladnice, kde napájala magické pasce. Po presmerovaní energie späť do lodných systémov sa Nautiloid podarilo opätovne uviesť do vzduchu. Pri pokuse uniknúť pred Linnormami však loď znovu havarovala. Družina vrak opustila; jeho ďalší osud nie je známy (036–037).
 
   <sub>Zdroj: [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
+### Aboleth a ďalší obyvatelia podzemia
+
+- **Stav:** Tvrdenie; poznatky o týchto tvoroch pochádzajú z Gorimovho a Kansaldiho opisu. Zápisy neuvádzajú, že by s nimi družina bojovala.
+- **Popis:** Gorim opísal Aboletha ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj Hulklingov (potomkov Aboletha). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji.
+
+  <sub>Zdroj: [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
+
+### Mäsovitá bytosť z cely v Háde
+
+- **Stav:** Potvrdené; družina ju pozorovala, ale nebojovala s ňou.
+- **Popis:** Gorim ju najprv pozoroval cez magický senzor ako mäsovitú hrudu s množstvom očí (023). Po otvorení cely sa za družinou valila chodbami; Gorim jej cestu zablokoval Silovou stenou a tvor zmizol v tme. Podľa zápisu sa napokon stretol s odporom démonov na prízemí a jeho „armáda“ podobných slizov tam zahynula (025). Družina ho neporazila, preto nie je zaradený do Beštiára.
+
+  <sub>Zdroj: [Sedenie 023 – Najzapascovanejšia chodba v tejto sfere existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
+
+
 ### Tvory podzemia Hlbinskej hory
 
-- **Stav:** Tvrdenie; identifikácie sú [Gorimove](../03-characters/party.md#gorim), [Kansaldiho](../03-characters/npc/npc-032-kansaldi.md) a Keptola
-- **Pri Aboletovom brlohu (068–070):** [Gorim](../03-characters/party.md#gorim) opísal Klepetnatcov a Hulklingov (potomkov), Aboletha (sliz v okolí míle, skazená voda, ilúzie), Scumov (splodencov Aboletha; telepatia, vidia v tme) a Su monštrá (primáty džungle, psionické blasty). Družina Scumov porazila; [Kansaldi](../03-characters/npc/npc-032-kansaldi.md) tvrdil, že studňa je Abolethovou skrýšou.
-- **Pavúčie tvory (070–073):** [Kansaldi](../03-characters/npc/npc-032-kansaldi.md) opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami (tisíce); [Keptolo](../03-characters/npc/npc-064-keptolo.md) tvrdil, že pavúkoidi vznikli párením [Arasty](../03-characters/npc/npc-059-arasta-davidovich.md) s tvormi podzemia. Družina bojovala s arachnidmi vrátane Dravúkov pri barikáde (073); nie je potvrdené, ktoré tvory patria ku ktorému opisu.
-- **Hrôzolez (072):** Hmyz pretvorený skazenou mágiou; družina ho porazila.
-- **Hnilobné larvy (067):** Z tiel vojakov gardy; [Gorim](../03-characters/party.md#gorim) ich identifikoval a opísal ich účinky.
-- **Eladrini (076):** [Gorim](../03-characters/party.md#gorim) označil elfov v [Patrininej](../03-characters/npc/npc-050-patrina-velikovna.md) skupine za eladrinov; ovládajú Vílí krok a viažu sa na ročné obdobia.
+- **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch podzemia.
+- **Popis:** Príšery z podzemia, s ktorými družina bojovala, sú opísané v [Beštiári](bestiary.md). Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Aboleth a ďalší obyvatelia podzemia](lore.md#aboleth-a-ďalší-obyvatelia-podzemia). V kanáloch pri krakenovi družina pozorovala aj dvoch zmutovaných humanoidov s črtami rýb a ďalších morských živočíchov; vyhla sa im a nebojovala s nimi (015).
 
-  <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md); [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [Sedenie 071 – Oslobodenie Keptola](../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 074 – Dohoda s Dragomirom](../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
 
 ### Tvory z prázdnoty a splodenci hviezd
 
-- **Stav:** Tvrdenie; identifikácie sú [Gorimove](../03-characters/party.md#gorim)
-- **Neznámy démon v [Kasvinovom](../03-characters/npc/npc-021-kasvin-ciernoruky.md) tele (009–011):** Vynoril sa z mŕtveho gnóma a družina ho porazila; meno nie je známe.
-- **Deformovaní humanoidi (014):** V knižnici domu sklárskeho majstra; [Gorim](../03-characters/party.md#gorim) ich označil za tvory z prázdnoty medzi hviezdami, pritiahnuté do prírodnej sféry a ukotvené v ľuďoch, ktoré ich po niekoľkých hodinách premenia na monštrá. Ďalší podobný v [Agralakovej](../03-characters/npc/npc-031-agralak.md) veži (081).
-- **Mäsovitá bytosť (023, 025):** [Gorim](../03-characters/party.md#gorim) ju z cely v [Háde](locations.md#hádes) označil za tvora z priestoru medzi hviezdami; po oslobodení ju družina zadržala *Silovou stenou* a porazila.
-- **Larva mág (081):** [Gorim](../03-characters/party.md#gorim) ho zaradil k najvyšším kastám splodencov hviezd; bledí škrati sú ich nízki služobníci.
-- **Neznáma rastlinná obluda (081):** V [Agralakovej](../03-characters/npc/npc-031-agralak.md) veži; po porážke zvädol porast. Telá, ktoré z nej vyliezli, mali insignie hlbinských vojakov.
-- **Emisár splodencov hviezd (082):** Podľa [Gorima](../03-characters/party.md#gorim) nižšia vývojová fáza chápadlovitej masy z [väzenia v Háde](locations.md#maskova-väzenská-veža).
+- **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch z prázdnoty.
+- **Popis:** Príšery z prázdnoty a splodenci hviezd, s ktorými družina bojovala, sú opísaní v [Beštiári](bestiary.md). Tvor z cely v Háde, ktorého družina pozorovala, ale neporazila, je opísaný v [Mäsovitá bytosť z cely v Háde](lore.md#mäsovitá-bytosť-z-cely-v-háde).
 
-  <sub>Zdroj: [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md); [Sedenie 011 – Tasha, Astris a Urias vstúpia do baru…](../02-corrected-sessions/011-05.04.2021-Tasha_Astris_a_Urias_vstupia_do_baru.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 023 – Najzapascovanejšia chodba v tejto sfére existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md); [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md); [Sedenie 081 – Cesta na vrchol Agralakovej veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
