@@ -15,7 +15,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - [Diabolská bytosť s kožatými krídlami](../04-world/bestiary.md#okrídlená-diabolská-bytosť), ktorá viedla útok na vežu; jej skutočná identita nebola potvrdená.
 - Päť [elementálov prázdnoty](../04-world/bestiary.md#elementáli-prázdnoty) so silovými bičmi.
 - [Služobníci prázdnoty](../04-world/bestiary.md#bojovníci-prázdnoty) v bielych maskách a s prázdnymi tvárami.
-- Dvaja [Démonickí psi](../04-world/bestiary.md#démonickí-psi).
+- Dvaja [psy prázdnoty](../04-world/bestiary.md#psy-prázdnoty).
 
   <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 

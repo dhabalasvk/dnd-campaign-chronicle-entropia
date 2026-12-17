@@ -79,8 +79,17 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Okrídlená diabolská bytosť
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **5e.tools:** Neidentifikované
+- **5e.tools:** [Nightmare Shepherd](https://2014.5e.tools/bestiary.html#nightmare%20shepherd_mot)
 - **Popis:** Viedla útok na [Čiernoprútovu vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža). Mala kožovité krídla, jej skutočná identita však nebola potvrdená.
+- **Sedenia:** 003
+
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
+### Psy prázdnoty
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **5e.tools:** Neidentifikované
+- **Popis:** Psy prázdnoty sa objavili pri útoku na [Čiernoprútovu vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža).
 - **Sedenia:** 003
 
   <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
@@ -97,7 +106,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Znetvorený tvor ohýbajúci priestor
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **5e.tools:** Neidentifikované
+- **5e.tools:** [Star Spawn Seer](https://2014.5e.tools/bestiary.html#star%20spawn%20seer_mpmm)
 - **Popis:** [Gorim](../03-characters/party.md#gorim) ho identifikoval ako používateľa Kolapsu vzdialenosti: dokáže odteleportovať cieľ a psychicky zraniť bytosti v okolí pôvodného miesta. Vie si vymieňať miesto so svojimi služobníkmi, vrhať psychické orby a fázovať cez tvory či predmety. Presný druh nebol určený.
 - **Sedenia:** 081
 
@@ -118,10 +127,10 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Barghest](https://2014.5e.tools/bestiary.html#barghest_mpmm)
-- **Popis:** Démonické psy sa objavili pri útoku na [vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža) a neskôr ako lovecká svorka sprevádzajúca [Narzugona](#narzugon). Dokázali vystopovať korisť a útočili prudkým hryzením; jeden z nich takmer prerušil [Gorimovu](../03-characters/party.md#gorim) koncentráciu. Zápisy nepotvrdzujú, či pri všetkých stretnutiach išlo o totožný druh.
-- **Sedenia:** 003, 021, 031
+- **Popis:** Démonické psy sa objavili ako lovecká svorka sprevádzajúca [Narzugona](#narzugon). Dokázali vystopovať korisť a útočili prudkým hryzením; jeden z nich takmer prerušil [Gorimovu](../03-characters/party.md#gorim) koncentráciu. Zápisy nepotvrdzujú, či pri všetkých stretnutiach išlo o totožný druh.
+- **Sedenia:** 021, 031
 
-  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
+  <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md); [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
 
 ### Démonickí strážcovia Iggwilv
 
@@ -601,7 +610,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** Neidentifikované
-- **Popis:** Upíri premenený Yeti bol najnebezpečnejším členom [Kerestinej](../03-characters/npc/npc-066-keresta-delvingstone.md) skupiny. Vychrlil ľadový dych na družinu a pokúsil sa [Tristana](../03-characters/party.md#tristan) zmraziť pohľadom; ten cítil tuhnutie končatín, ale odolal. Družina ho vyradila ako prvého.
+- **Popis:** Upírmi premenený Yeti bol najnebezpečnejším členom [Kerestinej](../03-characters/npc/npc-066-keresta-delvingstone.md) skupiny. Vychrlil ľadový dych na družinu a pokúsil sa [Tristana](../03-characters/party.md#tristan) zmraziť pohľadom; ten cítil tuhnutie končatín, ale odolal. Družina ho vyradila ako prvého.
 - **Sedenia:** 095
 
   <sub>Zdroj: [Sedenie 095 – Prevracanie kabátov](../02-corrected-sessions/095-23.12.2023-Prevracanie_kabatov.md)</sub>
@@ -647,7 +656,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 ### Goblini
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **5e.tools:** [Goblin Psi Brawler](https://2014.5e.tools/bestiary.html#goblin%20psi%20brawler_pabtso)
+- **5e.tools:** [Goblin Psi Commander](https://2014.5e.tools/bestiary.html#goblin%20psi%20commander_pabtso)
 - **Popis:** V čistiacej čate bolo päť goblinov vrátane kúzelníkov.
 - **Sedenia:** 100
 

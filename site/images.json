@@ -134,8 +134,8 @@
       "file": "monster/clockwork-behir.webp",
       "alt": "Mechanický behir"
     },
-    "corpseflower": {
-      "file": "monster/corpseflower.webp",
+    "corpse-flower": {
+      "file": "monster/corpse-flower.webp",
       "alt": "Rastlinná obluda"
     },
     "deathpact-angel": {
@@ -160,6 +160,10 @@
     },
     "frost-salamander": {
       "file": "monster/frost-salamander.webp",
+      "alt": "Ľadový salamander"
+    },
+    "giant-shark": {
+      "file": "monster/giant-shark.webp",
       "alt": "Ľadový salamander"
     },
     "githyanki": {
@@ -190,17 +194,21 @@
       "file": "monster/halaster-fish.webp",
       "alt": "Zmutovaná ryba"
     },
-    "halaster-fish": {
-      "file": "monster/halaster-fish.webp",
-      "alt": "Zmutovaná ryba"
-    },
     "hobgoblin": {
       "file": "monster/hobgoblin.webp",
       "alt": "Hobgoblin"
     },
+    "hollow-knight": {
+      "file": "monster/hollow-knight.webp",
+      "alt": "Bojovník prázdnoty"
+    },
     "hooded-monk": {
       "file": "monster/hooded-monk.webp",
       "alt": "Mních"
+    },
+    "huge-crab": {
+      "file": "monster/huge-crab.webp",
+      "alt": "Obrovský krab"
     },
     "hydroloth": {
       "file": "monster/hydroloth.webp",
@@ -250,6 +258,10 @@
       "file": "monster/merregon.webp",
       "alt": "Meregon"
     },
+    "mind-flayer": {
+      "file": "monster/mind-flayer.webp",
+      "alt": "Illithid"
+    },
     "narzugon": {
       "file": "monster/narzugon.webp",
       "alt": "Narzugon"
@@ -257,6 +269,10 @@
     "nergaliid": {
       "file": "monster/nergaliid.webp",
       "alt": "Nergalid"
+    },
+    "nightmare-shepherd": {
+      "file": "monster/nightmare-shepherd.webp",
+      "alt": "Okrídlená diabolská bytosť"
     },
     "nycaloth": {
       "file": "monster/nycaloth.webp",
@@ -294,6 +310,10 @@
       "file": "monster/shadow-dragon.webp",
       "alt": "Iluzórny tieňový drak"
     },
+    "shifting-slime": {
+      "file": "monster/shifting-slime.webp",
+      "alt": "Experimentálny sliz"
+    },
     "skittering-horror": {
       "file": "monster/skittering-horror.webp",
       "alt": "Hrôzolez"
@@ -326,9 +346,17 @@
       "file": "monster/star-spawn-larva-mage.webp",
       "alt": "Larva mág"
     },
+    "star-spawn-seer": {
+      "file": "monster/star-spawn-seer.webp",
+      "alt": "Znetvorený tvor ohýbajúci priestor"
+    },
     "steel-predator": {
       "file": "monster/steel-predator.webp",
       "alt": "Oceľový predátor"
+    },
+    "steel-spider": {
+      "file": "monster/steel-spider.webp",
+      "alt": "Oceľový pavúk"
     },
     "stone-golem": {
       "file": "monster/stone-golem.webp",
@@ -350,6 +378,14 @@
       "file": "monster/troll-amalgam.webp",
       "alt": "Trolia amalganácia"
     },
+    "two-headed-crocodile": {
+      "file": "monster/two-headed-crocodile.webp",
+      "alt": "Dvojhlavý krokodíl"
+    },
+    "two-headed-linnorm": {
+      "file": "monster/two-headed-linnorm.webp",
+      "alt": "Dvojhlavý linnorm"
+    },
     "umbraxakar": {
       "file": "monster/umbraxakar.webp",
       "alt": "Umbraxakar"
@@ -365,6 +401,18 @@
     "vampire-yeti": {
       "file": "monster/vampire-yeti.webp",
       "alt": "Upírsky Yeti"
+    },
+    "void-beholder": {
+      "file": "monster/void-beholder.webp",
+      "alt": "Beholder prázdnoty"
+    },
+    "void-elemental": {
+      "file": "monster/void-elemental.webp",
+      "alt": "Elementál prázdnoty"
+    },
+    "void-hound": {
+      "file": "monster/void-hound.webp",
+      "alt": "Pes prázdnoty"
     },
     "vorvolaka": {
       "file": "monster/vorvolaka.webp",
@@ -639,7 +687,7 @@
       "alt": "Erb rodu Thann"
     },
     "tok-undead-servant": {
-      "file": "npc/tok-undead-servant.webp",
+      "file": "monster/tok-undead-servant.webp",
       "alt": "Tokov nemŕtvy sluha"
     },
     "trillas": {
@@ -2675,6 +2723,510 @@
       "page": "03-characters/npc/npc-022-*.md",
       "image": "zaryx",
       "where": "portrait"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "spring-eladrin",
+      "where": "after:Eladrini",
+      "size": "small",
+      "align": "center",
+      "caption": "Jarný eladrin",
+      "group": "eladrin"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "summer-eladrin",
+      "where": "after:Eladrini",
+      "size": "small",
+      "align": "center",
+      "caption": "Letný eladrin",
+      "group": "eladrin"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "autumn-eladrin",
+      "where": "after:Eladrini",
+      "size": "small",
+      "align": "center",
+      "caption": "Jesenný eladrin",
+      "group": "eladrin"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "winter-eladrin",
+      "where": "after:Eladrini",
+      "size": "small",
+      "align": "center",
+      "caption": "Zimný eladrin",
+      "group": "eladrin"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "blue-slaad",
+      "where": "after:Sládi",
+      "size": "small",
+      "align": "center",
+      "caption": "Modrý slád",
+      "group": "sládi"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "green-slaad",
+      "where": "after:Sládi",
+      "size": "small",
+      "align": "center",
+      "caption": "Zelený slád",
+      "group": "sládi"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "stone-golem",
+      "where": "after:Golemy",
+      "size": "small",
+      "align": "center",
+      "caption": "Kamenný golem",
+      "group": "golemy"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "iron-golem",
+      "where": "after:Golemy",
+      "size": "small",
+      "align": "center",
+      "caption": "Železný golem",
+      "group": "golemy"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "astarot",
+      "where": "left-of-fields:Marilith",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "barbed-devil",
+      "where": "left-of-fields:Barbed Devil",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "barghest",
+      "where": "left-of-fields:Barghest",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "beholder",
+      "where": "left-of-fields:Beholder sa uvádza",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "black-umber-hulk",
+      "where": "left-of-fields:Mohutný zelenošedý",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "bone-behemoth",
+      "where": "left-of-fields:Anhkolox",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "chain-devil",
+      "where": "left-of-fields:Chain Devil",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "chuul",
+      "where": "left-of-fields:Chuul",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "cloaker",
+      "where": "left-of-fields:Cloaker",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "clockwork-behir",
+      "where": "left-of-fields:Clockwork Behir",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "corpse-flower",
+      "where": "left-of-fields:Corpse Flower",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "deathpact-angel",
+      "where": "left-of-fields:Deathpact Angel",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "dretch",
+      "where": "left-of-fields:Dretch",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "drider",
+      "where": "left-of-fields:Drider",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "erinyes",
+      "where": "left-of-fields:Erinyes",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "flind",
+      "where": "left-of-fields:Flind",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "frost-salamander",
+      "where": "left-of-fields:Frost Salamander",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "giant-shark",
+      "where": "left-of-fields:Giant Shark",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "githyanki",
+      "where": "left-of-fields:Githyanki Warrior",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "goblin-psi-commander",
+      "where": "left-of-fields:Goblin Psi Commander",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "goristro",
+      "where": "left-of-fields:Goristro",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "gray-render",
+      "where": "left-of-fields:Gray Render",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "green-abishai",
+      "where": "left-of-fields:Green Abishai",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "hobgoblin",
+      "where": "left-of-fields:Hobgoblin Warlord",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "hollow-knight",
+      "where": "left-of-fields:Po nevydarenom teleportovaní",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "huge-crab",
+      "where": "left-of-fields:Dva obrovské kraby",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "hydroloth",
+      "where": "left-of-fields:Hydroloth",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "imp",
+      "where": "left-of-fields:Imp",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "invisible-stalker",
+      "where": "left-of-fields:Invisible Stalker",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "lemure",
+      "where": "left-of-fields:Lemure",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "lesser-star-spawn-emissary",
+      "where": "left-of-fields:Lesser Star Spawn Emissary",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "loup-garou",
+      "where": "left-of-fields:Loup Garou",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "megapede",
+      "where": "left-of-fields:Megapede",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "merregon",
+      "where": "left-of-fields:Merregon",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "mind-flayer",
+      "where": "left-of-fields:Mind Flayer",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "narzugon",
+      "where": "left-of-fields:Pekelný jazdec v plátovej zbroji",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "nergaliid",
+      "where": "left-of-fields:Nergaliid",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "nightmare-shepherd",
+      "where": "left-of-fields:Nightmare Shepherd",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "nycaloth",
+      "where": "left-of-fields:Nycaloth",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "oinoloth",
+      "where": "left-of-fields:Oinoloth",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "purple-worm",
+      "where": "left-of-fields:Purple Worm",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "sahuagin-baron",
+      "where": "left-of-fields:Sahuagin Baron",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "shadow",
+      "where": "left-of-fields:Shadow Assassin",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "shadow-demon",
+      "where": "left-of-fields:Shadow Demon",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "shadowy-figure",
+      "where": "left-of-fields:Počas konfliktu s",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "shifting-slime",
+      "where": "left-of-fields:experimentálny sliz",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "skittering-horror",
+      "where": "left-of-fields:Skittering Horror",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "skum",
+      "where": "left-of-fields:Skum",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "spined-devil",
+      "where": "left-of-fields:Spined Devil",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "star-spawn-grue",
+      "where": "left-of-fields:Star Spawn Grue",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "star-spawn-hulk",
+      "where": "left-of-fields:Star Spawn Hulk",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "star-spawn-larva-mage",
+      "where": "left-of-fields:Star Spawn Larva Mage",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "star-spawn-seer",
+      "where": "left-of-fields:Star Spawn Seer",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "steel-predator",
+      "where": "left-of-fields:Steel Predator",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "steel-spider",
+      "where": "left-of-fields:Mechanický pavúk",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "su-monster",
+      "where": "left-of-fields:Su-monster",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "tok-undead-servant",
+      "where": "left-of-fields:Nemŕtvi služobníci",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "troll-amalgam",
+      "where": "left-of-fields:Troll Amalgam",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "troll",
+      "where": "left-of-fields:Menší trollovia",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "two-headed-crocodile",
+      "where": "left-of-fields:Obrovský dvojhlavý krokodíl",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "two-headed-linnorm",
+      "where": "left-of-fields:Prastará dračia, hadovitá bytosť",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "underworld-cerberus",
+      "where": "left-of-fields:Underworld Cerberus",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "vampire-spawn",
+      "where": "left-of-fields:Vampire Spawn",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "vampire-yeti",
+      "where": "left-of-fields:Upírmi premenený Yeti",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "void-beholder",
+      "where": "left-of-fields:Tvor podobný",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "void-elemental",
+      "where": "left-of-fields:sa objavilo päť elementálov",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "void-hound",
+      "where": "left-of-fields:Psy prázdnoty",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "vorvolaka",
+      "where": "left-of-fields:Vorvolaka",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "werebear",
+      "where": "left-of-fields:Werebear",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "wraith",
+      "where": "left-of-fields:Wraith",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "yagnoloth",
+      "where": "left-of-fields:Yagnoloth",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "zombie",
+      "where": "left-of-fields:Štyri zombie vyvrhla",
+      "size": "medium"
     },
     {
       "page": "04-world/hlbina.md",
