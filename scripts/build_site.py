@@ -717,12 +717,13 @@ footer{max-width:84rem;margin:0 auto;padding:1.2rem 2rem 2rem calc(17rem + 2rem)
 .fig figcaption{font-size:.82rem;color:var(--muted);margin-top:.3rem;text-align:center}
 .fig-small{max-width:14rem}.fig-medium{max-width:26rem}.fig-large{max-width:40rem}.fig-full{max-width:100%}
 .fig-center{margin-left:auto;margin-right:auto}.fig-right{margin-left:auto}
-.fig-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
+.fig-gallery{display:grid;grid-template-columns:repeat(var(--image-count,2),minmax(0,1fr));gap:1.5rem;align-items:start;margin:1.5rem auto}
 .fig-gallery .fig{width:100%;max-width:100%;margin:0 auto}
 .fig-gallery .fig-small{max-width:14rem}
 .fig-gallery .fig-medium{max-width:26rem}
 .fig-gallery .fig-large{max-width:40rem}
 .fig-gallery .fig img{width:100%;height:auto}
+@media (max-width:60rem){.fig-gallery[data-image-count="3"],.fig-gallery[data-image-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:40rem){.fig-gallery{grid-template-columns:1fr}}
 .fig-portrait{float:right;width:min(16rem,42%);max-width:none;margin:.2rem 0 1rem 1.3rem}
 .fig-side-layout{display:flex;align-items:flex-start;gap:1rem;margin:1rem 0}
@@ -1142,8 +1143,8 @@ def apply_images(site: Site, out_dir: Path):
                         " ".join(cls), rel, rel, item["alt"], item["width"], item["height"],
                         '<figcaption style="text-align:%s">%s</figcaption>' % (item["caption_align"], html.escape(caption)) if caption else "")
                     figures.append(fig)
-                gallery = '<div class="fig-gallery" data-image-group="%s">%s</div>' % (
-                    html.escape(str(group), quote=True), "".join(figures))
+                gallery = '<div class="fig-gallery" data-image-group="%s" data-image-count="%d" style="--image-count:%d">%s</div>' % (
+                    html.escape(str(group), quote=True), len(figures), len(figures), "".join(figures))
                 pg.html = pg.html[:cut] + "\n" + gallery + "\n" + pg.html[cut:]
 
             if valid_group:
