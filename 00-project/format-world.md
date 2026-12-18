@@ -25,7 +25,7 @@ Before creating or updating a world record:
 | `factions.md` | Groups and organizations outside Hlbina, including origin/unknown groups and groups from Hád. |
 | `items.md` | Significant campaign objects: major artefacts, objects relevant to the main plot, and meaningful collections such as Cassalanter items. This is not a complete inventory of the party's equipment. |
 | `lore.md` | General knowledge about the world: cosmology, deities, powers, Entropia, Tasha, magic, and general knowledge about creatures that the party did not fight or broader creature-related context. Do not use it as a substitute for a concrete location, group or item record. |
-| `bestiary.md` | One record per creature the party fought, based only on campaign notes. Exceptionally, include a creature whose indirect influence on the campaign was significant even if the party did not meet it directly; state this clearly in the entry. Named NPCs with their own profiles are not duplicated here. Link each entry to its corrected source sessions and list the relevant session numbers. |
+| `bestiary/README.md` and `bestiary/*.md` | Bestiary hub with seven category documents: aberrations and void creatures, demons and devils, undead, humanoids, constructs and animated creatures, underground monsters, and other monsters. Each creature has one record based only on campaign notes. Exceptionally, include a creature whose indirect influence on the campaign was significant even if the party did not meet it directly; state this clearly in the entry. Named NPCs with their own profiles are not duplicated here. Link each entry to its corrected source sessions and list the relevant session numbers. |
 
 ## Geographical classification
 
@@ -69,7 +69,7 @@ Before creating or updating a world record:
 
 - Groups are `##` headings, entries `###` (the generated index reads both). The first line is `# Title`.
 - **Exactly one source line per entry**, in the format above (two leading spaces, `<sub>`, en dash `–`, link to `02-corrected-sessions/`). For entries with more than 8 sessions use `  <sub>Zdroj: sedenia 001, 002, ... (názvy a odkazy: [SESSIONS.md](../05-timeline/SESSIONS.md))</sub>`. `validate.py` checks the format and that the sessions exist.
-- Source-link depth depends on the file: root-level records in `04-world/` use `../02-corrected-sessions/`; pages under `04-world/hlbina/` use `../../02-corrected-sessions/`. Links to other world records from a Hlbina subpage use `../` (for example `../lore.md`); links to the hub use `../hlbina.md`.
+- Source-link depth depends on the file: root-level records in `04-world/` use `../02-corrected-sessions/`; pages under `04-world/hlbina/` and `04-world/bestiary/` use `../../02-corrected-sessions/`. Links from a bestiary category page to another category use the sibling filename; links to other world records use `../` (for example `../lore.md` or `../hlbina/miesta.md`).
 - In the text refer to sessions by number in parentheses, e.g. `(046)`; do not link source files inside the text.
 - An entry that is a pure cross-reference needs no `Stav`; every other entry has one (`items.md`: the Stav is the physical state of the object, free text). The seven statue profiles are intentionally retained as named source stubs and do not have a `Stav` field.
 - Do not add generic D&D setting information that is not in the campaign notes. Attribute rumours, claims and opinions to whoever expressed them. Keep one subject per entry; merge duplicates.

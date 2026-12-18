@@ -23,7 +23,7 @@ Kronika D&D kampane **Entropia**: čo sa stalo, kto je kto, aký je svet a kam s
 | [Časová os](../05-timeline/timeline.md) | udalosti zoradené podľa herných dní, [skrátená verzia](../05-timeline/timeline-short.md) a [zoznam sedení](../05-timeline/SESSIONS.md) |
 | [Dejové línie](../06-campaign/README.md) | čo sa práve rieši, čo je otvorené a čo je uzavreté |
 | [Chronológia súbojov](../08-combat-chronology/README.md) | súboje zoradené podľa sedení, s odkazmi na príšery a NPC |
-| [Beštiár](../04-world/bestiary.md) | prehľad príšer a tvorov, s ktorými družina bojovala |
+| [Beštiár](../04-world/bestiary/README.md) | prehľad príšer a tvorov, s ktorými družina bojovala |
 | [Hudba](../07-media/hudba.md) | skladby spojené s príbehom kampane spolu s ich textami |
 | [Zápisy zo sedení](../05-timeline/SESSIONS.md) | úplné zápisy v jazykovo upravenej podobe |
 

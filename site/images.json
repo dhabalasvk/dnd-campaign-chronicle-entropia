@@ -3136,7 +3136,7 @@
       "where": "portrait"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "spring-eladrin",
       "where": "after:Eladrini",
       "size": "small",
@@ -3145,7 +3145,7 @@
       "group": "eladrin"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "summer-eladrin",
       "where": "after:Eladrini",
       "size": "small",
@@ -3154,7 +3154,7 @@
       "group": "eladrin"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "autumn-eladrin",
       "where": "after:Eladrini",
       "size": "small",
@@ -3163,7 +3163,7 @@
       "group": "eladrin"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "winter-eladrin",
       "where": "after:Eladrini",
       "size": "small",
@@ -3172,7 +3172,7 @@
       "group": "eladrin"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "blue-slaad",
       "where": "after:Sládi",
       "size": "small",
@@ -3181,7 +3181,7 @@
       "group": "sládi"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "green-slaad",
       "where": "after:Sládi",
       "size": "small",
@@ -3190,7 +3190,7 @@
       "group": "sládi"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "stone-golem",
       "where": "after:Golemy",
       "size": "small",
@@ -3199,7 +3199,7 @@
       "group": "golemy"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "iron-golem",
       "where": "after:Golemy",
       "size": "small",
@@ -3208,457 +3208,457 @@
       "group": "golemy"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "aboleth",
       "where": "left-of-fields:Aboletov vplyv zasiahol",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "astarot",
       "where": "left-of-fields:Marilith",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "barbed-devil",
       "where": "left-of-fields:Barbed Devil",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "barghest",
       "where": "left-of-fields:Barghest",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "beholder",
       "where": "left-of-fields:útočil lúčmi z očí",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "black-umber-hulk",
       "where": "left-of-fields:Mohutný zelenošedý",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "bone-behemoth",
       "where": "left-of-fields:Anhkolox",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "chain-devil",
       "where": "left-of-fields:Chain Devil",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "chuul",
       "where": "left-of-fields:Chuul",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "cloaker",
       "where": "left-of-fields:Cloaker",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "clockwork-behir",
       "where": "left-of-fields:Clockwork Behir",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "corpse-flower",
       "where": "left-of-fields:Corpse Flower",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "deathpact-angel",
       "where": "left-of-fields:Deathpact Angel",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "dretch",
       "where": "left-of-fields:Dretch",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "drider",
       "where": "left-of-fields:Drider",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "erinyes",
       "where": "left-of-fields:Erinyes",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "flind",
       "where": "left-of-fields:Flind",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "frost-salamander",
       "where": "left-of-fields:Frost Salamander",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "giant-shark",
       "where": "left-of-fields:Giant Shark",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "githyanki",
       "where": "left-of-fields:Githyanki Warrior",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "goblin-psi-commander",
       "where": "left-of-fields:Goblin Psi Commander",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "goristro",
       "where": "left-of-fields:Goristro",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "gray-render",
       "where": "left-of-fields:Gray Render",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "greater-star-spawn-emissary",
       "where": "left-of-fields:Greater Star Spawn Emissary",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "green-abishai",
       "where": "left-of-fields:Green Abishai",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "hobgoblin",
       "where": "left-of-fields:Hobgoblin Warlord",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "hollow-knight",
       "where": "left-of-fields:Po nevydarenom teleportovaní",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "huge-crab",
       "where": "left-of-fields:Dva obrovské kraby",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "hydroloth",
       "where": "left-of-fields:Hydroloth",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "imp",
       "where": "left-of-fields:Imp",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "invisible-stalker",
       "where": "left-of-fields:Invisible Stalker",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "lemure",
       "where": "left-of-fields:Lemure",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "lesser-star-spawn-emissary",
       "where": "left-of-fields:Lesser Star Spawn Emissary",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "loup-garou",
       "where": "left-of-fields:Loup Garou",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "megapede",
       "where": "left-of-fields:Megapede",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "merregon",
       "where": "left-of-fields:Merregon",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "mind-flayer",
       "where": "left-of-fields:Mind Flayer",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "narzugon",
       "where": "left-of-fields:Pekelný jazdec v plátovej zbroji",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "nergaliid",
       "where": "left-of-fields:Nergaliid",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "nightmare",
       "where": "left-of-fields:Pekelný kôň s horiacou hrivou",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "nightmare-shepherd",
       "where": "left-of-fields:Nightmare Shepherd",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "nycaloth",
       "where": "left-of-fields:Nycaloth",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "oinoloth",
       "where": "left-of-fields:Oinoloth",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "purple-worm",
       "where": "left-of-fields:Purple Worm",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "sahuagin-baron",
       "where": "left-of-fields:Sahuagin Baron",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "shadow",
       "where": "left-of-fields:Shadow Assassin",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "shadow-demon",
       "where": "left-of-fields:Shadow Demon",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "shadow-elemental",
       "where": "left-of-fields:Bojovali v podzemí",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "shadowy-figure",
       "where": "left-of-fields:Počas konfliktu s",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "shifting-slime",
       "where": "left-of-fields:experimentálny sliz",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "skittering-horror",
       "where": "left-of-fields:Skittering Horror",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "skum",
       "where": "left-of-fields:šíria jeho moc v jeho doméne",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "spined-devil",
       "where": "left-of-fields:Spined Devil",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "star-spawn-grue",
       "where": "left-of-fields:Star Spawn Grue",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "star-spawn-hulk",
       "where": "left-of-fields:Star Spawn Hulk",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "star-spawn-larva-mage",
       "where": "left-of-fields:Star Spawn Larva Mage",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "star-spawn-seer",
       "where": "left-of-fields:Star Spawn Seer",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "steel-predator",
       "where": "left-of-fields:Steel Predator",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/konstrukty-a-ozivene-tvory.md",
       "image": "steel-spider",
       "where": "left-of-fields:Bol približne štyri metre vysoký",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/podzemne-prisery.md",
       "image": "su-monster",
       "where": "left-of-fields:Su-monster",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "tok-undead-servant",
       "where": "left-of-fields:Nemŕtvi služobníci",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "troll-amalgam",
       "where": "left-of-fields:Troll Amalgam",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "troll",
       "where": "left-of-fields:Menší trollovia",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "two-headed-crocodile",
       "where": "left-of-fields:Obrovský dvojhlavý krokodíl",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/ostatne-prisery.md",
       "image": "two-headed-linnorm",
       "where": "left-of-fields:Prastará dračia, hadovitá bytosť",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "underworld-cerberus",
       "where": "left-of-fields:Underworld Cerberus",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "vampire-spawn",
       "where": "left-of-fields:Vampire Spawn",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "vampire-yeti",
       "where": "left-of-fields:Upírmi premenený Yeti",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "void-beholder",
       "where": "left-of-fields:Tvor podobný",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "void-elemental",
       "where": "left-of-fields:sa objavilo päť elementálov",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/aberracie-a-tvory-prazdnoty.md",
       "image": "void-hound",
       "where": "left-of-fields:Psy prázdnoty",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "vorvolaka",
       "where": "left-of-fields:Vorvolaka",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/humanoidi.md",
       "image": "werebear",
       "where": "left-of-fields:Werebear",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "wraith",
       "where": "left-of-fields:Wraith",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/demoni-a-diabli.md",
       "image": "yagnoloth",
       "where": "left-of-fields:Yagnoloth",
       "size": "medium"
     },
     {
-      "page": "04-world/bestiary.md",
+      "page": "04-world/bestiary/nemrtvi.md",
       "image": "zombie",
       "where": "left-of-fields:Štyri zombie vyvrhla",
       "size": "medium"
