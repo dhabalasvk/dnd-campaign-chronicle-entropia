@@ -16,6 +16,11 @@ Bytosti spájané v zápisoch s prázdnotou, hviezdami, neobvyklými schopnosťa
 Démonické a diabolské bytosti, ich služobníci a ďalší pekelní protivníci.
 - [Otvoriť kategóriu](demoni-a-diabli.md)
 
+### Podzemné príšery
+
+Príšery a nebezpečné tvory, s ktorými sa družina stretla v podzemí.
+- [Otvoriť kategóriu](podzemne-prisery.md)
+
 ### Nemŕtvi
 
 Nemŕtve, prízračné a upírske bytosti zaznamenané počas výpravy.
@@ -30,11 +35,6 @@ Humanoidní protivníci a skupiny, s ktorými sa družina stretla.
 
 Umelo vytvorené, mechanické a oživené bytosti.
 - [Otvoriť kategóriu](konstrukty-a-ozivene-tvory.md)
-
-### Podzemné príšery
-
-Príšery a nebezpečné tvory, s ktorými sa družina stretla v podzemí.
-- [Otvoriť kategóriu](podzemne-prisery.md)
 
 ### Ostatné príšery
 

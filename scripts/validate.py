@@ -703,8 +703,8 @@ def check_world_labels():
     """Entries in locations/factions/lore/bestiary must start their **Stav:** with an evidence label (items.md is exempt)."""
     files = [("locations.md", "## "), ("factions.md", "## "), ("lore.md", "### ")] + [
         ("bestiary/%s.md" % name, "### ") for name in (
-            "aberracie-a-tvory-prazdnoty", "demoni-a-diabli", "nemrtvi", "humanoidi",
-            "konstrukty-a-ozivene-tvory", "podzemne-prisery", "ostatne-prisery"
+            "aberracie-a-tvory-prazdnoty", "demoni-a-diabli", "podzemne-prisery", "nemrtvi", "humanoidi",
+            "konstrukty-a-ozivene-tvory", "ostatne-prisery"
         )
     ]
     for f, lvl in files:
