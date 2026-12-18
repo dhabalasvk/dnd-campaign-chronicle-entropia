@@ -49,7 +49,7 @@ Register významných predmetov (nie úplný inventár). Pri každom sa uvádza 
 
   <sub>Zdroj: [Sedenie 046 – Audiencia u Iggwilv](../02-corrected-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [Sedenie 054 – Victorove báchorky](../02-corrected-sessions/054-06.07.2022-Victorove_bachorky.md); [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
 
-### Oko Arasty (čierny fazetovaný orb)
+### Čierny fazetovaný orb
 
 - **Stav:** U Maridov [Yomoda a Gazeebriho](../03-characters/npc/npc-072-yomodo-a-gazeebri.md); družina ho nezískala
 - **Popis:** Družina orb zazrela u Yomoda v sedení 067. Bol čierny, vybrúsený z tisícok faziet a pôsobil ako mimoriadne cenný predmet. Maridi tvrdili, že ide o artefakt z útrob Hlbinskej hory, ktorý má vlastné vedomie a vzdoruje ich pokusom odhaliť jeho schopnosti. Gorim pri identifikačnom rituáli dospel k presvedčeniu, že ide o artefakt; zachytil energie umožňujúce pritiahnuť tvora z inej sféry a po naviazaní poskytnúť rezistenciu voči nekrotickým zraneniam. Orb sa jeho skúmaniu bránil a Gorim počas rituálu zažil obrazy tunelov, tvorov a veľkej sály, pričom mal pocit, akoby na chvíľu vnímal zmyslami iných bytostí. (067)
