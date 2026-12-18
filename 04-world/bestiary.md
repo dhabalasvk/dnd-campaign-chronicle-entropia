@@ -61,8 +61,8 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 ### Mäsovitá bytosť
 
 - **Stav:** Potvrdené; družina pozorovala jej vplyv, priamo s ňou nebojovala
-- **5e.tools:** Neidentifikované
-- **Popis:** V jednej z väzenských ciel ju družina zazrela cez pozorovací kryštál. Vyzerala ako mäsovitá hruda s množstvom očí; podľa [Gorimových](../03-characters/party.md#gorim) znalostí išlo o bytosť obývajúcu priestor medzi hviezdami. Po oslobodení sa hnala chodbami veže za družinou. [Gorim](../03-characters/party.md#gorim) jej v úteku postavil do cesty silovú stenu, do ktorej narazila, a potom zmizla v tme. Družina neskôr sledovala stopu jej pustošenia: z tiel démonických poskokov vytvárala podobné slizy, ktoré ju sprevádzali. Na prízemí sa proti nej sformoval príliš silný odpor a podľa zápisu tam zahynula spolu so svojou armádou. Družina s ňou nebojovala; jej prítomnosť však spôsobila rozsiahle pustošenie vo veži.
+- **5e.tools:** [Greater Star Spawn Emissary](https://2014.5e.tools/bestiary.html#greater%20star%20spawn%20emissary_vrgr)
+- **Popis:** V jednej z väzenských ciel [veže v Háde](../04-world/locations.md#maskova-väzenská-veža) ju družina zazrela cez pozorovací kryštál. Vyzerala ako mäsovitá hruda s množstvom očí; podľa [Gorimových](../03-characters/party.md#gorim) znalostí išlo o bytosť obývajúcu priestor medzi hviezdami. Po oslobodení sa hnala chodbami [veže](../04-world/locations.md#maskova-väzenská-veža) za družinou. [Gorim](../03-characters/party.md#gorim) jej v úteku postavil do cesty silovú stenu, do ktorej narazila, a potom zmizla v tme. Družina neskôr sledovala stopu jej pustošenia: z tiel démonických poskokov vytvárala podobné slizy, ktoré ju sprevádzali. Na prízemí sa proti nej sformoval príliš silný odpor a podľa zápisu tam zahynula spolu so svojou armádou. Družina s ňou nebojovala; jej prítomnosť však spôsobila rozsiahle pustošenie vo [veži](../04-world/locations.md#maskova-väzenská-veža).
 - **Sedenia:** 023, 024, 025
 
   <sub>Zdroj: [Sedenie 023 – Najzapascovanejšia chodba v tejto sfére existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 024 – Inkubus Sorikin & Solar Adimus](../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
@@ -126,9 +126,9 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Star Spawn Seer](https://2014.5e.tools/bestiary.html#star%20spawn%20seer_mpmm)
 - **Popis:** [Gorim](../03-characters/party.md#gorim) ho identifikoval ako používateľa Kolapsu vzdialenosti: dokáže odteleportovať cieľ a psychicky zraniť bytosti v okolí pôvodného miesta. Vie si vymieňať miesto so svojimi služobníkmi, vrhať psychické orby a fázovať cez tvory či predmety. Presný druh nebol určený.
-- **Sedenia:** 081
+- **Sedenia:** 014, 081
 
-  <sub>Zdroj: [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
+  <sub>Zdroj: [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
 
 ## Démoni a diabli
 
@@ -244,7 +244,7 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Narzugon](https://2014.5e.tools/bestiary.html#narzugon_mpmm)
-- **Popis:** Pekelný jazdec v plátovej zbroji so štítom a horiacou kopijou, jazdiaci na nočnej more. [Kalten](../03-characters/party.md#kalten) uviedol, že obete zabité jeho kopijou prichádzajú o dušu: tá putuje do rieky Styx a mení sa na mátohu slúžiacu jeho pánovi. Narzugon používal aj roh a sprevádzali ho [reťazoví diabli](#reťazoví-diabli) a [lovecké psy](#démonickí-psi).
+- **Popis:** Pekelný jazdec v plátovej zbroji so štítom a horiacou kopijou, jazdiaci na [Nočnej more](#nočná-mora). Vzniká z paladina, ktorý už za života vstúpil do služieb vyšších diablov a tí, z neho po smrti spravia svojho služobníka. [Kalten](../03-characters/party.md#kalten) uviedol, že obete zabité jeho kopijou prichádzajú o dušu: tá putuje do rieky Styx a mení sa na [Mátohu](#mátoha) slúžiacu jeho pánovi. Narzugon používal aj roh a sprevádzali ho [reťazoví diabli](#reťazoví-diabli) a [lovecké psy](#démonickí-psi).
 - **Sedenia:** 031
 
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
@@ -257,6 +257,15 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 - **Sedenia:** 039
 
   <sub>Zdroj: [Sedenie 039 – Grand Theft Carriage (with Nightmares)](../02-corrected-sessions/039-13.01.2022-Grand_Theft_Carriage_(With_Nightmares).md)</sub>
+
+### Nočná mora
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **5e.tools:** [Nightmare](https://2014.5e.tools/bestiary.html#nightmare_mm)
+- **Popis:** Pekelný kôň, ktorý dokáže lietať. Jazdil na ňom [Narzugon](#narzugon) a šestica ich ťahala [Harumanov](../03-characters/npc/npc-042-haruman.md) kočiar. Všetky zahynuli.
+- **Sedenia:** 030
+
+  <sub>Zdroj: [Sedenie 030 – Na ceste k Brechajúcemu démonovi II: Trhlina v časopriestore a démonický lovec](../02-corrected-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md)</sub>
 
 ### Nykalotovia
 

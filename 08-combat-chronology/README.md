@@ -58,7 +58,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra
 - Posadnutí sluhovia domu.
 - Postava v brnení, pod ktorou sa ukrývala [Beatry](../03-characters/npc/npc-004-beatry.md).
-- Dvaja veľkí a ďalší menší [humanoidní splodenci bytostí z prázdnoty medzi hviezdami](../04-world/bestiary.md#humanoidní-splodenci-prázdnoty).
+- Dva [znetvorené tvory](../04-world/bestiary.md#znetvorený-tvor-ohýbajúci-priestor) a ďalší menší [humanoidní splodenci bytostí z prázdnoty](../04-world/bestiary.md#humanoidní-splodenci-prázdnoty) medzi hviezdami.
 
   <sub>Zdroj: [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md)</sub>
 
@@ -134,7 +134,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 030 – Na ceste k Brechajúcemu démonovi II](../02-corrected-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md)</sub>
 
 ### Sedenie 031 – Konečne v taverne (s lichom miesto démona)
-- [Narzugon](../04-world/bestiary.md#narzugon) na nočnej more.
+- [Narzugon](../04-world/bestiary.md#narzugon) na [Nočnej more](../04-world/bestiary.md#nočná-mora).
 - [Reťazoví diabli](../04-world/bestiary.md#reťazoví-diabli) a traja [démonickí loveckí psi](../04-world/bestiary.md#démonickí-psi).
 
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>

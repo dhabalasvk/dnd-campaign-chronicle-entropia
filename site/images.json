@@ -282,6 +282,10 @@
       "file": "monster/nergaliid.webp",
       "alt": "Nergalid"
     },
+    "nightmare": {
+      "file": "monster/nightmare.webp",
+      "alt": "Nočná mora"
+    },
     "nightmare-shepherd": {
       "file": "monster/nightmare-shepherd.webp",
       "alt": "Okrídlená diabolská bytosť"
@@ -1278,6 +1282,14 @@
       "caption": "Posadnuté služobníctvo"
     },
     {
+      "page": "02-corrected-sessions/014-*.md",
+      "image": "star-spawn-seer",
+      "where": "after-text:Kalten ju odtiahol na",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jeden z nebezpečných mutantov"
+    },
+    {
       "page": "02-corrected-sessions/015-*.md",
       "image": "kraken",
       "where": "after-text:Reakcia na seba nenechala",
@@ -1501,12 +1513,36 @@
       "caption": "Rozbesnená trolia amalganácia"
     },
     {
+      "page": "02-corrected-sessions/029-*.md",
+      "image": "frost-salamander",
+      "where": "after-text:A, samozrejme, nič",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ľadový salamander sa pripravuje vychŕliť ľadový dych"
+    },
+    {
       "page": "02-corrected-sessions/030-*.md",
       "image": "svend-halfdanson",
       "where": "after-text:Ten, hneď ako sa skončil boj",
       "size": "medium",
       "align": "center",
       "caption": "Zachránený Svend"
+    },
+    {
+      "page": "02-corrected-sessions/030-*.md",
+      "image": "narzugon",
+      "where": "after-text:Brechajúci démon už nemohol",
+      "size": "medium",
+      "align": "center",
+      "caption": "Narzugon na Nočnej more"
+    },
+    {
+      "page": "02-corrected-sessions/031-*.md",
+      "image": "chain-devil",
+      "where": "after-text:Boj s pekelníkom",
+      "size": "medium",
+      "align": "center",
+      "caption": "Reťazový diabol útočí"
     },
     {
       "page": "02-corrected-sessions/031-*.md",
@@ -1576,11 +1612,37 @@
     },
     {
       "page": "02-corrected-sessions/034-*.md",
+      "image": "underworld-cerberus",
+      "where": "after-text:Medzičasom bolo z dvoch",
+      "size": "medium",
+      "align": "center",
+      "caption": "Rozzúrený Kerberus...",
+      "group": "session-034"
+    },
+    {
+      "page": "02-corrected-sessions/034-*.md",
+      "image": "gray-render",
+      "where": "after-text:Medzičasom bolo z dvoch",
+      "size": "small",
+      "align": "center",
+      "caption": "...a besný Šedivý trhač",
+      "group": "session-034"
+    },
+    {
+      "page": "02-corrected-sessions/034-*.md",
       "image": "nautiloid",
       "where": "after-text:Vonku ich čakal spektákl",
       "size": "large",
       "align": "center",
       "caption": "Desivý illithidský Nautiloid"
+    },
+    {
+      "page": "02-corrected-sessions/035-*.md",
+      "image": "steel-spider",
+      "where": "after-text:Ku Kaltenovmu zdeseniu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Masívny oceľový pavúk"
     },
     {
       "page": "02-corrected-sessions/035-*.md",
@@ -1632,6 +1694,14 @@
     },
     {
       "page": "02-corrected-sessions/038-*.md",
+      "image": "deathpact-angel",
+      "where": "after-text:Vyplížili sme sa z chatky",
+      "size": "large",
+      "align": "center",
+      "caption": "Padlý anjel"
+    },
+    {
+      "page": "02-corrected-sessions/038-*.md",
       "image": "erinyes",
       "where": "after-text:S Kaltenom sme si pripravili lektvary",
       "size": "medium",
@@ -1645,6 +1715,22 @@
       "size": "medium",
       "align": "center",
       "caption": "Ropušiak Nergalid"
+    },
+    {
+      "page": "02-corrected-sessions/039-*.md",
+      "image": "green-abishai",
+      "where": "after-text:Do súboja sa zapojili",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zelený abišaj"
+    },
+    {
+      "page": "02-corrected-sessions/039-*.md",
+      "image": "imp",
+      "where": "after-text:Boj s Abišajmi bol",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jeden z mnohých Impov, ktorý tu našli smrť"
     },
     {
       "page": "02-corrected-sessions/040-*.md",
@@ -1735,6 +1821,14 @@
       "caption": "Na Hlbinu padla temnota"
     },
     {
+      "page": "02-corrected-sessions/048-*.md",
+      "image": "werebear",
+      "where": "after-text:Už sme tušili, že z toho",
+      "size": "medium",
+      "align": "center",
+      "caption": "Dôkaz, že Šedé ruky berú aj medveďodlakov"
+    },
+    {
       "page": "02-corrected-sessions/050-*.md",
       "image": "hooded-monk",
       "where": "after-text:Zo striech sa na Astrisiných spoločníkov",
@@ -1794,11 +1888,43 @@
     },
     {
       "page": "02-corrected-sessions/055-*.md",
+      "image": "lemure",
+      "where": "after-text:Bez váhania som sa mu",
+      "size": "small",
+      "align": "center",
+      "caption": "Patetická Mátoha"
+    },
+    {
+      "page": "02-corrected-sessions/055-*.md",
+      "image": "spined-devil",
+      "where": "after-text:Z ďalšieho ohnivého portálu",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ďalší na rade bol Tŕňovec"
+    },
+    {
+      "page": "02-corrected-sessions/055-*.md",
+      "image": "barbed-devil",
+      "where": "after-text:Vajra Bigbyho rukou",
+      "size": "medium",
+      "align": "center",
+      "caption": "Pripojil sa aj Ostnatý diabol"
+    },
+    {
+      "page": "02-corrected-sessions/055-*.md",
       "image": "mace-of-disruption",
       "where": "after-text:S Kaltenom sme medzi portálmi",
       "size": "small",
       "align": "center",
       "caption": "Caladornov zlatý palcát"
+    },
+    {
+      "page": "02-corrected-sessions/055-*.md",
+      "image": "merregon",
+      "where": "after-text:Len čo vbehol do miestnosti",
+      "size": "medium",
+      "align": "center",
+      "caption": "A nakoniec aj Meregon"
     },
     {
       "page": "02-corrected-sessions/056-*.md",
@@ -1897,6 +2023,14 @@
       "caption": "Lampáš odhalenia"
     },
     {
+      "page": "02-corrected-sessions/065-*.md",
+      "image": "sahuagin-baron",
+      "where": "after-text:Pod morskou hladinou",
+      "size": "medium",
+      "align": "center",
+      "caption": "Sahuaginov tu bolo neúrekom"
+    },
+    {
       "page": "02-corrected-sessions/066-*.md",
       "image": "underwater-tunnels",
       "where": "after-text:Po tejto prestávke sme sa ponorili",
@@ -1906,11 +2040,27 @@
     },
     {
       "page": "02-corrected-sessions/066-*.md",
+      "image": "giant-shark",
+      "where": "after-text:Keďže sme sa nijako",
+      "size": "medium",
+      "align": "center",
+      "caption": "Obrovský žralok"
+    },
+    {
+      "page": "02-corrected-sessions/066-*.md",
       "image": "giant-clam",
       "where": "after-text:O chvíľu si v bočnej uličke",
       "size": "medium",
       "align": "center",
       "caption": "Obrovská perlorodka"
+    },
+    {
+      "page": "02-corrected-sessions/066-*.md",
+      "image": "huge-crab",
+      "where": "after-text:Keď sme ale začali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Obrovský krab"
     },
     {
       "page": "02-corrected-sessions/066-*.md",
@@ -1961,6 +2111,14 @@
       "caption": "Nepríčetný albín s kopijou"
     },
     {
+      "page": "02-corrected-sessions/070-*.md",
+      "image": "skum",
+      "where": "after-text:Bol to takzvaný Skum",
+      "size": "medium",
+      "align": "center",
+      "caption": "Skum, Aboletov otrok"
+    },
+    {
       "page": "02-corrected-sessions/071-*.md",
       "image": "chained-keptolo",
       "where": "after-text:Bol to kostlivec.",
@@ -1999,6 +2157,30 @@
       "size": "small",
       "align": "center",
       "caption": "Pavučiny a pavúci"
+    },
+    {
+      "page": "02-corrected-sessions/073-*.md",
+      "image": "megapede",
+      "where": "after-text:Skôr, než si nás všimli",
+      "size": "large",
+      "align": "center",
+      "caption": "Gigastonožka v akcii"
+    },
+    {
+      "page": "02-corrected-sessions/073-*.md",
+      "image": "purple-worm",
+      "where": "after-text:Barikáda je už blízko",
+      "size": "medium",
+      "align": "center",
+      "caption": "Obrovitánsky červ purpurovej farby"
+    },
+    {
+      "page": "02-corrected-sessions/074-*.md",
+      "image": "drider",
+      "where": "after-text:Kalten sa vydriapal von",
+      "size": "medium",
+      "align": "center",
+      "caption": "Dravúk, jeden z mnohých druhov arachnidov"
     },
     {
       "page": "02-corrected-sessions/074-*.md",
@@ -2102,6 +2284,22 @@
     },
     {
       "page": "02-corrected-sessions/081-*.md",
+      "image": "corpse-flower",
+      "where": "after-text:Na toto omnoho silnejšie",
+      "size": "medium",
+      "align": "center",
+      "caption": "Ohyzdná nemŕtva rastlina"
+    },
+    {
+      "page": "02-corrected-sessions/081-*.md",
+      "image": "star-spawn-grue",
+      "where": "after-text:Pri stenách videl debny",
+      "size": "small",
+      "align": "center",
+      "caption": "Takzvaný škreklúň"
+    },
+    {
+      "page": "02-corrected-sessions/081-*.md",
       "image": "star-spawn-larva-mage",
       "where": "after-text:Jeden škreklúň dobehol až k nám",
       "size": "medium",
@@ -2115,6 +2313,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Agralak - jeden zo štyroch jazdcov Entropie"
+    },
+    {
+      "page": "02-corrected-sessions/082-*.md",
+      "image": "lesser-star-spawn-emissary",
+      "where": "after-text:Mláky prázdnoty sa tiež začali",
+      "size": "medium",
+      "align": "center",
+      "caption": "Mimoriadne nebezpečný Emisár splodencov hviezd"
     },
     {
       "page": "02-corrected-sessions/082-*.md",
@@ -2255,6 +2461,14 @@
       "caption": "Kultista Shar s maskou na tvári"
     },
     {
+      "page": "02-corrected-sessions/092-*.md",
+      "image": "vampire-spawn",
+      "where": "after-text:Načúvali sme pri všetkých dverách",
+      "size": "small",
+      "align": "center",
+      "caption": "Upírí premenenci neboli priateľskí"
+    },
+    {
       "page": "02-corrected-sessions/093-*.md",
       "image": "wraith",
       "where": "after-text:Kalten vyskúšal kľúč",
@@ -2293,6 +2507,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Rozzúrený Umbraxakar"
+    },
+    {
+      "page": "02-corrected-sessions/096-*.md",
+      "image": "shadow",
+      "where": "after-text:Keďže som videl",
+      "size": "small",
+      "align": "center",
+      "caption": "Tiene práve dorazili"
     },
     {
       "page": "02-corrected-sessions/096-*.md",
@@ -2357,6 +2579,24 @@
       "size": "medium",
       "align": "center",
       "caption": "Orlia píšťalka"
+    },
+    {
+      "page": "02-corrected-sessions/100-*.md",
+      "image": "goblin-psi-commander",
+      "where": "after-text:Votrelci si nás pochopiteľne",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zvláštny goblin",
+      "group": "session-100"
+    },
+    {
+      "page": "02-corrected-sessions/100-*.md",
+      "image": "hobgoblin",
+      "where": "after-text:Votrelci si nás pochopiteľne",
+      "size": "medium",
+      "align": "center",
+      "caption": "Hobgoblin",
+      "group": "session-100"
     },
     {
       "page": "02-corrected-sessions/101-*.md",
@@ -3107,6 +3347,12 @@
     },
     {
       "page": "04-world/bestiary.md",
+      "image": "greater-star-spawn-emissary",
+      "where": "left-of-fields:Greater Star Spawn Emissary",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
       "image": "green-abishai",
       "where": "left-of-fields:Green Abishai",
       "size": "medium"
@@ -3193,6 +3439,12 @@
       "page": "04-world/bestiary.md",
       "image": "nergaliid",
       "where": "left-of-fields:Nergaliid",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "nightmare",
+      "where": "left-of-fields:Pekelný kôň, ktorý dokáže",
       "size": "medium"
     },
     {
