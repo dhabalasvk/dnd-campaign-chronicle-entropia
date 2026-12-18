@@ -102,6 +102,10 @@
       "file": "lore/yggdrasil.webp",
       "alt": "Yggdrasil"
     },
+    "aboleth": {
+      "file": "monster/aboleth.webp",
+      "alt": "Abolet"
+    },
     "autumn-eladrin": {
       "file": "monster/autumn-eladrin.webp",
       "alt": "Jesenný eladrin"
@@ -185,6 +189,10 @@
     "gray-render": {
       "file": "monster/gray-render.webp",
       "alt": "Šedivý trhač"
+    },
+    "greater-star-spawn-emissary": {
+      "file": "monster/greater-star-spawn-emissary.webp",
+      "alt": "Mäsovitá bytosť"
     },
     "green-abishai": {
       "file": "monster/green-abishai.webp",
@@ -982,6 +990,15 @@
   "places": [
     {
       "page": "02-corrected-sessions/001-*.md",
+      "image": "bronwyn",
+      "where": "after-text:ktorý sa ukázal byť nejakým druhom kúzelníka",
+      "size": "small",
+      "align": "center",
+      "caption": "Bronwyn",
+      "group": "session-001"
+    },
+    {
+      "page": "02-corrected-sessions/001-*.md",
       "image": "uriam",
       "where": "after-text:ktorý sa ukázal byť nejakým druhom kúzelníka",
       "size": "small",
@@ -991,11 +1008,11 @@
     },
     {
       "page": "02-corrected-sessions/001-*.md",
-      "image": "bronwyn",
+      "image": "beatry",
       "where": "after-text:ktorý sa ukázal byť nejakým druhom kúzelníka",
-      "size": "medium",
+      "size": "small",
       "align": "center",
-      "caption": "Bronwyn",
+      "caption": "Bojová klerička Beatry",
       "group": "session-001"
     },
     {
@@ -1032,11 +1049,29 @@
     },
     {
       "page": "02-corrected-sessions/003-*.md",
-      "image": "beatry",
+      "image": "nightmare-shepherd",
       "where": "after-text:Neváhali sme ani sekundu",
       "size": "medium",
       "align": "center",
-      "caption": "Bojová klerička Beatry"
+      "caption": "Diabolský veliteľ útočníkov",
+      "group": "session-003"
+    },
+    {
+      "page": "02-corrected-sessions/003-*.md",
+      "image": "void-elemental",
+      "where": "after-text:Neváhali sme ani sekundu",
+      "size": "small",
+      "align": "center",
+      "caption": "Elementál prázdnoty",
+      "group": "session-003"
+    },
+    {
+      "page": "02-corrected-sessions/003-*.md",
+      "image": "void-hound",
+      "where": "after-text:Na druhom poschodí sme",
+      "size": "medium",
+      "align": "center",
+      "caption": "Psi prázdnoty neboli žiadne zlatíčka"
     },
     {
       "page": "02-corrected-sessions/003-*.md",
@@ -1045,6 +1080,24 @@
       "size": "medium",
       "align": "center",
       "caption": "Vajra Safarh - Čierny prút"
+    },
+    {
+      "page": "02-corrected-sessions/004-*.md",
+      "image": "shadow-elemental",
+      "where": "after-text:Vajra išla znefunkčniť teleportačný",
+      "size": "medium",
+      "align": "center",
+      "caption": "Tieňový elementál prázdnoty",
+      "group": "session-004"
+    },
+    {
+      "page": "02-corrected-sessions/004-*.md",
+      "image": "void-beholder",
+      "where": "after-text:Vajra išla znefunkčniť teleportačný",
+      "size": "medium",
+      "align": "center",
+      "caption": "Beholder prázdnoty???",
+      "group": "session-004"
     },
     {
       "page": "02-corrected-sessions/004-*.md",
@@ -1140,7 +1193,17 @@
       "where": "after-text:Už keď sme sa približovali",
       "size": "medium",
       "align": "center",
-      "caption": "Ulkoria Kameňodreň - šéfka Bdelého rádu magikov a strážcov"
+      "caption": "Ulkoria Kameňodreň - šéfka Bdelého rádu magikov a strážcov...",
+      "group": "session-008"
+    },
+    {
+      "page": "02-corrected-sessions/008-*.md",
+      "image": "shifting-slime",
+      "where": "after-text:Už keď sme sa približovali",
+      "size": "medium",
+      "align": "center",
+      "caption": "...a jej experimentálny sliz",
+      "group": "session-008"
     },
     {
       "page": "02-corrected-sessions/009-*.md",
@@ -1232,6 +1295,14 @@
     },
     {
       "page": "02-corrected-sessions/017-*.md",
+      "image": "mind-flayer",
+      "where": "after-text:Otočiť sme sa nechceli",
+      "size": "medium",
+      "align": "center",
+      "caption": "Obávaný mozgožrút"
+    },
+    {
+      "page": "02-corrected-sessions/017-*.md",
       "image": "illina-draslen",
       "where": "after-text:V jaskyni sme si okrem",
       "size": "small",
@@ -1240,9 +1311,27 @@
     },
     {
       "page": "02-corrected-sessions/018-*.md",
+      "image": "blue-slaad",
+      "where": "after-text:Jeho protivníci mu boli",
+      "size": "medium",
+      "align": "center",
+      "caption": "Modrý slád",
+      "group": "session-018"
+    },
+    {
+      "page": "02-corrected-sessions/018-*.md",
+      "image": "green-slaad",
+      "where": "after-text:Jeho protivníci mu boli",
+      "size": "medium",
+      "align": "center",
+      "caption": "Zelený slád",
+      "group": "session-018"
+    },
+    {
+      "page": "02-corrected-sessions/018-*.md",
       "image": "lorinth",
       "where": "after-text:Po boji bol čas na rozhovor",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "Lorinth - vodca Shadar-kai"
     },
@@ -1263,12 +1352,55 @@
       "caption": "Kubická brána"
     },
     {
+      "page": "02-corrected-sessions/020-*.md",
+      "image": "dretch",
+      "where": "after-text:Medzitým asi svetlo linúce",
+      "size": "medium",
+      "align": "center",
+      "caption": "Dráč, biedny démonský sluha"
+    },
+    {
       "page": "02-corrected-sessions/021-*.md",
-      "image": "oinoloth",
-      "where": "after-text:Oinolot vyčaroval medzi mnou",
+      "image": "barghest",
+      "where": "after-text:Dráčov sme bleskovo",
+      "size": "medium",
+      "align": "center",
+      "caption": "Jeden z démonických psov"
+    },
+    {
+      "page": "02-corrected-sessions/021-*.md",
+      "image": "nycaloth",
+      "where": "after-text:Rozhorel sa prudký boj",
       "size": "small",
       "align": "center",
-      "caption": "Ohyzdný Oinolot"
+      "caption": "Kamaráti Nykalot...",
+      "group": "session-021"
+    },
+    {
+      "page": "02-corrected-sessions/021-*.md",
+      "image": "yagnoloth",
+      "where": "after-text:Rozhorel sa prudký boj",
+      "size": "small",
+      "align": "center",
+      "caption": "...Yagnolot...",
+      "group": "session-021"
+    },
+    {
+      "page": "02-corrected-sessions/021-*.md",
+      "image": "oinoloth",
+      "where": "after-text:Rozhorel sa prudký boj",
+      "size": "small",
+      "align": "center",
+      "caption": "...a ohyzdný Oinolot",
+      "group": "session-021"
+    },
+    {
+      "page": "02-corrected-sessions/022-*.md",
+      "image": "shadow-demon",
+      "where": "after-text:Dorazenie zvyšku démonov",
+      "size": "medium",
+      "align": "center",
+      "caption": "Tieňový démoni boli úplne neschopní"
     },
     {
       "page": "02-corrected-sessions/022-*.md",
@@ -1284,7 +1416,17 @@
       "where": "after-text:Skúmaním sme zistili",
       "size": "small",
       "align": "center",
-      "caption": "Padlý solar"
+      "caption": "Padlý solar",
+      "group": "session-023"
+    },
+    {
+      "page": "02-corrected-sessions/023-*.md",
+      "image": "greater-star-spawn-emissary",
+      "where": "after-text:Skúmaním sme zistili",
+      "size": "small",
+      "align": "center",
+      "caption": "\"Mäsovitá bytosť\"",
+      "group": "session-023"
     },
     {
       "page": "02-corrected-sessions/024-*.md",
@@ -1300,7 +1442,7 @@
       "where": "after-text:Lich sa volal Ssazaram",
       "size": "medium",
       "align": "center",
-      "caption": "Zdvorilý lich Ssazaram"
+      "caption": "Lich Ssazaram sa tváril podozrivo zdvorilo"
     },
     {
       "page": "02-corrected-sessions/026-*.md",
@@ -1309,6 +1451,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Tasha?"
+    },
+    {
+      "page": "02-corrected-sessions/026-*.md",
+      "image": "hydroloth",
+      "where": "after-text:Miestnosti, do ktorých sme",
+      "size": "medium",
+      "align": "center",
+      "caption": "Hydrolot, ktorého sme vyrušili pri kúpeli"
     },
     {
       "page": "02-corrected-sessions/026-*.md",
@@ -1769,6 +1919,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Jaskyňa so svetielkujúcim machom"
+    },
+    {
+      "page": "02-corrected-sessions/067-*.md",
+      "image": "yomodo-gazeebri",
+      "where": "after-text:Oni sa volali Yomodo",
+      "size": "medium",
+      "align": "center",
+      "caption": "Yomodo, alebo Gazeebri? Ťažko povedať"
     },
     {
       "page": "02-corrected-sessions/067-*.md",
@@ -2808,6 +2966,12 @@
       "align": "center",
       "caption": "Železný golem",
       "group": "golemy"
+    },
+    {
+      "page": "04-world/bestiary.md",
+      "image": "aboleth",
+      "where": "left-of-fields:Aboletov vplyv zasiahol",
+      "size": "medium"
     },
     {
       "page": "04-world/bestiary.md",
