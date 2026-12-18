@@ -59,7 +59,7 @@
   1. **Prvý obzor:** Územie gobliních a bugbearích klanov.
   2. **Druhý obzor:** Trollbriandove magicky vytvorené konštrukty, drowovia a banda wereratov; miesto, kam sa uchyľujú dobrodruhovia, ktorí inde nie sú vítaní.
   3. **Tretí obzor:** Zatopené priestory. Drowia rodina Aurindar bojuje s Azrokovou légiou. Odtiaľ vedie cesta do Skullportu a k [Xanatharovmu](../../03-characters/npc/npc-058-xanathar.md) brlohu; nachádza sa tu skutočný prístav.
-  4. **Štvrtý obzor:** Zatopený, obývaný kuo-toa, ktorým podľa správ vládne aboleth. Sú vo vojne s drowmi z tretieho obzoru.
+  4. **Štvrtý obzor:** Zatopený, obývaný kuo-toa, ktorým podľa správ vládne [Abolet](../bestiary.md#abolet) . Sú vo vojne s drowmi z tretieho obzoru.
   5. **Piaty obzor – Willowin les:** Lesný priestor s klamopardmi a ďalšími lesnými tvormi, s magickým svetlom a stropom vysokým približne sto stôp. Pôsobí tu neznámy druid.
   6. **Šiesty obzor:** Staré trpasličie tunely a chrámový komplex; žijú tu clawfolkovia a ďalšie príšery.
   7. **Siedmy obzor – Maddgothov hrad:** Sídlo mága Maddgotha, o ktorom sa hovorí, že zabíja mágov a zbiera magické ohniská.

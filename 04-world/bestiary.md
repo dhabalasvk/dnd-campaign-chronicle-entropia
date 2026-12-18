@@ -1,17 +1,8 @@
 # Beštiár
 
-Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa opravených zápisov skutočne bojovala. Informácie pochádzajú výhradne zo zápisov kampane; nejde o doplnenie vlastností z pravidiel D&D ani z iných zdrojov. Ak zápis uvádza len názov alebo stručný opis, záznam to výslovne zachováva. Pomenované postavy s vlastným profilom v registri NPC sa tu neopakujú. Chronologický prehľad stretnutí je v [Chronológii súbojov](../08-combat-chronology/README.md).
+Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opravených zápisov skutočne bojovala, a výnimočne aj tvory, ktorých nepriamy vplyv bol pre kampaň významný. Pri výnimkách je výslovne uvedené, že družina s tvorom nebojovala. Informácie pochádzajú výhradne zo zápisov kampane; nejde o doplnenie vlastností z pravidiel D&D ani z iných zdrojov. Ak zápis uvádza len názov alebo stručný opis, záznam to výslovne zachováva. Pomenované postavy s vlastným profilom v registri NPC sa tu neopakujú. Chronologický prehľad stretnutí je v [Chronológii súbojov](../08-combat-chronology/README.md).
 
 ## Aberácie a tvory prázdnoty
-
-### Bojovníci prázdnoty
-
-- **Stav:** Potvrdené; družina s tvorom bojovala
-- **5e.tools:** Neidentifikované
-- **Popis:** Po nevydarenom teleportovaní sa objavili a napadli družinu. Bytosti v bielych maskách a s prázdnymi tvárami. Zúčastnili sa aj útoku na [Čiernoprútovu vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža).
-- **Sedenia:** 001, 003
-
-  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 
 ### Beholder prázdnoty
 
@@ -22,14 +13,23 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
 
+### Bojovníci prázdnoty
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **5e.tools:** Neidentifikované
+- **Popis:** Po nevydarenom teleportovaní sa objavili a napadli družinu. Bytosti v bielych maskách a s prázdnymi tvárami. Zúčastnili sa aj útoku na [Čiernoprútovu vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža).
+- **Sedenia:** 001, 003
+
+  <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
+
 ### Elementáli prázdnoty
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** Neidentifikované
-- **Popis:** Pri útoku na [Čiernoprútovu vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža) sa objavilo päť elementálov vyzbrojených silovými bičmi; v ďalšom stretnutí družina čelila aj ich tieňovým podobám. Zápisy ich bližšie vlastnosti ani pôvod neobjasňujú.
-- **Sedenia:** 003, 004
+- **Popis:** Pri útoku na [Čiernoprútovu vežu](../04-world/hlbina/miesta.md#čiernoprútova-veža) sa objavilo päť elementálov vyzbrojených silovými bičmi. Zápisy ich bližšie vlastnosti ani pôvod neobjasňujú.
+- **Sedenia:** 003
 
-  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
+  <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 
 ### Emisár splodencov hviezd
 
@@ -85,7 +85,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
   <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 
-### Psy prázdnoty
+### Psi prázdnoty
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** Neidentifikované
@@ -102,6 +102,15 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Sedenia:** 081
 
   <sub>Zdroj: [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
+
+### Tieňoví elementáli prázdnoty
+
+- **Stav:** Potvrdené; družina s tvorom bojovala
+- **5e.tools:** Neidentifikované
+- **Popis:** Bojovali v podzemí [Čiernoprútovej veže](../04-world/hlbina/miesta.md#čiernoprútova-veža). Zápisy ich bližšie vlastnosti ani pôvod neobjasňujú.
+- **Sedenia:** 004
+
+  <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
 
 ### Znetvorený tvor ohýbajúci priestor
 
@@ -188,10 +197,10 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ### Kerberos
 
-- **Stav:** Tvrdenie; konkrétne určenie pochádza z literárnej rekonštrukcie
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Underworld Cerberus](https://2014.5e.tools/bestiary.html#underworld%20cerberus_mot)
-- **Popis:** Kerberos sa uvádza medzi protivníkmi v literárnej rekonštrukcii boja s [Ruagom](../03-characters/npc/npc-043-ruago-alendar.md).
-- **Sedenia:** 033
+- **Popis:** V podzemí taverny sa objavil démonický kerberus. [Tristan](../03-characters/party.md#tristan) ho podrazil a obrátil proti sebe; [Kalten](../03-characters/party.md#kalten) mu tromi údermi sťal všetky hlavy.
+- **Sedenia:** 033, 034
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
 
@@ -323,6 +332,15 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ## Podzemné a iné príšery
 
+### Abolet
+
+- **Stav:** Potvrdené; družina pozorovala jeho vplyv, priamo sa s ním nestretla
+- **5e.tools:** [Aboleth](https://2014.5e.tools/bestiary.html#aboleth_mm)
+- **Popis:** Aboletov vplyv zasiahol rozsiahlu oblasť podzemia Hlbinskej hory. Družina v okolí jeho brlohu pozorovala všadeprítomný sliz a kontaminované vodné zdroje. [Gorim](../03-characters/party.md#gorim) opísal, že Abolet dokáže vytvárať ilúziu seba, pôsobiť na myseľ a zotročovať inteligentné bytosti (068). Družina bojovala s jeho splodencami [Skumami](#skumi) (070). [Kansaldi](../03-characters/npc/npc-032-kansaldi.md) uviedol, že Abolet prevzal kontrolu nad jeho telom a konaním a zotročil aj jeho druhov. Družina sa s Aboletom osobne nestretla; podrobnejšie poznatky o jeho schopnostiach a vplyve sú v [lore](lore.md#abolet-a-ďalší-obyvatelia-podzemia).
+- **Sedenia:** 068, 070
+
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md); [Sedenie 070 – Boj s Aboletovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Aboletovymi_otrokmi.md)</sub>
+
 ### Arachnidi
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
@@ -334,9 +352,9 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ### Beholder
 
-- **Stav:** Tvrdenie; druh pochádza zo štylizovanej rekonštrukcie
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Beholder](https://2014.5e.tools/bestiary.html#beholder_mm)
-- **Popis:** Beholder sa uvádza v štylizovanej rekonštrukcii boja na [nautiloide](../04-world/lore.md#nautiloid).
+- **Popis:** Na [nautiloide](../04-world/lore.md#nautiloid) Beholder útočil lúčmi z očí. Jeden z nich vytvoril antimagické pole, ktoré potlačilo [Gorimovu](../03-characters/party.md#gorim) démonickú podobu a [Kaltenovu](../03-characters/party.md#kalten) zväčšenú podobu. [Kalten](../03-characters/party.md#kalten) ho napokon rozsekal svojím mečom.
 - **Sedenia:** 035
 
   <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
@@ -357,7 +375,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 - **Popis:** Mohutný zelenošedý, takmer čierny tvor s tvrdým pancierom, ktorý vypĺňal celú chodbu. Jeho pohľad vyvolával krátkodobé pomätenie mysle; preto sa mu [Tristan](../03-characters/party.md#tristan) vyhýbal pohľadom. Útočil hryzadlami a drápmi a jeho pancier odolával úderom. V okolí sa zdržiaval celý klan, ktorý sa vedel prebúravať cez steny a chrániť spoločné hniezdisko.
 - **Sedenia:** 068
 
-  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)</sub>
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md)</sub>
 
 ### Dravúky
 
@@ -417,7 +435,7 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Mind Flayer](https://2014.5e.tools/bestiary.html#mind%20flayer_mm)
-- **Popis:** Družina bojovala s illithidmi v podzemí a neskôr aj na [nautiloide](../04-world/lore.md#nautiloid). V zápisoch sa spomína ich psionické pôsobenie; na [nautiloide](../04-world/lore.md#nautiloid) ovládali zotročených členov posádky pomocou obojkov. V sedení 017 [Gorim](../03-characters/party.md#gorim) cez Trebbeho oko videl pri zelenej vode prastarého illithida s knihou a usúdil, že je zodpovedný za premeny väzňov; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. [Lorinth](../03-characters/npc/npc-030-lorinth.md) neskôr tvrdil (018), že sládi slúžia [Agralakovi](../03-characters/npc/npc-031-agralak.md) a že existujú ďalší podobní illithidi s nebezpečnými plánmi. Ide o [Gorimovo](../03-characters/party.md#gorim) vyhodnotenie a [Lorinthovo](../03-characters/npc/npc-030-lorinth.md) tvrdenie, nie o potvrdené poznatky o pôvode či cieľoch týchto tvorov.
+- **Popis:** Družina bojovala s illithidmi v podzemí a neskôr aj na [nautiloide](../04-world/lore.md#nautiloid). V zápisoch sa spomína ich psionické pôsobenie; na [nautiloide](../04-world/lore.md#nautiloid) ovládali zotročených členov posádky pomocou obojkov. V sedení 035 viacerí illithidi útočili psychickou energiou; jeden sa pokúsil uniknúť cez magický kruh a ďalší bojoval s družinou počas pádu lode. V sedení 017 [Gorim](../03-characters/party.md#gorim) cez Trebbeho oko videl pri zelenej vode prastarého illithida s knihou a usúdil, že je zodpovedný za premeny väzňov; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. [Lorinth](../03-characters/npc/npc-030-lorinth.md) neskôr tvrdil (018), že sládi slúžia [Agralakovi](../03-characters/npc/npc-031-agralak.md) a že existujú ďalší podobní illithidi s nebezpečnými plánmi. Ide o [Gorimovo](../03-characters/party.md#gorim) vyhodnotenie a [Lorinthovo](../03-characters/npc/npc-030-lorinth.md) tvrdenie, nie o potvrdené poznatky o pôvode či cieľoch týchto tvorov.
 - **Sedenia:** 017, 035
 
 - **Súvisiace:** [Pátranie v stokách pod domom sklárskeho majstra](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
@@ -435,10 +453,10 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ### Loup Garou
 
-- **Stav:** Tvrdenie; konkrétne určenie pochádza z literárnych rekonštrukcií
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Loup Garou](https://2014.5e.tools/bestiary.html#loup%20garou_vrgr)
-- **Popis:** Loup Garou sa uvádzajú medzi protivníkmi v rekonštrukcii boja s [Ruagom](../03-characters/npc/npc-043-ruago-alendar.md) a v štylizovanej ukážke boja na [nautiloide](../04-world/lore.md#nautiloid).
-- **Sedenia:** 033, 035
+- **Popis:** V sedení 034 družina bojovala s dvoma Loup Garou, vlkodlačími sestrami, ktoré boli mimoriadne mrštné a pri cítení krvi útočili so zvýšenou zúrivosťou. Podľa zápisu ich bolo možné definitívne zabiť iba striebornou zbraňou; na krkoch mali obojky. Jedna unikla, druhú zničil [Ssazaram](../03-characters/npc/npc-035-ssazaram.md). V sedení 035 sa Loup Garou objavil aj na [nautiloide](../04-world/lore.md#nautiloid): útočil hryzením a driapaním, až ho družina premohla strieborným mečom.
+- **Sedenia:** 033, 034, 035
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
@@ -491,10 +509,10 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Skum](https://2014.5e.tools/bestiary.html#skum_gos); [Aboleth Spawn](https://2014.5e.tools/bestiary.html#aboleth%20spawn_crcotn)
-- **Popis:** Splodenci Aboletha, ktorí šíria jeho moc v jeho doméne. Ovládajú telepatiu, vidia v temnote a odolávajú psychickým zraneniam. Útočia zbraňami, psychickými zášľahmi a chápadlami namiesto nôh, ktorými dokážu obeť znehybniť a ťahať k studni. Každých desať minút sa potrebujú namočiť, inak schradnú; Aboleth ich plne ovláda a dva druhy si navzájom posilňujú útoky.
+- **Popis:** Splodenci [Aboleta](#abolet), ktorí šíria jeho moc v jeho doméne. Ovládajú telepatiu, vidia v temnote a odolávajú psychickým zraneniam. Útočia zbraňami, psychickými zášľahmi a chápadlami namiesto nôh, ktorými dokážu obeť znehybniť a ťahať k studni. Každých desať minút sa potrebujú namočiť, inak schradnú; [Abolet](#abolet) ich plne ovláda a dva druhy si navzájom posilňujú útoky.
 - **Sedenia:** 070
 
-  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md); [Sedenie 070 – Boj s Aboletovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Aboletovymi_otrokmi.md)</sub>
 
 ### Su monštrá
 
@@ -507,9 +525,9 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ### Šedivý trhač
 
-- **Stav:** Tvrdenie; konkrétne určenie pochádza z literárnej rekonštrukcie
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Gray Render](https://2014.5e.tools/bestiary.html#gray%20render_mpmm)
-- **Popis:** Šedivý trhač sa uvádza medzi protivníkmi v literárnej rekonštrukcii boja s [Ruagom](../03-characters/npc/npc-043-ruago-alendar.md).
+- **Popis:** Šedivý trhač sa objavil v podzemí [taverny](../04-world/locations.md#hostinec-u-brechajúceho-démona) a zaútočil na [Ruaga](../03-characters/npc/npc-043-ruago-alendar.md) s [Gorimom](../03-characters/party.md#gorim). Neskôr sa snažil dostať k [Ruagovi](../03-characters/npc/npc-043-ruago-alendar.md) cez mreže a prenasledoval ho pri úteku.
 - **Sedenia:** 033
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
@@ -637,18 +655,18 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ### Flind
 
-- **Stav:** Tvrdenie; druh pochádza zo štylizovanej rekonštrukcie
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Flind](https://2014.5e.tools/bestiary.html#flind_mpmm)
-- **Popis:** Flind sa uvádza v štylizovanej rekonštrukcii boja na [nautiloide](../04-world/lore.md#nautiloid).
+- **Popis:** Na [nautiloide](../04-world/lore.md#nautiloid) obsluhoval balistu a následne sa zapojil do boja so sekerou. [Gorim](../03-characters/party.md#gorim) ho vytlačil sériou úderov cez zábradlie; Flind spadol do prázdnoty a prerazil strechu [taverny](../04-world/locations.md#hostinec-u-brechajúceho-démona).
 - **Sedenia:** 035
 
   <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
 ### Githyanki
 
-- **Stav:** Tvrdenie; druh pochádza zo štylizovanej rekonštrukcie
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Githyanki Warrior](https://2014.5e.tools/bestiary.html#githyanki%20warrior_mm)
-- **Popis:** Githyanki sa uvádzajú v štylizovanej rekonštrukcii boja na [nautiloide](../04-world/lore.md#nautiloid).
+- **Popis:** Na [nautiloide](../04-world/lore.md#nautiloid) bojovali Githyanki s obojkom a strieborným obojručným mečom; jeden z nich obsluhoval kormidlo. Pri pokuse strhnúť mu obojok [Tristanom](../03-characters/party.md#tristan) mu explodovala hlava. [Gorim](../03-characters/party.md#gorim) usúdil, že obojok obsahuje samodeštrukčnú poistku.
 - **Sedenia:** 035
 
   <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
@@ -720,9 +738,9 @@ Nasledujúce záznamy opisujú iba príšery a tvory, s ktorými družina podľa
 
 ### Mechanický pavúk
 
-- **Stav:** Tvrdenie; druh pochádza zo štylizovanej rekonštrukcie
+- **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** Neidentifikované
-- **Popis:** Mechanický pavúk sa uvádza v štylizovanej rekonštrukcii boja na [nautiloide](../04-world/lore.md#nautiloid).
+- **Popis:** Na [nautiloide](../04-world/lore.md#nautiloid) sa pohyboval po strope. Bol približne štyri metre vysoký, kovový a mal osem ostrých končatín; pokúsil sa [Tristana](../03-characters/party.md#tristan) paralyzovať pohľadom. Počas boja ho [Tristan](../03-characters/party.md#tristan) zrazil zo stropu a [Gorim](../03-characters/party.md#gorim) ho následne vytlačil cez zábradlie do prázdnoty.
 - **Sedenia:** 035
 
   <sub>Zdroj: [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
