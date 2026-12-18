@@ -17,8 +17,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
 |---|---|---|---|---|
-| Aboleth | Podzemné a iné príšery | bestiary.md | 326-334 | Potvrdené; družina pozorovala jeho vply… |
-| Aboleth a ďalší obyvatelia podzemia | Tvory a hrozby | lore.md | 127-133 | Tvrdenie; poznatky o týchto tvoroch poc… |
+| Abolet | Podzemné a iné príšery | bestiary.md | 326-334 | Potvrdené; družina pozorovala jeho vply… |
+| Abolet a ďalší obyvatelia podzemia | Tvory a hrozby | lore.md | 127-133 | Tvrdenie; poznatky o týchto tvoroch poc… |
 | Agaironov Mythal | Mágia a magické javy | lore.md | 68-74 | Tvrdenie; informácie od [Elminstera](..… |
 | Arachnidi | Podzemné a iné príšery | bestiary.md | 335-343 | Potvrdené; družina s tvorom bojovala |
 | Aurinax | Mágia a magické javy | lore.md | 75-81 | Tvrdenie; informácie od [Elminstera](..… |

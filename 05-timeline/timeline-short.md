@@ -109,7 +109,7 @@ Stručný prehľad hlavnej dejovej línie pre rýchlu orientáciu. Detaily, tvrd
 ## [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) – podmorské tunely
 
 - Družina sa dostala cez hradby k zatopeným tunelom pod [Hlbinskou horou](../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely), porazila Sahuaginov a vyrokovala priechod s Maridmi, ktorým odovzdala [**Uriasovu** tyč](../04-world/items.md#lintirová-tyč-uriasova-palica). (065–067)
-- V drowskej strážnici našla sochy [**Arasty Davidovich**](../03-characters/npc/npc-059-arasta-davidovich.md) a Kearana Morského ducha. Zajatý [**Kansaldi**](../03-characters/npc/npc-032-kansaldi.md) z [Šedých rúk](../03-characters/npc/npc-032-kansaldi.md) bol spod vplyvu Aboletha oslobodený. (068–070)
+- V drowskej strážnici našla sochy [**Arasty Davidovich**](../03-characters/npc/npc-059-arasta-davidovich.md) a Kearana Morského ducha. Zajatý [**Kansaldi**](../03-characters/npc/npc-032-kansaldi.md) z [Šedých rúk](../03-characters/npc/npc-032-kansaldi.md) bol spod vplyvu [Aboleta](../04-world/bestiary.md#abolet) oslobodený. (068–070)
 - Uväznený [Keptolo](../03-characters/npc/npc-064-keptolo.md) tvrdil, že [**Arasta**](../03-characters/npc/npc-059-arasta-davidovich.md) bola veľkňažka Lolth, premenená na pavúčicu. Dal [**Kaltenovi**](../03-characters/party.md#kalten) pavúka za sprievodcu; ten sa ukázal ako parazit. Družina odpočívala v starej strážnici pred postupom k [hradu](../04-world/hlbina/miesta.md#hlbinský-hrad). (071–073)
 
 ## [Marpenoth 5th, 1499 DR](dates/1499-marpenoth-05.md) – pád Agralaka

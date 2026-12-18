@@ -14,14 +14,14 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 003 – Čiernoprútova veža pod útokom
 - [Diabolská bytosť s kožatými krídlami](../04-world/bestiary.md#okrídlená-diabolská-bytosť), ktorá viedla útok na vežu; jej skutočná identita nebola potvrdená.
 - Päť [elementálov prázdnoty](../04-world/bestiary.md#elementáli-prázdnoty) so silovými bičmi.
-- [Služobníci prázdnoty](../04-world/bestiary.md#bojovníci-prázdnoty) v bielych maskách a s prázdnymi tvárami.
-- Dvaja [psy prázdnoty](../04-world/bestiary.md#psy-prázdnoty).
+- [Bojovníci prázdnoty](../04-world/bestiary.md#bojovníci-prázdnoty) v bielych maskách a s prázdnymi tvárami.
+- Dvaja [psi prázdnoty](../04-world/bestiary.md#psi-prázdnoty).
 
   <sub>Zdroj: [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md)</sub>
 
 ### Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine
-- [Tieňoví elementáli prázdnoty](../04-world/bestiary.md#elementáli-prázdnoty).
-- [Beholderi prázdnoty](../04-world/bestiary.md#beholder-prázdnoty), ktorý útočil lúčmi a odrážal kúzla.
+- [Tieňoví elementáli prázdnoty](../04-world/bestiary.md#tieňoví-elementáli-prázdnoty).
+- [Beholder prázdnoty](../04-world/bestiary.md#beholder-prázdnoty), ktorý útočil lúčmi a odrážal kúzla.
 
   <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md)</sub>
  
@@ -66,7 +66,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - [Štyria Chuulovia](../04-world/bestiary.md#chuulovia). Ich útok sa začal na konci sedenia 015, samotný boj je však opísaný v tomto sedení.
 - Deformovaní humanoidi v kanáloch; družina niekoľkých z nich pobila, pred ďalšími ustúpila.
 
-  <sub>Zdroj: [Sedenie 015 – „Čau, tady Kraken...“](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
+  <sub>Zdroj: [Sedenie 016 – Od Chuulov až k spóram](../02-corrected-sessions/016-27.05.2021-Od_Chuulov_az_k_sporam.md)</sub>
 
 ### Sedenie 017 – Boj s Illithidmi (a Illinou Draslen) a zelená voda
 - [Illithidi](../04-world/bestiary.md#illithidi).
@@ -99,8 +99,8 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
   <sub>Zdroj: [Sedenie 021 – Cez démonov za záchranou elfa](../02-corrected-sessions/021-22.07.2021-Cez_demonov_za_zachranou_elfa.md)</sub>
 
 ### Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže
-- Dvaja ďalší [Dráčovia](../04-world/bestiary.md#dráčovia), ktorí sa objavili počas odpočinku a zaútočili na [Tristana](../03-characters/party.md#tristan).
 - Na začiatku sedenia sa dokončil súboj s démonmi zo sedenia 021; [Nykalotovia](../04-world/bestiary.md#nykalotovia) a [Tieňoví démoni](../04-world/bestiary.md#tieňoví-démoni) tu nie sú novým stretnutím.
+- Dvaja ďalší [Dráčovia](../04-world/bestiary.md#dráčovia), ktorí sa objavili počas odpočinku a zaútočili na [Tristana](../03-characters/party.md#tristan).
 
   <sub>Zdroj: [Sedenie 022 – Sorikinov príbeh a cesta do hlbín Tashinej veže](../02-corrected-sessions/022-28.07.2021-Sorikinov_pribeh_a_cesta_do_hlbin_Tashinej_veze.md)</sub>
 
@@ -116,10 +116,9 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot
 - [Hydrolot](../04-world/bestiary.md#hydrolot).
-- [Marilit](../04-world/bestiary.md#marilit).
-- [Marilit](../04-world/bestiary.md#marilit) tvrdila, že je [Aštarot](../03-characters/npc/npc-036-astarot.md). Démonické posily, ktoré sa objavili v sedení 027, družina obišla a nebojovala s nimi.
+- [Marilit](../04-world/bestiary.md#marilit), ktorá tvrdila, že je [Aštarot](../03-characters/npc/npc-036-astarot.md).
 
-  <sub>Zdroj: [Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot](../02-corrected-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md); [Sedenie 027 – Zrada Aštarot a službička pre Tashu](../02-corrected-sessions/027-17.09.2021-Zrada_Astarot_a_sluzbicka_pre_Tashu.md)</sub>
+  <sub>Zdroj: [Sedenie 026 – Fejková Tasha a konfrontácia s Aštarot](../02-corrected-sessions/026-07.09.2021-Fejkova_Tasha_a_konfrontacia_s_Astarot.md)</sub>
 
 ### Sedenie 029 – Prepadnutie v zimnej osade
 - [Menší trollovia](../04-world/bestiary.md#trollovia) a niekoľko deformovaných statných barbarov.
@@ -132,7 +131,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 030 – Na ceste k Brechajúcemu démonovi II
 - Pokračovanie súboja s tým istým obrovským [trollím mutantom](../04-world/bestiary.md#trollí-mutant) zo sedenia 029. V tomto sedení sa neobjavil nový protivník.
 
-  <sub>Zdroj: [Sedenie 029 – Prepadnutie v zimnej osade](../02-corrected-sessions/029-30.09.2021-Prepadnutie_v_zimnej_osade.md); [Sedenie 030 – Na ceste k Brechajúcemu démonovi II](../02-corrected-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md)</sub>
+  <sub>Zdroj: [Sedenie 030 – Na ceste k Brechajúcemu démonovi II](../02-corrected-sessions/030-06.10.2021-Na_ceste_k_Brechajucemu_demonovi_II_Trhlina_v_casopriestore_a_demonicky_lovec.md)</sub>
 
 ### Sedenie 031 – Konečne v taverne (s lichom miesto démona)
 - [Narzugon](../04-world/bestiary.md#narzugon) na nočnej more.
@@ -140,15 +139,15 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 031 – Konečne v taverne (s lichom miesto démona)](../02-corrected-sessions/031-12.10.2021-Konecne_v_taverne_(s_lichom_miesto_demona).md)</sub>
  
-### Sedenie 033 – Ťažké vyjednávanie a Tokova šou
+### Sedenie 034 – Slávne neznáme bitky
 - [Ruago Alendar](../03-characters/npc/npc-043-ruago-alendar.md).
 - Dve [Loup Garou](../04-world/bestiary.md#loup-garou), jeho spoločníčky.
 - [Kerberos](../04-world/bestiary.md#kerberos) a [Šedivý trhač](../04-world/bestiary.md#šedivý-trhač).
 - Samotný zápis sedenia 033 zaznamenáva [Ruagov](../03-characters/npc/npc-043-ruago-alendar.md) pokyn na útok.
 
-  <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
+  <sub>Zdroj: [Sedenie 034 – Slávne neznáme bitky](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
 
-### Sedenie 035 – Boj na nautiloide (literárna rekonštrukcia)
+### Sedenie 035 – Boj na nautiloide
 - [Flind](../04-world/bestiary.md#flind).
 - [Githyanki](../04-world/bestiary.md#githyanki).
 - [Loup Garou](../04-world/bestiary.md#loup-garou).
@@ -156,9 +155,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - [Illithidi](../04-world/bestiary.md#illithidi).
 - [Beholder](../04-world/bestiary.md#beholder).
 
-  <sub>Zdroj: [Sedenie 035 – Svetlonoši v ríši démonov](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
-
-
+  <sub>Zdroj: [Sedenie 035 – Svetlonoši v ríši démonov](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md)</sub>
 
 ### Sedenie 038 – Z lovcov sa stávajú lovení
 - [Erinyea](../04-world/bestiary.md#erinyea) a [padlý anjel](../04-world/bestiary.md#padlý-anjel) strážiaci pekelný kočiar.
@@ -178,7 +175,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 042 – Súboj s avatarom Kiaransalee
 - Krvavé vtelenie [Kiaransalee](../03-characters/npc/npc-065-kiaransalee.md).
-- [Nemŕtvi služobníci Krásavca Toka vrátane zombie](../04-world/bestiary.md#tokovi-nemŕtvi-služobníci).
+- [Nemŕtvi služobníci](../04-world/bestiary.md#tokovi-nemŕtvi-služobníci) [Krásavca Toka](../03-characters/npc/npc-039-krasavec-tok.md).
 - Do boja sa zapojila aj [Aslaug](../03-characters/npc/npc-040-aslaug.md) na strane družiny.
 
   <sub>Zdroj: [Sedenie 042 – Súboj s avatarom Kiaransalee](../02-corrected-sessions/042-17.02.2022-Suboj_s_avatarom_Kiaransalee.md)</sub>
@@ -255,21 +252,21 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
   <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
 
-### Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha
+### Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta
 - [Čierny klepetnatec](../04-world/bestiary.md#čierny-klepetnatec) – mohutný panciernatý tvor s mätúcim pohľadom, ktorý napadol družinu.
 
-  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md)</sub>
+  <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md)</sub>
 
 ### Sedenie 069 – Opičí masaker v starej drowskej strážnici
 - [Su monštrá](../04-world/bestiary.md#su-monštrá).
 
   <sub>Zdroj: [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md)</sub>
 
-### Sedenie 070 – Boj s Abolethovými otrokmi
-- [Skumi](../04-world/bestiary.md#skumi) – splodenci Aboletha.
-- [Kansaldi Ohnivé oko](../03-characters/npc/npc-032-kansaldi.md), albínsky bojovník ovládaný Abolethom, ktorý zaútočil na družinu.
+### Sedenie 070 – Boj s Aboletovými otrokmi
+- [Skumi](../04-world/bestiary.md#skumi) – splodenci [Aboleta](../04-world/bestiary.md#abolet).
+- [Kansaldi Ohnivé oko](../03-characters/npc/npc-032-kansaldi.md), albínsky bojovník ovládaný [Aboletom](../04-world/bestiary.md#abolet), ktorý zaútočil na družinu.
 
-  <sub>Zdroj: [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
+  <sub>Zdroj: [Sedenie 070 – Boj s Aboletovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Aboletovymi_otrokmi.md)</sub>
 
 ### Sedenie 072 – Keptolove rozprávanie a dary
 - [Hrôzolez](../04-world/bestiary.md#hrôzolez).
@@ -325,15 +322,15 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 - [Neznáma obrovská rastlinná obluda](../04-world/bestiary.md#rastlinná-obluda) s lianami.
 - Štyri [zombie](../04-world/bestiary.md#zombie), ktoré rastlina vyvrhla zo svojich útrob.
 - [Škreklúni](../04-world/bestiary.md#škreklúni) a [larva mág](../04-world/bestiary.md#larva-mág) – služobníci splodencov hviezd.
-- [Znetvorený tvor schopný ohýbať a kolabovať priestor](../04-world/bestiary.md#znetvorený-tvor-ohýbajúci-priestor); jeho presný druh zápis neuvádza.
+- [Znetvorený tvor](../04-world/bestiary.md#znetvorený-tvor-ohýbajúci-priestor) schopný ohýbať a kolabovať priestor; jeho presný druh zápis neuvádza.
 
   <sub>Zdroj: [Sedenie 081 – Cesta na vrchol Agralakovej veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
 
 ### Sedenie 082 – Zúčtovanie s Agralakom
 - [Agralak](../03-characters/npc/npc-031-agralak.md).
-  - [Emisár splodencov hviezd](../04-world/bestiary.md#emisár-splodencov-hviezd), ktorý sa objavil po [Agralakovej](../03-characters/npc/npc-031-agralak.md) porážke.
+- [Emisár splodencov hviezd](../04-world/bestiary.md#emisár-splodencov-hviezd), ktorý sa objavil po [Agralakovej](../03-characters/npc/npc-031-agralak.md) porážke.
 
-    <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
+  <sub>Zdroj: [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>
  
 ### Sedenie 084 – Konfrontácia s Laeral
 - [Laeral Striebroruká](../03-characters/npc/npc-015-laeral-striebroruka.md), ovládaná temnotou, ktorá zaútočila na družinu.
@@ -357,9 +354,9 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 
 ### Sedenie 093 – Pátranie po Chráme noci
 - Dvanásť kultistov a tri [roje potkanov](../04-world/bestiary.md#roj-potkanov), ktorých družina stretla na konci sedenia 092; samotný súboj pokračoval v tomto sedení.
-- Šesť prízrakov.
+- Šesť [prízrakov](../04-world/bestiary.md#prízraky).
 
-  <sub>Zdroj: [Sedenie 092 – Kultisti z 18. poschodia](../02-corrected-sessions/092-16.11.2023-Kultisti_z_18_poschodia.md); [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
+  <sub>Zdroj: [Sedenie 093 – Pátranie po Chráme noci](../02-corrected-sessions/093-25.11.2023-Patranie_po_Chrame_noci.md)</sub>
 
 ### Sedenie 095 – Prevracanie kabátov
 - [Keresta Delvingstone](../03-characters/npc/npc-066-keresta-delvingstone.md) a jej upíri.
@@ -371,7 +368,7 @@ Záznamy vychádzajú z jazykovo opravených zápisov v `02-corrected-sessions/`
 ### Sedenie 096 – Plány Shar sú v troskách
 - [Umbraxakar](../03-characters/npc/npc-067-umbraxakar.md), tieňový drak.
 - Pätnásť [tieňov](../04-world/bestiary.md#tiene), z toho šesť vyzbrojených tieňovými čepeľami.
-- [Keresta Delvingstone](../03-characters/npc/npc-066-keresta-delvingstone.md) bojovala po boku družiny proti [Umbraxakarovi](../03-characters/npc/npc-067-umbraxakar.md) a [tieňom](../04-world/bestiary.md#tiene); [Vran](../03-characters/npc/npc-001-vran.md) bol v tomto stretnutí na strane nepriateľa pod vplyvom Shar.
+- [Keresta Delvingstone](../03-characters/npc/npc-066-keresta-delvingstone.md) bojovala po boku družiny proti [Umbraxakarovi](../03-characters/npc/npc-067-umbraxakar.md) a [tieňom](../04-world/bestiary.md#tiene); [Vran](../03-characters/npc/npc-001-vran.md) bol v tomto stretnutí na strane nepriateľa pod vplyvom [Shar](../04-world/lore.md#shar).
 
   <sub>Zdroj: [Sedenie 096 – Plány Shar sú v troskách](../02-corrected-sessions/096-05.01.2024-Plany_Shar_su_v_troskach.md)</sub>
 
