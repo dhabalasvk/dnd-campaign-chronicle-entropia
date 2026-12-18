@@ -325,9 +325,9 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 
 ### Aboleth
 
-- **Stav:** Tvrdenie; družina sa s Abolethom priamo nestretla
+- **Stav:** Potvrdené; družina pozorovala jeho vplyv, priamo sa s ním nestretla
 - **5e.tools:** [Aboleth](https://2014.5e.tools/bestiary.html#aboleth_mm)
-- **Popis:** Abolethov vplyv zasiahol rozsiahlu oblasť podzemia Hlbinskej hory. V okolí jeho brlohu sa šíril sliz a kontaminoval vodné zdroje; dokázal vytvárať ilúziu seba, pôsobiť na myseľ a zotročovať inteligentné bytosti. Družina bojovala s jeho splodencami Skumami (070). Kansaldi uviedol, že Aboleth prevzal kontrolu nad jeho telom a konaním a zotročil aj jeho druhov. Družina sa s Abolethom osobne nestretla; podrobnejšie poznatky o jeho schopnostiach a vplyve sú v [lore](lore.md#aboleth-a-ďalší-obyvatelia-podzemia).
+- **Popis:** Abolethov vplyv zasiahol rozsiahlu oblasť podzemia Hlbinskej hory. Družina v okolí jeho brlohu pozorovala všadeprítomný sliz a kontaminované vodné zdroje. [Gorim](../03-characters/party.md#gorim) opísal, že Aboleth dokáže vytvárať ilúziu seba, pôsobiť na myseľ a zotročovať inteligentné bytosti (068). Družina bojovala s jeho splodencami Skumami (070). Kansaldi uviedol, že Aboleth prevzal kontrolu nad jeho telom a konaním a zotročil aj jeho druhov. Družina sa s Abolethom osobne nestretla; podrobnejšie poznatky o jeho schopnostiach a vplyve sú v [lore](lore.md#aboleth-a-ďalší-obyvatelia-podzemia).
 - **Sedenia:** 068, 070
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
@@ -426,7 +426,7 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Mind Flayer](https://2014.5e.tools/bestiary.html#mind%20flayer_mm)
-- **Popis:** Družina bojovala s illithidmi v podzemí a neskôr aj na [nautiloide](../04-world/lore.md#nautiloid). V zápisoch sa spomína ich psionické pôsobenie; na [nautiloide](../04-world/lore.md#nautiloid) ovládali zotročených členov posádky pomocou obojkov. V sedení 017 [Gorim](../03-characters/party.md#gorim) cez Trebbeho oko videl pri zelenej vode prastarého illithida s knihou a usúdil, že je zodpovedný za premeny väzňov; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. [Lorinth](../03-characters/npc/npc-030-lorinth.md) neskôr tvrdil (018), že sládi slúžia [Agralakovi](../03-characters/npc/npc-031-agralak.md) a že existujú ďalší podobní illithidi s nebezpečnými plánmi. Ide o [Gorimovo](../03-characters/party.md#gorim) vyhodnotenie a [Lorinthovo](../03-characters/npc/npc-030-lorinth.md) tvrdenie, nie o potvrdené poznatky o pôvode či cieľoch týchto tvorov.
+- **Popis:** Družina bojovala s illithidmi v podzemí a neskôr aj na [nautiloide](../04-world/lore.md#nautiloid). V zápisoch sa spomína ich psionické pôsobenie; na [nautiloide](../04-world/lore.md#nautiloid) ovládali zotročených členov posádky pomocou obojkov. V sedení 035 viacerí illithidi útočili psychickou energiou; jeden sa pokúsil uniknúť cez magický kruh a ďalší bojoval s družinou počas pádu lode. V sedení 017 [Gorim](../03-characters/party.md#gorim) cez Trebbeho oko videl pri zelenej vode prastarého illithida s knihou a usúdil, že je zodpovedný za premeny väzňov; väzni tvrdili, že premenení sa vracajú s červeným prísvitom v očiach. [Lorinth](../03-characters/npc/npc-030-lorinth.md) neskôr tvrdil (018), že sládi slúžia [Agralakovi](../03-characters/npc/npc-031-agralak.md) a že existujú ďalší podobní illithidi s nebezpečnými plánmi. Ide o [Gorimovo](../03-characters/party.md#gorim) vyhodnotenie a [Lorinthovo](../03-characters/npc/npc-030-lorinth.md) tvrdenie, nie o potvrdené poznatky o pôvode či cieľoch týchto tvorov.
 - **Sedenia:** 017, 035
 
 - **Súvisiace:** [Pátranie v stokách pod domom sklárskeho majstra](../06-campaign/threads/thread-007-patranie-v-stokach-pod-domom-sklarskeho.md)
