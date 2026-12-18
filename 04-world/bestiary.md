@@ -191,7 +191,7 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Underworld Cerberus](https://2014.5e.tools/bestiary.html#underworld%20cerberus_mot)
 - **Popis:** V podzemí taverny sa objavil démonický kerberus. [Tristan](../03-characters/party.md#tristan) ho podrazil a obrátil proti sebe; [Kalten](../03-characters/party.md#kalten) mu tromi údermi sťal všetky hlavy.
-- **Sedenia:** 033
+- **Sedenia:** 033, 034
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md)</sub>
 
@@ -447,7 +447,7 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Loup Garou](https://2014.5e.tools/bestiary.html#loup%20garou_vrgr)
 - **Popis:** V sedení 034 družina bojovala s dvoma Loup Garou, vlkodlačími sestrami, ktoré boli mimoriadne mrštné a pri cítení krvi útočili so zvýšenou zúrivosťou. Podľa zápisu ich bolo možné definitívne zabiť iba striebornou zbraňou; na krkoch mali obojky. Jedna unikla, druhú zničil [Ssazaram](../03-characters/npc/npc-035-ssazaram.md). V sedení 035 sa Loup Garou objavil aj na [nautiloide](../04-world/lore.md#nautiloid): útočil hryzením a driapaním, až ho družina premohla strieborným mečom.
-- **Sedenia:** 033, 035
+- **Sedenia:** 033, 034, 035
 
   <sub>Zdroj: [Sedenie 033 – Ťažké vyjednávanie a Tokova šou](../02-corrected-sessions/033-02.11.2021-Tazke_vyjednavanie_a_Tokova_sou.md); [Sedenie 034 – Slávne neznáme bitky: Boj v podzemí Brechajúceho démona](../02-corrected-sessions/034-09.11.2021-Slavne_nezname_bitky_Boj_v_podzemi_Brechajuceho_demona.md); [Sedenie 035 – Svetlonoši: V ríši démonov (ukážková kapitola “Mózg rozjebany”)](../02-corrected-sessions/035-22.11.2021-Svetlonosi_V_risi_demonov_(ukazkova_kapitola_Mozg_rozjebany).md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md)</sub>
 
@@ -500,7 +500,7 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
 - **5e.tools:** [Skum](https://2014.5e.tools/bestiary.html#skum_gos); [Aboleth Spawn](https://2014.5e.tools/bestiary.html#aboleth%20spawn_crcotn)
-- **Popis:** Splodenci Aboletha, ktorí šíria jeho moc v jeho doméne. Ovládajú telepatiu, vidia v temnote a odolávajú psychickým zraneniam. Útočia zbraňami, psychickými zášľahmi a chápadlami namiesto nôh, ktorými dokážu obeť znehybniť a ťahať k studni. Každých desať minút sa potrebujú namočiť, inak schradnú; Aboleth ich plne ovláda a dva druhy si navzájom posilňujú útoky.
+- **Popis:** Splodenci [Aboletha](#aboleth), ktorí šíria jeho moc v jeho doméne. Ovládajú telepatiu, vidia v temnote a odolávajú psychickým zraneniam. Útočia zbraňami, psychickými zášľahmi a chápadlami namiesto nôh, ktorými dokážu obeť znehybniť a ťahať k studni. Každých desať minút sa potrebujú namočiť, inak schradnú; Aboleth ich plne ovláda a dva druhy si navzájom posilňujú útoky.
 - **Sedenia:** 070
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md)</sub>
