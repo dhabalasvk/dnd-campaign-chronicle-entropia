@@ -127,7 +127,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Aboleth a ďalší obyvatelia podzemia
 
 - **Stav:** Tvrdenie; poznatky o týchto tvoroch pochádzajú z Gorimovho a Kansaldiho opisu. Zápisy neuvádzajú, že by s nimi družina bojovala.
-- **Popis:** Gorim opísal Aboletha ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj Hulklingov (potomkov Aboletha). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji.
+- **Popis:** Gorim opísal Aboletha ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj Hulklingov (potomkov Aboletha). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji. Záznam o jeho významnom nepriamom vplyve je aj v [Beštiári](bestiary.md#aboleth).
 
   <sub>Zdroj: [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
 
