@@ -2,6 +2,10 @@
   "_napoveda": "Obrázky patria do priečinka site/images/. Najprv ich pridaj do 'images' (id -> súbor, alt, popis), potom do 'places' urči, na ktorej stránke sa zobrazia. Jeden súbor môže byť na viacerých stránkach. Podrobnosti: site/NAVOD.md.",
   "folder": "images",
   "images": {
+    "black-orb": {
+      "file": "item/black-orb.webp",
+      "alt": "Čierny orb"
+    },
     "blackstaff": {
       "file": "item/blackstaff.webp",
       "alt": "Čierny prút"
@@ -746,6 +750,10 @@
       "file": "npc/xanathar-symbol.webp",
       "alt": "Symbol Xanatharovho zlodejského cechu"
     },
+    "yomodo-gazeebri": {
+      "file": "npc/yomodo-gazeebri.webp",
+      "alt": "Yomodo alebo Gazeebri"
+    },
     "zariel": {
       "file": "npc/zariel.webp",
       "alt": "Zariel"
@@ -761,10 +769,6 @@
     "beholder-split": {
       "file": "session/beholder-split.webp",
       "alt": "Rozpoltenie Beholdera"
-    },
-    "black-orb": {
-      "file": "session/black-orb.webp",
-      "alt": "Čierny orb"
     },
     "black-umber-hulk": {
       "file": "session/black-umber-hulk.webp",
@@ -2715,6 +2719,11 @@
       "caption": "Symbol Xanatharovho zlodejského cechu"
     },
     {
+      "page": "03-characters/npc/npc-072-*.md",
+      "image": "yomodo-gazeebri",
+      "where": "portrait"
+    },
+    {
       "page": "03-characters/npc/npc-044-*.md",
       "image": "zariel",
       "where": "portrait"
@@ -3325,6 +3334,12 @@
       "image": "lady-dreaming",
       "where": "after:Zasnená dáma",
       "size": "medium"
+    },
+    {
+      "page": "04-world/items.md",
+      "image": "black-orb",
+      "where": "left-of-fields:Čierny, vybrúsený z tisícok",
+      "size": "small"
     },
     {
       "page": "04-world/items.md",
