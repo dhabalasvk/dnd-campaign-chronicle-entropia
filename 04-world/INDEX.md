@@ -11,7 +11,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `hlbina/pod-mestom.md` - 80 riadkov, 6 záznamov
 - `locations.md` - 68 riadkov, 7 záznamov
 - `factions.md` - 40 riadkov, 4 záznamov
-- `items.md` - 64 riadkov, 7 záznamov
+- `items.md` - 73 riadkov, 8 záznamov
 - `lore.md` - 155 riadkov, 15 záznamov
 - `bestiary.md` - 747 riadkov, 81 záznamov
 
@@ -116,7 +116,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Padlý anjel | Démoni a diabli | bestiary.md | 270-278 | Potvrdené; družina s tvorom bojovala |
 | Pláštnici | Podzemné a iné príšery | bestiary.md | 463-471 | Potvrdené; družina s tvorom bojovala |
 | Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina/sprava.md | 45-51 | Tvrdenie; [Gorimov](../../03-characters… |
-| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 54-64 | Rôzne; pozri jednotlivé položky |
+| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 63-73 | Rôzne; pozri jednotlivé položky |
 | Prízraky | Nemŕtvi | bestiary.md | 564-572 | Potvrdené; družina s tvorom bojovala |
 | Psy prázdnoty | Aberácie a tvory prázdnoty | bestiary.md | 88-96 | Potvrdené; družina s tvorom bojovala |
 | Rastlinná obluda | Konštrukty a oživené tvory | bestiary.md | 739-747 | Potvrdené; družina s tvorom bojovala |
@@ -167,6 +167,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 62-68 | Potvrdené; samostatná organizácia nie j… |
 | Červené šatky | Skupiny v meste | hlbina/skupiny.md | 30-36 | Potvrdené; existencia; ciele neznáme |
 | Čiernoprútova veža | Miesta v meste | hlbina/miesta.md | 7-15 | Potvrdené |
+| Čierny fazetovaný orb | Artefakty hlavnej línie | items.md | 52-60 | U Maridov [Yomoda a Gazeebriho](../03-c… |
 | Čierny klepetnatec | Podzemné a iné príšery | bestiary.md | 353-361 | Potvrdené; družina s tvorom bojovala |
 | Čierny prút | Artefakty hlavnej línie | items.md | 14-21 | Obnovený; u [Vajry Safahr](../03-charac… |
 | Ďalšie prízračné bytosti | Nemŕtvi | bestiary.md | 546-554 | Potvrdené; družina s tvorom bojovala |
