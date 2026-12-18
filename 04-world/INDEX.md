@@ -15,10 +15,10 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `lore.md` - 155 riadkov, 15 záznamov
 - `bestiary/aberracie-a-tvory-prazdnoty.md` - 130 riadkov, 14 záznamov
 - `bestiary/demoni-a-diabli.md` - 220 riadkov, 24 záznamov
+- `bestiary/podzemne-prisery.md` - 112 riadkov, 12 záznamov
 - `bestiary/nemrtvi.md` - 85 riadkov, 9 záznamov
 - `bestiary/humanoidi.md` - 78 riadkov, 8 záznamov
 - `bestiary/konstrukty-a-ozivene-tvory.md` - 58 riadkov, 6 záznamov
-- `bestiary/podzemne-prisery.md` - 112 riadkov, 12 záznamov
 - `bestiary/ostatne-prisery.md` - 112 riadkov, 12 záznamov
 
 | Záznam | Skupina | Súbor | Riadky | Stav |
