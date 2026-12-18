@@ -102,7 +102,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Nautiloid | Tvory a hrozby | lore.md | 118-126 | Potvrdené pozorovania; vrak; jeho ďalší… |
 | Nergalid | Démoni a diabli | bestiary.md | 252-260 | Potvrdené; družina s tvorom bojovala |
 | Neviditeľní stopári | Aberácie a tvory prázdnoty | bestiary.md | 79-87 | Potvrdené; družina s tvorom bojovala |
-| Nočná mora | Démoni a diabli | bestiary.md | 261-269 | Potvrdené; družina s tvorom bojovala |
+| Nočná mora | Démoni a diabli | bestiary.md | 261-269 | Potvrdené; družina s jednou Nočnou moro… |
 | Nykalotovia | Démoni a diabli | bestiary.md | 270-278 | Potvrdené; družina s tvorom bojovala |
 | Obrana a bezpečnosť | Správa, spoločnosť a obrana | hlbina/sprava.md | 27-44 | Tvrdenie; časť údajov sprostredkovaná, … |
 | Obrovské kraby | Podzemné a iné príšery | bestiary.md | 481-489 | Potvrdené; družina s tvorom bojovala |
