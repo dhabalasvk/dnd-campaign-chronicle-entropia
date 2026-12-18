@@ -75,9 +75,9 @@ Sedení: 106; bez herného dňa v časovej osi: 0.
 | 065 | [Od zlodejov cez hradby do boja pod hladinou mora](../02-corrected-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md) | 28.12.2022 | [Marpenoth 3rd, 1499 DR](dates/1499-marpenoth-03.md), [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
 | 066 | [V podmorských tuneloch Sahuaginov](../02-corrected-sessions/066-05.01.2023-V_podmorskych_tuneloch_Sahuaginov.md) | 05.01.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
 | 067 | [Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md) | 22.01.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
-| 068 | [Na návšteve u Klepetnatcov a v brlohu Aboletha](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboletha.md) | 07.02.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
+| 068 | [Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md) | 07.02.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
 | 069 | [Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md) | 18.02.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
-| 070 | [Boj s Abolethovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md) | 06.03.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
+| 070 | [Boj s Aboletovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Aboletovymi_otrokmi.md) | 06.03.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
 | 071 | [Oslobodenie Keptola](../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md) | 19.03.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
 | 072 | [Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md) | 03.04.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md) |
 | 073 | [S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md) | 15.04.2023 | [Marpenoth 4th, 1499 DR](dates/1499-marpenoth-04.md), [Marpenoth 5th, 1499 DR](dates/1499-marpenoth-05.md) |

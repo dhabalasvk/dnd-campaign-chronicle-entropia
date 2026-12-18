@@ -25,7 +25,7 @@ Before creating or updating a world record:
 | `factions.md` | Groups and organizations outside Hlbina, including origin/unknown groups and groups from Hád. |
 | `items.md` | Significant campaign objects: major artefacts, objects relevant to the main plot, and meaningful collections such as Cassalanter items. This is not a complete inventory of the party's equipment. |
 | `lore.md` | General knowledge about the world: cosmology, deities, powers, Entropia, Tasha, magic, and general knowledge about creatures that the party did not fight or broader creature-related context. Do not use it as a substitute for a concrete location, group or item record. |
-| `bestiary.md` | One record per creature the party fought, based only on campaign notes. Named NPCs with their own profiles are not duplicated here; creatures merely mentioned, observed or avoided without a fight remain in lore. Link each entry to its corrected source sessions and list the combat session numbers. |
+| `bestiary.md` | One record per creature the party fought, based only on campaign notes. Exceptionally, include a creature whose indirect influence on the campaign was significant even if the party did not meet it directly; state this clearly in the entry. Named NPCs with their own profiles are not duplicated here. Link each entry to its corrected source sessions and list the relevant session numbers. |
 
 ## Geographical classification
 

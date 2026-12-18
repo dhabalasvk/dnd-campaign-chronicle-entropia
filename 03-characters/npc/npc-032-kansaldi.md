@@ -19,8 +19,8 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 
 - V sedení 070 ho družina spoznala ako albína, s ktorým sa stretla počas zatýkania v sedení 018.
 - Kansaldi uviedol, že bol súčasťou šesťčlennej prieskumnej skupiny vyslanej do podzemia [Hlbinskej hory](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely). Ich úlohou bolo vyhľadávať hniezda neznámych pavúčích tvorov a zistiť ich počet a rozšírenie. Tvrdil, že ich mohli byť tisíce.
-- Podľa Kansaldiho skupina narazila na hniezdo [Kruthikov](../../04-world/lore.md#tvory-podzemia-hlbinskej-hory) a neskôr sa dostala do starej drowskej strážnice, kde ich napadli [Su monštrá](../../04-world/lore.md#tvory-podzemia-hlbinskej-hory) a [Abolethovi](../../04-world/lore.md#tvory-podzemia-hlbinskej-hory) splodenci. Skupina bola porazená a zajatá.
-- Kansaldi tvrdil, že ho [Aboleth](../../04-world/lore.md#tvory-podzemia-hlbinskej-hory) ovládal natoľko, že nemohol riadiť vlastné telo.
+- Podľa Kansaldiho skupina narazila na hniezdo [Kruthikov](../../04-world/lore.md#tvory-podzemia-hlbinskej-hory) a neskôr sa dostala do starej drowskej strážnice, kde ich napadli [Su monštrá](../../04-world/bestiary.md#su-monštrá) a [Aboletovi](../../04-world/bestiary.md#abolet) splodenci. Skupina bola porazená a zajatá.
+- Kansaldi tvrdil, že ho [Abolet](../../04-world/bestiary.md#abolet) ovládal natoľko, že nemohol riadiť vlastné telo.
 - Kansaldi uviedol, že rozkaz na prieskum dostali od veliteľa gardy, ktorého označil za [Elminstera](npc-014-elminster.md). [Gorim](../party.md#gorim) o tomto tvrdení pochyboval; nie je potvrdené, kto rozkaz vydal ani či Kansaldi správne identifikoval jeho pôvodcu.
 - Uviedol, že pred vyslaním [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky) boli do tunelov po desiatkach až stovkách posielaní radoví gardisti. Ide o jeho výpoveď, ktorú družina nezávisle neoverila.
 - Je príslušníkom [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky). [Gorim](../party.md#gorim) si všimol odtrhnutý kus jeho plášťa a vyslovil domnienku, že niektorí príslušníci [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky) môžu pracovať pre Uriasa; spojenie Kansaldiho s [Uriasom](npc-011-urias.md) nie je potvrdené. (018)
@@ -30,7 +30,7 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 ## Priebeh
 
 - **[Eleint 24th, 1499 DR](../../05-timeline/dates/1499-eleint-24.md):** Zúčastnil sa zadržania družiny a pokúsil sa presvedčiť nadriadeného, aby ju neviezol za [Vajrou](npc-010-vajra-safahr.md). (018)
-- **[Marpenoth 4th, 1499 DR](../../05-timeline/dates/1499-marpenoth-04.md):** Družina ho spoznala ako Kansaldiho Ohnivé oko a vypočula; po prebudení tvrdil, že ho oslobodila spod vplyvu [Aboletha](../../04-world/lore.md#tvory-podzemia-hlbinskej-hory). Zostal v zajatí družiny. (070)
+- **[Marpenoth 4th, 1499 DR](../../05-timeline/dates/1499-marpenoth-04.md):** Družina ho spoznala ako Kansaldiho Ohnivé oko a vypočula; po prebudení tvrdil, že ho oslobodila spod vplyvu [Aboleta](../../04-world/bestiary.md#abolet). Zostal v zajatí družiny. (070)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Sprevádzal družinu tunelmi [Hlbinskej hory](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely), bojoval po jej bokua zapojil sa do boja proti arachnidným tvorom. (073) Zúčastnil sa hlásenia [Dragomirovi](npc-060-dragomir-silmar.md). (074)
 
 ## Vzťahy
@@ -45,4 +45,4 @@ Muž s bielymi vlasmi a nepríčetným pohľadom, oblečený v kovovej zbroji. N
 
 - Aké je jeho ďalšie postavenie v Šedých rukách?
 
-  <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 070 – Boj s Abolethovými otrokmi](../../02-corrected-sessions/070-06.03.2023-Boj_s_Abolethovymi_otrokmi.md); [Sedenie 071 – Oslobodenie Keptola](../../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 074 – Dohoda s Dragomirom](../../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)</sub>
+  <sub>Zdroj: [Sedenie 018 – Konečne na povrchu a zatknutí](../../02-corrected-sessions/018-17.06.2021-Konecne_na_povrchu_a_zatknuti.md); [Sedenie 070 – Boj s Aboletovými otrokmi](../../02-corrected-sessions/070-06.03.2023-Boj_s_Aboletovymi_otrokmi.md); [Sedenie 071 – Oslobodenie Keptola](../../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 074 – Dohoda s Dragomirom](../../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md)</sub>

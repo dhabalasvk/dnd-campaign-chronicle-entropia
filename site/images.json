@@ -306,6 +306,10 @@
       "file": "monster/shadow-demon.webp",
       "alt": "Tieňový démon"
     },
+    "shadow-elemental": {
+      "file": "monster/shadow-elemental.webp",
+      "alt": "Tieňový elementál prázdnoty"
+    },
     "shadow-dragon": {
       "file": "monster/shadow-dragon.webp",
       "alt": "Iluzórny tieňový drak"
@@ -2817,7 +2821,7 @@
     {
       "page": "04-world/bestiary.md",
       "image": "beholder",
-      "where": "left-of-fields:Beholder sa uvádza",
+      "where": "left-of-fields:útočil lúčmi z očí",
       "size": "medium"
     },
     {
@@ -3062,6 +3066,12 @@
     },
     {
       "page": "04-world/bestiary.md",
+      "image": "shadow-elemental",
+      "where": "left-of-fields:Bojovali v podzemí",
+      "size": "medium"
+    },
+    {
+      "page": "04-world/bestiary.md",
       "image": "shadowy-figure",
       "where": "left-of-fields:Počas konfliktu s",
       "size": "medium"
@@ -3081,7 +3091,7 @@
     {
       "page": "04-world/bestiary.md",
       "image": "skum",
-      "where": "left-of-fields:Skum",
+      "where": "left-of-fields:šíria jeho moc v jeho doméne",
       "size": "medium"
     },
     {
@@ -3123,7 +3133,7 @@
     {
       "page": "04-world/bestiary.md",
       "image": "steel-spider",
-      "where": "left-of-fields:Mechanický pavúk",
+      "where": "left-of-fields:Bol približne štyri metre vysoký",
       "size": "medium"
     },
     {
