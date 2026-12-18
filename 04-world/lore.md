@@ -1,6 +1,6 @@
 # Lore a známe súvislosti
 
-Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré sa objavili v zápisoch. Príšery, s ktorými družina bojovala, majú samostatný [Beštiár](bestiary.md). Záznamy o samotnej Hlbine sú rozdelené medzi [hlavný prehľad a kľúčové udalosti](hlbina.md) a štyri tematické stránky:
+Všeobecné poznatky o svete, mágii, božstvách, tvoroch a hrozbách, ktoré sa objavili v zápisoch. Príšery, s ktorými družina bojovala, majú samostatný [Beštiár](bestiary/README.md). Záznamy o samotnej Hlbine sú rozdelené medzi [hlavný prehľad a kľúčové udalosti](hlbina.md) a štyri tematické stránky:
 - [Správa a obrana](hlbina/sprava.md)
 - [Skupiny v meste](hlbina/skupiny.md)
 - [Miesta v meste](hlbina/miesta.md)
@@ -101,7 +101,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Linnormy a Nidhogg
 
 - **Stav:** Tvrdenie; [Gorimove](../03-characters/party.md#gorim) identifikácie
-- **Linnormy (036–044):** [Gorim](../03-characters/party.md#gorim) ich považoval za prastaré a nebezpečné tvory porovnateľné s najmocnejšími drakmi a tvrdil, že sú potomkami Nidhogga. Družina ich pozorovala po havárii [Nautiloidu](#nautiloid) a neskôr s nimi bojovala; opis stretnutí je v [Beštiári](bestiary.md#dvojhlavé-linnormy).
+- **Linnormy (036–044):** [Gorim](../03-characters/party.md#gorim) ich považoval za prastaré a nebezpečné tvory porovnateľné s najmocnejšími drakmi a tvrdil, že sú potomkami Nidhogga. Družina ich pozorovala po havárii [Nautiloidu](#nautiloid) a neskôr s nimi bojovala; opis stretnutí je v [Beštiári](bestiary/ostatne-prisery.md#dvojhlavé-linnormy).
 - **[Yggdrasil](lore.md#yggdrasil) a Nidhogg (037):** Siluetu stromu na horizonte [Gorim](../03-characters/party.md#gorim) identifikoval ako [Yggdrasil](lore.md#yggdrasil) s koreňmi požieranými hadom Nidhoggom (linnormy sú podľa neho jeho potomstvo); družina videla len siluetu.
 
   <sub>Zdroj: [Sedenie 036 – V zovretí Linnorma](../02-corrected-sessions/036-09.12.2021-V_zovreti_Linnorma.md); [Sedenie 037 – Na úteku z Illithidskej lode](../02-corrected-sessions/037-19.12.2021-Na_uteku_z_Illithidskej_lode.md); [Sedenie 043 – S Linnormami za pätami](../02-corrected-sessions/043-27.02.2022-S_Linnormami_za_patami.md); [Sedenie 044 – Tashin uvítací výbor](../02-corrected-sessions/044-20.03.2022-Tashin_uvitaci_vybor.md)</sub>
@@ -118,7 +118,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Nautiloid
 
 - **Stav:** Potvrdené pozorovania; vrak; jeho ďalší osud je neznámy.
-- **Popis:** Približne sto stôp dlhá lietajúca loď illithidov, ktorú družina prvýkrát spozorovala nad hostincom [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). [Illithidi](bestiary.md#illithidi) na nej ovládali zotročených členov posádky pomocou obojkov. Družina sa na loď dostala a bojovala s jej posádkou (034–035).
+- **Popis:** Približne sto stôp dlhá lietajúca loď illithidov, ktorú družina prvýkrát spozorovala nad hostincom [U Brechajúceho démona](locations.md#hostinec-u-brechajúceho-démona). [Illithidi](bestiary/humanoidi.md#illithidi) na nej ovládali zotročených členov posádky pomocou obojkov. Družina sa na loď dostala a bojovala s jej posádkou (034–035).
 - **Vnútorné priestory a fungovanie:** Na palube sa nachádzal mostík, kapitánova kajuta, jedáleň, kajuta kormidelníka, spodná paluba a zabezpečená pokladnica. Loď ovládal veľký mozog, ktorý zároveň zabezpečoval jej energiu. Po jeho zničení loď stratila kontrolu a havarovala v močaristej oblasti ríše démonov (035–036).
 - **Osud:** Družina neskôr zistila, že energia lode bola presmerovaná do pokladnice, kde napájala magické pasce. Po presmerovaní energie späť do lodných systémov sa Nautiloid podarilo opätovne uviesť do vzduchu. Pri pokuse uniknúť pred Linnormami však loď znovu havarovala. Družina vrak opustila; jeho ďalší osud nie je známy (036–037).
 
@@ -127,7 +127,7 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Abolet a ďalší obyvatelia podzemia
 
 - **Stav:** Tvrdenie; poznatky o týchto tvoroch pochádzajú z Gorimovho a Kansaldiho opisu. Zápisy neuvádzajú, že by s nimi družina bojovala.
-- **Popis:** Gorim opísal [Aboleta](bestiary.md#abolet) ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj [Skumov](bestiary.md#skumi) (slodencov [Aboleta](bestiary.md#abolet)). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji. Záznam o jeho významnom nepriamom vplyve je aj v [Beštiári](bestiary.md#abolet).
+- **Popis:** Gorim opísal [Aboleta](bestiary/podzemne-prisery.md#abolet) ako sliz, ktorý sa šíri v okolí približne jednej míle, kazí vodu a vytvára ilúzie. Spomenul aj [Skumov](bestiary/podzemne-prisery.md#skumi) (slodencov [Aboleta](bestiary/podzemne-prisery.md#abolet)). Kansaldi opísal hniezda Kruthikov a pavúčích tvorov s mravčími hlavami; v sedení 073 družina rozpoznala možné hniezdo Kruthikov a vedome sa mu vyhla. Tieto informácie preto zostávajú všeobecnými poznatkami, nie záznamami o boji. Záznam o jeho významnom nepriamom vplyve je aj v [Beštiári](bestiary/podzemne-prisery.md#abolet).
 
   <sub>Zdroj: [Sedenie 015 – “Čau, tady Kraken...”](../02-corrected-sessions/015-13.05.2021-Cau_tady_Kraken.md); [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
 
@@ -142,13 +142,13 @@ Tento súbor ponecháva všeobecné poznatky o kozmológii, božstvách, mágii,
 ### Tvory podzemia Hlbinskej hory
 
 - **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch podzemia.
-- **Popis:** Príšery z podzemia, s ktorými družina bojovala, sú opísané v [Beštiári](bestiary.md). Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Abolet a ďalší obyvatelia podzemia](lore.md#abolet-a-ďalší-obyvatelia-podzemia). V kanáloch pri [Krakenovi](../03-characters/npc/npc-028-kraken.md) družina pozorovala aj dvoch zmutovaných humanoidov s črtami rýb a ďalších morských živočíchov; vyhla sa im a nebojovala s nimi (015).
+- **Popis:** Príšery z podzemia, s ktorými družina bojovala, sú opísané v [Beštiári](bestiary/README.md). Všeobecné poznatky o tvoroch, s ktorými sa družina nestretla v boji, sú v [Abolet a ďalší obyvatelia podzemia](lore.md#abolet-a-ďalší-obyvatelia-podzemia). V kanáloch pri [Krakenovi](../03-characters/npc/npc-028-kraken.md) družina pozorovala aj dvoch zmutovaných humanoidov s črtami rýb a ďalších morských živočíchov; vyhla sa im a nebojovala s nimi (015).
 
   <sub>Zdroj: [Sedenie 068 – Na návšteve u Klepetnatcov a v brlohu Aboleta](../02-corrected-sessions/068-07.02.2023-Na_navsteve_u_Klepetnatcov_a_v_brlohu_Aboleta.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 070 – Boj s Aboletovými otrokmi](../02-corrected-sessions/070-06.03.2023-Boj_s_Aboletovymi_otrokmi.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md); [Sedenie 074 – Dohoda s Dragomirom](../02-corrected-sessions/074-27.04.2023-Dohoda_s_Dragomirom.md); [Sedenie 076 – Proti Patrine v chráme Lolth: Časť prvá](../02-corrected-sessions/076-21.05.2023-Proti_Patrine_v_chrame_Lolth_Cast_prva.md)</sub>
 
 ### Tvory z prázdnoty a splodenci hviezd
 
 - **Stav:** Potvrdené; súhrnný odkaz na záznamy o tvoroch z prázdnoty.
-- **Popis:** Príšery z prázdnoty a splodenci hviezd, s ktorými družina bojovala, sú opísaní v [Beštiári](bestiary.md). Tvor z cely v Háde, ktorého družina pozorovala, ale neporazila, je opísaný v [Mäsovitá bytosť z cely v Háde](lore.md#mäsovitá-bytosť-z-cely-v-háde).
+- **Popis:** Príšery z prázdnoty a splodenci hviezd, s ktorými družina bojovala, sú opísaní v [Beštiári](bestiary/README.md). Tvor z cely v Háde, ktorého družina pozorovala, ale neporazila, je opísaný v [Mäsovitá bytosť z cely v Háde](lore.md#mäsovitá-bytosť-z-cely-v-háde).
 
   <sub>Zdroj: [Sedenie 001 – Úvodné slovo od Dungeon Mastera](../02-corrected-sessions/001-23.12.2020-Uvodne_slovo_od_Dungeon_Mastera.md); [Sedenie 003 – Čiernoprútova veža pod útokom!](../02-corrected-sessions/003-09.01.2021-Ciernoprutova_veza_pod_utokom.md); [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 014 – Obludné tajomstvá domu sklárskeho majstra](../02-corrected-sessions/014-02.05.2021-Obludne_tajomstva_domu_sklarskeho_majstra.md); [Sedenie 080 – Posledný rozhovor s Beatry](../02-corrected-sessions/080-26.06.2023-Posledny_rozhovor_s_Beatry.md); [Sedenie 081 – Cesta na vrchol Agralakovej veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md); [Sedenie 082 – Zúčtovanie s Agralakom](../02-corrected-sessions/082-20.07.2023-Zuctovanie_s_Agralakom.md)</sub>

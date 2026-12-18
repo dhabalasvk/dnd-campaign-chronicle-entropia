@@ -529,9 +529,9 @@ def check_short_timeline():
             warn("05-timeline/timeline-short.md: day '%s' cites session(s) %s that are not in dates/%s.md" % (day, ", ".join(extra), day))
 
 
-WORLD_TAG_RE = re.compile(r"^  <sub>Zdroj: (?:sedenia [\d, ]+ \(|\[Sedenie (\d{3}) – ([^\]\n]+)\]\(\.\./02-corrected-sessions/)")
+WORLD_TAG_RE = re.compile(r"^  <sub>Zdroj: (?:sedenia [\d, ]+ \(|\[Sedenie (\d{3}) – ([^\]\n]+)\]\((?:\.\./){1,2}02-corrected-sessions/)")
 WORLD_LABELS_ALL = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnienka", "Neznáme", "Rozpor")
-WORLD_FILES = ("hlbina.md", "hlbina/sprava.md", "hlbina/skupiny.md", "hlbina/miesta.md", "hlbina/pod-mestom.md", "locations.md", "factions.md", "lore.md", "bestiary.md", "items.md")
+WORLD_FILES = ("hlbina.md", "hlbina/sprava.md", "hlbina/skupiny.md", "hlbina/miesta.md", "hlbina/pod-mestom.md", "locations.md", "factions.md", "lore.md", "bestiary/aberracie-a-tvory-prazdnoty.md", "bestiary/demoni-a-diabli.md", "bestiary/nemrtvi.md", "bestiary/humanoidi.md", "bestiary/konstrukty-a-ozivene-tvory.md", "bestiary/podzemne-prisery.md", "bestiary/ostatne-prisery.md", "items.md")
 
 
 def check_world_sources():
@@ -701,8 +701,14 @@ WORLD_LABELS = ("Potvrdené používateľom", "Potvrdené", "Tvrdenie", "Domnien
 
 def check_world_labels():
     """Entries in locations/factions/lore/bestiary must start their **Stav:** with an evidence label (items.md is exempt)."""
-    for f, lvl in (("locations", "## "), ("factions", "## "), ("lore", "### "), ("bestiary", "### ")):
-        p = ROOT / "04-world" / ("%s.md" % f)
+    files = [("locations.md", "## "), ("factions.md", "## "), ("lore.md", "### ")] + [
+        ("bestiary/%s.md" % name, "### ") for name in (
+            "aberracie-a-tvory-prazdnoty", "demoni-a-diabli", "podzemne-prisery", "nemrtvi", "humanoidi",
+            "konstrukty-a-ozivene-tvory", "ostatne-prisery"
+        )
+    ]
+    for f, lvl in files:
+        p = ROOT / "04-world" / f
         if not p.exists():
             continue
         text = mask_fences(read(p))
@@ -714,7 +720,7 @@ def check_world_labels():
             if not m:
                 continue  # pointer/cross-reference entries have no evidence label
             if not any(m.group(1).strip().startswith(l) for l in WORLD_LABELS):
-                warn("04-world/%s.md: entry '%s' - Stav does not start with an evidence label (%s)"
+                warn("04-world/%s: entry '%s' - Stav does not start with an evidence label (%s)"
                      % (f, title, " / ".join(WORLD_LABELS)))
 
 

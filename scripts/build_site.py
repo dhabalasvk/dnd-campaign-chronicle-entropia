@@ -629,9 +629,17 @@ def nav_tree(site: Site):
     chronology = P.get("08-combat-chronology/README.md")
     if chronology:
         nav.append({"t": "Chronológia súbojov", "u": chronology.out})
-    bestiary = P.get("04-world/bestiary.md")
+    bestiary = P.get("04-world/bestiary/README.md")
     if bestiary:
-        nav.append({"t": "Beštiár", "u": bestiary.out})
+        kids = []
+        for name, block in re.findall(r"(?ms)^### (.+?)\n(.*?)(?=^### |\Z)", bestiary.text):
+            link = re.search(r"(?m)^- \[Otvoriť kategóriu\]\(([^)]+\.md)\)", block)
+            if link:
+                target = posixpath.normpath(posixpath.join("04-world/bestiary", link.group(1)))
+                page = P.get(target)
+                if page:
+                    kids.append({"t": name.strip(), "u": page.out})
+        nav.append({"t": "Beštiár", "u": bestiary.out, "c": kids})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})

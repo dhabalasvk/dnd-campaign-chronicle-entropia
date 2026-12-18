@@ -16,7 +16,7 @@
 ### Hlbinská hora a podmorské tunely
 
 - **Stav:** Potvrdené; návšteva družinou
-- **Popis:** Cez horu vedie tajná cesta z hradných kobiek. Vstup do zatopených tunelov je v mori pri útesoch (065); tunely sú obývané [Sahuaginmi](../../04-world/bestiary.md#sahuagini) a [Maridmi](../../03-characters/npc/npc-072-yomodo-a-gazeebri.md) (066–067). Za umelou stenou je stará drowská strážnica so sochami [Arasty Davidovich](../../03-characters/npc/npc-059-arasta-davidovich.md) a Kearana Morského ducha (069). V stavbe s obrazcom hríba družina oslobodila [Keptola](../../03-characters/npc/npc-064-keptolo.md) (071). Do tunelov vstupovala aj prieskumná skupina [Šedých rúk](skupiny.md#šedé-ruky) (070).
+- **Popis:** Cez horu vedie tajná cesta z hradných kobiek. Vstup do zatopených tunelov je v mori pri útesoch (065); tunely sú obývané [Sahuaginmi](../bestiary/humanoidi.md#sahuagini) a [Maridmi](../../03-characters/npc/npc-072-yomodo-a-gazeebri.md) (066–067). Za umelou stenou je stará drowská strážnica so sochami [Arasty Davidovich](../../03-characters/npc/npc-059-arasta-davidovich.md) a Kearana Morského ducha (069). V stavbe s obrazcom hríba družina oslobodila [Keptola](../../03-characters/npc/npc-064-keptolo.md) (071). Do tunelov vstupovala aj prieskumná skupina [Šedých rúk](skupiny.md#šedé-ruky) (070).
 
   <sub>Zdroj: [Sedenie 065 – Od zlodejov cez hradby do boja pod hladinou mora](../../02-corrected-sessions/065-28.12.2022-Od_zlodejov_cez_hradby_do_boja_pod_hladinou_mora.md); [Sedenie 067 – Handrkovanie s Maridmi](../../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md); [Sedenie 069 – Opičí masaker v starej drowskej strážnici](../../02-corrected-sessions/069-18.02.2023-Opici_masaker_v_starej_drowskej_straznici.md); [Sedenie 071 – Oslobodenie Keptola](../../02-corrected-sessions/071-19.03.2023-Oslobodenie_Keptola.md); [Sedenie 073 – S pavúčikom naprieč Hlbinskou horou](../../02-corrected-sessions/073-15.04.2023-S_pavucikom_napriec_Hlbinskou_horou.md)</sub>
 
@@ -59,7 +59,7 @@
   1. **Prvý obzor:** Územie gobliních a bugbearích klanov.
   2. **Druhý obzor:** Trollbriandove magicky vytvorené konštrukty, drowovia a banda wereratov; miesto, kam sa uchyľujú dobrodruhovia, ktorí inde nie sú vítaní.
   3. **Tretí obzor:** Zatopené priestory. Drowia rodina Aurindar bojuje s Azrokovou légiou. Odtiaľ vedie cesta do Skullportu a k [Xanatharovmu](../../03-characters/npc/npc-058-xanathar.md) brlohu; nachádza sa tu skutočný prístav.
-  4. **Štvrtý obzor:** Zatopený, obývaný kuo-toa, ktorým podľa správ vládne [Abolet](../bestiary.md#abolet) . Sú vo vojne s drowmi z tretieho obzoru.
+  4. **Štvrtý obzor:** Zatopený, obývaný kuo-toa, ktorým podľa správ vládne [Abolet](../bestiary/podzemne-prisery.md#abolet) . Sú vo vojne s drowmi z tretieho obzoru.
   5. **Piaty obzor – Willowin les:** Lesný priestor s klamopardmi a ďalšími lesnými tvormi, s magickým svetlom a stropom vysokým približne sto stôp. Pôsobí tu neznámy druid.
   6. **Šiesty obzor:** Staré trpasličie tunely a chrámový komplex; žijú tu clawfolkovia a ďalšie príšery.
   7. **Siedmy obzor – Maddgothov hrad:** Sídlo mága Maddgotha, o ktorom sa hovorí, že zabíja mágov a zbiera magické ohniská.
