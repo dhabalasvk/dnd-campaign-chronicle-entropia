@@ -58,6 +58,15 @@ Nasledujúce záznamy opisujú príšery a tvory, s ktorými družina podľa opr
 
   <sub>Zdroj: [Sedenie 081 – Cesta na vrchol Agralakovaj veže](../02-corrected-sessions/081-04.07.2023-Cesta_na_vrchol_Agralakovej_veze.md)</sub>
 
+### Mäsovitá bytosť
+
+- **Stav:** Potvrdené; družina pozorovala jej vplyv, priamo s ňou nebojovala
+- **5e.tools:** Neidentifikované
+- **Popis:** V jednej z väzenských ciel ju družina zazrela cez pozorovací kryštál. Vyzerala ako mäsovitá hruda s množstvom očí; podľa [Gorimových](../03-characters/party.md#gorim) znalostí išlo o bytosť obývajúcu priestor medzi hviezdami. Po oslobodení sa hnala chodbami veže za družinou. [Gorim](../03-characters/party.md#gorim) jej v úteku postavil do cesty silovú stenu, do ktorej narazila, a potom zmizla v tme. Družina neskôr sledovala stopu jej pustošenia: z tiel démonických poskokov vytvárala podobné slizy, ktoré ju sprevádzali. Na prízemí sa proti nej sformoval príliš silný odpor a podľa zápisu tam zahynula spolu so svojou armádou. Družina s ňou nebojovala; jej prítomnosť však spôsobila rozsiahle pustošenie vo veži.
+- **Sedenia:** 023, 024, 025
+
+  <sub>Zdroj: [Sedenie 023 – Najzapascovanejšia chodba v tejto sfére existencie](../02-corrected-sessions/023-04.08.2021-Najzapascovanejsia_chodba_v_tejto_sfere_existencie.md); [Sedenie 024 – Inkubus Sorikin & Solar Adimus](../02-corrected-sessions/024-12.08.2021-Inkubus_Sorikin_&_Solar_Adimus.md); [Sedenie 025 – Interview s lichom a výstup na vrchol veže](../02-corrected-sessions/025-01.09.2021-Interview_s_lichom_a_vystup_na_vrchol_veze.md)</sub>
+
 ### Medzihviezdna aberácia
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
