@@ -110,7 +110,6 @@ Kalten a Tristan prišli na Faerûn zo sveta Asterion s odlišným panteónom; L
 ### Ostatné predmety
 
 - **Stav:** Rôzne; pozri jednotlivé položky
-- **Čierny fazetovaný orb:** u Maridov; podľa Maridov odrádza tvory z hory; Keptolo tvrdil, že ide o Arastino oko (072), čo družina neoverila (067, 072).
 - **Goristrov roh:** nemagický roh so symbolom, ktorý Tok označil za symbol Zariel (tvrdenie); u Kaltena (031).
 - **Kniha démonického žalárnika:** vybuchla Gorimovi pod rukami (028); obsahovala poznámku o stávke s podpisom Aštarota a vetu „Stoj a poslúchaj, katastrofa je tu“.
 - **Oceľový prsteň:** nájdený Tristanom v dome sklárskeho majstra (013), bez magických vlastností.

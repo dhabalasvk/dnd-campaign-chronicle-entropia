@@ -11,6 +11,15 @@ Register významných predmetov (nie úplný inventár). Pri každom sa uvádza 
 
   <sub>Zdroj: [Sedenie 004 – Boj v pivnici a prvé kroky v Hlbine](../02-corrected-sessions/004-24.01.2021-Boj_v_pivnici_a_prve_kroky_v_Hlbine.md); [Sedenie 009 – Tajuplné tajomstvá](../02-corrected-sessions/009-11.03.2021-Tajuplne_tajomstva.md); [Sedenie 010 – Ešte Tajuplnejšie tajomstvá](../02-corrected-sessions/010-25.03.2021-Este_Tajuplnejsie_tajomstva.md)</sub>
 
+### Čierny fazetovaný orb
+
+- **Stav:** U Maridov [Yomoda a Gazeebriho](../03-characters/npc/npc-072-yomodo-a-gazeebri.md); družina ho nezískala
+- **Popis:** Čierny, vybrúsený z tisícok faziet a pôsobil ako mimoriadne cenný predmet. [Maridi](../03-characters/npc/npc-072-yomodo-a-gazeebri.md) tvrdili, že ide o artefakt z útrob Hlbinskej hory, ktorý má vlastné vedomie a vzdoruje ich pokusom odhaliť jeho schopnosti. [Gorim](../03-characters/party.md#gorim) pri identifikačnom rituáli dospel k presvedčeniu, že ide o artefakt; zachytil energie umožňujúce pritiahnuť tvora z inej sféry a po naviazaní poskytnúť rezistenciu voči nekrotickým zraneniam. Orb sa jeho skúmaniu bránil a [Gorim](../03-characters/party.md#gorim) počas rituálu zažil obrazy tunelov, tvorov a veľkej sály, pričom mal pocit, akoby na chvíľu vnímal zmyslami iných bytostí. (067)
+- **Pôvod:** Podľa [Keptola](../03-characters/npc/npc-064-keptolo.md) ide o jedno z očí [Arasty Davidovich](../03-characters/npc/npc-059-arasta-davidovich.md), ktoré jej pred mnohými stáročiami odťala skupina trúfalcov, ktorí podľa [Keptola](../03-characters/npc/npc-064-keptolo.md) za to zaplatili životom. [Keptolo](../03-characters/npc/npc-064-keptolo.md) tvrdil, že oko sa neskôr dostalo do rieky a tá ho priplavila až k [Maridom](../03-characters/npc/npc-072-yomodo-a-gazeebri.md). Podľa neho je oko stále živé, zostáva v spojení s [Arastou](../03-characters/npc/npc-059-arasta-davidovich.md) a ona ho túži získať späť; tieto informácie družina nezávisle neoverila. (072)
+- **Vývoj:** 067 – [Maridi](../03-characters/npc/npc-072-yomodo-a-gazeebri.md) odmietli orb predať, dovolili [Gorimovi](../03-characters/party.md#gorim) preskúmať ho a po skúmaní si ho ponechali. Družina odišla bez neho.
+
+  <sub>Zdroj: [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md); [Sedenie 072 – Keptolove rozprávanie a dary](../02-corrected-sessions/072-03.04.2023-Keptolove_rozpravanie_a_dary.md)</sub>
+
 ### Čierny prút
 
 - **Stav:** Obnovený; u [Vajry Safahr](../03-characters/npc/npc-010-vajra-safahr.md)
@@ -44,8 +53,8 @@ Register významných predmetov (nie úplný inventár). Pri každom sa uvádza 
 
 ### Lintirová tyč (Uriasova palica)
 
-- **Stav:** Bez čarovnej moci; u Maridov Yomoda a Gazeebriho
-- **Popis:** Predmet s ohnivými pohyblivými runami, ktorý priniesol [Urias](../03-characters/npc/npc-011-urias.md) na audienciu (046). Obsahoval moc [Čierneho prúta](items.md#čierny-prút) a duše mágov, ktorých [Urias](../03-characters/npc/npc-011-urias.md) mučil. [Iggwilv](../03-characters/npc/npc-025-tasha-iggwylv.md) ju dovolila [Gorimovi](../03-characters/party.md#gorim) odniesť (047). Po Rozptýlení mágie na 9. stupni (054) stratila všetku moc. V sedení 067 ju družina odovzdala Maridom ako odškodné za zabitých Sahuaginov.
+- **Stav:** Bez čarovnej moci; u Maridov [Yomoda a Gazeebriho](../03-characters/npc/npc-072-yomodo-a-gazeebri.md)
+- **Popis:** Predmet s ohnivými pohyblivými runami, ktorý priniesol [Urias](../03-characters/npc/npc-011-urias.md) na audienciu (046). Obsahoval moc [Čierneho prúta](items.md#čierny-prút) a duše mágov, ktorých [Urias](../03-characters/npc/npc-011-urias.md) mučil. [Iggwilv](../03-characters/npc/npc-025-tasha-iggwylv.md) ju dovolila [Gorimovi](../03-characters/party.md#gorim) odniesť (047). Po Rozptýlení mágie na 9. stupni (054) stratila všetku moc. V sedení 067 ju družina odovzdala [Maridom](../03-characters/npc/npc-072-yomodo-a-gazeebri.md) ako odškodné za zabitých [Sahuaginov](bestiary.md#sahuagini).
 
   <sub>Zdroj: [Sedenie 046 – Audiencia u Iggwilv](../02-corrected-sessions/046-17.04.2022-Audiencia_u_Iggwilv.md); [Sedenie 047 – Entropia a Asperius sa predstavujú](../02-corrected-sessions/047-03.05.2022-Entropia_a_Asperius_sa_predstavuju.md); [Sedenie 054 – Victorove báchorky](../02-corrected-sessions/054-06.07.2022-Victorove_bachorky.md); [Sedenie 067 – Handrkovanie s Maridmi](../02-corrected-sessions/067-22.01.2023-Handrkovanie_s_Maridmi.md)</sub>
 

@@ -85,6 +85,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | [Victoro Cassalanter](npc/npc-052-victoro-cassalanter.md) | npc-052 | Protivníci v Hlbine |
 | [Vran](npc/npc-001-vran.md) | npc-001 | Spoločníci a spojenci družiny |
 | [Xanathar](npc/npc-058-xanathar.md) | npc-058 | Protivníci v Hlbine |
+| [Yomodo a Gazeebri](npc/npc-072-yomodo-a-gazeebri.md) | npc-072 | Minoritné postavy |
 | [Zariel](npc/npc-044-zariel.md) | npc-044 | Božstvá a vyššie mocnosti |
 | [Zaryx](npc/npc-022-zaryx.md) | npc-022 | Spoločníci a spojenci družiny |
 
@@ -207,6 +208,7 @@ Kategória vyjadruje význam postavy pre kampaň a ukladá sa v poli `Kategória
 | npc-054 | [Oswaldo Cassalanter](npc/npc-054-oswaldo-cassalanter.md) | minor | neznámy | Cassalanterovo dieťa, podľa Victora reťazový diabol |
 | npc-017 | [Samark](npc/npc-017-samark.md) | minor | mŕtvy | Predchádzajúci Čierny prút, Vajrin učeň |
 | npc-019 | [Stefen](npc/npc-019-stefen.md) | minor | neznámy | Návštevník Zívajúceho portálu s informáciami |
+| npc-072 | [Yomodo a Gazeebri](npc/npc-072-yomodo-a-gazeebri.md) | minor | živí | Dvojica Maridov z podvodnej jaskyne v Hlbinskej hore |
 
 ## Pravidlá registra
 

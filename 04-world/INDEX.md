@@ -11,7 +11,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 - `hlbina/pod-mestom.md` - 80 riadkov, 6 záznamov
 - `locations.md` - 68 riadkov, 7 záznamov
 - `factions.md` - 40 riadkov, 4 záznamov
-- `items.md` - 64 riadkov, 7 záznamov
+- `items.md` - 73 riadkov, 8 záznamov
 - `lore.md` - 155 riadkov, 15 záznamov
 - `bestiary.md` - 765 riadkov, 83 záznamov
 
@@ -169,7 +169,8 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 62-68 | Potvrdené; samostatná organizácia nie j… |
 | Červené šatky | Skupiny v meste | hlbina/skupiny.md | 30-36 | Potvrdené; existencia; ciele neznáme |
 | Čiernoprútova veža | Miesta v meste | hlbina/miesta.md | 7-15 | Potvrdené |
-| Čierny klepetnatec | Podzemné a iné príšery | bestiary.md | 371-379 | Potvrdené; družina s tvorom bojovala |
+| Čierny fazetovaný orb | Artefakty hlavnej línie | items.md | 52-60 | U Maridov [Yomoda a Gazeebriho](../03-c… |
+| Čierny klepetnatec | Podzemné a iné príšery | bestiary.md | 353-361 | Potvrdené; družina s tvorom bojovala |
 | Čierny prút | Artefakty hlavnej línie | items.md | 14-21 | Obnovený; u [Vajry Safahr](../03-charac… |
 | Ďalšie prízračné bytosti | Nemŕtvi | bestiary.md | 564-572 | Potvrdené; družina s tvorom bojovala |
 | Ľadový salamander | Podzemné a iné príšery | bestiary.md | 445-453 | Potvrdené; družina s tvorom bojovala |
