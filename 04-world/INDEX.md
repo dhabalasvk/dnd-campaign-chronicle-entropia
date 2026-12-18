@@ -33,10 +33,10 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Chrám noci | Podhorie | hlbina/pod-mestom.md | 32-40 | Potvrdené; preskúmaný len čiastočne |
 | Chuulovia | Podzemné a iné príšery | bestiary.md | 362-370 | Potvrdené; družina s tvorom bojovala |
 | Ctihodný rytier | Kráčajúce sochy | hlbina/sprava.md | 63-66 |  |
-| Demonomicon | Artefakty hlavnej línie | items.md | 22-29 | Originál si prezrel [Elminster](../03-c… |
+| Demonomicon | Artefakty hlavnej línie | items.md | 31-38 | Originál si prezrel [Elminster](../03-c… |
 | Dom mesiaca | Chrámy a svätyne | hlbina/miesta.md | 52-59 | Potvrdené |
 | Dravúky | Podzemné a iné príšery | bestiary.md | 380-388 | Potvrdené; družina s tvorom bojovala |
-| Dráp Revenancera | Artefakty hlavnej línie | items.md | 30-37 | V držbe [Iggwilv](../03-characters/npc/… |
+| Dráp Revenancera | Artefakty hlavnej línie | items.md | 39-46 | V držbe [Iggwilv](../03-characters/npc/… |
 | Dráčovia | Démoni a diabli | bestiary.md | 153-161 | Potvrdené; družina s tvorom bojovala |
 | Dvojhlavé linnormy | Podzemné a iné príšery | bestiary.md | 389-397 | Potvrdené; družina s tvorom bojovala |
 | Dvojhlavý krokodíl | Podzemné a iné príšery | bestiary.md | 398-406 | Potvrdené; družina s tvorom bojovala |
@@ -77,12 +77,12 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Kerberos | Démoni a diabli | bestiary.md | 198-206 | Potvrdené; družina s tvorom bojovala |
 | Kolbište triumfu | Miesta v meste | hlbina/miesta.md | 42-49 | Potvrdené |
 | Kostení behemoti | Nemŕtvi | bestiary.md | 573-581 | Potvrdené; družina s tvorom bojovala |
-| Kubická brána | Artefakty hlavnej línie | items.md | 38-44 | Zničená; explodovala pred [Čiernoprútov… |
+| Kubická brána | Artefakty hlavnej línie | items.md | 47-53 | Zničená; explodovala pred [Čiernoprútov… |
 | Kult uctievačov Krakena | Skupiny v meste | hlbina/skupiny.md | 37-44 | Tvrdenie; existencia kultu uvedená v zá… |
 | Lapač bohov | Kráčajúce sochy | hlbina/sprava.md | 75-78 |  |
 | Larva mág | Aberácie a tvory prázdnoty | bestiary.md | 52-60 | Potvrdené; družina s tvorom bojovala |
 | Linnormy a Nidhogg | Svety | lore.md | 101-108 | Tvrdenie; [Gorimove](../03-characters/p… |
-| Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 45-51 | Bez čarovnej moci; u Maridov Yomoda a G… |
+| Lintirová tyč (Uriasova palica) | Artefakty hlavnej línie | items.md | 54-60 | Bez čarovnej moci; u Maridov [Yomoda a … |
 | Loup Garou | Podzemné a iné príšery | bestiary.md | 454-462 | Potvrdené; družina s tvorom bojovala |
 | Marilit | Démoni a diabli | bestiary.md | 207-215 | Potvrdené; družina s tvorom bojovala |
 | Maskova väzenská veža | Hádes | locations.md | 45-53 | Potvrdené; navštívená družinou; poloha,… |
@@ -117,7 +117,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Padlý anjel | Démoni a diabli | bestiary.md | 279-287 | Potvrdené; družina s tvorom bojovala |
 | Pláštnici | Podzemné a iné príšery | bestiary.md | 481-489 | Potvrdené; družina s tvorom bojovala |
 | Pravidlá používania mágie | Správa, spoločnosť a obrana | hlbina/sprava.md | 45-51 | Tvrdenie; [Gorimov](../../03-characters… |
-| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 54-64 | Rôzne; pozri jednotlivé položky |
+| Predmety z krypty Cassalanterovcov | Predmety Cassalanterovcov | items.md | 63-73 | Rôzne; pozri jednotlivé položky |
 | Prízraky | Nemŕtvi | bestiary.md | 582-590 | Potvrdené; družina s tvorom bojovala |
 | Psi prázdnoty | Aberácie a tvory prázdnoty | bestiary.md | 88-96 | Potvrdené; družina s tvorom bojovala |
 | Rastlinná obluda | Konštrukty a oživené tvory | bestiary.md | 757-765 | Potvrdené; družina s tvorom bojovala |
@@ -169,9 +169,9 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 62-68 | Potvrdené; samostatná organizácia nie j… |
 | Červené šatky | Skupiny v meste | hlbina/skupiny.md | 30-36 | Potvrdené; existencia; ciele neznáme |
 | Čiernoprútova veža | Miesta v meste | hlbina/miesta.md | 7-15 | Potvrdené |
-| Čierny fazetovaný orb | Artefakty hlavnej línie | items.md | 52-60 | U Maridov [Yomoda a Gazeebriho](../03-c… |
-| Čierny klepetnatec | Podzemné a iné príšery | bestiary.md | 353-361 | Potvrdené; družina s tvorom bojovala |
-| Čierny prút | Artefakty hlavnej línie | items.md | 14-21 | Obnovený; u [Vajry Safahr](../03-charac… |
+| Čierny fazetovaný orb | Artefakty hlavnej línie | items.md | 14-22 | U Maridov [Yomoda a Gazeebriho](../03-c… |
+| Čierny klepetnatec | Podzemné a iné príšery | bestiary.md | 371-379 | Potvrdené; družina s tvorom bojovala |
+| Čierny prút | Artefakty hlavnej línie | items.md | 23-30 | Obnovený; u [Vajry Safahr](../03-charac… |
 | Ďalšie prízračné bytosti | Nemŕtvi | bestiary.md | 564-572 | Potvrdené; družina s tvorom bojovala |
 | Ľadový salamander | Podzemné a iné príšery | bestiary.md | 445-453 | Potvrdené; družina s tvorom bojovala |
 | Šedivý trhač | Podzemné a iné príšery | bestiary.md | 526-534 | Potvrdené; družina s tvorom bojovala |
