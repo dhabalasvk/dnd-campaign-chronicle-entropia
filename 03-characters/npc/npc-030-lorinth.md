@@ -17,15 +17,15 @@ Vodca [Shadar-kai](../../04-world/hlbina/skupiny.md#temný-úsvit) pracujúcich 
 
 ## Čo vieme
 
-- Spolu so svojimi druhmi pripravil v tuneloch pascu na [sládov](../../04-world/bestiary.md#sládi), ktorá podľa jeho slov nevyšla podľa plánu.
-- Podľa Lorintha [sládi](../../04-world/bestiary.md#sládi) slúžia prastarému [Illithidovi](../../04-world/bestiary.md#illithidi) menom [Agralak](npc-031-agralak.md).
+- Spolu so svojimi druhmi pripravil v tuneloch pascu na [sládov](../../04-world/bestiary/podzemne-prisery.md#sládi), ktorá podľa jeho slov nevyšla podľa plánu.
+- Podľa Lorintha [sládi](../../04-world/bestiary/podzemne-prisery.md#sládi) slúžia prastarému [Illithidovi](../../04-world/bestiary/humanoidi.md#illithidi) menom [Agralak](npc-031-agralak.md).
 - Lorinth tvrdil, že o [Agralakovi](npc-031-agralak.md) a jeho stúpencoch sa dozvedel od tajomného neznámeho, ktorý mu prikázal proti nim bojovať.
 - Podľa Lorintha jeho zadávateľ vedel o družine a poslal jedného zo svojich ľudí, aby ju sledoval.
 - Lorinth uviedol, že jeho zadávateľ sa pokúsil portálom preniesť sledovateľa k sebe. Družina sa prenos pokúsila prekaziť a muž prišiel o nohy.
 - Lorinth mal rovnaké tetovanie so symbolom [Shar](../../04-world/lore.md#shar) ako tento sledovateľ.
 - O totožnosti svojho zadávateľa odmietol hovoriť.
-- Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k [Illithidovmu brlohu](../../04-world/bestiary.md#illithidi). Požiadal ju, aby o ich stretnutí nikomu nehovorila.
-- Družina pomohla Lorinthovi v boji proti dvom [sládom](../../04-world/bestiary.md#sládi) a polorkovi, ktorí ho prenasledovali.
+- Družinu eskortoval k tajnému východu na povrch a nechal ho otvorený, aby sa mohla vrátiť k [Illithidovmu brlohu](../../04-world/bestiary/humanoidi.md#illithidi). Požiadal ju, aby o ich stretnutí nikomu nehovorila.
+- Družina pomohla Lorinthovi v boji proti dvom [sládom](../../04-world/bestiary/podzemne-prisery.md#sládi) a polorkovi, ktorí ho prenasledovali.
 - Uviedol, že Rytier temnoty je vyvoleným bojovníkom a avatarom [Shar](../../04-world/lore.md#shar). Jeho skutočné presvedčenie a ďalšie kroky nie sú známe. (060)
 
 ## Priebeh
@@ -36,7 +36,7 @@ Vodca [Shadar-kai](../../04-world/hlbina/skupiny.md#temný-úsvit) pracujúcich 
 
 ## Vzťahy
 
-- **[Agralak](npc-031-agralak.md):** Lorinth ho označil za pána [sládov](../../04-world/bestiary.md#sládi) a nepriateľa, proti ktorému má bojovať.
+- **[Agralak](npc-031-agralak.md):** Lorinth ho označil za pána [sládov](../../04-world/bestiary/podzemne-prisery.md#sládi) a nepriateľa, proti ktorému má bojovať.
 
 ## Postoj k družine
 
