@@ -1752,7 +1752,7 @@
       "page": "02-corrected-sessions/041-*.md",
       "image": "mualio-lonehunter",
       "where": "after-text:A do toho všetkého",
-      "size": "small",
+      "size": "medium",
       "align": "center",
       "caption": "\"Len nejaký horal\""
     },
@@ -1763,6 +1763,14 @@
       "size": "medium",
       "align": "center",
       "caption": "Levitujúci krvavý kostlivec - vtelenie Kiaransalee"
+    },
+    {
+      "page": "02-corrected-sessions/043-*.md",
+      "image": "nightmare",
+      "where": "after-text:Kalten s Mualiom",
+      "size": "medium",
+      "align": "center",
+      "caption": "Naše životy viseli na rýchlosti Nočných mor"
     },
     {
       "page": "02-corrected-sessions/044-*.md",
