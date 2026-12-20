@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Corylus Thann bol verejne označený za hlavného spiklenca stojaceho za prevratom v Hlbine. (087) [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) ho na čele s [Vajrou](npc-010-vajra-safahr.md) zajali živého v podzemí pod [Hlbinským palácom](../../04-world/hlbina/miesta.md#hlbinský-palác), keď sa snažil zrušiť [Agaironov Mythal](../../04-world/lore.md#agaironov-mythal). Výsledok jeho výsluchu ani ďalší osud nie sú známe. (086)
+Elminster označil Corylusa Thanna za hlavného spiklenca stojaceho za prevratom v Hlbine. (087) [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) ho na čele s [Vajrou](npc-010-vajra-safahr.md) zajali živého v podzemí pod [Hlbinským palácom](../../04-world/hlbina/miesta.md#hlbinský-palác), keď sa snažil zrušiť [Agaironov Mythal](../../04-world/lore.md#agaironov-mythal). Výsledok jeho výsluchu ani ďalší osud nie sú známe. (086)
 
 ## Čo vieme
 
