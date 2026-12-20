@@ -4,39 +4,44 @@ Záznamy sú rozdelené podľa typu nepriateľov do samostatných dokumentov. Ob
 
 Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-chronology/README.md).
 
-## Kategórie
+## Abecedný zoznam nepriateľov
+
+
+## Register podľa typu
+
+**Typ** je tematická príslušnosť, jedna na nepriateľa, najvhodnejšia z možných.
 
 ### Aberácie a tvory prázdnoty
 
 Bytosti spájané v zápisoch s prázdnotou, hviezdami, neobvyklými schopnosťami alebo neznámym pôvodom.
-- [Otvoriť kategóriu](aberracie-a-tvory-prazdnoty.md)
+
+| Meno | 5e.tools | Popis | Sedenia |
+|---|---|---|---|
+| [Beholder prázdnoty](aberracie-a-tvory-prazdnoty.md#beholder-prázdnoty) | Neidentifikované | Tvor podobný [Beholderovi](ostatne-prisery.md#beholder). | 004 |
+| [Bojovníci prázdnoty](aberracie-a-tvory-prazdnoty.md#bojovníci-prázdnoty) | Neidentifikované | Bytosti v bielych maskách a s prázdnymi tvárami. | 001, 003 |
+| [Elementáli prázdnoty](aberracie-a-tvory-prazdnoty.md#elementáli-prázdnoty) | Neidentifikované | Elementáli vyzbrojených silovými bičmi. | 003 |
+| [Emisár splodencov hviezd](aberracie-a-tvory-prazdnoty.md#emisár-splodencov-hviezd) | [Lesser Star Spawn Emissary](https://2014.5e.tools/bestiary.html#lesser%20star%20spawn%20emissary_vrgr) | Mocný tvor z medzihviezdneho priestoru. | 082 |
 
 ### Démoni a diabli
 
 Démonické a diabolské bytosti, ich služobníci a ďalší pekelní protivníci.
-- [Otvoriť kategóriu](demoni-a-diabli.md)
 
 ### Podzemné príšery
 
 Príšery a nebezpečné tvory, s ktorými sa družina stretla v podzemí.
-- [Otvoriť kategóriu](podzemne-prisery.md)
 
 ### Nemŕtvi
 
 Nemŕtve, prízračné a upírske bytosti zaznamenané počas výpravy.
-- [Otvoriť kategóriu](nemrtvi.md)
 
 ### Humanoidi
 
 Humanoidní protivníci a skupiny, s ktorými sa družina stretla.
-- [Otvoriť kategóriu](humanoidi.md)
 
 ### Konštrukty a oživené tvory
 
 Umelo vytvorené, mechanické a oživené bytosti.
-- [Otvoriť kategóriu](konstrukty-a-ozivene-tvory.md)
 
 ### Ostatné príšery
 
 Ďalšie príšery a tvory, ktoré nepatria do žiadnej z predchádzajúcich kategórií.
-- [Otvoriť kategóriu](ostatne-prisery.md)
