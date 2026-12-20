@@ -9,7 +9,7 @@
 
 ## Súhrn
 
-Elminster označil Corylusa Thanna za hlavného spiklenca stojaceho za prevratom v Hlbine. (087) [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) ho na čele s [Vajrou](npc-010-vajra-safahr.md) zajali živého v podzemí pod [Hlbinským palácom](../../04-world/hlbina/miesta.md#hlbinský-palác), keď sa snažil zrušiť [Agaironov Mythal](../../04-world/lore.md#agaironov-mythal). Výsledok jeho výsluchu ani ďalší osud nie sú známe. (086)
+Elminster označil Corylusa Thanna za hlavného spiklenca stojaceho za prevratom v Hlbine. (087) Podľa [Vajry](npc-010-vajra-safahr.md) ho [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) zajali živého v podzemí pod [Hlbinským palácom](../../04-world/hlbina/miesta.md#hlbinský-palác), keď sa snažil zrušiť [Agaironov Mythal](../../04-world/lore.md#agaironov-mythal). Výsledok jeho výsluchu ani ďalší osud nie sú známe. (086)
 
 ## Čo vieme
 
@@ -29,7 +29,7 @@ Elminster označil Corylusa Thanna za hlavného spiklenca stojaceho za prevratom
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Beatry](npc-004-beatry.md) uviedla, že Corylus dal do jej hlavy vložiť tvora a zakázal mu ovládnuť ju, aby mohla trpieť za údajnú zradu. Podľa [Beatry](npc-004-beatry.md) sa Corylus nachádzal v jednej z veží [Hlbinského hradu](../../04-world/hlbina/miesta.md#hlbinský-hrad). (080)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Na [Kolbišti triumfu](../../04-world/hlbina/miesta.md#kolbište-triumfu) Elminster verejne označil Corylusa za hlavného spiklenca a vinníka prevratu. [Kalten](../party.md#kalten) vo svojom príhovore uviedol, že Thann na družinu vypísal vysokú odmenu. (087)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Na porade o obrane mesta sa družina dozvedela, že Corylusove čistky výrazne zasiahli Zahalených lordov. Corylus zhabal alchymistom zásoby surovín; domnienkou zostáva, že ich odovzdal Agralakovi. Šedé ruky boli takmer zničené: časť ich členov prešla na Corylusovu stranu, časť odišla a časť zahynula. (088)
-- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Laeral](npc-015-laeral-striebroruka.md) uviedla, že počas jej mentálneho väzenia bol Corylus jediným radcom, ktorému dôverovala. [Vajra](npc-010-vajra-safahr.md) viedla zásah [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky) proti Thannovi v podzemí pod palácom. Thann sa pokúsil uniknúť pomocou viacerých kúziel, no [Vajra](npc-010-vajra-safahr.md) a jej čarodeji ich zrušili protizaklínadlami a zajali ho živého. (084, 086)
+- **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Laeral](npc-015-laeral-striebroruka.md) uviedla, že počas jej mentálneho väzenia bol Corylus jediným radcom, ktorému dôverovala. [Vajra](npc-010-vajra-safahr.md) viedla zásah [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky) proti Thannovi v podzemí pod palácom. Thann sa pokúsil uniknúť pomocou viacerých kúziel, no [Vajra](npc-010-vajra-safahr.md) a jej čarodeji ich zrušili protizaklínadlami; podľa Vajrinej správy ho Šedé ruky zajali živého. (084, 086)
 
 ## Vzťahy
 
