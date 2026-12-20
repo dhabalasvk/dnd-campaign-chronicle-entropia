@@ -207,7 +207,7 @@ Umelo vytvorené, mechanické a oživené bytosti.
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Experimentálny sliz](konstrukty-a-ozivene-tvory.md#experimentálny-sliz) | Neidentifikované | [Ulkoriin](../../03-characters/npc/npc-016-ulkoria-kamenodren.md) experimentálny sliz po zásahu menil povrch a stával sa imúnnym voči typu zranenia, ktorý práve utrpel (bodné, sečné alebo drvivé). | 008 |
-| [Golemy](konstrukty-a-ozivene-tvory.md#golemy) | [Iron Golem](https://2014.5e.tools/bestiary.html#iron%20golem_mm); [Stone Golem](https://2014.5e.tools/bestiary.html#stone%20golem_mm); | Umelé strážne konštrukty. | 019, 024 |
+| [Golemy](konstrukty-a-ozivene-tvory.md#golemy) | [Iron Golem](https://2014.5e.tools/bestiary.html#iron%20golem_mm); [Stone Golem](https://2014.5e.tools/bestiary.html#stone%20golem_mm) | Umelé strážne konštrukty. | 019, 024 |
 | [Mechanické behiry](konstrukty-a-ozivene-tvory.md#mechanické-behiry) | [Clockwork Behir](https://2014.5e.tools/bestiary.html#clockwork%20behir_oow) | Dva umelo zostrojené kovové tvory napodobňovali behira: mali dlhé hadovité telo s mnohými pármi nôh, oceľové zuby a dokázali chrliť blesky. | 102 |
 | [Mechanický pavúk](konstrukty-a-ozivene-tvory.md#mechanický-pavúk) | Neidentifikované | Na [nautiloide](../lore.md#nautiloid) sa pohyboval po strope. | 035 |
 | [Oceľový predátor](konstrukty-a-ozivene-tvory.md#oceľový-predátor) | [Steel Predator](https://2014.5e.tools/bestiary.html#steel%20predator_mpmm) | Umelý vraždiaci stroj, ktorého úlohou bolo vyhľadať určený cieľ a zabiť ho. | 102 |
