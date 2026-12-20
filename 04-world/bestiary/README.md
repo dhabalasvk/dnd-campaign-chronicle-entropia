@@ -102,7 +102,6 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 Bytosti spájané v zápisoch s prázdnotou, hviezdami, neobvyklými schopnosťami alebo neznámym pôvodom.
 
-
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Beholder prázdnoty](aberracie-a-tvory-prazdnoty.md#beholder-prázdnoty) | Neidentifikované | Tvor podobný [Beholderovi](ostatne-prisery.md#beholder). | 004 |
@@ -120,11 +119,9 @@ Bytosti spájané v zápisoch s prázdnotou, hviezdami, neobvyklými schopnosťa
 | [Tieňoví elementáli prázdnoty](aberracie-a-tvory-prazdnoty.md#tieňoví-elementáli-prázdnoty) | Neidentifikované | Bojovali v podzemí [Čiernoprútovej veže](../hlbina/miesta.md#čiernoprútova-veža). | 004 |
 | [Znetvorený tvor ohýbajúci priestor](aberracie-a-tvory-prazdnoty.md#znetvorený-tvor-ohýbajúci-priestor) | [Star Spawn Seer](https://2014.5e.tools/bestiary.html#star%20spawn%20seer_mpmm) | [Gorim](../../03-characters/party.md#gorim) ho identifikoval ako používateľa Kolapsu vzdialenosti: dokáže odteleportovať cieľ a psychicky zraniť bytosti v okolí pôvodného miesta. | 014, 081 |
 
-
 ### Démoni a diabli
 
 Démonické a diabolské bytosti, ich služobníci a ďalší pekelní protivníci.
-
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -153,11 +150,9 @@ Démonické a diabolské bytosti, ich služobníci a ďalší pekelní protivní
 | [Yagnolot](demoni-a-diabli.md#yagnolot) | [Yagnoloth](https://2014.5e.tools/bestiary.html#yagnoloth_mpmm) | Yagnolot používal elektrizujúce útoky, ktoré boli pre [Kaltena](../../03-characters/party.md#kalten) aj [Gorima](../../03-characters/party.md#gorim) nebezpečné. | 021 |
 | [Zelení abišaji](demoni-a-diabli.md#zelení-abišaji) | [Green Abishai](https://2014.5e.tools/bestiary.html#green%20abishai_mpmm) | Dva zelení abišaji sa zapojili do boja vnútri pekelného kočiara. | 039 |
 
-
 ### Podzemné príšery
 
 Príšery a nebezpečné tvory, s ktorými sa družina stretla v podzemí.
-
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -174,11 +169,9 @@ Príšery a nebezpečné tvory, s ktorými sa družina stretla v podzemí.
 | [Skumi](podzemne-prisery.md#skumi) | [Skum](https://2014.5e.tools/bestiary.html#skum_gos); [Aboleth Spawn](https://2014.5e.tools/bestiary.html#aboleth%20spawn_crcotn) | Splodenci [Aboleta](podzemne-prisery.md#abolet), ktorí šíria jeho moc v jeho doméne. | 070 |
 | [Su monštrá](podzemne-prisery.md#su-monštrá) | [Su-monster](https://2014.5e.tools/bestiary.html#su-monster_toa) | [Gorim](../../03-characters/party.md#gorim) ich identifikoval ako primátom podobných obyvateľov džunglí a jaskýň. | 069 |
 
-
 ### Nemŕtvi
 
 Nemŕtve, prízračné a upírske bytosti zaznamenané počas výpravy.
-
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -192,11 +185,9 @@ Nemŕtve, prízračné a upírske bytosti zaznamenané počas výpravy.
 | [Yeti premenený na upíra](nemrtvi.md#yeti-premenený-na-upíra) | Neidentifikované | Upírmi premenený Yeti bol najnebezpečnejším členom [Kerestinej](../../03-characters/npc/npc-066-keresta-delvingstone.md) skupiny. | 095 |
 | [Zombie](nemrtvi.md#zombie) | [Zombie](https://2014.5e.tools/bestiary.html#zombie_mm) | Štyri zombie vyvrhla zo svojich útrob [rastlinná obluda](konstrukty-a-ozivene-tvory.md#rastlinná-obluda) v [Agralakovej](../../03-characters/npc/npc-031-agralak.md) veži. | 081 |
 
-
 ### Humanoidi
 
 Humanoidní protivníci a skupiny, s ktorými sa družina stretla.
-
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -209,11 +200,9 @@ Humanoidní protivníci a skupiny, s ktorými sa družina stretla.
 | [Medveďodlak](humanoidi.md#medveďodlak) | [Werebear](https://2014.5e.tools/bestiary.html#werebear_mm) | Jeden zo [Šedých plášťov](../hlbina/skupiny.md#šedé-ruky) sa počas boja premenil na veľkého medveďa. | 048 |
 | [Sahuagini](humanoidi.md#sahuagini) | [Sahuagin Baron](https://2014.5e.tools/bestiary.html#sahuagin%20baron_mm); [Sahuagin Wave Shaper](https://2014.5e.tools/bestiary.html#sahuagin%20wave%20shaper_gos) | Štvorrukí humanoidi so žiabrami, plutvami a zubami ostrými ako britvy, ktorí žijú pod vodou. | 065, 066 |
 
-
 ### Konštrukty a oživené tvory
 
 Umelo vytvorené, mechanické a oživené bytosti.
-
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -224,11 +213,9 @@ Umelo vytvorené, mechanické a oživené bytosti.
 | [Oceľový predátor](konstrukty-a-ozivene-tvory.md#oceľový-predátor) | [Steel Predator](https://2014.5e.tools/bestiary.html#steel%20predator_mpmm) | Umelý vraždiaci stroj, ktorého úlohou bolo vyhľadať určený cieľ a zabiť ho. | 102 |
 | [Rastlinná obluda](konstrukty-a-ozivene-tvory.md#rastlinná-obluda) | [Corpse Flower](https://2014.5e.tools/bestiary.html#corpse%20flower_mpmm) | Obrovská rastlina vypĺňala takmer celé poschodie [Agralakovej](../../03-characters/npc/npc-031-agralak.md) veže. | 081 |
 
-
 ### Ostatné príšery
 
 Ďalšie príšery a tvory, ktoré nepatria do žiadnej z predchádzajúcich kategórií.
-
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -244,4 +231,3 @@ Umelo vytvorené, mechanické a oživené bytosti.
 | [Trollí mutant](ostatne-prisery.md#trollí-mutant) | [Troll Amalgam](https://2014.5e.tools/bestiary.html#troll%20amalgam_bgg) | Obrovský mutant bol zložený z tiel približne piatich [trollov](ostatne-prisery.md#trollovia) a mal viacero hláv a rúk. | 029, 030 |
 | [Trollovia](ostatne-prisery.md#trollovia) | [Troll](https://2014.5e.tools/bestiary.html#troll_mm) | Menší trollovia zaútočili spolu s ľudožravými barbarmi na zimnú osadu. | 029 |
 | [Žraloky](ostatne-prisery.md#žraloky) | [Giant Shark](https://2014.5e.tools/bestiary.html#giant%20shark_mm) | Žraloky sa pridali k boju po tom, čo ich privolal obrovský [Sahuagin](humanoidi.md#sahuagini). | 066 |
-
