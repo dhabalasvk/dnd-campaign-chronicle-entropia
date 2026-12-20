@@ -18,7 +18,7 @@ Predstavil sa ako hlava [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zl
 
 ## Čo vieme
 
-- Podľa informácií svojich „malých vtáčikov“ predpokladal, že [Agralak](npc-031-agralak.md) sa zdržiava v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich [Agralak](npc-031-agralak.md) možno premieňa na bezmyšlienkovitých služobníkov.
+- Podľa informácií svojich „malých vtáčikov“ predpokladal, že [Agralak](npc-031-agralak.md) sa zdržiava v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad). Jeho agenti sa odtiaľ prestali hlásiť a Xanathar usudzoval, že ich [Agralak](npc-031-agralak.md) možno premieňa na bezmyšlienkovitých služobníkov. (063)
 - Podľa jeho posledných informácií mal byť v [Hlbinskom hrade](../../04-world/hlbina/miesta.md#hlbinský-hrad) väznený aj [Elminster](npc-014-elminster.md); Xanathar predpokladal, že sa ho [Agralak](npc-031-agralak.md) pokúša zlomiť a získať jeho znalosti. (063)
 - Podľa Xanatharových informácií mal v [Hlbinskom paláci](../../04-world/hlbina/miesta.md#hlbinský-palác) pobývať [Laeralin](npc-015-laeral-striebroruka.md) synovec [Methrammar](npc-020-methrammar-aerasumeus.md) so svojou suitou. (063)
 - Varoval družinu pred cestou cez labyrint v [Hlbinskej hore](../../04-world/hlbina/pod-mestom.md#hlbinská-hora-a-podmorské-tunely). Podľa jeho slov tam žije krvilačné, primitívne a veľmi mocné stvorenie; miesto považoval za nebezpečnejšie než [Halasterovo Podhorie](../../04-world/hlbina/pod-mestom.md#podhorie). Uviedol, že pozná niekoho, kto labyrint prežil. (063)
