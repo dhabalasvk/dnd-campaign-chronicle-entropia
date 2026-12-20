@@ -14,7 +14,7 @@
 ### Golemy
 
 - **Stav:** Potvrdené; družina s tvorom bojovala
-- **5e.tools:** [Iron Golem](https://2014.5e.tools/bestiary.html#iron%20golem_mm); [Stone Golem](https://2014.5e.tools/bestiary.html#stone%20golem_mm);
+- **5e.tools:** [Iron Golem](https://2014.5e.tools/bestiary.html#iron%20golem_mm); [Stone Golem](https://2014.5e.tools/bestiary.html#stone%20golem_mm)
 - **Popis:** Umelé strážne konštrukty. Golem zapustený do steny riadiacej miestnosti útočil jedovatým plynom a bolo možné ho deaktivovať stlačením červeného tlačidla v cele. Ďalší golem bol zabudovaný do steny [Tashinej veže](../locations.md#maskova-väzenská-veža) a po aktivácii sa pokúsil zastaviť družinu.
 - **Sedenia:** 019, 024
 
