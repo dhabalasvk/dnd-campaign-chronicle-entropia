@@ -100,7 +100,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Aberácie a tvory prázdnoty
 
-- [Otvoriť kategóriu](aberracie-a-tvory-prazdnoty.md)
+Bytosti spájané v zápisoch s prázdnotou, hviezdami, neobvyklými schopnosťami alebo neznámym pôvodom.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -122,7 +123,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Démoni a diabli
 
-- [Otvoriť kategóriu](demoni-a-diabli.md)
+Démonické a diabolské bytosti, ich služobníci a ďalší pekelní protivníci.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -154,7 +156,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Podzemné príšery
 
-- [Otvoriť kategóriu](podzemne-prisery.md)
+Príšery a nebezpečné tvory, s ktorými sa družina stretla v podzemí.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -174,7 +177,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Nemŕtvi
 
-- [Otvoriť kategóriu](nemrtvi.md)
+Nemŕtve, prízračné a upírske bytosti zaznamenané počas výpravy.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -191,7 +195,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Humanoidi
 
-- [Otvoriť kategóriu](humanoidi.md)
+Humanoidní protivníci a skupiny, s ktorými sa družina stretla.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -207,7 +212,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Konštrukty a oživené tvory
 
-- [Otvoriť kategóriu](konstrukty-a-ozivene-tvory.md)
+Umelo vytvorené, mechanické a oživené bytosti.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -221,7 +227,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Ostatné príšery
 
-- [Otvoriť kategóriu](ostatne-prisery.md)
+Ďalšie príšery a tvory, ktoré nepatria do žiadnej z predchádzajúcich kategórií.
+
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
