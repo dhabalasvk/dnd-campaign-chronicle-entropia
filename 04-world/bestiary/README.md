@@ -100,6 +100,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Aberácie a tvory prázdnoty
 
+- [Otvoriť kategóriu](aberracie-a-tvory-prazdnoty.md)
+
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Beholder prázdnoty](aberracie-a-tvory-prazdnoty.md#beholder-prázdnoty) | Neidentifikované | Tvor podobný [Beholderovi](ostatne-prisery.md#beholder). | 004 |
@@ -119,6 +121,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 
 ### Démoni a diabli
+
+- [Otvoriť kategóriu](demoni-a-diabli.md)
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
@@ -150,6 +154,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Podzemné príšery
 
+- [Otvoriť kategóriu](podzemne-prisery.md)
+
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Abolet](podzemne-prisery.md#abolet) | [Aboleth](https://2014.5e.tools/bestiary.html#aboleth_mm) | Aboletov vplyv zasiahol rozsiahlu oblasť podzemia Hlbinskej hory. | 068, 070 |
@@ -168,6 +174,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Nemŕtvi
 
+- [Otvoriť kategóriu](nemrtvi.md)
+
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Ďalšie prízračné bytosti](nemrtvi.md#ďalšie-prízračné-bytosti) | Neidentifikované | Počas konfliktu s [Laeral](../../03-characters/npc/npc-015-laeral-striebroruka.md) sa objavili aj ďalšie bytosti opísané ako besovia alebo prízračné bytosti. | 084 |
@@ -183,6 +191,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Humanoidi
 
+- [Otvoriť kategóriu](humanoidi.md)
+
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Eladrini](humanoidi.md#eladrini) | [Autumn Eladrin](https://2014.5e.tools/bestiary.html#autumn%20eladrin_mpmm); [Spring Eladrin](https://2014.5e.tools/bestiary.html#spring%20eladrin_mpmm); [Summer Eladrin](https://2014.5e.tools/bestiary.html#summer%20eladrin_mpmm); [Winter Eladrin](https://2014.5e.tools/bestiary.html#winter%20eladrin_mpmm) | Príbuzní elfov z Vílej divočiny, ktorí sa viažu na ročné obdobia a podľa nich získavajú odlišné schopnosti. | 076, 077 |
@@ -197,6 +207,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 ### Konštrukty a oživené tvory
 
+- [Otvoriť kategóriu](konstrukty-a-ozivene-tvory.md)
+
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
 | [Experimentálny sliz](konstrukty-a-ozivene-tvory.md#experimentálny-sliz) | Neidentifikované | [Ulkoriin](../../03-characters/npc/npc-016-ulkoria-kamenodren.md) experimentálny sliz po zásahu menil povrch a stával sa imúnnym voči typu zranenia, ktorý práve utrpel (bodné, sečné alebo drvivé). | 008 |
@@ -208,6 +220,8 @@ Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-
 
 
 ### Ostatné príšery
+
+- [Otvoriť kategóriu](ostatne-prisery.md)
 
 | Meno | 5e.tools | Popis | Sedenia |
 |---|---|---|---|
