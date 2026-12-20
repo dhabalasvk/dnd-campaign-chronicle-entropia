@@ -6,7 +6,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 
 - `hlbina.md` - 25 riadkov, 0 záznamov
 - `hlbina/sprava.md` - 90 riadkov, 12 záznamov
-- `hlbina/skupiny.md` - 74 riadkov, 9 záznamov
+- `hlbina/skupiny.md` - 75 riadkov, 9 záznamov
 - `hlbina/miesta.md` - 153 riadkov, 17 záznamov
 - `hlbina/pod-mestom.md` - 80 riadkov, 6 záznamov
 - `locations.md` - 68 riadkov, 7 záznamov
@@ -145,7 +145,7 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Su monštrá | Podzemné príšery | bestiary/podzemne-prisery.md | 104-112 | Potvrdené; družina s tvorom bojovala |
 | Tajuplné tajomstvá | Ďalšie miesta | hlbina/miesta.md | 127-135 | Potvrdené; osud majiteľa a obchodu nezn… |
 | Tashina citadela | Hádes | locations.md | 61-68 | Potvrdené; navštívená družinou; poloha … |
-| Temný úsvit | Skupiny v meste | hlbina/skupiny.md | 54-61 | Tvrdenie; opísala ju [Vajra](../../03-c… |
+| Temný úsvit | Skupiny v meste | hlbina/skupiny.md | 55-62 | Tvrdenie; opísala ju [Vajra](../../03-c… |
 | Tiene | Nemŕtvi | bestiary/nemrtvi.md | 41-49 | Potvrdené; družina s tvorom bojovala |
 | Tieňoví démoni | Démoni a diabli | bestiary/demoni-a-diabli.md | 185-193 | Potvrdené; družina s tvorom bojovala |
 | Tieňoví elementáli prázdnoty | Aberácie a tvory prázdnoty | bestiary/aberracie-a-tvory-prazdnoty.md | 113-121 | Potvrdené; družina s tvorom bojovala |
@@ -169,12 +169,12 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Yggdrasil | Svety | lore.md | 109-115 | Tvrdenie; väčšina údajov od [Gorima](..… |
 | Zasnená dáma | Kráčajúce sochy | hlbina/sprava.md | 87-90 |  |
 | Zelení abišaji | Démoni a diabli | bestiary/demoni-a-diabli.md | 212-220 | Potvrdené; družina s tvorom bojovala |
-| Zlodejský cech | Skupiny v meste | hlbina/skupiny.md | 69-74 | Potvrdené; existencia; rozsah vplyvu po… |
+| Zlodejský cech | Skupiny v meste | hlbina/skupiny.md | 70-75 | Potvrdené; existencia; rozsah vplyvu po… |
 | Zlomený drevec | Hostince a krčmy | hlbina/miesta.md | 94-100 | Potvrdené |
 | Znetvorený tvor ohýbajúci priestor | Aberácie a tvory prázdnoty | bestiary/aberracie-a-tvory-prazdnoty.md | 122-130 | Potvrdené; družina s tvorom bojovala |
 | Zombie | Nemŕtvi | bestiary/nemrtvi.md | 77-85 | Potvrdené; družina s tvorom bojovala |
 | Zívajúci portál | Hostince a krčmy | hlbina/miesta.md | 86-93 | Potvrdené |
-| Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 62-68 | Potvrdené; samostatná organizácia nie j… |
+| Úrad Čierneho prúta | Skupiny v meste | hlbina/skupiny.md | 63-69 | Potvrdené; samostatná organizácia nie j… |
 | Červené šatky | Skupiny v meste | hlbina/skupiny.md | 30-36 | Potvrdené; existencia; ciele neznáme |
 | Čiernoprútova veža | Miesta v meste | hlbina/miesta.md | 7-15 | Potvrdené |
 | Čierny fazetovaný orb | Artefakty hlavnej línie | items.md | 14-22 | U Maridov [Yomoda a Gazeebriho](../03-c… |
@@ -183,6 +183,6 @@ Nájdi záznam podľa názvu a prečítaj iba uvedený rozsah riadkov (napr. `se
 | Ďalšie prízračné bytosti | Nemŕtvi | bestiary/nemrtvi.md | 5-13 | Potvrdené; družina s tvorom bojovala |
 | Ľadový salamander | Ostatné príšery | bestiary/ostatne-prisery.md | 41-49 | Potvrdené; družina s tvorom bojovala |
 | Šedivý trhač | Ostatné príšery | bestiary/ostatne-prisery.md | 77-85 | Potvrdené; družina s tvorom bojovala |
-| Šedé ruky | Skupiny v meste | hlbina/skupiny.md | 45-53 | Potvrdené; existencia a základné postav… |
+| Šedé ruky | Skupiny v meste | hlbina/skupiny.md | 45-54 | Potvrdené; existencia a základné postav… |
 | Škreklúni | Aberácie a tvory prázdnoty | bestiary/aberracie-a-tvory-prazdnoty.md | 104-112 | Potvrdené; družina s tvorom bojovala |
 | Žraloky | Ostatné príšery | bestiary/ostatne-prisery.md | 104-112 | Potvrdené; družina s tvorom bojovala |
