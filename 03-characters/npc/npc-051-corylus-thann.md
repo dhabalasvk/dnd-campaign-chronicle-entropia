@@ -9,18 +9,11 @@
 
 ## Súhrn
 
-Corylus Thann je hlavou starého a zámožného Hlbinského šľachtického rodu, ktorý zbohatol na výrobe a predaji vína a postupne svoje aktivity diverzifikuje.
-
-V [Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md) ho [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) na čele s [Vajrou](npc-010-vajra-safahr.md) zajali živého v podzemí pod [Hlbinským palácom](../../04-world/hlbina/miesta.md#hlbinský-palác), keď sa snažil zrušiť [Agaironov Mythal](../../04-world/lore.md#agaironov-mythal). Výsledok jeho výsluchu ani ďalší osud nie sú známe. (086)
-
-## Opis
-
-Corylus, zdá sa, nedisponuje takými vysokými morálnymi štandardmi ako jeho predkovia (spomeňme napr. Danilla Thanna), ale tieto, zdá sa, nahradila ctižiadostivosť. V každom prípade odvtedy, ako sa za podivných okolností stal hlavou rodu vo veľmi mladom veku (iba týždeň po dovŕšení plnoletosti), stihol rodinné majetky niekoľkonásobne rozmnožiť a z bohatého rodu spravil jeden z najvplyvnejších rodov v Hlbine.
+Corylus Thann bol verejne označený za hlavného spiklenca stojaceho za prevratom v Hlbine. (087) [Šedé ruky](../../04-world/hlbina/skupiny.md#šedé-ruky) ho na čele s [Vajrou](npc-010-vajra-safahr.md) zajali živého v podzemí pod [Hlbinským palácom](../../04-world/hlbina/miesta.md#hlbinský-palác), keď sa snažil zrušiť [Agaironov Mythal](../../04-world/lore.md#agaironov-mythal). Výsledok jeho výsluchu ani ďalší osud nie sú známe. (086)
 
 ## Čo vieme
 
 - V sedení 020 družina vyslovila podozrenie, že Corylus Thann mohol byť predchádzajúcim zamestnávateľom [Beatry](npc-004-beatry.md). Spojenie nebolo potvrdené.
-- [Gorim](../party.md#gorim) z toho usúdil, že Thann má prsty v prepade; ide o jeho domnienku.
 - [Kalten](../party.md#kalten) si na mieste útoku na stretnutie [Zlodejského cechu](../../04-world/hlbina/skupiny.md#zlodejský-cech) všimol v krvavej kaluži odtlačok zbrane, v ktorom rozoznal znak stráží domu Thann. Ide o indíciu; sama osebe nepotvrdzuje, kto útok nariadil ani kto sa na ňom podieľal. (050)
 - Zajatý mních tvrdil, že Thann vlastní v meste mnoho nehnuteľností a môže byť aj v paláci. Ide o výpoveď zajatca, ktorú družina nezávisle neoverila. (050)
 - [Victoro Cassalanter](npc-052-victoro-cassalanter.md) v sedení 054 tvrdil, že Corylus Thann Cassalanterovcom sľúbil návrat ich detí, ak budú poslúchať, a hrozil im večným utrpením detí v pekle, ak odmietnu spolupracovať. Podľa [Victora](npc-052-victoro-cassalanter.md) ich Corylus oslovil až po [Oswaldovej](npc-054-oswaldo-cassalanter.md) premene a smrti ďalších dvoch detí. Tieto tvrdenia nie sú nezávisle potvrdené.
@@ -38,9 +31,13 @@ Corylus, zdá sa, nedisponuje takými vysokými morálnymi štandardmi ako jeho 
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** Na porade o obrane mesta sa družina dozvedela, že Corylusove čistky výrazne zasiahli Zahalených lordov. Corylus zhabal alchymistom zásoby surovín; domnienkou zostáva, že ich odovzdal Agralakovi. Šedé ruky boli takmer zničené: časť ich členov prešla na Corylusovu stranu, časť odišla a časť zahynula. (088)
 - **[Marpenoth 5th, 1499 DR](../../05-timeline/dates/1499-marpenoth-05.md):** [Laeral](npc-015-laeral-striebroruka.md) uviedla, že počas jej mentálneho väzenia bol Corylus jediným radcom, ktorému dôverovala. [Vajra](npc-010-vajra-safahr.md) viedla zásah [Šedých rúk](../../04-world/hlbina/skupiny.md#šedé-ruky) proti Thannovi v podzemí pod palácom. Thann sa pokúsil uniknúť pomocou viacerých kúziel, no [Vajra](npc-010-vajra-safahr.md) a jej čarodeji ich zrušili protizaklínadlami a zajali ho živého. (084, 086)
 
+## Vzťahy
+
+- **Rod Cassalanterovcov:** [Gorim](../party.md#gorim) uviedol, že Caladorn Cassalanter bol najlepším priateľom Danila Thanna a rody mali v minulosti blízko. V sedení 051 si však družina nevšimla, že by Victoro a Amalia boli v Corylusovej spoločnosti; ich súčasný vzťah nie je známy. (051)
+
 ## Postoj k družine
 
-**Neznámy** – Thann s družinou priamo neinteragoval. [Gorimovo](../party.md#gorim) podozrenie na jeho účasť na prepade a výpoveď zajatého mnícha nepreukazujú jeho osobný postoj.
+**Nepriateľský** – Podľa [Beatry](npc-004-beatry.md) Corylus pripravil na družinu pascu a nariadil, aby tvor vložený do jej hlavy neovládol, ale nechal ju trpieť. Kalten neskôr uviedol, že Thann na družinu vypísal odmenu. (080, 087)
 
 ## Otvorené otázky
 
