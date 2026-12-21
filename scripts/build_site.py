@@ -35,7 +35,7 @@ DEFAULTS = {
     "title": "Kronika Entropia",
     "subtitle": "D&D kampaň očami družiny: postavy, svet, časová os a dejové línie",
     "language": "sk",
-    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media", "08-combat-chronology"],
+    "include": ["02-corrected-sessions", "03-characters", "04-world", "05-timeline", "06-campaign", "07-media"],
     "exclude_files": ["03-characters/TEMPLATE.md", "04-world/INDEX.md", "06-campaign/INDEX.md"],
     "strip_sections": {"03-characters/README.md": ["Pravidlá registra"],
                        "05-timeline/timeline.md": ["Pravidlá"]},
@@ -490,8 +490,6 @@ def classify(pg: Page):
         pg.kind, pg.section = "thread", "Dejové línie"
     elif s.startswith("06-campaign/"):
         pg.kind, pg.section = "other", "Dejové línie"
-    elif s.startswith("08-combat-chronology/"):
-        pg.kind, pg.section = "other", "Chronológia súbojov"
     else:
         pg.kind, pg.section = "home", "Domov"
 
@@ -585,6 +583,24 @@ def nav_tree(site: Site):
             if items:
                 kids.append({"t": gname.strip(), "c": items})
         nav.append({"t": "Postavy", "u": reg.out, "c": kids})
+    bestiary = P.get("04-world/bestiary/README.md")
+    if bestiary:
+        # Bestiary categories are defined by the level-three headings in its README.
+        # Match each heading to the dedicated category page by its H1 title.
+        category_pages = {
+            page.title[len("Beštiár – "):]: page
+            for page in P.values()
+            if page.src.startswith("04-world/bestiary/")
+            and page.src != bestiary.src
+            and page.title.startswith("Beštiár – ")
+        }
+        kids = []
+        for match in re.finditer(r"(?m)^### (.+?)\s*$", bestiary.text):
+            name = match.group(1).strip()
+            page = category_pages.get(name)
+            if page:
+                kids.append({"t": name, "u": page.out})
+        nav.append({"t": "Beštiár", "u": bestiary.out, "c": kids})
     world = []
     hub = P.get("04-world/hlbina.md")
     if hub:
@@ -599,6 +615,9 @@ def nav_tree(site: Site):
     tl = P.get("05-timeline/timeline.md")
     if tl:
         kids = []
+        combat = P.get("05-timeline/combat-chronology.md")
+        if combat:
+            kids.append({"t": "Chronológia súbojov", "u": combat.out})
         if "05-timeline/timeline-short.md" in P:
             kids.append({"t": "Skrátená verzia", "u": P["05-timeline/timeline-short.md"].out})
         days = []
@@ -626,27 +645,6 @@ def nav_tree(site: Site):
                     pg = P.get(target)
                     groups[-1]["c"].append({"t": row.group(1), "u": pg.out if pg else target[:-3] + ".html"})
         nav.append({"t": "Dejové línie", "u": camp.out, "c": groups})
-    chronology = P.get("08-combat-chronology/README.md")
-    if chronology:
-        nav.append({"t": "Chronológia súbojov", "u": chronology.out})
-    bestiary = P.get("04-world/bestiary/README.md")
-    if bestiary:
-        # Bestiary categories are defined by the level-three headings in its README.
-        # Match each heading to the dedicated category page by its H1 title.
-        category_pages = {
-            page.title[len("Beštiár – "):]: page
-            for page in P.values()
-            if page.src.startswith("04-world/bestiary/")
-            and page.src != bestiary.src
-            and page.title.startswith("Beštiár – ")
-        }
-        kids = []
-        for match in re.finditer(r"(?m)^### (.+?)\s*$", bestiary.text):
-            name = match.group(1).strip()
-            page = category_pages.get(name)
-            if page:
-                kids.append({"t": name, "u": page.out})
-        nav.append({"t": "Beštiár", "u": bestiary.out, "c": kids})
     media = P.get("07-media/hudba.md")
     if media:
         nav.append({"t": "Hudba", "u": media.out})
@@ -819,7 +817,7 @@ function run(){var q=fold(inp.value.trim());if(q.length<2){box.style.display='no
    for(var j=0;j<r.h.length;j++){var hd=r.h[j],hs=matchScore(hd.f,'',w);if(hs>=0){if(hd.f===q)hs+=100;res.push([0,hs,r,hd]);}}
    continue;
   }
-  if(r.p.indexOf('05-timeline/')===0||r.p.indexOf('06-campaign/')===0||r.p.indexOf('08-combat-chronology/')===0)tier=1;
+  if(r.p.indexOf('05-timeline/')===0||r.p.indexOf('06-campaign/')===0)tier=1;
   else if(r.p.indexOf('02-corrected-sessions/')===0)tier=2;
   if(tier<0)continue;
   sc=matchScore(r.g,r.f,w);
