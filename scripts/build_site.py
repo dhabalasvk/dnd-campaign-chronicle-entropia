@@ -811,7 +811,7 @@ function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f
 function load(cb){if(idx){cb();return}if(loading)return;loading=true;var s=el('script',{src:root+'search-index.js'});s.onload=function(){idx=window.SEARCH||[];idx.forEach(function(r){r.f=fold(r.x);r.g=fold(r.t);r.h=(r.h||[]).map(function(h){return{t:h.t,i:h.i,f:fold(h.t)}})});cb()};document.head.appendChild(s)}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function tokenScore(text,word){var pos=text.indexOf(word),best=-1;while(pos>=0){var boundary=pos===0||!/[a-z0-9]/i.test(text.charAt(pos-1));var score=boundary?10:1;if(pos===0)score+=2;best=Math.max(best,score);pos=text.indexOf(word,pos+1)}return best}
-function matchScore(title,body,words){var total=0;for(var k=0;k<words.length;k++){var t=tokenScore(title,words[k]),b=tokenScore(body,words[k]);if(t<0&&b<0)return -1;total+=Math.max(t<0?-1:t*3,b)}return total}
+function matchScore(title,body,words){var total=0;for(var k=0;k<words.length;k++){var t=tokenScore(title,words[k]),b=tokenScore(body,words[k]);if(t<0&&b<0)return -1;total+=Math.max(t<0?-1:t*100,b)}return total}
 function run(){var q=fold(inp.value.trim());if(q.length<2){box.style.display='none';return}
  var w=q.split(/\\s+/);var res=[];
  for(var i=0;i<idx.length;i++){var r=idx[i],tier=-1,sc=0;
