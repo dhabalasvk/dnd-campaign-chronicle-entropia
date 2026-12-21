@@ -37,7 +37,7 @@ Línií: 20 (aktívnych 3, otvorených 11, uzavretých 6).
 | ID | Línia | Stav | Posledné sedenie | Veľkosť | Aktuálny stav (začiatok) |
 |---|---|---|---|---|---|
 | [thread-020](threads/thread-020-xanathar-a-zlodejsky-cech.md) | Xanathar a Zlodejský cech | Aktívna | 106 | 2.9 KiB | Xanathar zmizol z Prístavu lebiek a jeho miesto pobytu nie je známe (106). Rada neposkytla vysvetlenie; družina poveril… |
-| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Corylus Thann a prevrat v Hlbine | Otvorená | 106 | 7.6 KiB | Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa V… |
+| [thread-012](threads/thread-012-nezvestna-vajra-a-mocensky-prevrat-v-hlbine.md) | Corylus Thann a prevrat v Hlbine | Otvorená | 106 | 7.8 KiB | Prevrat bol odrazený: družina s Dragomirovými mužmi obsadila Hlbinský hrad, porazila Agralaka (082) a Šedé ruky podľa V… |
 | [thread-015](threads/thread-015-pakt-cassalanterovcov-a-osud-ich-deti.md) | Pakt Cassalanterovcov a osud ich detí | Otvorená | 060 | 4.3 KiB | Victoro zahynul v rodinnej krypte (055); družina zničila sochu Asmodea a prerušila zaklínanie. Osud detí (Oswaldo, ďalš… |
 | [thread-016](threads/thread-016-bronwynina-zmluva-s-asmodeom-a-zachrana-svenda.md) | Bronwynina zmluva s Asmodeom | Otvorená | 085 | 3.2 KiB | Bronwyn utiekla pred zákonom (062); jej pobyt nie je známy. Družina odovzdala jej zmluvu Naneathe Suaril a požiadala o … |
 | [thread-017](threads/thread-017-sedmokraska-a-varovanie-pred-nebezpecenstvom.md) | Sedmokráska a varovanie pred nebezpečenstvom | Otvorená | 080 | 4.3 KiB | Družina v sedení 079 identifikovala Beatry ako ženu hľadanú pod označením Sedmokráska. Beatry zomrela v sedení 080 a z … |

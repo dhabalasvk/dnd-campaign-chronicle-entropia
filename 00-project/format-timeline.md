@@ -4,7 +4,7 @@ General rules: `rules.md`. Files: `05-timeline/`, `06-campaign/` (threads).
 
 ## Timeline
 
-Files: `05-timeline/timeline.md` (navigation index), `05-timeline/dates/*.md` (detailed record, one file per in-world day), `05-timeline/timeline-short.md` (short story version), `05-timeline/SESSIONS.md` (generated list session -> in-world day).
+Files: `05-timeline/timeline.md` (navigation index), `05-timeline/combat-chronology.md` (combat encounters ordered by session), `05-timeline/dates/*.md` (detailed record, one file per in-world day), `05-timeline/timeline-short.md` (short story version), `05-timeline/SESSIONS.md` (generated list session -> in-world day).
 
 ### Detailed record (`dates/`)
 
