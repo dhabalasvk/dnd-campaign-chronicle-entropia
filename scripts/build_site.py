@@ -808,17 +808,28 @@ if(themeButton){
 }
 var inp=document.getElementById('q'),box=document.getElementById('results'),idx=null,loading=false;
 function fold(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
-function load(cb){if(idx){cb();return}if(loading)return;loading=true;var s=el('script',{src:root+'search-index.js'});s.onload=function(){idx=window.SEARCH||[];idx.forEach(function(r){r.f=fold(r.x);r.g=fold(r.t)});cb()};document.head.appendChild(s)}
+function load(cb){if(idx){cb();return}if(loading)return;loading=true;var s=el('script',{src:root+'search-index.js'});s.onload=function(){idx=window.SEARCH||[];idx.forEach(function(r){r.f=fold(r.x);r.g=fold(r.t);r.h=(r.h||[]).map(function(h){return{t:h.t,i:h.i,f:fold(h.t)}})});cb()};document.head.appendChild(s)}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function hasAll(text,words){for(var k=0;k<words.length;k++)if(text.indexOf(words[k])<0)return false;return true}
 function run(){var q=fold(inp.value.trim());if(q.length<2){box.style.display='none';return}
  var w=q.split(/\s+/);var res=[];
- for(var i=0;i<idx.length;i++){var r=idx[i],sc=0,ok=true;
+ for(var i=0;i<idx.length;i++){var r=idx[i],tier=-1,sc=0;
+  if(r.p.indexOf('03-characters/')===0||r.p.indexOf('04-world/')===0){
+   for(var j=0;j<r.h.length;j++){var hd=r.h[j];if(hasAll(hd.f,w)){var hs=hd.f===q?100:(hd.f.indexOf(q)===0?60:20);res.push([0,hs,r,hd]);}}
+   continue;
+  }
+  if(r.p.indexOf('05-timeline/')===0||r.p.indexOf('06-campaign/')===0||r.p.indexOf('08-combat-chronology/')===0)tier=1;
+  else if(r.p.indexOf('02-corrected-sessions/')===0)tier=2;
+  if(tier<0)continue;
+  var ok=true;
   for(var k=0;k<w.length;k++){var inT=r.g.indexOf(w[k])>=0,inX=r.f.indexOf(w[k])>=0;if(!inT&&!inX){ok=false;break}sc+=inT?5:1}
-  if(ok)res.push([sc,r])}
- res.sort(function(a,b){return b[0]-a[0]});
- var h='';res.slice(0,30).forEach(function(p){var r=p[1],pos=r.f.indexOf(w[0]);var sn='';
-  if(pos>=0){var a=Math.max(0,pos-60);sn=r.x.substring(a,a+170);sn=(a>0?'…':'')+esc(sn)+'…'}
-  h+='<a href="'+esc(encodeURI(root+r.u))+'"><b>'+esc(r.t)+'</b><small>'+esc(r.s)+'</small>'+(sn?'<small>'+sn+'</small>':'')+'</a>'});
+  if(ok)res.push([tier,sc,r,null]);
+ }
+ res.sort(function(a,b){return a[0]-b[0]||b[1]-a[1]});
+ var h='';res.slice(0,30).forEach(function(p){var r=p[2],hd=p[3],pos=r.f.indexOf(w[0]),sn='',label=hd?hd.t:r.t,href=root+r.u+(hd?'#'+hd.i:'');
+  if(hd)sn='<small>'+esc(r.t)+'</small>';
+  else if(pos>=0){var a=Math.max(0,pos-60);sn='<small>'+(a>0?'…':'')+esc(r.x.substring(a,a+170))+'…</small>'}
+  h+='<a href="'+esc(encodeURI(href))+'"><b>'+esc(label)+'</b><small>'+esc(r.s)+'</small>'+sn+'</a>'});
  box.innerHTML=h||'<a>Nič sa nenašlo.</a>';box.style.display='block'}
 if(inp){inp.addEventListener('focus',function(){load(function(){if(inp.value)run()})});
  inp.addEventListener('input',function(){load(run)});
@@ -1315,7 +1326,7 @@ def build(out_dir: Path, strict: bool):
         target = out_dir / pg.out
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page_html(site, pg, nav, seq.get(pg.src)), encoding="utf-8")
-        index.append({"t": pg.title, "u": pg.out, "s": pg.section, "x": pg.plain_text})
+        index.append({"t": pg.title, "u": pg.out, "s": pg.section, "x": pg.plain_text, "p": pg.src, "h": [{"t": h[1], "i": h[2]} for h in pg.headings] if pg.src.startswith(("03-characters/", "04-world/")) else []})
     (out_dir / "search-index.js").write_text("window.SEARCH=%s;" % json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return site
 
