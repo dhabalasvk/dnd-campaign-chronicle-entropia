@@ -2,7 +2,7 @@
 
 Záznamy sú rozdelené podľa typu nepriateľov do samostatných dokumentov. Obsah vychádza výhradne zo zápisov kampane; nejde o doplnenie vlastností z pravidiel D&D ani z iných zdrojov. Pomenované postavy s vlastným profilom v registri NPC sa tu neopakujú.
 
-Chronologický prehľad stretnutí je v [Chronológii súbojov](../../08-combat-chronology/README.md).
+Chronologický prehľad stretnutí je v [Chronológii súbojov](../../05-timeline/combat-chronology.md).
 
 ## Abecedný zoznam nepriateľov
 
